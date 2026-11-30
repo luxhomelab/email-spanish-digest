@@ -1,0 +1,131 @@
+{
+  "items": [
+    {
+      "title": "PP y Vox logran mayoría absoluta y desbancan a Sánchez",
+      "body": "PP y Vox logran mayoría absoluta con 186 escaños en las generales del 29 de noviembre. Vox gana 19 escaños, hasta 52, y es clave; el PP pierde cuatro y el PSOE, cinco. Con participación histórica, Pedro Sánchez, presidente del Gobierno, reconoció la victoria del líder del PP, Alberto Núñez Feijóo. Se espera un Gobierno con ministros de Vox.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "El dinero prestado en hipotecas crece un 14%",
+      "body": "Entre enero y septiembre de 2026 se prestaron 67.454 millones de euros en 383.366 hipotecas, según el INE: el importe sube un 14% y el número, un 4,7%. Pesan la vivienda, un 14,7% más cara según Tinsa, y los tipos, al alza por el BCE. La hipoteca media llega a 175.952 euros y el euríbor promedió el 3,3% en noviembre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/dinero-prestado-por-los-bancos-para-compra-viviendas-crece-triple-que-las-hipotecas-por-alza-los-precios-los-tipos_7065639_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Las nuevas Cortes se constituirán el 23 de diciembre",
+      "body": "El escrutinio general se celebrará del 4 al 7 de diciembre y Congreso y Senado se constituirán el 23 de diciembre a las 10.00 horas. Después, el Rey abrirá consultas para proponer candidato, sin plazo constitucional. La investidura, aún sin fecha, exige 176 votos en primera votación o más síes que noes 48 horas después.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/fechas-claves-tras-elecciones-generales-calendario-investidura-convocar-nuevos-comicios_7066790_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La subida de pensiones en enero depende del decreto",
+      "body": "Las pensiones subirán un 3,5% en 2027, como garantiza la ley, pero el real decreto ley de revalorización sigue pendiente. Si lo aprueba el Gobierno en funciones en diciembre, la nómina de enero ya lo incluiría; si lo hace el nuevo Gobierno, se pagarían atrasos desde el 1 de enero, según Alfonso Muñoz, funcionario del INSS.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alfonso-munoz-funcionario-seguridad-social-que-las-pensiones-se-revaloricen-ya-enero-dependera-rapidez-que-se-forme-gobierno_7067277_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Presupuestos y rebajas fiscales, prioridades de PP y Vox",
+      "body": "La mayoría de PP y Vox permitirá aprobar los primeros Presupuestos Generales del Estado desde 2023. El PP de Feijóo propone rebajas selectivas, sobre todo del IRPF; Vox defiende bajar de forma generalizada IRPF, IVA y sociedades. El margen es escaso: Bruselas amenazó con un expediente si se confirma que España gastó de más.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/presupuestos-reforma-fiscal-desregulacion-las-prioridades-que-marcaran-economia-gobierno-pp-con-vox_7067342_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bruselas complica el freno canario a compradores no residentes",
+      "body": "Bruselas ve contrario al derecho europeo un decreto similar de la Comunidad Valenciana. El comisario de Interior y Migración, Magnus Brunner, fija en cinco años el máximo de residencia exigible. El presidente canario, Fernando Clavijo, propone exigir diez años para comprar; sus borradores siguen pendientes en el Gobierno central.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-30/la-alerta-de-bruselas-a-la-prioridad-nacional-en-vivienda-dificulta-la-norma-de-canarias-para-limitar-las-compras-de-los-no-residentes.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "El Supremo avala vetar pisos turísticos en Orihuela",
+      "body": "El Tribunal Supremo da la razón a una comunidad de vecinos de La Zenia (Orihuela Costa, Alicante) que prohibió en 2019 los pisos turísticos por las molestias y quejas. Lo habían recurrido un fondo y dos sindicatos islandeses con casi una decena de pisos. El fallo confirma que basta el voto de 3/5 de los propietarios.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/vecinos-orihuela-sindicatos-islandia-pelea-siete-anos-pisos-turisticos-zanja-supremo_1_13695301.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "El permiso por nacimiento llega a 20 semanas",
+      "body": "El Consejo de Ministros ha ampliado a 20 semanas el permiso por nacimiento y cuidado de cada progenitor, sumando el parental retribuido. Por fallecimiento de pareja, hijo o progenitor habrá 10 días laborables, frente a dos o cuatro. Una tribuna en El Diario ve paradójica la crítica empresarial: la prestación la paga la Seguridad Social.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/decreto-permisos-mejor-tarde_129_13698627.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Lista de espera en las ayudas del Plan Auto+",
+      "body": "El Ministerio de Industria ha recibido 119.148 solicitudes del programa Auto+ por 376,89 millones, 26,89 millones más que los 350 disponibles. Las ayudas, de hasta 4.500 euros, llevan una semana agotadas y no se prevé ampliarlas por las elecciones, así que no todas las compras tendrán subvención.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/ecomovilidad/lista-espera-ayudas-coches-electricos-dispara-27-millones-euros-dias_1_13699482.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "El Supremo obliga a pagar 273 millones a Enagás",
+      "body": "El Tribunal Supremo exige al Gobierno abonar 273 millones a Enagás, más intereses, antes del 21 de enero de 2027 por mantener y desmantelar el almacén de gas Castor. Rechaza recortar el pago: el sellado de los pozos también es daño indemnizable. Los consumidores ya han pagado más de 1.700 millones vía tarifa del gas.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-11-30/el-tribunal-supremo-exige-al-gobierno-que-pague-ya-280-millones-a-enagas-por-el-fiasco-del-castor.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "engagement": "¿Te afecta la subida del euríbor? A) Mucho B) Poco C) Nada",
+  "subject": "Mayoría de PP y Vox, hipotecas caras y subida de pensiones",
+  "lang": "es",
+  "date": "2026-11-30",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-11-30T07:06:16.650287+00:00"
+}
