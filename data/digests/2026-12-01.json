@@ -1,0 +1,203 @@
+{
+  "items": [
+    {
+      "title": "10% VAT on tourist rentals from December 1",
+      "body": "Under Royal Decree-law 29/2026, approved by Congress on November 12, any holiday-rental stay of 30 nights or less carries 10% VAT from December 1, 2026, whatever services are offered. Longer stays and rooms in the owner's main home are exempt. Owners must register via modelo 036, invoice the tax and file modelo 303 quarterly.",
+      "sources": [
+        {
+          "name": "Sur",
+          "url": "https://www.diariosur.es/turismo/iva-aterriza-hoy-viviendas-turisticas-radiografia-cambio-20261130054521-nt.html"
+        }
+      ],
+      "category": "taxes",
+      "important": true
+    },
+    {
+      "title": "Sánchez quits as Socialist leader after election defeat",
+      "body": "Acting prime minister Pedro Sánchez resigned as PSOE secretary general on November 30, 2026. The day before, the Socialists lost five seats and came second in the general election. An interim committee will run the party. He will not take his seat in Congress and called the 186-seat PP and Vox majority an \"unequivocal\" result.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-dimite-psoe-estara-dirigido-comision-gestora-20261130114053.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP and Vox start government talks, eye January vote",
+      "body": "PP leader Alberto Núñez Feijóo and Vox leader Santiago Abascal start talks from zero after winning 186 seats, ten above a majority. PP aims for a January investiture and is open to a coalition. Abascal demands \"national priority\" for Spaniards, tax cuts, deregulation and mass deportations. Parliament meets on December 23.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/pp-apunta-gobierno-coalicion-vox-abascal-marca-lineas-rojas-feijoo_1_13706423.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Euribor climbs to 3,314%, highest since July 2024",
+      "body": "The Euribor closed November at 3,314%, up from 2,217% a year earlier. Euro-zone inflation hit 4% in October on higher energy prices linked to the war in Iran, and markets expect an ECB rate rise in December. An average €150,000 mortgage revised yearly would cost around €86 to €90 more a month.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-11-30/el-euribor-toca-maximos-de-2024-tras-subir-al-3314-en-noviembre.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP and Vox plan to scrap tenant protection decree",
+      "body": "PP and Vox want to repeal October's housing decree, which lets tenants extend rent contracts and shields people facing eviction. About 1.8 million contracts and 5 million tenants could use the extension. Lawyers advise tenants to request extensions and eviction suspensions now, before any repeal. Tenant unions held protests across Catalonia.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/afectaria-derogacion-decreto-vivienda-pp-vox-prorrogas-alquiler-escudo-antidesahucios_1_13706250.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "22% interest cap on consumer loans from February 2027",
+      "body": "Royal Decree-law 44/2026, published in the BOE (official state gazette), sets a cap of 22% APR on consumer credit. The cost limits apply from February 25, 2027. Lenders will no longer be able to switch on revolving card payments without the customer's express consent. The Bank of Spain will later set caps per credit type.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/boe-limita-interes-prestamos-consumo-tarjetas-revolving-que-cambia-consumidores_7065813_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ana Peyró becomes first Spanish ICC judge",
+      "body": "Jurist Ana Peyró Llopis, principal legal adviser at the UN Office of Legal Affairs, was elected on November 30, 2026 as the International Criminal Court's first Spanish judge. She won 93 of 125 member states' votes in the first round. Her nine-year term runs from 2027 to 2036, as the court faces US sanctions on its judges and prosecutors.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/internacional/2026-11-30/ana-peyro-llopis-primera-espanola-en-ser-nombrada-jueza-del-tribunal-penal-internacional.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Pujol's eldest son sentenced to 16 years for tax crimes",
+      "body": "The National Court gave Jordi Pujol Ferrusola, eldest son of former Catalan president Jordi Pujol, 16 years for eight crimes, including tax fraud and money laundering. It found no proof that corruption explains the family's fortune in Andorra. No single sentence exceeds two years, so he may avoid prison. The defence will appeal.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Vape flavour ban and health warnings from December 1",
+      "body": "A Royal Decree in force from December 1, 2026 limits vapes and refills to tobacco flavours and requires a health warning on 30% of the two largest sides of packs, even nicotine-free ones. Nicotine pouches are capped at four milligrams. Shops can sell non-compliant products for a year and a half. A planned ban on disposable vapes was dropped.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-11-30/los-vapeadores-incluiran-advertencias-sanitarias-igual-que-el-tabaco-claves-de-la-nueva-legislacion-que-entra-el-martes-en-vigor.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spain moves to fund Butterfly Skin gel nationwide",
+      "body": "The Health Ministry's medicines pricing commission proposed in November to include Vyjuvek in the National Health System. The gel treats severe dystrophic epidermolysis bullosa, or Butterfly Skin, healing wounds that no longer respond to other care and easing pain. More than 30 patients have already used it in Andalucía, Aragón and Canarias.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261130/11697362/sanidad-aprueba-financiar-toda-espana-primera-terapia-piel-mariposa.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "engagement": "Holiday rentals now carry 10% VAT for short stays. Will you still book one? A) Yes B) No C) Maybe 👇",
+  "subject": "Tourist rental VAT, Sánchez quits and Euribor at 3,314%",
+  "variant": "Nothing happened in Spain today. Except this.",
+  "headline": "Nothing happened in Spain today. Except this.",
+  "date": "2026-12-01",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-01T07:02:41.300315+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 660,
+    "items_selected_pass1": 11,
+    "fact_sheets_extracted": 11,
+    "items_after_importance_filter": 11,
+    "items_in_digest": 10
+  },
+  "selection_reasons": {
+    "24": "Sánchez's resignation as PSOE leader and the caretaker gestora is a major national political event after the 29N election.",
+    "301": "Development on government formation: Feijóo restarts talks with Vox, targeting an investiture in the third week of January. This sets the timeline for the new government.",
+    "33": "Signals a possible PP-Vox coalition government with Vox in the cabinet for the first time since the restoration of democracy, shaping future laws and taxes.",
+    "569": "New BOE rule caps consumer loan APR at 22% and requires express consent to activate revolving card payments. Directly affects residents' borrowing costs.",
+    "637": "Euribor rose to 3.314% in November, its highest since 2024. Variable-rate mortgage payments are rising by about €86 a month on a €150,000 loan.",
+    "509": "A 10% VAT rate on tourist rentals takes effect today, a tax change affecting landlords and the rental and property market.",
+    "579": "Analysis of what repealing the housing decree would mean for tenants: no rent extensions and no eviction shield. Covers a key housing-law change.",
+    "371": "Positive news: Spanish jurist Ana Peyró is the first Spaniard appointed judge of the International Criminal Court.",
+    "483": "Positive healthcare news: Sanidad will fund the first therapy for epidermolysis bullosa (butterfly skin) across Spain's public system.",
+    "373": "Audiencia Nacional sentences Jordi Pujol Ferrusola to 16 years for tax fraud, a major ruling in a high-profile corruption case.",
+    "379": "The vaping regulation banning flavours and tightening nicotine limits, with health warnings, takes effect in Spain. Affects consumers and the sector nationwide."
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.europapress.es/nacional/noticia-sanchez-dimite-psoe-estara-dirigido-comision-gestora-20261130114053.html",
+      "reason": "Sánchez's resignation as PSOE leader and the caretaker gestora is a major national political event after the 29N election."
+    },
+    {
+      "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html",
+      "reason": "Development on government formation: Feijóo restarts talks with Vox, targeting an investiture in the third week of January. This sets the timeline for the new government."
+    },
+    {
+      "url": "https://www.eldiario.es/politica/pp-apunta-gobierno-coalicion-vox-abascal-marca-lineas-rojas-feijoo_1_13706423.html",
+      "reason": "Signals a possible PP-Vox coalition government with Vox in the cabinet for the first time since the restoration of democracy, shaping future laws and taxes."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/boe-limita-interes-prestamos-consumo-tarjetas-revolving-que-cambia-consumidores_7065813_0.html",
+      "reason": "New BOE rule caps consumer loan APR at 22% and requires express consent to activate revolving card payments. Directly affects residents' borrowing costs."
+    },
+    {
+      "url": "https://elpais.com/economia/2026-11-30/el-euribor-toca-maximos-de-2024-tras-subir-al-3314-en-noviembre.html",
+      "reason": "Euribor rose to 3.314% in November, its highest since 2024. Variable-rate mortgage payments are rising by about €86 a month on a €150,000 loan."
+    },
+    {
+      "url": "https://www.diariosur.es/turismo/iva-aterriza-hoy-viviendas-turisticas-radiografia-cambio-20261130054521-nt.html",
+      "reason": "A 10% VAT rate on tourist rentals takes effect today, a tax change affecting landlords and the rental and property market."
+    },
+    {
+      "url": "https://www.eldiario.es/economia/afectaria-derogacion-decreto-vivienda-pp-vox-prorrogas-alquiler-escudo-antidesahucios_1_13706250.html",
+      "reason": "Analysis of what repealing the housing decree would mean for tenants: no rent extensions and no eviction shield. Covers a key housing-law change."
+    },
+    {
+      "url": "https://elpais.com/internacional/2026-11-30/ana-peyro-llopis-primera-espanola-en-ser-nombrada-jueza-del-tribunal-penal-internacional.html",
+      "reason": "Positive news: Spanish jurist Ana Peyró is the first Spaniard appointed judge of the International Criminal Court."
+    },
+    {
+      "url": "https://www.lavanguardia.com/vida/20261130/11697362/sanidad-aprueba-financiar-toda-espana-primera-terapia-piel-mariposa.html",
+      "reason": "Positive healthcare news: Sanidad will fund the first therapy for epidermolysis bullosa (butterfly skin) across Spain's public system."
+    },
+    {
+      "url": "https://elpais.com/espana/2026-11-30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola.html",
+      "reason": "Audiencia Nacional sentences Jordi Pujol Ferrusola to 16 years for tax fraud, a major ruling in a high-profile corruption case."
+    },
+    {
+      "url": "https://elpais.com/sociedad/2026-11-30/los-vapeadores-incluiran-advertencias-sanitarias-igual-que-el-tabaco-claves-de-la-nueva-legislacion-que-entra-el-martes-en-vigor.html",
+      "reason": "The vaping regulation banning flavours and tightening nicotine limits, with health warnings, takes effect in Spain. Affects consumers and the sector nationwide."
+    }
+  ]
+}
