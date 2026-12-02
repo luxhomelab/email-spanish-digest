@@ -1,0 +1,167 @@
+{
+  "items": [
+    {
+      "title": "Las pensiones contributivas subirían un 3,5% en 2027",
+      "body": "La revalorización de enero de 2027 sería del 3,5%, según el dato provisional confirmado por Seguridad Social; el definitivo se conocerá el 15 de diciembre. Beneficiaría a casi 9,6 millones de pensionistas: una pensión de 1.500 euros brutos ganaría 52,50 euros al mes. Las pensiones que se causen desde el 1 de enero no la recibirán.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ignacio-solsana-abogado-laboralista-sobre-revalorizacion-las-pensiones-2027-jubilarse-diciembre-sale-mas-rentable_7068210_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Autónomos: más deducción, IVA anual opcional y Verifactu en 2028",
+      "body": "El Real Decreto-ley 43/2026, publicado en el BOE, eleva del 5 % al 10 % la deducción por gastos de difícil justificación en 2026, hasta 3.000 euros. Desde 2027, quien no supere 85.000 euros de operaciones podrá liquidar el IVA una vez al año, y algunos podrán quedar exentos de pagos fraccionados. Verifactu pasa al 6 de octubre de 2028.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/01/hacienda-cambia-normas-autonomos-podran-deducirse-hasta-000-euros-liquidar-iva-anualmente-reducir-pagos-irpf-2027-2072068.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "España acumula casi tres puntos más de inflación que la eurozona",
+      "body": "Los precios han subido un 14,1% en España desde principios de 2023, frente al 11,5% de la eurozona, según Eurostat, lo que resta competitividad a las exportaciones. Funcas prevé un 4,5% de inflación en diciembre. El BCE se reúne el 17 de diciembre y los mercados descuentan otra subida de tipos.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-acumula-casi-tres-puntos-mas-inflacion-que-eurozona-desde-2023-pierde-competitividad_7068388_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "El alquiler sube un 6% y bate récords en 27 capitales",
+      "body": "El alquiler medio llegó en noviembre a 15,2 €/m², un 6% más que hace un año, según Idealista: un piso de 70 metros cuesta 1.064 euros al mes, unos 60 euros más. Madrid es la capital más cara (23,5 €/m²) y Palencia, la que más sube (19,7%). Solo Lleida baja. Son precios de anuncio, con un alza del 36,9% en cuatro años.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/precio-alquiler-sube-un-6-un-ano-marca-record-mas-mitad-las-capitales-provincia_7068259_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "El Gobierno encarga a la AIReF revisar el gasto hasta 2031",
+      "body": "El Consejo de Ministros encargó el 24 de noviembre a la AIReF un nuevo ciclo de revisión del gasto para 2027-2031, compromiso con Bruselas a cambio de siete años para ajustar las cuentas. Revisará dependencia, transporte y vivienda, entre otras. Lo heredará el próximo Gobierno: el líder del PP, Alberto Núñez Feijóo, anuncia su propia auditoría.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/12/01/6b0ec700fdddffac348b458e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "El PP quiere atar la estabilidad del Gobierno a los Presupuestos",
+      "body": "El PP buscará en su negociación con Vox que el acuerdo no se limite a investir a su líder, Alberto Núñez Feijóo, sino que incluya aprobar los Presupuestos Generales del Estado, con «vocación de que sean cada año», según fuentes del partido. La información no recoge la respuesta de Vox.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-buscara-negociacion-vox-vincular-estabilidad-gobierno-aprobacion-presupuestos-20261201214615.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La Guía Michelin 2027 premia a 313 restaurantes españoles",
+      "body": "La Guía Michelin 2027 da estrella a 313 restaurantes en España: 17 con tres, 39 con dos y 257 con una. Voro, del chef Álvaro Salazar (Canyamel, Mallorca), logra la tercera, y 28 cocinas estrenan estrella, entre ellas Aquiara, la primera de Menorca. Comer sale caro: en más de seis de cada diez se pagan más de 100 euros.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/gastronomia/2026-12-01/mapa-de-todos-los-restaurantes-con-estrella-michelin-2027-en-espana.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Feijóo propone sustituir el Ingreso Mínimo Vital",
+      "body": "El líder del PP, Alberto Núñez Feijóo, ganador de las elecciones, propone sustituir el Ingreso Mínimo Vital por una renta de activación que agruparía varios subsidios. Exigiría formarse y buscar empleo, y sería compatible con un sueldo desde el primer día. Quienes no pueden trabajar mantendrían su protección. Por ahora es solo una propuesta.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/feijoo-quiere-cambiar-ingreso-minimo-vital-nueva-ayuda-requisitos-cobrarla_7068309_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Entran en vigor las bajas por menopausia y violencia de género",
+      "body": "Desde el 1 de diciembre rige, por real decreto-ley, una baja especial para trabajadoras con patologías incapacitantes de la menopausia y víctimas de violencia de género con lesiones. Se cobra desde el día siguiente, sin cotización mínima: 60% de la base reguladora hasta el día 20 y 75% después. En la baja común, los tres primeros días no se cobran.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevas-bajas-patologias-asociadas-menopausia-violencia-genero-entran-vigor-martes_1_13707050.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Prorrogado hasta 2029 el plan para atraer camioneros extranjeros",
+      "body": "El Consejo de Ministros prorrogó el 1 de diciembre hasta noviembre de 2029 el acuerdo de 2023 para atraer conductores de fuera de la UE, ante la escasez de camioneros. Podrán hacer hasta 166 horas del CAP en un aula virtual desde su país. Visados y permisos se adaptan a la Ley de Extranjería de enero de 2026.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-prorroga-hasta-2029-proceso-para-atraer-camioneros-fuera-ue-les-permite-hacer-parte-cap-sus-paises_7068310_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Santander plantea un ERE para 2.308 empleados de su filial tecnológica",
+      "body": "Banco Santander propuso el 1 de diciembre a los sindicatos un ERE para 2.308 empleados de Santander Digital Services en España, el 35,09% de su plantilla, en Madrid, Málaga y Barcelona. Lo atribuye a que necesita menos personal tras estabilizar sus desarrollos y automatizar tareas. Busca que las salidas sean voluntarias en lo posible.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/01/banco-santander-plantea-despidos-filiales-tecnologicas-espana-2073769.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Más de cien migrantes mueren en un naufragio rumbo a Canarias",
+      "body": "Más de un centenar de migrantes murieron frente a Mauritania al volcar por el fuerte oleaje una barcaza que había salido de Bargny (Senegal) hacia Canarias. No hay balance oficial: medios senegaleses cifran los muertos entre unos 150 y 224, con decenas de niños a bordo. Es una de las peores tragedias migratorias de 2026.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-mas-centenar-migrantes-muertos-naufragar-costa-mauritania-cuando-dirigian-canarias-20261201174748.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Bruselas lanza una plataforma para invertir en vivienda asequible",
+      "body": "La Comisión Europea lanzó el 1 de diciembre la Plataforma Paneuropea de Inversión para la Vivienda Asequible y Sostenible, para atraer capital privado y cubrir un déficit de inversión de unos 150.000 millones de euros al año. Reúne al BEI, a otros bancos públicos y a promotores, con centros nacionales que conectarán proyectos y financiación.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-lanza-plataforma-captar-inversion-vivienda-asequible-deficit-150-000-millones_1_13707558.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "engagement": "¿Te ha subido el alquiler en el último año? A) Sí B) No C) No alquilo",
+  "subject": "Subida provisional del 3,5% en pensiones y alquiler récord",
+  "lang": "es",
+  "date": "2026-12-02",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-12-02T07:06:58.324300+00:00"
+}

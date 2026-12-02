@@ -1,0 +1,245 @@
+{
+  "items": [
+    {
+      "title": "Decree cuts taxes and paperwork for autónomos",
+      "body": "Royal Decree-law 43/2026, now in the BOE (official state gazette), raises the income-tax deduction for hard-to-justify expenses of autónomos (self-employed) from 5% to 10% in 2026, up to €3,000. From 2027, those with up to €85,000 in yearly operations can choose one annual VAT return. The Verifactu invoicing deadline moves to October 6, 2028.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/01/hacienda-cambia-normas-autonomos-podran-deducirse-hasta-000-euros-liquidar-iva-anualmente-reducir-pagos-irpf-2027-2072068.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Pensions set to rise about 3.5% in January",
+      "body": "The Social Security ministry provisionally confirmed on November 27 that contributory pensions would rise about 3.5% from January 2027. By law, the update follows average inflation. A €2,000 monthly pension would become €2,070 gross. Almost 9.6 million people would benefit. The final figure is due on December 15.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ignacio-solsana-abogado-laboralista-sobre-revalorizacion-las-pensiones-2027-jubilarse-diciembre-sale-mas-rentable_7068210_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spain's prices outpace the eurozone since 2023",
+      "body": "Prices in Spain have risen 14.1% since early 2023, against 11.5% in the eurozone, Eurostat data show. Energy costs, tariffs and wars in Ukraine and the Middle East pushed prices up. The gap could hurt exports. Spain's harmonised rate eased to 4.1% in November. The ECB meets on December 17, and markets expect a rate rise.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-acumula-casi-tres-puntos-mas-inflacion-que-eurozona-desde-2023-pierde-competitividad_7068388_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Asking rents up 6%, records in 27 capitals",
+      "body": "Average asking rents reached 15.2 €/m² in November, 6% more than a year earlier, Idealista listings show. A 70 m² flat now costs about €1,064 a month. Madrid is the most expensive capital at 23.5 €/m², and 27 provincial capitals hit records. Only Lleida saw a fall. Rents are up 36.9% in four years.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/precio-alquiler-sube-un-6-un-ano-marca-record-mas-mitad-las-capitales-provincia_7068259_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Sánchez government orders new spending review",
+      "body": "On November 24, five days before the election, Pedro Sánchez's government asked AIReF, Spain's fiscal watchdog, for a 2027-2031 spending review. Brussels gave Spain seven years to adjust its accounts in exchange for such reforms, so the next government inherits the job. PP leader Alberto Núñez Feijóo plans his own spending audit.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/12/01/6b0ec700fdddffac348b458e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP seeks to tie Vox deal to yearly budgets",
+      "body": "The PP (People's Party) wants its talks with Vox to go beyond the parliamentary vote that would make its leader, Alberto Núñez Feijóo, prime minister. Party sources say it will seek to tie the next government's stability to passing the state budget every year. Negotiations are still under way.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-buscara-negociacion-vox-vincular-estabilidad-gobierno-aprobacion-presupuestos-20261201214615.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Michelin 2027: Voro becomes Spain's 17th three-star",
+      "body": "Voro, chef Álvaro Salazar's restaurant in Canyamel, Mallorca, won a third Michelin star, making it Spain's 17th three-star restaurant. The 2027 guide gives stars to 313 Spanish restaurants, with 28 first stars, including Aquiara, the first on Menorca. Madrid leads with 30 starred venues, ahead of Barcelona with 28.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/gastronomia/2026-12-01/mapa-de-todos-los-restaurantes-con-estrella-michelin-2027-en-espana.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Feijóo proposes replacing minimum income benefit",
+      "body": "PP leader Alberto Núñez Feijóo, winner of the general election, proposes swapping the Ingreso Mínimo Vital minimum income for an \"activation income\" tied to training and job search. Recipients could keep it while working from day one. Repeated, unjustified refusals of suitable jobs could bring sanctions, but people unable to work would keep support.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/feijoo-quiere-cambiar-ingreso-minimo-vital-nueva-ayuda-requisitos-cobrarla_7068309_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "New menopause and gender-violence sick leave in force",
+      "body": "Since December 1, 2026, workers with disabling menopause conditions and gender-violence victims unable to work can get special sick leave. It pays from the day after leave starts, with no minimum contribution period: 60% of the benefit base to day 20, 75% after. Ordinary sick leave pays nothing for three days.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevas-bajas-patologias-asociadas-menopausia-violencia-genero-entran-vigor-martes_1_13707050.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spain extends non-EU truck driver scheme to 2029",
+      "body": "The cabinet on December 1 extended until November 2029 a 2023 scheme that makes it easier to hire truck and road-transport drivers from outside the EU. Drivers can take up to 166 hours of CAP professional training online from home before coming to Spain. Employers say tens of thousands of drivers are missing.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-prorroga-hasta-2029-proceso-para-atraer-camioneros-fuera-ue-les-permite-hacer-parte-cap-sus-paises_7068310_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Santander proposes 2,308 job cuts in tech units",
+      "body": "Banco Santander told unions on December 1 it proposes cutting 2,308 jobs, 35.09% of the Spanish staff of Santander Digital Services in Madrid, Málaga and Barcelona. The bank says heavy tech hiring in recent years and automation mean fewer staff are needed. It hopes exits will be voluntary where possible. Talks continue on December 9.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/01/banco-santander-plantea-despidos-filiales-tecnologicas-espana-2073769.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Over 100 migrants die off Mauritania",
+      "body": "More than 100 migrants drowned when a boat bound for the Canary Islands capsized in strong waves off Mauritania. It had left Bargny, Senegal, ten days earlier with dozens of children aboard. There is no official toll: Senegalese outlet Dakar Actu reports about 150 dead, while Dakar Poste counts 224 dead and 171 survivors.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-mas-centenar-migrantes-muertos-naufragar-costa-mauritania-cuando-dirigian-canarias-20261201174748.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "EU launches platform to fund affordable housing",
+      "body": "The European Commission on December 1 launched a platform to draw private money into affordable housing. It aims to help close a yearly investment gap of about €150 billion. It links the European Investment Bank, other development banks and builders through national and regional hubs. Current funding is about €100 billion a year.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-lanza-plataforma-captar-inversion-vivienda-asequible-deficit-150-000-millones_1_13707558.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "engagement": "Asking rents rose 6% in a year. Has your rent gone up in 2026? A) Yes B) No C) I own 👇",
+  "subject": "Pensions to rise 3.5%, autónomo tax cuts and record rents",
+  "variant": "What everyone in Spain is talking about today",
+  "headline": "What everyone in Spain is talking about today",
+  "date": "2026-12-02",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-02T07:03:06.290504+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 708,
+    "items_selected_pass1": 13,
+    "fact_sheets_extracted": 13,
+    "items_after_importance_filter": 13,
+    "items_in_digest": 13
+  },
+  "selection_reasons": {
+    "312": "Royal Decree-law 43/2026 changes autónomo rules for 2027: deductions up to €3,000, annual VAT settlement, lower IRPF payments, and Verifactu delayed to 2028. Affects a large group of residents and foreign freelancers.",
+    "613": "Official 3.5% pension revaluation for 2027 applies to all pensions in payment, so it hits millions of retirees directly.",
+    "138": "Rents up 6% in a year with records in over half of provincial capitals. Core housing-cost data for renters and buyers.",
+    "7": "The government commissioned a new AIReF spending review for 2027-2031, tied to EU fiscal commitments that will shape the incoming government's tax and spending room.",
+    "28": "PP wants the Vox deal to tie government stability to annual budget approval, a concrete development in the government-formation talks that will shape taxes and spending.",
+    "104": "New special sick-leave benefits for menopause-related conditions and gender-violence victims took effect December 1, a systemic change for working residents.",
+    "154": "Government extended to 2029 the scheme for non-EU truck drivers, adapting visas and residence permits to the new Foreigners' Law. Directly relevant to foreign residency and work permits.",
+    "611": "PP proposes merging social subsidies, including the Ingreso Mínimo Vital, into one benefit compatible with work. Affects eligibility for low-income residents if adopted.",
+    "599": "Spain's cumulative inflation since 2023 is about 2.6 points above the eurozone average, eroding purchasing power and competitiveness. Concrete cost-of-living data.",
+    "277": "Santander plans 2,308 layoffs in its Spanish tech subsidiaries, about 35% of staff, a large labour event with national reach.",
+    "34": "More than 100 migrants died when a boat bound for the Canary Islands sank off Mauritania, one of the deadliest migration tragedies this year on the route to Spain.",
+    "101": "The European Commission launched a pan-European platform to attract private capital into affordable housing against a €150bn gap, with EU-level impact on Spain's housing policy.",
+    "333": "Positive news: the 2027 Michelin Guide recognises 313 Spanish starred restaurants, with Voro in Mallorca becoming a new three-star and 28 kitchens earning their first star."
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/01/hacienda-cambia-normas-autonomos-podran-deducirse-hasta-000-euros-liquidar-iva-anualmente-reducir-pagos-irpf-2027-2072068.html",
+      "reason": "Royal Decree-law 43/2026 changes autónomo rules for 2027: deductions up to €3,000, annual VAT settlement, lower IRPF payments, and Verifactu delayed to 2028. Affects a large group of residents and foreign freelancers."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ignacio-solsana-abogado-laboralista-sobre-revalorizacion-las-pensiones-2027-jubilarse-diciembre-sale-mas-rentable_7068210_0.html",
+      "reason": "Official 3.5% pension revaluation for 2027 applies to all pensions in payment, so it hits millions of retirees directly."
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/precio-alquiler-sube-un-6-un-ano-marca-record-mas-mitad-las-capitales-provincia_7068259_0.html",
+      "reason": "Rents up 6% in a year with records in over half of provincial capitals. Core housing-cost data for renters and buyers."
+    },
+    {
+      "url": "https://www.elmundo.es/economia/2026/12/01/6b0ec700fdddffac348b458e.html",
+      "reason": "The government commissioned a new AIReF spending review for 2027-2031, tied to EU fiscal commitments that will shape the incoming government's tax and spending room."
+    },
+    {
+      "url": "https://www.europapress.es/nacional/noticia-pp-buscara-negociacion-vox-vincular-estabilidad-gobierno-aprobacion-presupuestos-20261201214615.html",
+      "reason": "PP wants the Vox deal to tie government stability to annual budget approval, a concrete development in the government-formation talks that will shape taxes and spending."
+    },
+    {
+      "url": "https://www.eldiario.es/economia/nuevas-bajas-patologias-asociadas-menopausia-violencia-genero-entran-vigor-martes_1_13707050.html",
+      "reason": "New special sick-leave benefits for menopause-related conditions and gender-violence victims took effect December 1, a systemic change for working residents."
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/gobierno-prorroga-hasta-2029-proceso-para-atraer-camioneros-fuera-ue-les-permite-hacer-parte-cap-sus-paises_7068310_0.html",
+      "reason": "Government extended to 2029 the scheme for non-EU truck drivers, adapting visas and residence permits to the new Foreigners' Law. Directly relevant to foreign residency and work permits."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/feijoo-quiere-cambiar-ingreso-minimo-vital-nueva-ayuda-requisitos-cobrarla_7068309_0.html",
+      "reason": "PP proposes merging social subsidies, including the Ingreso Mínimo Vital, into one benefit compatible with work. Affects eligibility for low-income residents if adopted."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-acumula-casi-tres-puntos-mas-inflacion-que-eurozona-desde-2023-pierde-competitividad_7068388_0.html",
+      "reason": "Spain's cumulative inflation since 2023 is about 2.6 points above the eurozone average, eroding purchasing power and competitiveness. Concrete cost-of-living data."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/01/banco-santander-plantea-despidos-filiales-tecnologicas-espana-2073769.html",
+      "reason": "Santander plans 2,308 layoffs in its Spanish tech subsidiaries, about 35% of staff, a large labour event with national reach."
+    },
+    {
+      "url": "https://www.europapress.es/internacional/noticia-mas-centenar-migrantes-muertos-naufragar-costa-mauritania-cuando-dirigian-canarias-20261201174748.html",
+      "reason": "More than 100 migrants died when a boat bound for the Canary Islands sank off Mauritania, one of the deadliest migration tragedies this year on the route to Spain."
+    },
+    {
+      "url": "https://www.eldiario.es/economia/bruselas-lanza-plataforma-captar-inversion-vivienda-asequible-deficit-150-000-millones_1_13707558.html",
+      "reason": "The European Commission launched a pan-European platform to attract private capital into affordable housing against a €150bn gap, with EU-level impact on Spain's housing policy."
+    },
+    {
+      "url": "https://elpais.com/gastronomia/2026-12-01/mapa-de-todos-los-restaurantes-con-estrella-michelin-2027-en-espana.html",
+      "reason": "Positive news: the 2027 Michelin Guide recognises 313 Spanish starred restaurants, with Voro in Mallorca becoming a new three-star and 28 kitchens earning their first star."
+    }
+  ]
+}
