@@ -122,6 +122,7 @@ STATIC_COPY = [
     "CNAME",
     "robots.txt",
     "t.html",
+    "es/t.html",  # Spanish twin of /t: Threads -> /es/subscribe
     "yt.html",
     "wa.html",
     "mail.html",
