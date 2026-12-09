@@ -1,0 +1,143 @@
+{
+  "items": [
+    {
+      "title": "La luz se dispara un 186% interanual en noviembre",
+      "body": "El precio mayorista de la luz promedió 167,89 euros/MWh en noviembre, un 186% más que un año antes, por el gas caro y el frío. La rebaja del IVA del Real Decreto-ley 18/2026 no se activó. La CNMC y el Ministerio para la Transición Ecológica proponen bajar peajes y cargos el 1 de enero: la subida sería del 2%, no del 3%.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Feijóo plantea unir el IMV y los subsidios",
+      "body": "El líder del PP, Alberto Núñez Feijóo, propone agrupar el Ingreso Mínimo Vital y los subsidios en una «renta de activación» ligada a buscar empleo y compatible con trabajar. Es una propuesta electoral, sin tramitación, que contempla la pérdida graduada de la ayuda ante rechazos reiterados e injustificados de empleos adecuados.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/08/feijoo-agrupara-ingreso-minimo-vital-subsidios-desempleo-renta-activacion-perdera-si-rechazan-ofertas-trabajo-2067773.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Suben la cuota de solidaridad y el MEI en 2027",
+      "body": "A partir del 1 de enero de 2027, los salarios por encima de la base máxima (5.340,9 euros al mes, un 4,7% más) cotizarán por la cuota de solidaridad entre el 1,38% y el 1,75%, frente al 1,15%-1,46% de 2026. El MEI, destinado a la hucha de las pensiones, sube del 0,90% al 1%; los autónomos lo pagan íntegro.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sueldos-altos-2027-cuota-solidaridad-mas-alta_7070715_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La OCDE pide a España un ajuste de 28.000 millones",
+      "body": "España deberá ajustar unos 28.000 millones (el 1,6% del PIB) entre 2026 y 2028 para cumplir las reglas fiscales europeas, advierte la OCDE. La AIReF prevé que el gasto primario neto crezca un 5,7% anual de media, frente al 3,2% comprometido con Bruselas. El ajuste resta margen al próximo Gobierno para bajar impuestos y subir el gasto.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ajuste-28-000-millones-que-ocde-recomienda-espana-resta-margen-nuevo-gobierno-para-bajar-impuestos-subir-gasto_7070020_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La vivienda sube más en la periferia de grandes ciudades",
+      "body": "Comprar un piso cuesta un 11,9% más que hace un año, según el INE. En Madrid el precio apenas sube un 0,1%, según Idealista, mientras Colmenar Viejo (17,1%) o Torrejón de Ardoz (16,3%) se disparan; en Barcelona (3,5%) destaca Mollet del Vallès (18,3%). Pisos.com prevé más subidas en 2027 por la falta de oferta.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/encarecimiento-vivienda-agota-margen-subida-los-precios-grandes-ciudades-suma-presion-su-periferia_7069488_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "El consumo cae un 3% por menor poder adquisitivo",
+      "body": "El indicador de BBVA Research registra una caída interanual del consumo del 3% a finales de noviembre, con descensos en todas las comunidades salvo Ceuta. La causa: los precios suben más que los sueldos (inflación del 4,1% frente al 3,06% de los convenios). Los hogares habían tirado de ahorro y crédito, y ese margen se agota.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/12/08/6b17017721efa0026f8b4589.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un ensayo del Clínic evitaría quimioterapia en cáncer de mama",
+      "body": "Más de la mitad de las pacientes con cáncer de mama HR+/HER2- de alto riesgo podrían evitar la quimioterapia con seis meses de tratamiento antes de la cirugía, según datos preliminares de un ensayo del Clínic de Barcelona. Si se confirma su seguridad, más de 3.000 mujeres al año en España no la necesitarían, según Aleix Prat, codirector.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Feijóo busca perfiles técnicos para su Gobierno",
+      "body": "El líder del PP, Alberto Núñez Feijóo, busca perfiles técnicos y con experiencia de gestión, sobre todo en áreas económicas, y no les exigirá el carnet del partido, según fuentes del PP. Prevé pasar de los 22 ministerios actuales a 14 o 15. Si Vox entra en el Gobierno, su presidente, Santiago Abascal, designará algunos ministros.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-busca-perfiles-tecnicos-experiencia-gestion-gobierno-no-pedira-carnet-afiliado-pp-20261208095949.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "El impuesto de sociedades roza su récord de 2007",
+      "body": "Hacienda ingresó 42.553 millones por el impuesto sobre sociedades entre enero y octubre, más que en los diez primeros meses de 2007 y a unos 2.000 millones del récord de aquel año. El tirón se concentra en siete grandes sociedades de los sectores financiero y de hidrocarburos, con beneficios récord.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "EE. UU. pierde el estatus de país libre de sarampión",
+      "body": "La Organización Panamericana de la Salud retiró en noviembre a Estados Unidos el estatus de país libre de sarampión, que mantenía desde hacía 26 años, tras más de 6.000 casos y 12 muertes en 2026. España también lo perdió este año por la transmisión continuada del virus desde 2024.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/regreso-sarampion-recuerda-no-existen-enfermedades-pasado_129_13720894.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Dos meses de huelga de docentes en la pública madrileña",
+      "body": "Profesores de colegios e institutos públicos de la Comunidad de Madrid están en huelga desde el 14 de octubre de 2026. Reclaman más medios y una bajada de ratios acorde con la complejidad de las aulas. La Consejería de Educación, dirigida por Mercedes Zarzalejo, no se ha sentado a negociar por el momento.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-09/como-estan-los-profesores-de-la-publica-tras-dos-meses-de-huelga-no-es-solo-perder-salario-es-la-carga-mental.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "engagement": "¿Qué harás ante la subida de la luz este invierno? A) Ahorrar B) Cambiar tarifa C) Nada",
+  "subject": "Subida de la luz, cuota de solidaridad y ajuste de la OCDE",
+  "lang": "es",
+  "date": "2026-12-09",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-12-09T07:06:31.408109+00:00"
+}

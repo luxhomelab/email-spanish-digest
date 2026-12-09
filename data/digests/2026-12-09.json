@@ -1,0 +1,211 @@
+{
+  "items": [
+    {
+      "title": "Wholesale electricity prices up 186% on a year",
+      "body": "Spain's wholesale electricity price averaged 167.89 euros/MWh in November, up 186% on a year, as gas got pricier and cold weather raised demand. On December 9 the average is 210.12 euros/MWh. A proposed cut to network tolls and charges from January 1 would trim bill rises. The VAT cut in Royal Decree-law 18/2026 was not triggered.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Social Security charges rise for high earners in 2027",
+      "body": "From January 1, 2027, the solidarity charge on pay above the 5,340.9 euros monthly maximum base rises from 1.15%-1.46% to 1.38%-1.75%, depending on the band. The MEI pension levy rises from 0.90% to 1%: employers pay 0.83%, workers 0.17%, and autónomos (self-employed) the full 1%. Both feed the pension reserve fund.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sueldos-altos-2027-cuota-solidaridad-mas-alta_7070715_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Home price rises shift to big-city suburbs",
+      "body": "INE (national statistics institute) data put home prices 11.9% above a year ago. Buyers priced out of city centres are pushing up prices in commuter towns. Madrid city rose just 0.1% to 6,426 €/m², while Colmenar Viejo rose 17.1% and Torrejón de Ardoz 16.3%. Barcelona rose 3.5%, but nearby Mollet del Vallès jumped 18.3%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/encarecimiento-vivienda-agota-margen-subida-los-precios-grandes-ciudades-suma-presion-su-periferia_7069488_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "OECD says Spain needs €28 billion adjustment",
+      "body": "The OECD says Spain must make a fiscal adjustment of about 28 billion euros (1.6% of GDP) in 2026-2028 to meet EU rules. Fiscal watchdog AIReF sees spending growing 5.7% a year, versus 3.2% promised to Brussels. This leaves the next government little room for the tax cuts and spending rises in the PP and Vox programmes.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ajuste-28-000-millones-que-ocde-recomienda-espana-resta-margen-nuevo-gobierno-para-bajar-impuestos-subir-gasto_7070020_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Consumer spending falls 3% before Christmas",
+      "body": "Consumption was 3% lower than a year earlier at the end of November, BBVA Research data show. Prices are outpacing pay: agreed wages are up 3.06% against 4.1% inflation, and households have used up savings and borrowed more. Madrid fell most, by 4.6%. Fresh Christmas foods cost 8.6% more, says consumer group OCU.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/12/08/6b17017721efa0026f8b4589.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Feijóo proposes merging benefits into one \"activation income\"",
+      "body": "PP leader Alberto Núñez Feijóo, likely the next prime minister after the November 29 election, proposes merging the minimum income benefit and other subsidies into one \"activation income\". It could be combined with a job, but repeatedly rejecting suitable offers without reason would cut it gradually. It is a campaign pledge, not law.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/08/feijoo-agrupara-ingreso-minimo-vital-subsidios-desempleo-renta-activacion-perdera-si-rechazan-ofertas-trabajo-2067773.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Trial suggests many breast cancer patients could skip chemotherapy",
+      "body": "Early results of a trial led by Barcelona's Hospital Clínic suggest more than half of women with high-risk HR+/HER2- breast cancer could skip chemotherapy. Six months of hormone therapy plus ribociclib before surgery turned the tumours of 547 of 1,055 patients low-risk. Safety still needs confirming; results are expected within a year.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Corporate tax revenue nears 2007 record",
+      "body": "The Tax Agency collected 42.5 billion euros in corporate tax in January-October 2026, about 2 billion short of 2007's full-year record of 44.823 billion. The profit rise of big groups was concentrated in seven financial and hydrocarbon firms with record profits. Temporary limits on tools big companies use to cut their tax bill also helped.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Feijóo seeks technocrats for a smaller cabinet",
+      "body": "PP leader Alberto Núñez Feijóo wants technical, management-focused ministers and will not require PP membership, party sources say. He plans 14 or 15 ministries, down from 22 under outgoing Prime Minister Pedro Sánchez. The new parliament will be constituted on December 23. If Vox joins, its leader Santiago Abascal would pick some ministers.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-busca-perfiles-tecnicos-experiencia-gestion-gobierno-no-pedira-carnet-afiliado-pp-20261208095949.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Madrid public school teachers on strike for two months",
+      "body": "Public school teachers in the Madrid region have been on strike since October 14, 2026, asking for more resources and smaller classes. They protest regularly to push regional education minister Mercedes Zarzalejo to negotiate, but her department has not yet sat down with them. Teachers are also protesting in other parts of Spain.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-09/como-estan-los-profesores-de-la-publica-tras-dos-meses-de-huelga-no-es-solo-perder-salario-es-la-carga-mental.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spain lost measles elimination status this year",
+      "body": "Spain lost its measles-elimination status in 2026 because the virus has kept spreading since 2024. The US lost its status in November after more than 6,000 cases and 12 deaths this year, its worst outbreak in over three decades. One source quoted says there is no need for alarm, but very high vaccination rates are needed to avoid a problem.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/regreso-sarampion-recuerda-no-existen-enfermedades-pasado_129_13720894.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "engagement": "Wholesale electricity prices are up 186% on a year. Your heating plan this winter? A) Same B) Cut back C) Blankets 👇",
+  "subject": "Power prices up 186%, Social Security rises and suburb homes",
+  "variant": "Slow news day in Spain. Almost.",
+  "headline": "Slow news day in Spain. Almost.",
+  "date": "2026-12-09",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-09T07:02:38.021271+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 537,
+    "items_selected_pass1": 11,
+    "fact_sheets_extracted": 11,
+    "items_after_importance_filter": 11,
+    "items_in_digest": 11
+  },
+  "selection_reasons": {
+    "238": "Feijóo's plan to merge the Ingreso Mínimo Vital with unemployment subsidies into a conditional activation benefit directly affects residents who rely on public aid.",
+    "468": "Higher solidarity contribution for top salaries in 2027, indexed to inflation, is a Social Security change affecting workers and pensions.",
+    "27": "The incoming PP government's appointments and profile of ministers signal the policy direction that will shape the next legislature.",
+    "98": "OECD call for a €28 billion adjustment limits the incoming government's room to cut taxes or raise spending, a key fiscal signal for residents.",
+    "100": "Housing price data showing rapid increases in Madrid/Barcelona suburbs and Valencia/Sevilla, with some municipalities above 10%, matters for renters and buyers.",
+    "263": "Electricity prices up 186% year-on-year in November hit household bills directly and drive cost-of-living concerns.",
+    "10": "Consumer spending falling 3% as purchasing power erodes, with the Christmas basket at its biggest rise since 2018, is a clear cost-of-living signal.",
+    "43": "Measles has returned to Spain, a health alert with public-health implications for residents and vaccination coverage.",
+    "256": "Two months of public-education strike in Madrid is a systemic disruption affecting many families and teachers.",
+    "339": "Genomic test that could spare over 3,000 Spanish women a year from chemotherapy is a positive, nationally relevant health advance.",
+    "287": "Corporate tax receipts above the bubble-era record signal strong public revenue and reflect fiscal dynamics relevant to tax policy debates."
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/08/feijoo-agrupara-ingreso-minimo-vital-subsidios-desempleo-renta-activacion-perdera-si-rechazan-ofertas-trabajo-2067773.html",
+      "reason": "Feijóo's plan to merge the Ingreso Mínimo Vital with unemployment subsidies into a conditional activation benefit directly affects residents who rely on public aid."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sueldos-altos-2027-cuota-solidaridad-mas-alta_7070715_0.html",
+      "reason": "Higher solidarity contribution for top salaries in 2027, indexed to inflation, is a Social Security change affecting workers and pensions."
+    },
+    {
+      "url": "https://www.europapress.es/nacional/noticia-feijoo-busca-perfiles-tecnicos-experiencia-gestion-gobierno-no-pedira-carnet-afiliado-pp-20261208095949.html",
+      "reason": "The incoming PP government's appointments and profile of ministers signal the policy direction that will shape the next legislature."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ajuste-28-000-millones-que-ocde-recomienda-espana-resta-margen-nuevo-gobierno-para-bajar-impuestos-subir-gasto_7070020_0.html",
+      "reason": "OECD call for a €28 billion adjustment limits the incoming government's room to cut taxes or raise spending, a key fiscal signal for residents."
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/encarecimiento-vivienda-agota-margen-subida-los-precios-grandes-ciudades-suma-presion-su-periferia_7069488_0.html",
+      "reason": "Housing price data showing rapid increases in Madrid/Barcelona suburbs and Valencia/Sevilla, with some municipalities above 10%, matters for renters and buyers."
+    },
+    {
+      "url": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html",
+      "reason": "Electricity prices up 186% year-on-year in November hit household bills directly and drive cost-of-living concerns."
+    },
+    {
+      "url": "https://www.elmundo.es/economia/2026/12/08/6b17017721efa0026f8b4589.html",
+      "reason": "Consumer spending falling 3% as purchasing power erodes, with the Christmas basket at its biggest rise since 2018, is a clear cost-of-living signal."
+    },
+    {
+      "url": "https://www.eldiario.es/sociedad/regreso-sarampion-recuerda-no-existen-enfermedades-pasado_129_13720894.html",
+      "reason": "Measles has returned to Spain, a health alert with public-health implications for residents and vaccination coverage."
+    },
+    {
+      "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-09/como-estan-los-profesores-de-la-publica-tras-dos-meses-de-huelga-no-es-solo-perder-salario-es-la-carga-mental.html",
+      "reason": "Two months of public-education strike in Madrid is a systemic disruption affecting many families and teachers."
+    },
+    {
+      "url": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html",
+      "reason": "Genomic test that could spare over 3,000 Spanish women a year from chemotherapy is a positive, nationally relevant health advance."
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+      "reason": "Corporate tax receipts above the bubble-era record signal strong public revenue and reflect fiscal dynamics relevant to tax policy debates."
+    }
+  ]
+}
