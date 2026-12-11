@@ -1,0 +1,191 @@
+{
+  "items": [
+    {
+      "title": "Sánchez logra aplazar el Consejo Europeo a enero",
+      "body": "Pedro Sánchez, presidente en funciones, logró que António Costa, presidente del Consejo Europeo, aplazara a mediados de enero la cumbre sobre el presupuesto de la UE 2028-2034, sin pactarlo con el PP. Quiere que acuda un Gobierno pleno. El PP lo ve «acertado»: la investidura de su líder, Alberto Núñez Feijóo, apunta a la segunda semana de enero.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP y Vox avanzan en el programa y aplazan la coalición",
+      "body": "Los equipos negociadores de PP y Vox, que ya se han reunido en persona, avanzan en el «ámbito programático», según un comunicado idéntico. Aún no han abordado cargos ni si habrá coalición. El PP la quiere para atar apoyos toda la legislatura. Vox prioriza el programa y critica los pactos del PP con los socialistas en Bruselas.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Congeladas las ayudas de 10.000 millones para comprar vivienda",
+      "body": "Los préstamos del ICO a interés cero por 10.000 millones para la primera vivienda, anunciados por el presidente en funciones, Pedro Sánchez, el 6 de octubre, siguen congelados: el Gobierno en funciones no desplegará la línea Tu Casa. El PP promete derogar el decreto de vivienda, sin aclarar si mantendrá esta ayuda, aunque prevé otras similares.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/10-000-millones-ayudas-compra-vivienda-congelados-pendientes-cambio-gobierno_1_13725055.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La cotización por MEI sube al 1% en 2027",
+      "body": "Desde el 1 de enero de 2027, la cotización al Mecanismo de Equidad Intergeneracional (MEI) pasará del 0,90% al 1%, según el calendario del Real Decreto-ley 2/2023. Los trabajadores aportarán el 0,17% y las empresas, el 0,83%. Con una base de 2.000 euros, la nómina perderá 40 céntimos al mes. No da más pensión: va al Fondo de Reserva.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-10/cambio-nominas-2027-seguridad-social-1qrt_4481608/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "El PP anuncia que derogará la Ley de Memoria Democrática",
+      "body": "La portavoz del PP en el Congreso, Ester Muñoz, recordó que el líder del partido, Alberto Núñez Feijóo, ya anunció que derogará la Ley de Memoria Democrática. Añadió que el PP «está estudiando» cambios en el voto exterior tras la «Ley de Nietos». En Melilla, donde el PSOE le arrebató el diputado y los senadores, no descarta «absolutamente nada».",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/12/10/pp-derogara-ley-memoria-democratica-estudia-cambios-voto-exterior-2075968.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Los salarios vuelven a perder frente a la inflación",
+      "body": "Los salarios de convenio suben un 3,1% en 2026, frente a un IPC que cerrará previsiblemente en el 3,6-3,7%: unas seis décimas de poder adquisitivo perdidas para casi 10 millones de trabajadores. La causa: la crisis energética tras el bombardeo de Estados Unidos a Irán. Se salvan pensionistas, funcionarios (4,5%) y quienes cobran el SMI (5,3%).",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-se-vuelve-comer-los-salarios-dos-anos-despues-guerra-iran-desbarata-recuperacion-shock-ucrania_7071939_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La gasolina se abarata casi un 25% desde septiembre",
+      "body": "La gasolina encadena su décima bajada consecutiva y cuesta 1,462 euros el litro, casi un 25% menos que a finales de septiembre, según el Boletín Petrolero de la UE. El diésel cae a 1,695 euros, su nivel más bajo desde julio. Un depósito de 55 litros cuesta 80,41 euros de gasolina y 93,22 de diésel. La rebaja fiscal sigue hasta final de año.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-gasolina-se-abarata-ya-un-25-diesel-registra-su-nivel-mas-bajo-desde-julio-tras-una-nueva-semana-baja_7071668_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Acuerdo europeo para lanzar el euro digital en 2029",
+      "body": "El Parlamento Europeo y el Consejo acordaron el 9 de diciembre crear el euro digital, con un piloto en 2027 y puesta en marcha en 2029. Los servicios básicos serán gratuitos y tendrá un límite de tenencia de hasta 3.000 euros. La norma prevé además obligar a los comercios a aceptar efectivo. Busca reducir la dependencia de Visa y Mastercard.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ue-aprueba-euro-digital-llegara-2029-con-limites-hasta-3-000-euros-para-reducir-dependencia-estados-unidos_7071525_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La presión fiscal en España alcanza un récord del 37,6%",
+      "body": "La presión fiscal en España alcanzó en 2025 el 37,6% del PIB, el máximo de la serie histórica, según la OCDE. Subió 0,96 puntos en un año, frente a 0,3 de media en la OCDE, que se sitúa en el 34,2%. Aun así, queda lejos de Francia (44,2%) e Italia (43,1%). El anterior pico fue del 36,3% en 2007.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/presion-fiscal-espana-toco-maximos-2025-37-6-pib-lejos-grandes-euro_1_13726373.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Asufin denuncia a siete bancos por no devolver estafas",
+      "body": "La Asociación de Usuarios Financieros (Asufin) ha denunciado ante el Banco de España a BBVA, Santander, CaixaBank, ING, Bankinter, Kutxabank y Unicaja por no reembolsar operaciones no autorizadas. Una sentencia del TJUE obliga a hacerlo, como máximo, al final del día hábil siguiente. Ningún socio lo había recuperado a 1 de diciembre.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/denuncian-a-siete-bancos-espanoles-por-negar-de-forma-sistematica-la-devolucion-del-dinero-de-estafas.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Las familias madrileñas respaldan la huelga educativa",
+      "body": "La huelga indefinida del profesorado madrileño cumplirá dos meses el 14 de diciembre con el respaldo de miles de familias. La Comunidad sigue sin reunirse con el comité de huelga. Su orden de «neutralidad ideológica», vigente, veta mensajes sobre el paro en los centros; la Confapa la llevará ante el Tribunal Superior de Justicia de Madrid.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/educacion/2026-12-11/las-familias-de-madrid-que-desafian-las-restricciones-de-ayuso-a-la-huelga-educativa-lo-que-piden-los-profesores-es-para-nuestros-hijos.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La gripe se acerca al umbral epidémico",
+      "body": "La tasa de gripe subió de 20,8 a 27,4 casos por 100.000 habitantes entre el 30 de noviembre y el 6 de diciembre, cerca del umbral epidémico de 37, según el Instituto de Salud Carlos III (ISCIII). Afecta sobre todo a niños de uno a cuatro años. El VRS se dispara en bebés y los mayores de 80 años son los más hospitalizados.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gripe-casi-se-duplica-una-semana-afecta-sobre-todo-los-menores-mientras-se-acerca-niveles-epidemicos_7071735_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Inés Fernández-Ordóñez, primera mujer al frente de la RAE",
+      "body": "La Real Academia Española eligió el 10 de diciembre a la filóloga Inés Fernández-Ordóñez como directora, la primera mujer en el cargo desde su fundación en 1713. Se impuso al periodista Juan Luis Cebrián y releva al jurista Santiago Muñoz Machado, que no optó a un tercer mandato. Su prioridad: consolidar las subvenciones ante el cambio de Gobierno.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "La Paz trasplanta los pulmones más pequeños del mundo",
+      "body": "El hospital La Paz de Madrid trasplantó en julio a Julieta, de casi seis meses, unos pulmones de entre 6 y 8 centímetros, los más pequeños de los que hay constancia. Venían de un bebé de tres días, el donante más joven registrado. Sufría un déficit de surfactante sin tratamiento; ahora respira por sí misma y podría recibir el alta en Navidad.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-12-11/julieta-recibio-los-pulmones-mas-pequenos-del-mundo-de-apenas-ocho-centimetros.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Guille Ponce lleva a España a la final del Mundial sub-17",
+      "body": "El portero del Real Madrid Juvenil A Guille Ponce, de 17 años, paró penaltis en las tandas de cuartos ante Argentina y de semifinales ante Senegal y ha llevado a la selección sub-17, dirigida por David Cubillo, a la final del Mundial de Qatar. España se medirá a Italia el domingo 13 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/futbol/2026/12/10/6b1ae7f8e85ece6a488b4582.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "engagement": "¿Tu sueldo ha subido este año más que los precios? A) Sí B) No C) Igual",
+  "subject": "Ayudas a la vivienda congeladas, Consejo Europeo y MEI al 1%",
+  "lang": "es",
+  "date": "2026-12-11",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-12-11T07:08:45.653220+00:00"
+}
