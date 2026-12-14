@@ -1,0 +1,167 @@
+{
+  "items": [
+    {
+      "title": "Sánchez y Feijóo abren el traspaso de poderes",
+      "body": "El presidente en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, se reúnen el 14 de diciembre en La Moncloa, en su primera cita en casi dos años, para pactar los equipos de transición. Feijóo reclamará 93 puntos de información; el PSOE ofrece solo información verbal. La investidura está prevista a mediados de enero.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Los analistas prevén que el BCE suba los tipos al 2,75%",
+      "body": "El consenso de analistas prevé que el BCE suba los tipos 25 puntos básicos el 17 de diciembre, hasta el 2,75% en la tasa de depósito. Lo haría pese a que la inflación de la zona euro bajó en noviembre al 3,7%, aún muy por encima del objetivo del 2%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-subira-los-tipos-interes-hasta-2-75-su-reunion-este-jueves-segun-los-analistas_7072762_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bruselas vigilará si PP y Vox revierten reformas",
+      "body": "La Comisión Europea controlará, a través de los planes fiscales y «otras normas de la UE», si el futuro Gobierno del PP y Vox deroga reformas ligadas a los fondos europeos, como la laboral, la Ley de Vivienda o la que vincula las pensiones al IPC. El Plan de Recuperación termina el 31 de diciembre, pero eso no dará carta blanca.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-vigilara-reversion-reformas-vinculadas-fondos-europeos-parte-pp-vox_1_13727218.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Al menos tres años de sueldo para la entrada de un piso",
+      "body": "Seis de cada diez pisos a la venta superan los 250.000 euros, según Pisos.com, y la entrada de uno de ese precio exige como mínimo 75.000 euros ahorrados. Un joven de 25 a 34 años cobraría unos 26.854 euros brutos anuales en 2026, según datos del INE. Los pisos subieron un 27% entre 2022 y 2025; los sueldos de los jóvenes, un 18,2%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Los transportistas, pendientes de la jubilación anticipada",
+      "body": "La Comisión Evaluadora de la Seguridad Social se reúne el 15 de diciembre para decidir si los transportistas pueden jubilarse antes sin recortes por penosidad o peligrosidad. Afecta a unos 450.000 trabajadores de mercancías y 90.000 de viajeros. No es seguro que haya decisión en diciembre. CCOO ha convocado huelga el 23 y el 24 de diciembre.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/jubilacion-anticipada-transportistas-afronta-recta-final-in-extremis-huelga-navidad_1_13730208.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Los salarios de convenio suben por debajo del IPC",
+      "body": "Los convenios firmados en 2026 hasta noviembre pactan una subida media del 3,60%, cinco décimas por debajo del IPC adelantado de noviembre (4,1%). Con todos los registrados, que amparan a más de 9,9 millones de trabajadores, la subida es del 3,08%. Solo el 39,6% de esos trabajadores tiene cláusula de garantía salarial.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-convenios-firmados-este-ano-contemplan-una-subida-salarial-media-3-60-por-debajo-ipc_7072779_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Martín Landaluce gana el Next Gen ATP Finals",
+      "body": "El tenista madrileño Martín Landaluce, de 20 años, ganó el 13 de diciembre el Next Gen ATP Finals al derrotar en cuatro sets al estadounidense Darwin Blanch en Reggio Calabria (Italia). Es el segundo español que conquista el torneo, tras Carlos Alcaraz en 2021. En la edición anterior no había ganado ningún partido.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/tenis/2026-12-13/martin-landaluce-gana-el-next-gen-atp-finals-tras-derrotar-en-la-final-a-darwin-blanch.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Muere Pasqual Maragall a los 85 años",
+      "body": "El expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall murió el 13 de diciembre a los 85 años, según su fundación. En 2007 anunció que padecía Alzheimer e impulsó una fundación internacional con su nombre. El velatorio, abierto a la ciudadanía, será el 16 de diciembre de 9 a 21 horas en el Palau de la Generalitat.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-muere-85-anos-pasqual-maragall-enfermo-alzheimer-2007-20261213230307.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "La mesa de Navidad podría costar un 8,6% más",
+      "body": "Los alimentos frescos se encarecieron un 5,2% en noviembre, por encima de la inflación general (4,1%), según el INE. La OCU calcula que, de seguir la tendencia, la mesa de Navidad costaría un 8,6% más que en 2025, el mayor alza desde 2018. La pularda sube un 72% y las almejas, un 27%; el besugo baja un 27%.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La huelga educativa de Madrid cumple dos meses",
+      "body": "La huelga indefinida de docentes de la enseñanza pública madrileña, la más larga de la historia de la región, cumple dos meses sin negociación. Más de 30.000 personas se manifestaron el 13 de diciembre. La presidenta madrileña, Isabel Díaz-Ayuso, y la consejera de Educación, Mercedes Zarzalejo, la tachan de «política e ilegítima».",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-12-14/dos-meses-de-la-huelga-educativa-mas-larga-de-la-historia-en-madrid-que-sigue-sin-tener-solucion.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Hacienda deberá devolver más de 570 millones a grandes empresas",
+      "body": "La Audiencia Nacional obliga a Hacienda a devolver más de 570 millones a grandes empresas como Ferrovial, Iberdrola o Abertis por la deducción del fondo de comercio financiero aprobada con Aznar. El TJUE concluyó que las empresas podían confiar en la norma vigente. La factura superaría los 1.500 millones y la heredará el nuevo Gobierno.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-14/la-audiencia-exige-a-hacienda-devolver-570-millones-a-las-grandes-empresas-por-la-reforma-fiscal-de-aznar.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Cuba cierra sus consulados de Sevilla y Santiago",
+      "body": "Los consulados generales de Cuba en Sevilla y Santiago de Compostela dejarán de atender el 1 de enero de 2027 y sus trámites pasarán al de Madrid. La medida afecta a unas 55.226 personas nacidas en Cuba y residentes en esas comunidades, según el INE. Cuba mantendrá consulados generales en Madrid, Barcelona y Las Palmas de Gran Canaria.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/13/6b1effd7e85ece35608b4586.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "El Supremo avala a afectados por la Ley Turística canaria",
+      "body": "Dos sentencias del Supremo permiten a propietarios del sur de Gran Canaria alquilar su apartamento como vivienda vacacional sin explotador turístico. Los afectados por la Ley Turística de 2017 rechazan el borrador de decreto del Gobierno canario, que, según ellos, duplicaría las multas. La Consejería de Turismo insiste en que no es definitivo.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/canariasahora/sociedad/sentencias-avalan-propietarios-gobierno-canario-planeaba-multas-duras-pasa-afectados-ley-turistica_1_13730965.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "engagement": "¿Tu hipoteca es a tipo variable? A) Sí B) No, fija C) Sin hipoteca",
+  "subject": "Posible subida del BCE, relevo en La Moncloa y Maragall",
+  "lang": "es",
+  "date": "2026-12-14",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-12-14T07:07:05.076762+00:00"
+}
