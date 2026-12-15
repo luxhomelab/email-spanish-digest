@@ -1,0 +1,280 @@
+{
+  "items": [
+    {
+      "title": "Contributory pensions set to rise 3.5% from January 2027",
+      "body": "The caretaker cabinet is due to approve the 2027 rise on December 15, 2026. Contributory pensions would go up 3.5%, matching average inflation. Minimum pensions would rise 8.8% and non-contributory ones 14.2%, because they are linked to the poverty threshold. An average pension of 1,580.60 euros a month would reach about 1,636 euros.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-14/el-gobierno-funciones-aprobara-subida-pensiones-2027_4483616/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Income tax campaign set for April 6 to June 30",
+      "body": "The Tax Agency will run the IRPF (personal income tax) campaign from April 6 to June 30, 2027. Online filing opens April 6, phone help May 5, and office service June 1. Employees must file above 22,000 euros gross a year from one payer, or 15,876 euros with several payers if the second and later ones pay over 1,500 euros.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/14/hacienda-confirma-calendario-renta-fechas-clave-quien-obligado-declarar-2076975.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Redsys admits card data theft on Cyber Monday",
+      "body": "Payments firm Redsys confirmed card data was stolen on November 30, Cyber Monday, in online purchases with typed-in details, reportedly including CVV codes. It puts affected cards at about 500,000; bank sources say two to three million. Redsys says in-store, Bizum, and saved-card payments were not hit. Turn on payment alerts.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Rental evictions fall almost 41% but stay two-thirds of total",
+      "body": "Evictions fell 34.4% year on year to 3,172 in the third quarter of 2026. Rental evictions fell almost 41% to 2,121, yet still made up 66.9% of the total. They rose in Madrid and the Valencia region. A decree approved by Congress's standing committee suspends evictions of vulnerable people with no housing alternative until the end of 2030.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Feijóo accepts Vox's 'remigración' in a narrow form",
+      "body": "PP leader Alberto Núñez Feijóo accepted Vox's term 'remigración' on December 14, a key demand in their government talks. But he limited it to expelling immigrants who commit crimes and denying rights to irregular immigrants. It is not in any deal yet. Expulsion now needs a prison sentence of at least one year; the right wants to widen it.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-15/feijoo-se-abre-a-la-remigracion-de-vox-con-una-version-limitada-expulsar-a-los-inmigrantes-que-delincan-y-recortar-derechos-a-los-irregulares.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo asks Sánchez for information on six issues",
+      "body": "PP leader Alberto Núñez Feijóo met caretaker prime minister Pedro Sánchez on December 14 to plan the handover. He asked for information on EU funds, the Gibraltar deal, Morocco, Venezuela, and the national budget, pledging to pass a 2027 budget. He also asked the outgoing cabinet to avoid major decisions that bind the next government.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asuntos-feijoo-pedido-informacion-pedro-sanchez-reunion-traspaso-poderes_7073193_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Manuscript in Spain may rewrite telescope history",
+      "body": "A 17th-century manuscript at Spain's National Library describes a four-lens telescope attributed to Galileo. Researcher José María Moreno Madrid of the University of Limerick says that, if the text is right, Galileo tested such telescopes by 1630 at the latest. That is more than a decade earlier than thought, though it remains a hypothesis.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/manuscrito-siglo-xvii-revelar-invento-galileo-cambiaria-historia-telescopio-pm_1_13734678.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Supreme Court tightens Sephardic nationality rules",
+      "body": "The Supreme Court has issued about six rulings making Spanish nationality harder for descendants of Sephardic Jews expelled in 1492. A certificate alone does not prove origin, and matching surnames are not enough. Applicants must show a 'special link' with Spain. The 2015 law drew over 132,000 requests by 2019.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Deposit rates reach 2.35% as gap with loans narrows",
+      "body": "Average deposit rates in Spain rose to 2.35% in October, the highest since September 2024. The average loan rate was 3%, among the lowest in Europe. The gap between the two shrank to 27.6% from 60% in April; in July 2022 it reached 1,135%. Neobanks' promotions are fuelling the fight for savers.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bde-recorta-depositos-coste-hipotecas_7073361_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "ECB backs Spain's Hernández de Cos as next president",
+      "body": "The ECB's Governing Council backed Pablo Hernández de Cos, a former Banco de España governor, to succeed Christine Lagarde as ECB president from February 8. EU leaders are expected to appoint him on December 16. The ECB meets on December 17, when it is expected to raise its deposit rate to 2.75%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-respalda-nombramiento-cos-presidente-bce_7073308_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Tax Agency account seizures: what stays protected in 2027",
+      "body": "Wages and pensions cannot be seized up to the SMI (minimum wage), now 1,221 euros gross a month, or 1,286 euros if the planned 2027 rise is confirmed. A central tax tribunal ruling lets the Tax Agency take a whole account balance if it comes only from income above that limit. Above the SMI, 30% to 90% of the excess can be seized in bands.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/14/hacienda-podra-retirar-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "CCOO calls truckers' strike for December 23-24",
+      "body": "The CCOO union has called a truckers' strike for December 23 and 24 over early retirement for truck and bus drivers. It meets Social Security officials on December 15 and would drop the strike if a commission stalled since July issues its last report. Other unions meet on December 16 and could join; employers call it unjustified.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "New consumer credit rules take effect January 25",
+      "body": "Royal Decree-law 44/2026, published in the BOE (official state gazette) on November 25, takes effect on January 25, 2027. Lenders must verify clients can repay and offer renegotiation before suing. A temporary 22% APR cost cap starts three months after publication. Consumer credit reached a record 122.549 billion euros in September.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-15/la-nueva-norma-de-credito-al-consumo-llega-con-la-cartera-en-maximos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "European Parliament rejects early Gibraltar deal vote",
+      "body": "The European Parliament on December 14 rejected a Socialist bid to vote now on the EU-UK Gibraltar agreement, by 217 votes to 204, with 11 abstentions. The EPP, Patriots, and ECR groups had agreed to wait for Spain's next government. A vote is likely in February 2027; EU governments must then approve it unanimously, so Spain could block it.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b201eabfdddff9e3d8b459d.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Renovation grants reach 21,400 euros only for deep energy works",
+      "body": "Homes in neighbourhood rehabilitation areas can get up to 21,400 euros, but only for works that cut non-renewable energy use by at least 60%. Savings of 30-45% give up to 6,300 euros and 45-60% up to 11,600 euros, capped at 80% of costs. Kitchens or bathrooms count only within wider works such as insulation or windows. Check regional deadlines.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/15/ya-es-oficial-los-propietarios-vivienda-espana-podran-solicitar-hasta-21-400-euros-para-reformar-bano-cocina-2075179.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "engagement": "Card data was stolen in the Redsys Cyber Monday attack. Do you get an alert for every card payment? A) Yes B) No C) Some cards 👇",
+  "subject": "Redsys card breach, pension rise and 2027 tax dates",
+  "threads_hook": "Typed your card details into an online shop on Cyber Monday? Payments firm Redsys now admits card data was stolen that day. Redsys says about 500,000 cards. Bank sources put it at two to three million.",
+  "variant": "Meanwhile, in Spain…",
+  "headline": "Meanwhile, in Spain…",
+  "date": "2026-12-15",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-15T07:04:32.833204+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 649,
+    "items_selected_pass1": 15,
+    "fact_sheets_extracted": 15,
+    "items_after_importance_filter": 15,
+    "items_in_digest": 15
+  },
+  "selection_reasons": {
+    "542": "Government is approving the 2027 pension increase of 3.5%, with minimum and non-contributory pensions rising more, affecting millions of pensioners.",
+    "237": "Hacienda confirmed the 2026-2027 income tax (IRPF) calendar and filing requirements, which every taxpayer resident in Spain needs to follow.",
+    "271": "TEAC ruling lets Hacienda seize full account balances of taxpayers with debts when the funds come from income above the SMI, a systemic precedent for debtors.",
+    "289": "Redsys cyberattack exposed data from about 500,000 bank cards used by Spanish consumers during Black Friday, so card holders should check their accounts.",
+    "240": "Homeowners can apply for up to €21,400 in Recovery Plan aid to renovate a bathroom or kitchen, a concrete subsidy for residents.",
+    "593": "Evictions fell 41% for rental arrears in Q3, with over 3,000 procedures, a clear housing-market trend affecting tenants nationwide.",
+    "272": "The PP is softening its stance on Vox's 'remigration' plan, a migration policy shift that could shape the next government and residence rules for irregular migrants.",
+    "152": "Feijóo's six priority demands in the handover meeting with Sánchez set the agenda for the transition of power to the next government.",
+    "84": "Supreme Court tightens requirements for Sephardic descendants to obtain Spanish nationality, a legal precedent affecting all such applicants.",
+    "149": "Truckers' early retirement is before a Social Security commission on December 15, with a strike threatened for December 23-24 affecting about 540,000 workers.",
+    "546": "Banks have narrowed the gap between deposit and mortgage rates to 27%, a mortgage-market change relevant to borrowers and savers.",
+    "548": "The ECB backs Pablo Hernández de Cos as its president, a decision that affects euro-area monetary policy and Euribor-linked mortgages.",
+    "585": "A new consumer credit regulation is being introduced as lending hits record highs, directly affecting borrowers and loan terms.",
+    "106": "Positive story: a Spanish researcher suggests Galileo may have experimented with a telescope design more than a decade earlier than believed.",
+    "5": "The EU Parliament vote on the Gibraltar agreement, which socialists tried to bring forward, has direct implications for cross-border workers and residents in the Campo de Gibraltar."
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.elconfidencial.com/economia/2026-12-14/el-gobierno-funciones-aprobara-subida-pensiones-2027_4483616/",
+      "reason": "Government is approving the 2027 pension increase of 3.5%, with minimum and non-contributory pensions rising more, affecting millions of pensioners."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/14/hacienda-confirma-calendario-renta-fechas-clave-quien-obligado-declarar-2076975.html",
+      "reason": "Hacienda confirmed the 2026-2027 income tax (IRPF) calendar and filing requirements, which every taxpayer resident in Spain needs to follow."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/14/hacienda-podra-retirar-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html",
+      "reason": "TEAC ruling lets Hacienda seize full account balances of taxpayers with debts when the funds come from income above the SMI, a systemic precedent for debtors."
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+      "reason": "Redsys cyberattack exposed data from about 500,000 bank cards used by Spanish consumers during Black Friday, so card holders should check their accounts."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/15/ya-es-oficial-los-propietarios-vivienda-espana-podran-solicitar-hasta-21-400-euros-para-reformar-bano-cocina-2075179.html",
+      "reason": "Homeowners can apply for up to €21,400 in Recovery Plan aid to renovate a bathroom or kitchen, a concrete subsidy for residents."
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html",
+      "reason": "Evictions fell 41% for rental arrears in Q3, with over 3,000 procedures, a clear housing-market trend affecting tenants nationwide."
+    },
+    {
+      "url": "https://elpais.com/espana/2026-12-15/feijoo-se-abre-a-la-remigracion-de-vox-con-una-version-limitada-expulsar-a-los-inmigrantes-que-delincan-y-recortar-derechos-a-los-irregulares.html",
+      "reason": "The PP is softening its stance on Vox's 'remigration' plan, a migration policy shift that could shape the next government and residence rules for irregular migrants."
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/asuntos-feijoo-pedido-informacion-pedro-sanchez-reunion-traspaso-poderes_7073193_0.html",
+      "reason": "Feijóo's six priority demands in the handover meeting with Sánchez set the agenda for the transition of power to the next government."
+    },
+    {
+      "url": "https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html",
+      "reason": "Supreme Court tightens requirements for Sephardic descendants to obtain Spanish nationality, a legal precedent affecting all such applicants."
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html",
+      "reason": "Truckers' early retirement is before a Social Security commission on December 15, with a strike threatened for December 23-24 affecting about 540,000 workers."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bde-recorta-depositos-coste-hipotecas_7073361_0.html",
+      "reason": "Banks have narrowed the gap between deposit and mortgage rates to 27%, a mortgage-market change relevant to borrowers and savers."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-respalda-nombramiento-cos-presidente-bce_7073308_0.html",
+      "reason": "The ECB backs Pablo Hernández de Cos as its president, a decision that affects euro-area monetary policy and Euribor-linked mortgages."
+    },
+    {
+      "url": "https://cincodias.elpais.com/opinion/2026-12-15/la-nueva-norma-de-credito-al-consumo-llega-con-la-cartera-en-maximos.html",
+      "reason": "A new consumer credit regulation is being introduced as lending hits record highs, directly affecting borrowers and loan terms."
+    },
+    {
+      "url": "https://www.eldiario.es/spin/manuscrito-siglo-xvii-revelar-invento-galileo-cambiaria-historia-telescopio-pm_1_13734678.html",
+      "reason": "Positive story: a Spanish researcher suggests Galileo may have experimented with a telescope design more than a decade earlier than believed."
+    },
+    {
+      "url": "https://www.elmundo.es/espana/2026/12/14/6b201eabfdddff9e3d8b459d.html",
+      "reason": "The EU Parliament vote on the Gibraltar agreement, which socialists tried to bring forward, has direct implications for cross-border workers and residents in the Campo de Gibraltar."
+    }
+  ]
+}
