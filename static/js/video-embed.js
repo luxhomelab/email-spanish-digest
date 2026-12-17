@@ -16,7 +16,11 @@
   })
 
   function embedSrc (id, start) {
+    // hl: player language follows the page, so /es/ readers get Spanish
+    // controls (and YouTube can pick a Spanish audio track where one exists).
+    var lang = document.documentElement.lang
     return 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0' +
+      (lang ? '&hl=' + encodeURIComponent(lang) : '') +
       (start ? '&start=' + start : '')
   }
 
