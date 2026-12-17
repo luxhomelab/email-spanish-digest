@@ -4791,7 +4791,6 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  .ag-hs-tool-name, .ag-hs-tool-side { grid-column: 1 / -1; }
  .ag-hs-tool-name { font-size: 17px; }
  .article-body .ag-hs-tools li.ag-hs-tool { row-gap: 10px; padding: 16px 0; }
- .ag-hs-ticks span:nth-child(2), .ag-hs-ticks span:nth-child(4) { display: none; }
 }
 @media (max-width: 560px) {
  .ag-hs-row { grid-template-columns: 1fr; gap: 4px; }

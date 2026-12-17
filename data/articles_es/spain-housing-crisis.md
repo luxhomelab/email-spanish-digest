@@ -9,7 +9,7 @@ excerpt: Un joven que alquila un piso solo en España dedicaría el 98,7 % de su
 story_keywords: crisis de la vivienda, escasez de vivienda, déficit de vivienda, vivienda asequible, vivienda social, vivienda pública, vivienda protegida, VPO, Casa 47, tope al alquiler, topes al alquiler, control de alquileres, zonas tensionadas, Ley de Vivienda, decreto de vivienda, ley del suelo, emancipación, precio del alquiler, alquileres
 story_categories: housing, property, economy
 related: /articles/spain-property-guide, /calculators/rental-yield, /calculators/property-buying-cost
-image_alt: La mediana del sueldo neto de un joven trabajador en España como una barra, con el alquiler ocupando el 98,7 % y 15 euros de sobra
+image_alt: La mediana del sueldo neto de un joven asalariado en España como una barra, con el alquiler ocupando el 98,7 % y 15 euros de sobra
 ---
 
 Un joven que alquila un piso solo en España dedicaría el **98,7 % de su sueldo** al alquiler. Le quedarían unos 15 € al mes para comer, moverse y todo lo demás.
@@ -22,7 +22,7 @@ Así que la mayoría no lo hace. Los jóvenes españoles se van de casa de sus p
 
 ## La crisis de la vivienda en una cifra
 
-El [Consejo de la Juventud de España](https://www.cje.org/download/313/ano-2025/23905/2025-balance-general-completo-2.pdf) compara la mediana del sueldo neto de los jóvenes trabajadores de 16 a 29 años con el alquiler medio de un piso en el mercado libre. A finales de 2025 el sueldo era de **1.191 €** al mes y el alquiler, de **1.176 €**.
+El [Consejo de la Juventud de España](https://www.cje.org/download/313/ano-2025/23905/2025-balance-general-completo-2.pdf) compara la mediana del sueldo neto de los jóvenes asalariados de 16 a 29 años con el alquiler medio que se pide en idealista por un piso de 80 m². En 2025 el sueldo era de **1.191 €** al mes y, a finales de año, el alquiler, de **1.176 €**.
 
 ::: graphic rent-salary
 
@@ -40,19 +40,19 @@ El alquiler también sigue subiendo. En noviembre de 2026 el precio medio pedido
 > KEY: Alquiler pedido en Madrid **23,50 €/m²** la capital más cara
 > KEY: Años de sueldo bruto para una vivienda **8,4** 15 en la Comunidad de Madrid
 
-Esta última cifra es de [Fotocasa e InfoJobs](https://nosotros.infojobs.net/comprar-una-vivienda-en-espana-en-2025-exige-84-anos-de-salario-integro-16-meses-mas-que-hace-un-ano/): en 2025, un piso de segunda mano medio de 80 m² costaba 8,4 años del sueldo medio bruto de las ofertas de InfoJobs, frente a 7,1 un año antes.
+Esta última cifra es de [Fotocasa e InfoJobs](https://nosotros.infojobs.net/comprar-una-vivienda-en-espana-en-2025-exige-84-anos-de-salario-integro-16-meses-mas-que-hace-un-ano/): en 2025, un piso de segunda mano medio de 80 m² costaba 8,4 años del sueldo medio bruto de las ofertas de InfoJobs, 16 meses más que en 2024.
 
 ## Más hogares que viviendas nuevas
 
-España tiene un récord de **49,8 millones** de habitantes, 444.000 más que un año antes, según el [INE](https://www.ine.es/dyngs/Prensa/ECP2T26.htm). El aumento viene de las personas nacidas en el extranjero: las nacidas en España disminuyen.
+España tiene un récord de **49,8 millones** de habitantes, 444.000 más que un año antes, según el [INE](https://www.ine.es/dyngs/Prensa/ECP2T26.htm). En el segundo trimestre todo el aumento vino de las personas nacidas en el extranjero, mientras que las nacidas en España disminuyeron.
 
-Más gente significa más hogares. Solo en 2025, España ganó unos **240.000 hogares**, más o menos el ritmo de cada año desde 2021, según el [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf). La construcción ha remontado, pero incluso en 2025 España empezó solo unas **140.000 viviendas**, muy por debajo de lo que necesita. Y en 2025 solo se terminaron **92.000**: menos de dos por cada cinco hogares nuevos.
+Más gente significa más hogares. Solo en 2025, España ganó unos **240.000 hogares** (+1,2 %), cerca del crecimiento medio anual desde 2021 (1,3 %), según el [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf). La construcción ha remontado, pero incluso en 2025 solo se iniciaron o visaron unas **140.000 viviendas**, muy por debajo de lo que necesita. Y en 2025 solo se terminaron **92.000**: menos de dos por cada cinco hogares nuevos.
 
 ::: graphic households-homes
 
 ## Faltan 750.000 viviendas
 
-Si se suma el déficit año a año, sale un agujero grande. El [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf) calcula que desde 2021 España ha construido unas **750.000 viviendas menos** de las que necesitaba. Más de la mitad del déficit está en seis provincias: Madrid, Barcelona, Alicante, Valencia, Murcia y Málaga.
+Si se suma el déficit año a año, sale un agujero grande. El [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf) calcula que desde 2021 España ha terminado unas **750.000 viviendas menos** que los hogares nuevos que se han formado. Más de la mitad del déficit está en seis provincias: Madrid, Barcelona, Alicante, Valencia, Murcia y Málaga.
 
 ::: graphic missing-homes
 
@@ -60,13 +60,13 @@ El banco avisa de que el déficit podría crecer otras 300.000 viviendas de 2026
 
 ## Boom, crac y una construcción que nunca volvió
 
-No siempre fue así. En los años del boom, antes de 2008, España empezaba muchas más viviendas de las que necesitaba. Solo en 2006 empezó **760.000 viviendas**: los bancos prestaron a constructoras y promotoras más que nunca. Luego estalló la burbuja. En 2009 las viviendas iniciadas habían caído un 79 %.
+No siempre fue así. En los años del boom, antes de 2008, España iniciaba muchas más viviendas de las que necesitaba. Solo en 2006 se iniciaron **760.000 viviendas**: los bancos prestaron a constructoras y promotoras más que nunca. Luego estalló la burbuja. En 2009 las viviendas iniciadas habían caído un 79 %.
 
 ::: graphic boom-bust
 
-Y la construcción nunca se recuperó. De enero a julio de 2025 se visaron 84.000 viviendas nuevas. En los mismos meses de 2007: 449.000.
+Y la construcción nunca se recuperó. En 2024 se iniciaron 136.000 viviendas, menos de una quinta parte del máximo de 2006, y en 2025 las iniciadas y los visados seguían rondando las 140.000.
 
-El otro problema es el suelo. Convertir un terreno en solares edificables lleva años de planeamiento y permisos, y la reforma de la *Ley del Suelo* estuvo atascada en el Congreso desde 2024 y decayó al [disolverse las Cortes](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) en octubre de 2026, antes de las elecciones del 29 de noviembre.
+El otro problema es el suelo. Convertir un terreno en solares edificables lleva años de planeamiento y permisos, y las reformas de la *Ley del Suelo* fracasan una y otra vez en el Congreso: el Gobierno retiró una en 2024, el Congreso rechazó otra en 2025 y una tercera, admitida a trámite en abril de 2026, decayó al [disolverse las Cortes](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) en octubre.
 
 ## Por qué hay tan poca vivienda social
 
@@ -76,21 +76,21 @@ Vivienda social son las casas que alquilan a precio bajo organismos públicos o 
 
 España sí construyó vivienda barata propia, la **VPO** (*vivienda de protección oficial*), con precio limitado. Pero la mayoría se hizo para vender, no para alquilar, y la protección caducaba al cabo de unos años. Después pasaban a ser viviendas normales del mercado libre. Desde 2026, las viviendas protegidas construidas con dinero del Estado deben [seguir protegidas para siempre](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8872), según el nuevo Plan Estatal de Vivienda, pero el parque antiguo ya se ha perdido en gran parte.
 
-El ritmo también cayó. Antes del crac de 2008 todavía se terminaban unas 60.000 viviendas protegidas al año. En 2024 se terminaron [14.371](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Documents/2025/040725-ObservatoriodeviviendaysueloBoletnanual24.pdf).
+El ritmo también cayó. Entre 2005 y 2008 todavía se terminaban entre 60.000 y 70.000 viviendas protegidas al año. En 2024 se terminaron [14.371](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Documents/2025/040725-ObservatoriodeviviendaysueloBoletnanual24.pdf).
 
 ## Pisos turísticos, extranjeros, fondos y topes al alquiler
 
-Ahora, lo que se suele culpar. Todo es real, y todo empeora las cosas en algunos sitios. Pero medido contra el mercado entero, nada de ello es la causa principal.
+Ahora, los sospechosos habituales. Todo es real, y todo empeora las cosas en algunos sitios. Pero medido contra el mercado entero, nada de ello es la causa principal.
 
 ::: graphic usual-suspects
 
-Los pisos turísticos sí empujan el alquiler donde se concentran, en las islas y la costa mediterránea. La mayoría de los extranjeros que compran ya vive en España. Las empresas y los fondos tienen una parte pequeña del alquiler. Y los topes de Cataluña frenaron el alquiler, pero hay menos pisos anunciados en alquiler. Fuentes: [INE](https://www.ine.es/jaxiT3/Datos.htm?t=39364), [notarios](https://notariado.org/portal/en/-/la-compraventa-de-vivienda-por-extranjeros-disminuy%C3%B3-un-4-4-interanual), [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/24/Fich/do2432.pdf), [Fedea](https://documentos.fedea.net/pubs/ap/2026/ap2026-15.pdf).
+Los pisos turísticos sí empujan el alquiler donde se concentran, en las islas y la costa mediterránea. La mayoría de los extranjeros que compran ya vive en España. Las empresas y los fondos tienen una parte pequeña del alquiler. Y en Cataluña el alquiler pedido subió más despacio tras los topes, pero hay menos pisos anunciados en alquiler (aunque en el resto de España los anuncios también cayeron, un 7 %). Fuentes: [INE](https://www.ine.es/jaxiT3/Datos.htm?t=39364), notarios ([nota](https://www.notariado.org/portal/-/la-compraventa-de-vivienda-por-extranjeros-disminuy%C3%B3-un-4-4-interanual), [residentes y no residentes, vía Forbes](https://forbes.es/economia/902610/la-compraventa-de-vivienda-por-extranjeros-se-redujo-un-44-en-el-segundo-semestre-hasta-66-629-operaciones/)), [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/24/Fich/do2432.pdf), [Fedea](https://documentos.fedea.net/pubs/ap/2026/ap2026-15.pdf).
 
 > TAKE: Todo esto empeora las cosas en algunos sitios. Pero la causa principal es sencilla: España construye menos viviendas que hogares nuevos. Aun así, nunca hay una sola causa. Desconfía de quien culpa a una sola cosa.
 
 ## Quién paga: los inquilinos y los jóvenes
 
-Pagan primero los inquilinos. Según [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table), alrededor del 27 % de los hogares que alquilan a precio de mercado dedica más de dos quintas partes de sus ingresos al alquiler y los suministros; en la UE, el 18,5 %. Y los jóvenes: en los años previos a 2008, el 38 % de los compradores de vivienda tenía menos de 35 años. En 2022–2024, solo el 24 %, según el [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf).
+Pagan primero los inquilinos. Según [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table), alrededor del 27 % de las personas que alquilan a precio de mercado vive en hogares que dedican más de dos quintas partes de sus ingresos a la vivienda (alquiler y suministros); en la UE, el 18,5 %. Y los jóvenes: en los años previos a 2008, el 38 % de los compradores de vivienda tenía menos de 35 años. En 2022–2024, solo el 24 %, según el [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf).
 
 > KEY: Inquilinos a precio de mercado que gastan más del 40 % de sus ingresos en vivienda **27 %** media de la UE: 18,5 % (2025)
 > KEY: Compradores menores de 35, 2002–2008 **38 %** antes del crac
@@ -114,17 +114,17 @@ Y luego están los parches rápidos: topar el alquiler, ayudar a comprar, vetar 
 
 La calificación urbanística decide qué se puede construir en cada parcela: una casa, casas adosadas o edificios de pisos. En Auckland, Nueva Zelanda, la mayor parte del suelo residencial apenas permitía una casa por parcela.
 
-En 2016 la ciudad [recalificó unas tres cuartas partes](https://cowles.yale.edu/sites/default/files/2024-02/p1863.pdf) de ese suelo. Se permitieron casas adosadas en la mayor parte, y edificios de entre cinco y siete plantas cerca de los centros urbanos y las vías de transporte. Los investigadores calculan que se aprobaron unas **22.000 viviendas adicionales** en cinco años.
+En 2016 la ciudad [recalificó unas tres cuartas partes](https://cowles.yale.edu/sites/default/files/2024-02/p1863.pdf) de ese suelo. En la mayor parte se permitieron hasta tres viviendas por parcela, y edificios de entre cinco y siete plantas cerca de los centros urbanos y las vías de transporte. Los investigadores calculan que se aprobaron unas **22.000 viviendas adicionales** en cinco años.
 
-De 2016 a 2022, [el alquiler subió un 18 % en Auckland](https://auckland.ac.nz/assets/business/our-research/docs/economic-policy-centre/EPC-WP-016.pdf) y un 51 % en el resto de las ciudades de Nueva Zelanda. Los mismos investigadores calculan que, seis años después de la reforma, el alquiler en Auckland sería un 28 % más alto sin ella. No es inmediato: las licencias subieron en uno o dos años, y la diferencia en el alquiler creció año tras año.
+De 2016 a 2022, [el alquiler subió un 18 % en Auckland](https://auckland.ac.nz/assets/business/our-research/docs/economic-policy-centre/EPC-WP-016.pdf) y un 51 % en el resto de las zonas urbanas de Nueva Zelanda. Según la estimación preferida de los autores, seis años después de la reforma el alquiler en Auckland sería un 28 % más alto sin ella. Es una estimación de modelo de un documento de trabajo, no una cifra medida. No es inmediato: las licencias subieron en uno o dos años, y la diferencia en el alquiler creció año tras año.
 
 ::: graphic card-auckland
 
-### Austin: el alquiler bajó un 19 %
+### Austin: el alquiler real bajó un 19 %
 
-Austin, en Texas, fue más allá. Desde mediados de la década de 2010 permitió edificios de pisos más grandes en el centro y en las avenidas principales, a menudo a cambio de algunos pisos más baratos. Facilitó añadir una pequeña vivienda extra en la misma parcela (2015) y aceleró las licencias. Pew atribuye a estos cambios el auge de la construcción. Reformas posteriores, como eliminar la obligación de que cada vivienda nueva tenga aparcamiento (2023), llegaron cuando la mayor parte ya estaba hecha.
+Austin, en Texas, fue más allá. Permitió edificios de pisos más grandes en el centro, cerca de la universidad y en las avenidas principales, a menudo a cambio de algunos pisos más baratos. Facilitó añadir una pequeña vivienda extra en la misma parcela (2015) y aceleró las licencias. Pew atribuye a estos cambios el auge de la construcción. Reformas posteriores, como eliminar la obligación de que cada vivienda nueva tenga aparcamiento (2023), llegaron cuando la mayor parte ya estaba hecha.
 
-El resultado, según [Pew Charitable Trusts](https://www.pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents): **120.000 viviendas nuevas** de 2015 a 2024. El parque de Austin creció un 30 %; el de Estados Unidos, un 9 %. El alquiler mediano bajó de 1.546 dólares al mes en diciembre de 2021 a 1.296 en enero de 2026. Descontada la inflación, el alquiler en Austin cayó un **19 %** de 2021 a 2025, mientras en el conjunto del país subió un 10 % aproximadamente.
+El resultado, según [Pew Charitable Trusts](https://www.pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents): **120.000 viviendas nuevas** de 2015 a 2024. El parque de Austin creció un 30 %; el de Estados Unidos, un 9 %. El alquiler mediano bajó de 1.546 dólares al mes en diciembre de 2021 a 1.296 en enero de 2026, un 16 % menos en dólares. Pew también calcula que, descontada la inflación, el alquiler medio de la ciudad cayó un **19 %** de 2021 a 2025. Son dos series distintas, por eso las cifras no coinciden.
 
 ::: graphic card-austin
 
@@ -132,15 +132,15 @@ El resultado, según [Pew Charitable Trusts](https://www.pew.org/en/research-and
 
 ### Viena: la ciudad como casero
 
-Viena construye sus propias viviendas desde 1919. Hoy [unos seis de cada diez vieneses](https://www.wien.gv.at/kontakt/interview-ludwig-leistbares-wohnen-herbst-2026) viven en viviendas municipales o subvencionadas, según la ciudad. En el conjunto de Austria (no hay una cifra aparte para Viena), un piso municipal cuesta de media [5,70 € el metro cuadrado](https://www.statistik.at/fileadmin/announcement/2026/09/20260908Wohnen2026Q2.pdf) al mes, sin gastos de servicios; los pisos privados cuestan entre 8,50 y 10,70 €.
+Viena construye sus propias viviendas desde 1919. Hoy [unos seis de cada diez vieneses](https://www.wien.gv.at/kontakt/interview-ludwig-leistbares-wohnen-herbst-2026) viven en viviendas municipales o subvencionadas, según la ciudad. En el conjunto de Austria (no hay una cifra aparte para Viena), un piso municipal cuesta de media [5,70 € el metro cuadrado](https://www.statistik.at/fileadmin/announcement/2026/09/20260908Wohnen2026Q2.pdf) al mes, sin gastos de servicios; los pisos privados con contratos ya existentes cuestan entre 8,50 € (edificios anteriores a 1945) y 10,70 € (edificios más nuevos).
 
-Aun así, Viena también tiene problemas. Para conseguir un piso municipal hay que llevar dos años viviendo en la ciudad, así que los recién llegados esperan. Y los ingresos suelen comprobarse solo al entrar.
+Aun así, Viena también tiene problemas. Para conseguir un piso municipal hay que llevar dos años viviendo en la ciudad, así que los recién llegados esperan. Y los límites de ingresos son tan altos que llegan a la clase media-alta.
 
 ::: graphic card-vienna
 
 ### Dinamarca: un parque que se paga solo
 
-Dinamarca encontró un truco inteligente. Las asociaciones de vivienda sin ánimo de lucro construyen sobre todo con préstamos a largo plazo. El ayuntamiento aporta alrededor del 10 % del coste. Cuando el préstamo está pagado, [los inquilinos siguen pagando el mismo alquiler](https://ft.dk/samling/20171/almdel/tru/spm/271/svar/1464191/1854086.pdf), y gran parte de ese dinero va a un fondo nacional, el [Landsbyggefonden](https://lbf.dk/media/qf3llvxa/lbf_den-almene-boligsektor-og-kommunerne.pdf), que paga la reforma de las viviendas antiguas y ayuda a construir otras nuevas.
+Dinamarca encontró un truco inteligente. Las asociaciones de vivienda sin ánimo de lucro construyen sobre todo con préstamos a largo plazo. El municipio aporta una parte del coste, normalmente alrededor del 10 % (entre el 8 % y el 12 % en viviendas familiares, según su tamaño). Cuando el préstamo está pagado, [los inquilinos siguen pagando el mismo alquiler](https://ft.dk/samling/20171/almdel/tru/spm/271/svar/1464191/1854086.pdf), y gran parte de ese dinero va a un fondo nacional, el [Landsbyggefonden](https://lbf.dk/media/qf3llvxa/lbf_den-almene-boligsektor-og-kommunerne.pdf), que paga la reforma de las viviendas antiguas y ayuda a construir otras nuevas.
 
 ::: graphic card-denmark
 
@@ -156,7 +156,7 @@ El precio llegó después: bloques grises e idénticos en las afueras de las ciu
 
 ### Alemania: vivienda social con fecha de caducidad
 
-Alemania Occidental daba créditos baratos a cualquier constructor que mantuviera el alquiler bajo, pero solo durante un tiempo. Después, las viviendas podían alquilarse a precio de mercado. Alemania construyó rápido así, pero muestra lo que pasa cuando la vivienda social es solo temporal. Según una [estimación](https://www.iwkoeln.de/studien/philipp-deschermeier-ralph-henger-wie-gross-ist-der-bedarf-an-neuen-sozialwohnungen.html), Alemania tenía unos 2,9 millones de viviendas sociales en 1990. A finales de 2023, toda Alemania tenía solo [1,07 millones](https://www.bundestag.de/presse/hib/kurzmeldungen-1039488).
+Alemania Occidental daba créditos baratos a cualquier constructor que mantuviera el alquiler bajo, pero solo durante un tiempo. Después, las viviendas podían alquilarse a precio de mercado. Alemania construyó rápido así, pero muestra lo que pasa cuando la vivienda social es solo temporal. Según una [estimación](https://www.iwkoeln.de/studien/philipp-deschermeier-ralph-henger-wie-gross-ist-der-bedarf-an-neuen-sozialwohnungen.html) (no hay cifra oficial), Alemania tenía unos 2,9 millones de viviendas sociales en 1990. A finales de 2023, toda Alemania tenía solo [1,07 millones](https://www.bundestag.de/presse/hib/kurzmeldungen-1039488).
 
 España cometió el mismo error con sus VPO.
 
@@ -168,21 +168,21 @@ Son los que dan buenos titulares.
 
 ### Topes al alquiler: San Francisco y Estocolmo
 
-San Francisco amplió el control de alquileres en 1994. [Los investigadores vieron](https://www.aeaweb.org/articles?id=10.1257/aer.20181289) que los inquilinos protegidos tenían un 20 % más de probabilidades de seguir en su casa. Pero los caseros afectados sacaron del alquiler el 15 % de sus viviendas, y los investigadores calculan que eso hizo subir un 5,1 % el alquiler en toda la ciudad.
+San Francisco amplió el control de alquileres en 1994. [Los investigadores vieron](https://www.aeaweb.org/articles?id=10.1257/aer.20181289) que los inquilinos protegidos tenían un 20 % más de probabilidades de seguir en su casa. Pero los caseros afectados sacaron del alquiler el 15 % de sus viviendas. En una [versión anterior del estudio](https://www.nber.org/papers/w24181), los investigadores calcularon que eso hizo subir un 5,1 % el alquiler en toda la ciudad.
 
-Estocolmo lleva décadas con el alquiler estrictamente regulado. En 2025, quienes consiguieron un contrato de alquiler normal a través de la cola de la ciudad habían esperado de media [9 años](https://bostad.stockholm.se/globalassets/broschyrer/ab2025/bostadsformedlingens-arsberattelse_2025.pdf), y más de 21 en el centro. Así que la gente subalquila a otros inquilinos con contratos cortos, o compra un piso con hipoteca. Es barato para quien tiene contrato y caro para todos los demás.
+Estocolmo lleva décadas con el alquiler estrictamente regulado. En 2025, quienes consiguieron un contrato de alquiler normal a través de la cola de la región de Estocolmo habían esperado de media [9 años](https://bostad.stockholm.se/globalassets/broschyrer/ab2025/bostadsformedlingens-arsberattelse_2025.pdf), 12 en la ciudad de Estocolmo y más de 21 en el centro. Así que la gente subalquila a otros inquilinos con contratos cortos, o compra un piso con hipoteca. Es barato para quien tiene contrato y caro para todos los demás.
 
 ::: graphic card-rent-caps
 
 ### Help to Buy en Inglaterra
 
-Inglaterra prestaba a los compradores hasta el 40 % del precio de una vivienda nueva en Londres (el 20 % en el resto). En Londres, [investigadores de la LSE](https://researchonline.lse.ac.uk/id/eprint/120627) vieron que subió los precios y no añadió ni una vivienda más. Solo añadió viviendas sin subir precios donde era fácil construir, por ejemplo cerca de la frontera con Gales.
+Inglaterra prestaba a los compradores hasta el 40 % del precio de una vivienda nueva en Londres (el 20 % en el resto). En Londres, [investigadores de la LSE](https://researchonline.lse.ac.uk/id/eprint/120627) vieron que subió los precios y no añadió ni una vivienda más. Cerca de la frontera con Gales, donde es más fácil construir, sí añadió viviendas sin subir los precios.
 
 ::: graphic card-help-to-buy
 
 ### Vetar a los compradores extranjeros
 
-Nueva Zelanda prohibió comprar vivienda a la mayoría de los extranjeros en 2018. Pero en los meses previos a la prohibición eran solo [un 3 % de las compraventas](https://www.stats.govt.nz/news/just-over-3-percent-of-home-transfers-go-to-overseas-buyers/), demasiado pocos para mover los precios.
+Nueva Zelanda prohibió comprar vivienda a la mayoría de los extranjeros en 2018. Pero en los meses previos a la prohibición eran solo [un 3 % de las transmisiones de vivienda](https://www.stats.govt.nz/news/just-over-3-percent-of-home-transfers-go-to-overseas-buyers/), demasiado pocos para mover los precios.
 
 ::: graphic card-foreign-ban
 
@@ -202,15 +202,15 @@ España necesita unas **240.000 viviendas nuevas al año** solo para seguir el r
 
 ## Las seis herramientas de España, evaluadas
 
-España tiene seis herramientas. Aquí están, con la misma ficha que los países de arriba. La nueva empresa pública de vivienda, [Casa 47](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/solicitud-casa-47.aspx), prevé gastar 13.000 millones de euros en diez años y aspira a que la vivienda pública asequible llegue como mínimo al 8 % del parque.
+España tiene seis herramientas. Aquí están, con la misma ficha que los países de arriba. La nueva entidad pública de vivienda, [Casa 47](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/solicitud-casa-47.aspx), prevé invertir 13.000 millones de euros en diez años y aspira a que la vivienda pública asequible llegue como mínimo al 8 % del parque.
 
 ::: graphic six-tools
 
-El patrón salta a la vista: las herramientas más baratas son lentas, y las más rápidas tienen los peores efectos secundarios.
+El patrón salta a la vista: las herramientas que añaden viviendas tardan años, y las rápidas no añaden ninguna y tienen los peores efectos secundarios.
 
 ## Un plan a diez años
 
-Así que un plan necesita tres etapas, a la vez:
+Así que un plan necesita tres frentes, todos a la vez:
 
 ::: graphic ten-year-plan
 
@@ -234,11 +234,11 @@ Si quieres seguir lo que haga el próximo gobierno con la vivienda en cinco minu
 
 ### ¿Por qué es tan cara la vivienda en España?
 
-Sobre todo porque España construye muchas menos viviendas que hogares nuevos. En 2025 ganó unos 240.000 hogares, pero empezó solo unas 140.000 viviendas, y el Banco de España calcula que faltan unas 750.000 desde 2021. La construcción nunca se recuperó del crac de 2008, preparar el suelo lleva años y España tiene muy poca vivienda social de alquiler (el 1,5 % del parque, frente al 9 % de la UE).
+Sobre todo porque España construye muchas menos viviendas que hogares nuevos. En 2025 ganó unos 240.000 hogares, pero solo inició o visó unas 140.000 viviendas, y el Banco de España calcula que faltan unas 750.000 desde 2021. La construcción nunca se recuperó del crac de 2008, preparar el suelo lleva años y España tiene muy poca vivienda social de alquiler (el 1,5 % del parque, frente al 9 % de la UE).
 
 ### ¿Tienen la culpa los pisos turísticos de que suba el alquiler?
 
-Empeoran las cosas en algunos sitios, pero no son la causa principal. España tiene unos 341.000 pisos turísticos, según nuestra estimación alrededor de una de cada diez viviendas en alquiler, concentrados en las islas y la costa mediterránea. Allí empujan el alquiler al alza; en el conjunto del país, el problema mayor es la falta de viviendas nuevas.
+Empeoran las cosas en algunos sitios, pero no son la causa principal. España tiene unos 341.000 pisos turísticos, según nuestra estimación alrededor de uno por cada diez pisos alquilados a precio de mercado, concentrados en las islas y la costa mediterránea. Allí empujan el alquiler al alza; en el conjunto del país, el problema mayor es la falta de viviendas nuevas.
 
 ### ¿Cuántas viviendas faltan en España?
 
@@ -246,12 +246,12 @@ Unas 750.000, según el Banco de España, contando desde 2021. Más de la mitad 
 
 ### ¿Funcionan los topes al alquiler?
 
-Ayudan a quien ya tiene contrato, pero suelen reducir los pisos en alquiler. En San Francisco, el control de alquileres mantuvo en su casa a los inquilinos protegidos, pero los caseros sacaron del alquiler el 15 % de sus viviendas y el alquiler en toda la ciudad subió un 5,1 %. En Cataluña el alquiler subió más despacio tras los topes, pero las viviendas anunciadas en alquiler cayeron una quinta parte. En Estocolmo se espera de media unos 9 años para un contrato de alquiler normal, y más de 21 en el centro.
+Ayudan a quien ya tiene contrato, pero suelen reducir los pisos en alquiler. En San Francisco, el control de alquileres mantuvo en su casa a los inquilinos protegidos, pero los caseros sacaron del alquiler el 15 % de sus viviendas, lo que probablemente hizo subir alrededor de un 5 % el alquiler en toda la ciudad. En Cataluña el alquiler subió más despacio tras los topes, pero las viviendas anunciadas en alquiler cayeron una quinta parte (un 7 % en el resto de España). En la región de Estocolmo, quienes consiguieron un contrato de alquiler normal en 2025 habían esperado de media unos 9 años, y más de 21 en el centro.
 
 ### ¿Qué país resolvió su crisis de la vivienda?
 
-Ninguno de la noche a la mañana, pero varios acabaron con su escasez construyendo más. Austin, en Texas, sumó 120.000 viviendas en diez años y el alquiler bajó un 19 % descontada la inflación de 2021 a 2025. Auckland recalificó tres cuartas partes de su suelo residencial y el alquiler subió mucho menos que en el resto de Nueva Zelanda. Viena y Dinamarca crearon grandes parques de vivienda social durante décadas, y Suecia construyó un millón de viviendas en diez años.
+Ninguno de la noche a la mañana, pero varios acabaron con su escasez construyendo más. Austin, en Texas, sumó 120.000 viviendas en diez años y, según Pew, el alquiler bajó un 19 % descontada la inflación de 2021 a 2025. Auckland recalificó tres cuartas partes de su suelo residencial y el alquiler subió mucho menos que en el resto de Nueva Zelanda. Viena y Dinamarca crearon grandes parques de vivienda social durante décadas, y Suecia construyó un millón de viviendas en diez años.
 
 ### ¿Cuándo bajará el alquiler en España?
 
-No pronto. Aunque España empiece ya a construir mucho más, lleva años. En Auckland las licencias subieron en uno o dos años y la diferencia en el alquiler creció durante los cinco siguientes. España parte de una escasez mayor, así que 2030 es la fecha realista más temprana. Un gran parque de vivienda social tardaría diez años o más. Las normas que protegen a quien ya alquila funcionan enseguida, pero solo para ellos.
+No pronto. Aunque España empiece ya a construir mucho más, lleva años. En Auckland las licencias subieron en uno o dos años y la diferencia en el alquiler creció durante los cinco siguientes. España parte de una escasez mayor, así que hacia 2030 es lo más pronto que el alquiler podría empezar a subir más despacio. Para que baje haría falta más tiempo. Un gran parque de vivienda social tardaría diez años o más. Las normas que protegen a quien ya alquila funcionan enseguida, pero solo para ellos.
