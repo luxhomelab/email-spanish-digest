@@ -46,29 +46,27 @@ The last number comes from [Fotocasa and InfoJobs](https://nosotros.infojobs.net
 
 Spain has more people than ever: **49.8 million**, which is 444,000 more than a year before, according to the [INE](https://www.ine.es/dyngs/Prensa/ECP2T26.htm). All of this growth comes from people born abroad. The number of people born in Spain is going down.
 
-More people need more homes. Since 2021, Spain has gained about **240,000 households a year**, according to the [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf). Building has picked up, but even in 2025 Spain started only about **140,000 homes**, well short of what it needs. And in 2025 only **92,000** new homes were finished, fewer than two for every five new households.
+More people need more homes. In 2025 alone, Spain gained about **240,000 households**, roughly the pace of every year since 2021, according to the [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf). Building has picked up, but even in 2025 Spain started only about **140,000 homes**, well short of what it needs. And in 2025 only **92,000** new homes were finished, fewer than two for every five new households.
 
 ::: graphic households-homes
 
-It was not always like this. In the boom years before 2008, Spain started building far more homes than it needed. Then the crash came and building almost stopped.
-
 ## 750,000 missing homes
 
-If you add up the missing homes from those years, you get a big gap. The [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf) calculates that since 2021 Spain has built about **750,000 fewer homes** than it needed. More than half of this gap is in six provinces: Madrid, Barcelona, Alicante, Valencia, Murcia and Málaga.
+Add up the shortfall year by year and the gap is large. The [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf) calculates that since 2021 Spain has built about **750,000 fewer homes** than it needed. More than half of this gap is in six provinces: Madrid, Barcelona, Alicante, Valencia, Murcia and Málaga.
 
 ::: graphic missing-homes
 
-The bank also warns that the gap could grow by another 300,000 homes from 2026 to 2028, to more than **one million**.
+The bank also warns that the gap could grow by another 300,000 homes from 2026 to 2028. By our count, that would take it past **one million**.
 
 ## Boom, crash, and why building never came back
 
-In 2006 alone, Spain started building **760,000 homes**. Banks lent more money to builders and developers than ever before. Then the bubble burst. By 2009, the number of new homes started had fallen by 79%.
+It was not always like this. In the boom years before 2008, Spain started building far more homes than it needed. In 2006 alone, Spain started building **760,000 homes**. Banks lent more money to builders and developers than ever before. Then the bubble burst. By 2009, the number of new homes started had fallen by 79%.
 
 ::: graphic boom-bust
 
 Building has not recovered since then. From January to July 2025, Spain gave permits for 84,000 new homes. In the same months of 2007 it gave permits for 449,000.
 
-Land is another problem. It takes years of planning and approvals before you can build homes on a field. A reform of the land law, the *Ley del Suelo*, was stuck in parliament from 2024 and [lapsed](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) when parliament was dissolved for the election in October 2026.
+Land is another problem. It takes years of planning and approvals before you can build homes on a field. A reform of the land law, the *Ley del Suelo*, was stuck in parliament from 2024 and lapsed when parliament was [dissolved](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) in October 2026, ahead of the 29 November election.
 
 ## Why Spain has so little social housing
 
@@ -78,7 +76,7 @@ Social housing means homes that public bodies or non-profit groups rent out at l
 
 Spain did build its own low-cost homes, called **VPO** (*vivienda de protección oficial*), with a maximum price. But most of them were for sale, not for rent, and the price limit ended after some years. After that they became normal homes on the open market. Since 2026, protected homes built with state money must [stay protected for good](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8872), under the new State Housing Plan, but most of the old ones are already gone.
 
-Spain also builds far fewer of them now. In the mid-1980s it finished more than 100,000 protected homes a year. In 2024 it finished [14,371](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Documents/2025/040725-ObservatoriodeviviendaysueloBoletnanual24.pdf).
+Spain also builds far fewer of them now. Before the 2008 crash it still finished about 60,000 protected homes a year. In 2024 it finished [14,371](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Documents/2025/040725-ObservatoriodeviviendaysueloBoletnanual24.pdf).
 
 ## Tourist flats, foreign buyers, funds and rent caps
 
@@ -86,7 +84,7 @@ People usually blame these four things. Each of them is a real problem in some p
 
 ::: graphic usual-suspects
 
-Tourist flats push rents up where there are a lot of them, on the islands and the Mediterranean coast. Most foreigners who buy homes in Spain already live here. Companies and funds own only a small part of the rental market. And in Catalonia, rent caps made rents rise more slowly, but there are now fewer homes for rent. Sources: [INE](https://www.ine.es/jaxiT3/Datos.htm?t=39364), [notaries](https://notariado.org/portal/en/-/la-compraventa-de-vivienda-por-extranjeros-disminuy%C3%B3-un-4-4-interanual), [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/24/Fich/do2432.pdf), [Fedea](https://documentos.fedea.net/pubs/ap/2026/ap2026-15.pdf).
+Tourist flats push rents up where there are a lot of them, on the islands and the Mediterranean coast. Most foreigners who buy homes in Spain already live here. Companies and funds own only a small part of the rental market. And in Catalonia, rent caps made rents rise more slowly, but fewer homes are now advertised for rent. Sources: [INE](https://www.ine.es/jaxiT3/Datos.htm?t=39364), [notaries](https://notariado.org/portal/en/-/la-compraventa-de-vivienda-por-extranjeros-disminuy%C3%B3-un-4-4-interanual), [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/24/Fich/do2432.pdf), [Fedea](https://documentos.fedea.net/pubs/ap/2026/ap2026-15.pdf).
 
 > TAKE: All of these make things worse in some places. The biggest cause is simpler: every year Spain builds fewer new homes than it gains new households. Still, a problem this big always has more than one cause, so be careful with anyone who blames only one thing.
 
@@ -94,9 +92,9 @@ Tourist flats push rents up where there are a lot of them, on the islands and th
 
 Renters pay first. According to [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table), about 27% of households renting at market price spend more than two-fifths of their income on rent and bills. Across the EU it is 18.5%. Young people pay too. In the years before 2008, 38% of home buyers were under 35. In 2022–2024 only 24% were, according to the [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf).
 
-> KEY: Renters spending over 40% of income on housing **27%** EU average: 18.5% (2025)
+> KEY: Market-rent tenants spending over 40% of income on housing **27%** EU average: 18.5% (2025)
 > KEY: Home buyers under 35, 2002–2008 **38%** before the crash
-> KEY: Home buyers under 35, 2022–2024 **24%** about a third fewer
+> KEY: Home buyers under 35, 2022–2024 **24%** more than a third fewer
 
 Spain is not the first country with this problem. One country once built a million homes in ten years. Below is what other countries did.
 
@@ -124,7 +122,7 @@ From 2016 to 2022, [rents rose 18% in Auckland](https://auckland.ac.nz/assets/bu
 
 ### Austin: rents fell 19%
 
-Austin, Texas went further. It allowed big apartment buildings near jobs and public transport. It ended the rule that every new home must have parking. It made it easy to build a small second home on the same plot. And it made permits faster.
+Austin, Texas went further. From the mid-2010s it let builders put up bigger apartment buildings downtown and along main roads, often in exchange for some cheaper flats. It made it easier to build a small second home on the same plot (2015) and made permits faster. Pew credits these changes for the building boom. Later reforms, such as ending the rule that every new home must have parking (2023), came after most of it.
 
 According to the [Pew Charitable Trusts](https://www.pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents), Austin built **120,000 new homes** from 2015 to 2024. The number of homes in the city grew by 30%, while in the US as a whole it grew by 9%. The median rent fell from $1,546 a month in December 2021 to $1,296 in January 2026. After inflation, rents in Austin fell **19%** from 2021 to 2025. Across the US rents rose about 10%.
 
@@ -134,7 +132,7 @@ According to the [Pew Charitable Trusts](https://www.pew.org/en/research-and-ana
 
 ### Vienna: the city as landlord
 
-Vienna has built its own homes since 1919. Today about [six in ten people in Vienna](https://www.wien.gv.at/kontakt/interview-ludwig-leistbares-wohnen-herbst-2026) live in homes that the city owns or helps to pay for, according to the city. In Austria, a council flat costs on average [€5.70 per square metre](https://www.statistik.at/fileadmin/announcement/2026/09/20260908Wohnen2026Q2.pdf) a month before service charges. Private flats cost €8.50 to €10.70.
+Vienna has built its own homes since 1919. Today about [six in ten people in Vienna](https://www.wien.gv.at/kontakt/interview-ludwig-leistbares-wohnen-herbst-2026) live in homes that the city owns or helps to pay for, according to the city. Across Austria as a whole (there is no separate figure for Vienna), a council flat costs on average [€5.70 per square metre](https://www.statistik.at/fileadmin/announcement/2026/09/20260908Wohnen2026Q2.pdf) a month before service charges. Private flats cost €8.50 to €10.70.
 
 But Vienna has problems too. To get a council flat you must have lived in the city for two years, so newcomers wait. And income is usually checked only when people move in.
 
@@ -142,7 +140,7 @@ But Vienna has problems too. To get a council flat you must have lived in the ci
 
 ### Denmark: homes that pay for new homes
 
-In Denmark, non-profit housing groups build homes mostly with long-term loans. The city adds about 10% of the cost. When a loan is paid back, tenants keep paying the same rent. Much of that money goes into a national fund, the [Landsbyggefonden](https://lbf.dk/media/qf3llvxa/lbf_den-almene-boligsektor-og-kommunerne.pdf), which pays to repair old homes and helps build new ones.
+In Denmark, non-profit housing groups build homes mostly with long-term loans. The city adds about 10% of the cost. When a loan is paid back, [tenants keep paying the same rent](https://ft.dk/samling/20171/almdel/tru/spm/271/svar/1464191/1854086.pdf). Much of that money goes into a national fund, the [Landsbyggefonden](https://lbf.dk/media/qf3llvxa/lbf_den-almene-boligsektor-og-kommunerne.pdf), which pays to repair old homes and helps build new ones.
 
 ::: graphic card-denmark
 
@@ -158,7 +156,7 @@ The problems came later. Many people lived in grey apartment blocks that all loo
 
 ### Germany: social homes that stop being social
 
-West Germany gave cheap loans to any builder who kept rents low, but only for a limited number of years. After that, owners could rent the homes at market prices. By one estimate, West Germany had nearly three million social homes in 1990. At the end of 2023, the whole of Germany had only [1.07 million](https://www.bundestag.de/presse/hib/kurzmeldungen-1039488).
+West Germany gave cheap loans to any builder who kept rents low, but only for a limited number of years. After that, owners could rent the homes at market prices. Germany built fast this way, but it shows what happens when social homes are only temporary. By one [estimate](https://www.iwkoeln.de/studien/philipp-deschermeier-ralph-henger-wie-gross-ist-der-bedarf-an-neuen-sozialwohnungen.html), Germany had about 2.9 million social homes in 1990. At the end of 2023, the whole of Germany had only [1.07 million](https://www.bundestag.de/presse/hib/kurzmeldungen-1039488).
 
 Spain made the same mistake with its VPO homes.
 
@@ -184,7 +182,7 @@ In London, England lent buyers up to 40% of the price of a new home (20% elsewhe
 
 ### Banning foreign buyers
 
-New Zealand banned most foreign buyers in 2018. But foreign buyers made only [about 3% of home sales](https://www.stats.govt.nz/news/just-over-3-percent-of-home-transfers-go-to-overseas-buyers/) even at their peak, so the ban did not change prices much.
+New Zealand banned most foreign buyers in 2018. But in the months before the ban, overseas buyers made only [about 3% of home sales](https://www.stats.govt.nz/news/just-over-3-percent-of-home-transfers-go-to-overseas-buyers/), so the ban did not change prices much.
 
 ::: graphic card-foreign-ban
 
@@ -236,7 +234,7 @@ If you want to follow what the next government does about housing, [Spain Daily]
 
 ### Why is housing so expensive in Spain?
 
-Mainly because Spain builds far fewer homes than it gains households. Since 2021 it has gained about 240,000 households a year, but even in 2025 it started building only about 140,000 homes. The Bank of Spain says about 750,000 homes have been missing since 2021. Building never recovered after the 2008 crash, preparing land for building takes years, and Spain has very little social rental housing (1.5% of homes, against 9% in the EU).
+Mainly because Spain builds far fewer homes than it gains households. In 2025 it gained about 240,000 households, but started building only about 140,000 homes. The Bank of Spain says about 750,000 homes have been missing since 2021. Building never recovered after the 2008 crash, preparing land for building takes years, and Spain has very little social rental housing (1.5% of homes, against 9% in the EU).
 
 ### Are tourist flats to blame for high rents in Spain?
 
@@ -244,7 +242,7 @@ They make things worse in some places, but they are not the main cause. Spain ha
 
 ### How many homes is Spain short of?
 
-About 750,000 since 2021, according to the Bank of Spain. More than half of the gap is in Madrid, Barcelona, Alicante, Valencia, Murcia and Málaga, and the bank warns it could pass one million by 2028. To close the gap in ten years and also keep up with new households, Spain would need to build about 315,000 homes a year. That is more than three times what it finished in 2025.
+About 750,000 since 2021, according to the Bank of Spain. More than half of the gap is in Madrid, Barcelona, Alicante, Valencia, Murcia and Málaga, and the bank warns it could grow by another 300,000 by 2028, which by our count would take it past one million. To close the gap in ten years and also keep up with new households, Spain would need to build about 315,000 homes a year. That is more than three times what it finished in 2025.
 
 ### Do rent caps work?
 
