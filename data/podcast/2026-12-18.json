@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-18",
+  "title": "ECB hikes rates, retirement at 67, bots selling TIE appointments",
+  "duration": 596,
+  "length": 9535897,
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 19.72,
+      "title": "Intro"
+    },
+    {
+      "startTime": 45.909,
+      "title": "ECB raises rates again"
+    },
+    {
+      "startTime": 121.225,
+      "title": "Retirement at sixty-seven"
+    },
+    {
+      "startTime": 161.985,
+      "title": "Grandchildren's law and the PP-Vox talks"
+    },
+    {
+      "startTime": 245.975,
+      "title": "Eighty-euro autónomo rate"
+    },
+    {
+      "startTime": 280.885,
+      "title": "Tax Agency data leak"
+    },
+    {
+      "startTime": 329.485,
+      "title": "AI in maths"
+    },
+    {
+      "startTime": 390.555,
+      "title": "Paperwork Corner: TIE appointment bots"
+    },
+    {
+      "startTime": 433.546,
+      "title": "In brief"
+    },
+    {
+      "startTime": 534.686,
+      "title": "Outro"
+    }
+  ],
+  "summary": "The European Central Bank raised rates for the third time this year, while Spanish inflation stays above the eurozone average. The retirement age rises to sixty-seven for many on January first, grandchildren's law citizens worry about a PP and Vox government, and bots are reportedly reselling TIE fingerprint appointments in Málaga. Also: the eighty-euro autónomo rate, a Tax Agency data leak, AI in maths, fuel prices, EU funds, trains to Andalucía and protected housing.\n\nEnjoying Spain Daily? Support us: https://buymeacoffee.com/spanified",
+  "transcript": {
+    "version": "1.0.0",
+    "segments": [
+      {
+        "speaker": "Dima",
+        "startTime": 1.2,
+        "endTime": 5.351,
+        "body": "Inna, would you pay up to seventy euros for a police appointment—"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 5.351,
+        "endTime": 11.29,
+        "body": "—for your fingerprints? People in Málaga do. wait, what? Bots grab the slots and resell them."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 11.29,
+        "endTime": 15.824,
+        "body": "Bots? Okay, now I need to know. What if you just can't get one in time?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 15.824,
+        "endTime": 19.72,
+        "body": "That's the big question. Stay with us, we'll answer it later."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 23.72,
+        "endTime": 30.45,
+        "body": "Good morning! It's Friday, the eighteenth of December, and this is Spain Daily, from Spanified dot com!"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 30.45,
+        "endTime": 45.609,
+        "body": "I'm Inna, here with Dima. Today: who works until sixty-seven from January, and why an AI may have cracked a famous maths problem, with two Spanish mathematicians in the story. But first, the European Central Bank raised rates again."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 49.309,
+        "endTime": 67.151,
+        "body": "The European Central Bank raised interest rates by a quarter of a percentage point yesterday, Europa Press reports. It's the third hike this year. hm The deposit rate is now two point seven five percent. That takes rates into restrictive territory, a level that slows the eurozone economy."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 67.151,
+        "endTime": 72.831,
+        "body": "Oof, three this year. So Dima, if you have a variable mortgage, what does this mean for you?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 72.831,
+        "endTime": 82.894,
+        "body": "It gets more expensive. Higher central bank rates make variable-rate mortgages and loans dearer for borrowers in Spain. right Higher rates, higher monthly payment."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 82.894,
+        "endTime": 87.895,
+        "body": "But that's the whole point, isn't it? Make borrowing dearer, so prices calm down."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 87.895,
+        "endTime": 93.143,
+        "body": "Sure, in theory. But borrowers pay first. The calmer prices come later. If they come."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 93.143,
+        "endTime": 106.664,
+        "body": "Inflation is cooling a little. Eurostat confirmed eurozone inflation at three point seven percent in November, El Confidencial reports, mainly because energy rose more slowly. Spain is higher, at four point one percent."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 106.664,
+        "endTime": 111.232,
+        "body": "Huh. So Spain is above the average. Inna, which prices are still going up?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 111.232,
+        "endTime": 116.109,
+        "body": "Fresh food. Across the eurozone, it was the only category that rose last month."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 116.109,
+        "endTime": 120.925,
+        "body": "So the weekly shop costs more, and the mortgage might too. Lovely combination."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 122.925,
+        "endTime": 129.872,
+        "body": "From mortgages to pensions. Dima, can you guess the new retirement age for many workers from January first?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 129.872,
+        "endTime": 146.428,
+        "body": "Sixty-seven, Heraldo reports, for anyone with less than thirty-eight years and six months of contributions. With that much or more, you can still retire at sixty-five. PP and Vox, now negotiating a government, have announced no deal to change these rules."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 146.428,
+        "endTime": 149.999,
+        "body": "Wow. And how many years do you need for a full pension?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 149.999,
+        "endTime": 155.452,
+        "body": "Thirty-seven. Which is tough if you started work late, or arrived in Spain at forty."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 155.452,
+        "endTime": 161.685,
+        "body": "True. And on pensions themselves, the PP pledges to keep raising them with inflation every year."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 163.685,
+        "endTime": 187.205,
+        "body": "Those talks worry another group too. People who became Spanish through the Ley de Nietos, the grandchildren's law, and those still waiting, fear a PP and Vox government could repeal the rule that opened it, El País reports. Vox wants to review nationalities already granted. Nothing is decided. By August, just over six hundred thousand of almost two and a half million requests were approved."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 187.205,
+        "endTime": 191.514,
+        "body": "So only about a quarter approved so far. What exactly could they repeal?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 191.514,
+        "endTime": 209.049,
+        "body": "A Justice Ministry instruction from twenty twenty-two. It let descendants of people who left Spain between nineteen thirty-six and nineteen fifty-five apply without proving political exile. And the Supreme Court already stopped people naturalised this way from voting on November twenty-ninth."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 209.049,
+        "endTime": 234.184,
+        "body": "Meanwhile, El Mundo says sources in both parties agree on ninety-five percent of measures, but nothing is signed and ministries are the hard part. Vox's demand for 'remigración', pushing immigrants to leave Spain, hasn't been formally discussed. And yesterday, economic crime police finished checking emails at Vox's Madrid headquarters. It's part of a European prosecutors' probe into alleged fraud by MEP Jorge Buxadé."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 234.184,
+        "endTime": 238.733,
+        "body": "So when does Alberto Núñez Feijóo, the PP candidate, actually face the vote?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 238.733,
+        "endTime": 245.675,
+        "body": "The PP expects it in the second or third week of January. Until then, people with those nationality files just wait."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 248.075,
+        "endTime": 265.279,
+        "body": "Eighty euros a month. That's what new autónomos, the self-employed, will keep paying next year, Veinte Minutos reports, now confirmed in the BOE, the official state gazette. The rate lasts twelve months, plus twelve more if yearly net earnings stay below the minimum wage."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 265.279,
+        "endTime": 267.556,
+        "body": "Oh, nice. Who counts as new, though?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 267.556,
+        "endTime": 275.335,
+        "body": "Anyone not self-employed in the last two years, or three if you had the rate before. Then the full bill arrives eventually."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 275.335,
+        "endTime": 280.585,
+        "body": "Sure, but a low fixed fee for a whole first year is a real push to start something."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 282.585,
+        "endTime": 290.21,
+        "body": "Speaking of money and the State. Inna, if a text has your real name and tax number, is it really from the Tax Agency?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 290.21,
+        "endTime": 312.435,
+        "body": "Not necessarily. El País says that from December fourth to ninth, valid tax filers' certificates, possibly stolen, were used to look up people's names from their NIF, the tax number. No returns, bank data or passwords were exposed. The Tax Agency says it wasn't a hack, since no security was broken. Aena, LaLiga and Redsys had breaches too."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 312.435,
+        "endTime": 318.562,
+        "body": "Hold on. If it's not a hack, why should anyone feel safe? Thieves still had real certificates."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 318.562,
+        "endTime": 329.185,
+        "body": "Exactly, so scam messages can sound real. Don't open links or attachments. Go to the agency's online office yourself. It never asks for confidential data by email."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 331.585,
+        "endTime": 349.205,
+        "body": "Something brighter now. Science magazine named AI in mathematics its breakthrough of the year, El País reports. In September, OpenAI said it solved the Navier-Stokes problem, a famous open question about how fluids move, using ten thousand AI agents for eighty-eight hours."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 349.205,
+        "endTime": 365.987,
+        "body": "That built on work by Spanish mathematicians Diego Córdoba, of the CSIC research council, and Luis Martínez-Zoroa, of CUNEF university. Then in November, Levent Alpöge, a mathematician at Anthropic, said he proved the Riemann hypothesis using the Claude model."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 365.987,
+        "endTime": 373.086,
+        "body": "Oh, that's lovely, two Spanish names right in the middle. true But are mathematicians actually happy about it?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 373.086,
+        "endTime": 385.608,
+        "body": "Not all of them. Melanie Wood at Harvard calls it an incredible transformation. Tristan Buckmaster, at New York University, says it's destroying the discipline. And the OpenAI work built on his."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 385.608,
+        "endTime": 390.255,
+        "body": "So the machines still stand on human shoulders. Spanish ones, this time."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 391.801,
+        "endTime": 408.49,
+        "body": "From proofs to paperwork, and those bots from the top. Sur reports police are investigating software that grabs fingerprint appointments at Málaga police stations, the last step to get the TIE, the foreigner identity card. The slots are resold for fifty to seventy euros."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 408.49,
+        "endTime": 413.416,
+        "body": "Other areas are hit too, and police are working on a fix, but it will take time."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 413.416,
+        "endTime": 421.114,
+        "body": "So, our question from the start. Legal sources say missing the one-month deadline to book does not cancel a residence permit."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 421.114,
+        "endTime": 425.671,
+        "body": "Oh, good. Because I can see people paying seventy euros out of pure panic."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 425.671,
+        "endTime": 433.246,
+        "body": "Understandable. For months there have been no free slots at any police station in the province. New ones go within minutes."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 434.746,
+        "endTime": 453.456,
+        "body": "Quickly through the rest. The European Commission approved more than twenty-one billion euros in recovery funds for Spain, El Diario reports. But it froze over one and a half billion over missed targets. They include a lobby register and tracking bracelets in gender violence cases. Spain has two months to prove it met the August thirty-first deadline."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 454.206,
+        "endTime": 473.382,
+        "body": "Some relief for drivers. Petrol fell for the eleventh week in a row, and diesel is at its lowest since late July, Veinte Minutos says. Still, a full diesel tank costs about ninety-one euros, around twelve more than a year ago. The fuel tax relief stays until the end of the year."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 473.382,
+        "endTime": 475.443,
+        "body": "Hm. So is fuel cheaper or not?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 475.443,
+        "endTime": 483.416,
+        "body": "Depends on what you drive. A petrol tank is actually a bit cheaper than a year ago. Diesel is the one still lagging."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 484.416,
+        "endTime": 504.086,
+        "body": "On a more serious note, high-speed trains between Madrid and Andalucía resumed yesterday, La Vanguardia reports, after the Urda crash in Toledo that killed sixty-nine people. The first return train stopped near Adamuz, in Córdoba, after an overheating alarm. Service restarted at sixty percent and should be back to full within two months."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 505.086,
+        "endTime": 524.89,
+        "body": "Something more hopeful, on housing. El País says almost seventeen thousand homes got final protected, so price-controlled, status from January to September, more than double a year earlier. Catalonia leads, ahead of Madrid. The Banco de España puts the housing shortage at over seven hundred and fifty thousand homes."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 524.89,
+        "endTime": 527.764,
+        "body": "Is this better news for renters or for buyers?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 527.764,
+        "endTime": 534.386,
+        "body": "Renters. Rental homes more than quadrupled. A small dent in that shortage, but a dent going the right way."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 536.786,
+        "endTime": 552.357,
+        "body": "So, your diary. December twenty-third, the new parliament is formed. The fuel discount runs to the end of the month. January first, retirement at sixty-seven for many, and the eighty-euro rate. Then Feijóo's vote, expected in the second or third week of January."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 552.357,
+        "endTime": 565.313,
+        "body": "And if you'd like all of today's stories waiting in your inbox every morning, our email digest is free at spanified dot com. Each story links straight to the original source, so you can read more and check it yourself."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 565.313,
+        "endTime": 573.336,
+        "body": "Handy. And if this show makes your mornings a bit better, you can support it on Buy Me a Coffee. The link's in the episode description."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 573.336,
+        "endTime": 577.912,
+        "body": "Thank you so much for listening, and for sharing your morning coffee with us."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 577.912,
+        "endTime": 579.695,
+        "body": "Have a good weekend, everyone."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 579.695,
+        "endTime": 581.656,
+        "body": "That's Spain Daily. Hasta mañana!"
+      }
+    ]
+  }
+}
