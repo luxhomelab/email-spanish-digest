@@ -1,9 +1,9 @@
 ---
 slug: spain-housing-crisis
 title: Spain's Housing Crisis Explained, and How Other Countries Fixed Theirs
-meta_title: Spain's Housing Crisis Explained: Causes and Fixes (2026)
+meta_title: Spain's Housing Crisis Explained: Causes and Fixes
 meta_description: Why rents in Spain keep rising: 750,000 missing homes, little social housing, slow building. What Auckland, Austin and Vienna did, and Spain's options.
-date: 2026-12-17
+date: 2026-12-19
 author: Dmytro Shvechikov
 excerpt: A young person renting alone in Spain would spend 98.7% of their salary on rent. Why it happened, what other countries did to end their own housing shortages, and what Spain can do, how much it costs and how long it takes.
 story_keywords: housing crisis, housing shortage, housing deficit, affordable housing, social housing, public housing, protected housing, VPO, Casa 47, rent cap, rent caps, rent control, rent controls, tense zones, Ley de Vivienda, housing law, housing decree, land law, Ley del Suelo, emancipation, rents, rental prices, rent prices

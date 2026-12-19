@@ -1,9 +1,9 @@
 ---
 slug: spain-housing-crisis
 title: La crisis de la vivienda en España, explicada, y cómo la resolvieron otros países
-meta_title: Crisis de la vivienda en España: causas y soluciones (2026)
+meta_title: Crisis de la vivienda en España: causas y soluciones
 meta_description: Por qué sube el alquiler: faltan 750.000 viviendas y hay poca vivienda social. Qué hicieron Auckland, Austin y Viena, y qué opciones tiene España.
-date: 2026-12-17
+date: 2026-12-19
 author: Dmytro Shvechikov
 excerpt: Un joven que alquila un piso solo en España dedicaría el 98,7 % de su sueldo al alquiler. Por qué hemos llegado aquí, qué hicieron otros países para acabar con su escasez de vivienda y qué puede hacer España, cuánto cuesta y cuánto tarda.
 story_keywords: crisis de la vivienda, escasez de vivienda, déficit de vivienda, vivienda asequible, vivienda social, vivienda pública, vivienda protegida, VPO, Casa 47, tope al alquiler, topes al alquiler, control de alquileres, zonas tensionadas, Ley de Vivienda, decreto de vivienda, ley del suelo, emancipación, precio del alquiler, alquileres

@@ -164,7 +164,7 @@ You can look it up on the [Sede Electrónica del Catastro](https://www.sedecatas
 
 Take the flat's postcode on penotariado.com, look at the average resale price per m², multiply by the size, then compare with the idealista/maps estimate and the listing price. If the seller asks 20-30% more, you have arguments for haggling.
 
-Keep in mind that all these tools look backwards. Notary statistics cover sales from recent months, and valor de referencia uses data from past years. In a fast-rising market, real prices may already be well ahead of what the sites show, so "above the statistics" doesn't always mean "overpaying".
+Keep in mind that all these tools look backwards. Notary statistics cover sales from recent months, and valor de referencia uses data from past years. In a fast-rising market, real prices may already be well ahead of what the sites show, so "above the statistics" doesn't always mean "overpaying". Why prices and rents keep climbing is the subject of our [explainer on Spain's housing crisis](/articles/spain-housing-crisis).
 
 The bank's tasación has the final word. If the valuation comes in below the price, the bank lends based on the valuation, and you pay the gap from your own money.
 
