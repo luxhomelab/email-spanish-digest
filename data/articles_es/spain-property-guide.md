@@ -164,7 +164,7 @@ Puedes consultarlo en la [Sede Electrónica del Catastro](https://www.sedecatast
 
 Busca el código postal del piso en penotariado.com, mira el precio medio por m² de segunda mano, multiplícalo por la superficie y compáralo con la estimación de idealista/maps y con el precio del anuncio. Si el vendedor pide un 20-30 % más, tienes argumentos para regatear.
 
-Ten en cuenta que todas estas herramientas miran hacia atrás. La estadística notarial recoge ventas de los últimos meses, y el valor de referencia usa datos de años anteriores. En un mercado que sube rápido, los precios reales pueden ir ya bastante por delante de lo que muestran las webs, así que "por encima de la estadística" no siempre significa "pagar de más".
+Ten en cuenta que todas estas herramientas miran hacia atrás. La estadística notarial recoge ventas de los últimos meses, y el valor de referencia usa datos de años anteriores. En un mercado que sube rápido, los precios reales pueden ir ya bastante por delante de lo que muestran las webs, así que "por encima de la estadística" no siempre significa "pagar de más". Por qué siguen subiendo los precios y los alquileres lo explicamos en nuestra [guía sobre la crisis de la vivienda en España](/articles/spain-housing-crisis).
 
 La tasación del banco tiene la última palabra. Si la tasación sale por debajo del precio, el banco presta según la tasación, y la diferencia la pones tú.
 

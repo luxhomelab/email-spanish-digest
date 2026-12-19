@@ -329,6 +329,9 @@ ES_STRINGS = {
     "Play video": "Ver el vídeo",
     "Play video: {caption} ({mins} min)": "Ver el vídeo (en inglés): {caption} ({mins} min)",
     "{caption}. <a {link}>Watch on YouTube</a>": "{caption}. Vídeo en inglés. <a {link}>Verlo en YouTube</a>",
+    # ...unless the video has a Spanish audio track ("audio_es" in data/videos.json)
+    "Play video (Spanish audio): {caption} ({mins} min)": "Ver el vídeo (con audio en español): {caption} ({mins} min)",
+    "{caption}. Spanish audio. <a {link}>Watch on YouTube</a>": "{caption}. Con audio en español. <a {link}>Verlo en YouTube</a>",
     # Home page (index.html). Adapted for the Spanish edition: it summarizes
     # the Spanish press in Spanish, so "in English" claims are dropped.
     # Quizzes are English-only pages; their intro says so (calculators have /es/ twins).
@@ -1097,7 +1100,8 @@ def video_embed_html(video_id, lang="en"):
     """Facade + VideoObject JSON-LD for one video; warn and return "" if unknown.
 
     The videos are in English: Spanish pages get Spanish player labels and a
-    caption that says so, and the visible chapter list uses each chapter's
+    caption that says so (or, with "audio_es", that a Spanish track exists;
+    "caption_es" replaces the caption), and the visible chapter list uses each chapter's
     "title_es" when present; the video title and JSON-LD stay English."""
     v = load_videos().get(video_id)
     if not v:
@@ -1110,7 +1114,13 @@ def video_embed_html(video_id, lang="en"):
     watch_attrs = f'href="{watch}" target="_blank" rel="noopener"'
 
     thumb = f"https://i.ytimg.com/vi/{video_id}/maxresdefault.jpg"
-    caption = html.escape(v.get("caption") or v["title"])
+    caption = html.escape((lang == "es" and v.get("caption_es")) or v.get("caption") or v["title"])
+    # A Spanish audio track (YouTube's multi-language audio) changes what the
+    # Spanish labels say: no "en inglés" when the reader can listen in Spanish.
+    audio_es = lang == "es" and v.get("audio_es")
+    play_label = "Play video (Spanish audio): {caption} ({mins} min)" if audio_es else "Play video: {caption} ({mins} min)"
+    caption_label = ("{caption}. Spanish audio. <a {link}>Watch on YouTube</a>" if audio_es
+                     else "{caption}. <a {link}>Watch on YouTube</a>")
     ld = {
         "@context": "https://schema.org", "@type": "VideoObject",
         "name": v["title"], "description": v["description"],
@@ -1145,13 +1155,13 @@ def video_embed_html(video_id, lang="en"):
     return (
         f'<figure class="video-embed{" has-chapters" if chapters else ""}" data-pagefind-ignore>\n'
         f'<div class="ve-player"><a class="ve-frame" href="{watch}" target="_blank" rel="noopener" data-video-id="{video_id}"'
-        f' data-video-title="{caption}" aria-label="{tr(lang, "Play video: {caption} ({mins} min)", caption=caption, mins=mins)}">'
+        f' data-video-title="{caption}" aria-label="{tr(lang, play_label, caption=caption, mins=mins)}">'
         f'<img src="{thumb}" alt="" width="1280" height="720" loading="lazy" decoding="async">'
         f'<span class="ve-play"><span class="ve-play-icon"><svg viewBox="0 0 24 24" aria-hidden="true">'
         f'<path d="M8 5.5v13l10.5-6.5z"/></svg></span>'
         f'<span class="ve-play-label">{tr(lang, "Play video")}</span><span class="ve-time">{clock}</span></span></a></div>\n'
         f'{chapters_html}'
-        f'<figcaption class="ve-caption">{tr(lang, "{caption}. <a {link}>Watch on YouTube</a>", caption=caption, link=watch_attrs)}</figcaption>\n'
+        f'<figcaption class="ve-caption">{tr(lang, caption_label, caption=caption, link=watch_attrs)}</figcaption>\n'
         f'<script type="application/ld+json">{ld_json}</script>\n'
         f'<script src="/static/js/video-embed.js?v={js_version()}" defer></script>\n'
         f"</figure>"
@@ -3776,7 +3786,7 @@ CALCULATOR_CARDS = {
 # Calculators and guides that fit each story category, best first.
 CATEGORY_HUBS = {
     "property": ["/calculators/property-buying-cost", "/articles/spain-property-guide", "/calculators/rental-yield"],
-    "housing": ["/articles/spain-property-guide", "/calculators/rental-yield", "/calculators/property-buying-cost"],
+    "housing": ["/articles/spain-housing-crisis", "/articles/spain-property-guide", "/calculators/rental-yield"],
     "work": ["/calculators/net-salary", "/calculators/autonomo-tax", "/articles/autonomo-taxes-spain"],
     "taxes": ["/calculators/net-salary", "/calculators/autonomo-tax", "/articles/autonomo-taxes-spain"],
     "economy": ["/calculators/net-salary", "/calculators/electricity-bill", "/articles/switching-electricity-provider-spain"],

@@ -490,5 +490,126 @@
         "title_es": "¿Perdí dinero? El alquiler que no pagué"
       }
     ]
+  },
+  "Lr_qi_ipZZ4": {
+    "title": "Spain’s Housing Crisis Explained (and How Other Countries Fixed It)",
+    "caption": "Spain's housing crisis explained, and how other countries fixed theirs",
+    "caption_es": "La crisis de la vivienda en España, explicada, y cómo la resolvieron otros países",
+    "description": "Why rents and house prices in Spain keep rising, what really causes the housing shortage, how Auckland, Austin, Vienna, Denmark, Sweden and Germany dealt with theirs, and Spain's six policy tools scored on cost, speed and side effects.",
+    "upload_date": "2026-11-12T08:53:02-08:00",
+    "duration": 836,
+    "audio_es": true,
+    "chapters": [
+      {
+        "t": 0,
+        "title": "98.7% of a salary for rent",
+        "title_es": "El 98,7 % del sueldo en alquiler"
+      },
+      {
+        "t": 37,
+        "title": "Prices vs incomes since 1980",
+        "title_es": "Precios frente a sueldos desde 1980"
+      },
+      {
+        "t": 72,
+        "title": "More households than new homes",
+        "title_es": "Más hogares que viviendas nuevas"
+      },
+      {
+        "t": 115,
+        "title": "750,000 missing homes",
+        "title_es": "Faltan 750.000 viviendas"
+      },
+      {
+        "t": 137,
+        "title": "Boom, crash, and why building stalled",
+        "title_es": "Boom, crac y una construcción estancada"
+      },
+      {
+        "t": 188,
+        "title": "Why Spain has so little social housing",
+        "title_es": "Por qué hay tan poca vivienda social"
+      },
+      {
+        "t": 227,
+        "title": "Tourist rentals, foreign buyers, funds, rent caps",
+        "title_es": "Pisos turísticos, extranjeros, fondos y topes"
+      },
+      {
+        "t": 284,
+        "title": "Who pays: renters and young people",
+        "title_es": "Quién paga: inquilinos y jóvenes"
+      },
+      {
+        "t": 312,
+        "title": "Three roads out of a housing shortage",
+        "title_es": "Tres caminos para salir de la escasez"
+      },
+      {
+        "t": 351,
+        "title": "Auckland: rezoning the city",
+        "title_es": "Auckland: recalificar la ciudad"
+      },
+      {
+        "t": 398,
+        "title": "Austin: rents fell 19%",
+        "title_es": "Austin: alquileres un 19 % más bajos"
+      },
+      {
+        "t": 456,
+        "title": "Vienna's social housing",
+        "title_es": "La vivienda social de Viena"
+      },
+      {
+        "t": 492,
+        "title": "Denmark's self-funding model",
+        "title_es": "Dinamarca: un modelo que se paga solo"
+      },
+      {
+        "t": 517,
+        "title": "Sweden: a million homes in 10 years",
+        "title_es": "Suecia: un millón de viviendas en 10 años"
+      },
+      {
+        "t": 564,
+        "title": "Germany: social homes that disappear",
+        "title_es": "Alemania: vivienda social que desaparece"
+      },
+      {
+        "t": 602,
+        "title": "Rent control: San Francisco and Stockholm",
+        "title_es": "Control de alquileres: San Francisco y Estocolmo"
+      },
+      {
+        "t": 652,
+        "title": "Help to Buy in England",
+        "title_es": "Ayudas a la compra en Inglaterra"
+      },
+      {
+        "t": 681,
+        "title": "Banning foreign buyers",
+        "title_es": "Vetar a compradores extranjeros"
+      },
+      {
+        "t": 703,
+        "title": "What actually worked",
+        "title_es": "Qué funcionó de verdad"
+      },
+      {
+        "t": 715,
+        "title": "How many homes Spain needs",
+        "title_es": "Cuántas viviendas necesita España"
+      },
+      {
+        "t": 735,
+        "title": "Spain's six tools, scored",
+        "title_es": "Las seis herramientas de España, evaluadas"
+      },
+      {
+        "t": 796,
+        "title": "A 10-year plan",
+        "title_es": "Un plan a diez años"
+      }
+    ]
   }
 }
