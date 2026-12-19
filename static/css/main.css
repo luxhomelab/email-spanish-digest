@@ -4790,6 +4790,7 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  .ag-hs-six-head > span:first-child, .ag-hs-six-head > span:last-child { display: none; }
  .ag-hs-tool-name, .ag-hs-tool-side { grid-column: 1 / -1; }
  .ag-hs-tool-name { font-size: 17px; }
+ .ag-hs-tool-side[data-label]::before { content: attr(data-label) ": "; font-weight: 700; color: #6C7A89; }
  .article-body .ag-hs-tools li.ag-hs-tool { row-gap: 10px; padding: 16px 0; }
 }
 @media (max-width: 560px) {

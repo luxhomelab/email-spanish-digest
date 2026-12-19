@@ -56,7 +56,7 @@ Add up the shortfall year by year and the gap is large. The [Bank of Spain](http
 
 ::: graphic missing-homes
 
-The bank also warns that the gap could grow by another 300,000 homes from 2026 to 2028. By our count, that would take it past **one million**.
+The bank also warns that the gap could grow by another 300,000 homes from 2026 to 2028. That would take it to about **one million**, the figure the bank itself gives for 2028.
 
 ## Boom, crash, and why building never came back
 
@@ -66,7 +66,7 @@ It was not always like this. In the boom years before 2008, Spain started buildi
 
 Building has not recovered since then. In 2024 Spain started 136,000 homes, less than a fifth of the 2006 peak, and in 2025 starts and permits were still only about 140,000.
 
-Land is another problem. It takes years of planning and approvals before you can build homes on a field. Reforms of the land law, the *Ley del Suelo*, keep failing in parliament: the government withdrew one in 2024, Congress rejected another in 2025, and a third, accepted for debate in April 2026, lapsed when parliament was [dissolved](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) in October.
+Land is another problem. It takes years of planning and approvals before you can build homes on a field. Reforms of the land law, the *Ley del Suelo*, keep failing in parliament: the government withdrew its own in 2024, Congress rejected another in 2025, and a third, proposed by the PP and accepted for debate in April 2026, lapsed when parliament was [dissolved](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) in October.
 
 ## Why Spain has so little social housing
 
@@ -90,7 +90,7 @@ Tourist flats push rents up where there are a lot of them, on the islands and th
 
 ## Who pays: renters and young people
 
-Renters pay first. According to [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table), about 27% of people who rent at market price live in households that spend more than two-fifths of their income on housing (rent and bills). Across the EU it is 18.5%. Young people pay too. In the years before 2008, 38% of home buyers were under 35. In 2022–2024 only 24% were, according to the [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf).
+Renters pay first. According to [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table), about 27% of people who rent at market price live in households that spend more than two-fifths of their income on housing (rent and bills). Across the EU it is 18.5%. Young people pay too. In the years before 2008, 38% of home buyers were under 35. In 2022–2024 only 24% were, according to the [Bank of Spain](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf). The bank notes that part of this fall is because Spain's population is older now.
 
 > KEY: Market-rent tenants spending over 40% of income on housing **27%** EU average: 18.5% (2025)
 > KEY: Home buyers under 35, 2002–2008 **38%** before the crash
@@ -122,7 +122,7 @@ From 2016 to 2022, [rents rose 18% in Auckland](https://auckland.ac.nz/assets/bu
 
 ### Austin: real rents fell 19%
 
-Austin, Texas went further. It let builders put up bigger apartment buildings downtown, near the university and along main roads, often in exchange for some cheaper flats. It made it easier to build a small second home on the same plot (2015) and made permits faster. Pew credits these changes for the building boom. Later reforms, such as ending the rule that every new home must have parking (2023), came after most of it.
+Austin, Texas went further. It let builders put up bigger apartment buildings downtown, near the university and along main roads, often in exchange for some cheaper flats. It also made it easier to build a small second home on the same plot (2015). Pew credits these changes for the building boom. Later reforms, such as faster permits and ending the rule that every new home must have parking (2023), came after most of it.
 
 According to the [Pew Charitable Trusts](https://www.pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents), Austin built **120,000 new homes** from 2015 to 2024. The number of homes in the city grew by 30%, while in the US as a whole it grew by 9%. The median rent fell from $1,546 a month in December 2021 to $1,296 in January 2026, about 16% in dollars. Pew also finds that, after inflation, average rents in the city fell **19%** from 2021 to 2025. These are two different series, so the numbers differ.
 
@@ -132,7 +132,7 @@ According to the [Pew Charitable Trusts](https://www.pew.org/en/research-and-ana
 
 ### Vienna: the city as landlord
 
-Vienna has built its own homes since 1919. Today about [six in ten people in Vienna](https://www.wien.gv.at/kontakt/interview-ludwig-leistbares-wohnen-herbst-2026) live in homes that the city owns or helps to pay for, according to the city. Across Austria as a whole (there is no separate figure for Vienna), a council flat costs on average [€5.70 per square metre](https://www.statistik.at/fileadmin/announcement/2026/09/20260908Wohnen2026Q2.pdf) a month before service charges. Private flats with existing contracts cost €8.50 (buildings from before 1945) to €10.70 (newer buildings).
+Vienna has built its own homes since 1919. Today about [six in ten people in Vienna](https://www.wien.gv.at/kontakt/interview-ludwig-leistbares-wohnen-herbst-2026) live in homes that the city owns or helps to pay for, according to the city. Across Austria as a whole (there is no separate figure for Vienna), a council flat costs on average [€5.70 per square metre](https://www.statistik.at/fileadmin/announcement/2026/09/20260908Wohnen2026Q2.pdf) a month before service charges. Private flats with existing contracts cost €8.50 (buildings from before 1945) to €10.70 (buildings from 1945 on).
 
 But Vienna has problems too. To get a council flat you must have lived in the city for two years, so newcomers wait. And the income limits are set high enough to reach the upper middle class.
 
@@ -140,7 +140,7 @@ But Vienna has problems too. To get a council flat you must have lived in the ci
 
 ### Denmark: homes that pay for new homes
 
-In Denmark, non-profit housing groups build homes mostly with long-term loans. The municipality adds a share of the cost, usually about 10% (8–12% for family homes, depending on their size). When a loan is paid back, [tenants keep paying the same rent](https://ft.dk/samling/20171/almdel/tru/spm/271/svar/1464191/1854086.pdf). Much of that money goes into a national fund, the [Landsbyggefonden](https://lbf.dk/media/qf3llvxa/lbf_den-almene-boligsektor-og-kommunerne.pdf), which pays to repair old homes and helps build new ones.
+In Denmark, non-profit housing groups build homes mostly with long-term loans. The municipality adds a share of the cost, on average about 10%. When a loan is paid back, [tenants keep paying the same rent](https://ft.dk/samling/20171/almdel/tru/spm/271/svar/1464191/1854086.pdf). Much of that money goes into a national fund, the [Landsbyggefonden](https://lbf.dk/media/qf3llvxa/lbf_den-almene-boligsektor-og-kommunerne.pdf), which pays to repair old homes and helps build new ones.
 
 ::: graphic card-denmark
 
@@ -176,7 +176,7 @@ Stockholm has had strict rent caps for decades. In 2025 people who got a normal 
 
 ### Help to Buy in England
 
-In London, England lent buyers up to 40% of the price of a new home (20% elsewhere). [Researchers at the LSE](https://researchonline.lse.ac.uk/id/eprint/120627) found that in London this made prices go up and did not add any extra homes. Near the border with Wales, where building is easier, it did add homes without raising prices.
+From 2013, England's Help to Buy scheme lent buyers up to 20% of the price of a new home. From 2016 it lent up to 40% in London. [Researchers at the LSE](https://researchonline.lse.ac.uk/id/eprint/120627) found that in London this made prices go up and did not add any extra homes. Near the border with Wales, where building is easier, it did add homes without raising prices.
 
 ::: graphic card-help-to-buy
 
@@ -194,7 +194,7 @@ Quick fixes can still help. Protecting tenants is important for people who alrea
 
 ## How many homes Spain needs
 
-Spain needs about **240,000 new homes a year** just to keep up with new households. To close the 750,000 gap in ten years, it needs **75,000 more a year**. Together that is about **315,000 a year**, more than three times the 92,000 homes it finished in 2025. This is our own estimate, based on the Bank of Spain's figures. If the gap really grows to more than a million by 2028, Spain will need even more.
+Spain needs about **240,000 new homes a year** just to keep up with new households. To close the 750,000 gap in ten years, it needs **75,000 more a year**. Together that is about **315,000 a year**, more than three times the 92,000 homes it finished in 2025. This is our own estimate, based on the Bank of Spain's figures. If the gap really grows to about a million by 2028, Spain will need even more.
 
 > KEY: To keep up with new households **240,000** homes a year
 > KEY: To close the gap in 10 years **+75,000** homes a year
@@ -202,7 +202,7 @@ Spain needs about **240,000 new homes a year** just to keep up with new househol
 
 ## Spain's six tools, scored
 
-Spain has six tools it can use. Below we look at them in the same way as the countries above. The new state housing entity, [Casa 47](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/solicitud-casa-47.aspx), plans to invest €13 billion over ten years. Its goal is that public affordable housing reaches at least 8% of all homes.
+Spain has six tools it can use. Below we look at them in the same way as the countries above. The new state housing entity, [Casa 47](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/solicitud-casa-47.aspx), plans to invest €13 billion over ten years. The government says this should help public housing reach at least 8% of all homes.
 
 ::: graphic six-tools
 
@@ -218,13 +218,13 @@ The countries that succeeded used both the market and the state.
 
 ## What this means if you live in Spain
 
-No government can make housing cheap in four years. After the election on 29 November, the PP and Vox, who together have a majority in parliament, are talking about forming a government. They [want to cancel](/archive/2026-12-17) the 2023 housing law and the October 2026 housing decree. That would end rent controls in tense areas (places where rents are very high) and the 2% limit on yearly rent updates, which runs until the end of 2027. Instead, they want to give tax breaks to tenants and landlords. Whatever your opinion, you can ask the same three questions about any housing promise:
+No government can make housing cheap in four years. After the election on 29 November, the PP and Vox, who together have a majority in parliament, are talking about forming a government. They [want to cancel](/archive/2026-12-17) the 2023 housing law and the October 2026 housing decree. That would end rent controls in tense areas (places where rents are very high) and the limit on yearly rent updates, which runs until the end of 2027: 2% at most, and no rise at all for rents above the official reference price. Instead, they want to give tax breaks to tenants and landlords. Whatever your opinion, you can ask the same three questions about any housing promise:
 
 - How many homes does it add? If the answer is none, the shortage only moves to other people or places.
 - What does it cost, and who will pay for it?
 - When will renters feel it: in two years, in six, or in ten?
 
-What does this mean for a young person who rents today? In the next two years, life only gets easier for people with a protected contract. In five or six years, if Spain starts building now, rents could stop rising faster than salaries. In ten years, there could be a real chance of a permanent home at a fair price.
+What does this mean for a young person who rents today? In the next two years, life only gets easier for people with a protected contract, and only if those protections stay in force. In five or six years, if Spain starts building now, rents could stop rising faster than salaries. In ten years, there could be a real chance of a permanent home at a fair price.
 
 Remember three numbers: **750,000** homes missing, **92,000** finished a year and **315,000** needed a year. Spain also keeps making one mistake: it builds protected homes and then lets them go back to the open market.
 
@@ -238,11 +238,11 @@ Mainly because Spain builds far fewer homes than it gains households. In 2025 it
 
 ### Are tourist flats to blame for high rents in Spain?
 
-They make things worse in some places, but they are not the main cause. Spain has about 341,000 tourist flats, by our estimate about one for every ten homes rented at market price, and most of them are on the islands and the Mediterranean coast. There they push rents up. In the country as a whole, the bigger problem is that there are not enough new homes.
+They make things worse in some places, but they are not the main cause. Spain has about 341,000 tourist flats, by our estimate about one for every nine homes rented at market price, and most of them are on the islands and the Mediterranean coast. There they push rents up. In the country as a whole, the bigger problem is that there are not enough new homes.
 
 ### How many homes is Spain short of?
 
-About 750,000 since 2021, according to the Bank of Spain. More than half of the gap is in Madrid, Barcelona, Alicante, Valencia, Murcia and Málaga, and the bank warns it could grow by another 300,000 by 2028, which by our count would take it past one million. To close the gap in ten years and also keep up with new households, Spain would need to build about 315,000 homes a year. That is more than three times what it finished in 2025.
+About 750,000 since 2021, according to the Bank of Spain. More than half of the gap is in Madrid, Barcelona, Alicante, Valencia, Murcia and Málaga, and the bank warns it could grow by another 300,000 by 2028, to about one million. To close the gap in ten years and also keep up with new households, Spain would need to build about 315,000 homes a year. That is more than three times what it finished in 2025.
 
 ### Do rent caps work?
 

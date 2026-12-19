@@ -56,7 +56,7 @@ Si se suma el déficit año a año, sale un agujero grande. El [Banco de España
 
 ::: graphic missing-homes
 
-El banco avisa de que el déficit podría crecer otras 300.000 viviendas de 2026 a 2028. Según nuestra cuenta, eso lo llevaría a superar el **millón**.
+El banco avisa de que el déficit podría crecer otras 300.000 viviendas de 2026 a 2028. Eso lo llevaría a cerca de **un millón**, la cifra que el propio banco da para 2028.
 
 ## Boom, crac y una construcción que nunca volvió
 
@@ -66,7 +66,7 @@ No siempre fue así. En los años del boom, antes de 2008, España iniciaba much
 
 Y la construcción nunca se recuperó. En 2024 se iniciaron 136.000 viviendas, menos de una quinta parte del máximo de 2006, y en 2025 las iniciadas y los visados seguían rondando las 140.000.
 
-El otro problema es el suelo. Convertir un terreno en solares edificables lleva años de planeamiento y permisos, y las reformas de la *Ley del Suelo* fracasan una y otra vez en el Congreso: el Gobierno retiró una en 2024, el Congreso rechazó otra en 2025 y una tercera, admitida a trámite en abril de 2026, decayó al [disolverse las Cortes](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) en octubre.
+El otro problema es el suelo. Convertir un terreno en solares edificables lleva años de planeamiento y permisos, y las reformas de la *Ley del Suelo* fracasan una y otra vez en el Congreso: el Gobierno retiró la suya en 2024, el Congreso rechazó otra en 2025 y una tercera, presentada por el PP y admitida a trámite en abril de 2026, decayó al [disolverse las Cortes](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) en octubre.
 
 ## Por qué hay tan poca vivienda social
 
@@ -90,7 +90,7 @@ Los pisos turísticos sí empujan el alquiler donde se concentran, en las islas 
 
 ## Quién paga: los inquilinos y los jóvenes
 
-Pagan primero los inquilinos. Según [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table), alrededor del 27 % de las personas que alquilan a precio de mercado vive en hogares que dedican más de dos quintas partes de sus ingresos a la vivienda (alquiler y suministros); en la UE, el 18,5 %. Y los jóvenes: en los años previos a 2008, el 38 % de los compradores de vivienda tenía menos de 35 años. En 2022–2024, solo el 24 %, según el [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf).
+Pagan primero los inquilinos. Según [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table), alrededor del 27 % de las personas que alquilan a precio de mercado vive en hogares que dedican más de dos quintas partes de sus ingresos a la vivienda (alquiler y suministros); en la UE, el 18,5 %. Y los jóvenes: en los años previos a 2008, el 38 % de los compradores de vivienda tenía menos de 35 años. En 2022–2024, solo el 24 %, según el [Banco de España](https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025.pdf). El banco señala que parte de esa caída se debe a que la población es ahora más mayor.
 
 > KEY: Inquilinos a precio de mercado que gastan más del 40 % de sus ingresos en vivienda **27 %** media de la UE: 18,5 % (2025)
 > KEY: Compradores menores de 35, 2002–2008 **38 %** antes del crac
@@ -122,7 +122,7 @@ De 2016 a 2022, [el alquiler subió un 18 % en Auckland](https://auckland.ac.nz/
 
 ### Austin: el alquiler real bajó un 19 %
 
-Austin, en Texas, fue más allá. Permitió edificios de pisos más grandes en el centro, cerca de la universidad y en las avenidas principales, a menudo a cambio de algunos pisos más baratos. Facilitó añadir una pequeña vivienda extra en la misma parcela (2015) y aceleró las licencias. Pew atribuye a estos cambios el auge de la construcción. Reformas posteriores, como eliminar la obligación de que cada vivienda nueva tenga aparcamiento (2023), llegaron cuando la mayor parte ya estaba hecha.
+Austin, en Texas, fue más allá. Permitió edificios de pisos más grandes en el centro, cerca de la universidad y en las avenidas principales, a menudo a cambio de algunos pisos más baratos. También facilitó añadir una pequeña vivienda extra en la misma parcela (2015). Pew atribuye a estos cambios el auge de la construcción. Reformas posteriores, como acelerar las licencias y eliminar la obligación de que cada vivienda nueva tenga aparcamiento (2023), llegaron cuando la mayor parte ya estaba hecha.
 
 El resultado, según [Pew Charitable Trusts](https://www.pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents): **120.000 viviendas nuevas** de 2015 a 2024. El parque de Austin creció un 30 %; el de Estados Unidos, un 9 %. El alquiler mediano bajó de 1.546 dólares al mes en diciembre de 2021 a 1.296 en enero de 2026, un 16 % menos en dólares. Pew también calcula que, descontada la inflación, el alquiler medio de la ciudad cayó un **19 %** de 2021 a 2025. Son dos series distintas, por eso las cifras no coinciden.
 
@@ -132,7 +132,7 @@ El resultado, según [Pew Charitable Trusts](https://www.pew.org/en/research-and
 
 ### Viena: la ciudad como casero
 
-Viena construye sus propias viviendas desde 1919. Hoy [unos seis de cada diez vieneses](https://www.wien.gv.at/kontakt/interview-ludwig-leistbares-wohnen-herbst-2026) viven en viviendas municipales o subvencionadas, según la ciudad. En el conjunto de Austria (no hay una cifra aparte para Viena), un piso municipal cuesta de media [5,70 € el metro cuadrado](https://www.statistik.at/fileadmin/announcement/2026/09/20260908Wohnen2026Q2.pdf) al mes, sin gastos de servicios; los pisos privados con contratos ya existentes cuestan entre 8,50 € (edificios anteriores a 1945) y 10,70 € (edificios más nuevos).
+Viena construye sus propias viviendas desde 1919. Hoy [unos seis de cada diez vieneses](https://www.wien.gv.at/kontakt/interview-ludwig-leistbares-wohnen-herbst-2026) viven en viviendas municipales o subvencionadas, según la ciudad. En el conjunto de Austria (no hay una cifra aparte para Viena), un piso municipal cuesta de media [5,70 € el metro cuadrado](https://www.statistik.at/fileadmin/announcement/2026/09/20260908Wohnen2026Q2.pdf) al mes, sin gastos de servicios; los pisos privados con contratos ya existentes cuestan entre 8,50 € (edificios anteriores a 1945) y 10,70 € (edificios de 1945 en adelante).
 
 Aun así, Viena también tiene problemas. Para conseguir un piso municipal hay que llevar dos años viviendo en la ciudad, así que los recién llegados esperan. Y los límites de ingresos son tan altos que llegan a la clase media-alta.
 
@@ -140,7 +140,7 @@ Aun así, Viena también tiene problemas. Para conseguir un piso municipal hay q
 
 ### Dinamarca: un parque que se paga solo
 
-Dinamarca encontró un truco inteligente. Las asociaciones de vivienda sin ánimo de lucro construyen sobre todo con préstamos a largo plazo. El municipio aporta una parte del coste, normalmente alrededor del 10 % (entre el 8 % y el 12 % en viviendas familiares, según su tamaño). Cuando el préstamo está pagado, [los inquilinos siguen pagando el mismo alquiler](https://ft.dk/samling/20171/almdel/tru/spm/271/svar/1464191/1854086.pdf), y gran parte de ese dinero va a un fondo nacional, el [Landsbyggefonden](https://lbf.dk/media/qf3llvxa/lbf_den-almene-boligsektor-og-kommunerne.pdf), que paga la reforma de las viviendas antiguas y ayuda a construir otras nuevas.
+Dinamarca encontró un truco inteligente. Las asociaciones de vivienda sin ánimo de lucro construyen sobre todo con préstamos a largo plazo. El municipio aporta una parte del coste, de media alrededor del 10 %. Cuando el préstamo está pagado, [los inquilinos siguen pagando el mismo alquiler](https://ft.dk/samling/20171/almdel/tru/spm/271/svar/1464191/1854086.pdf), y gran parte de ese dinero va a un fondo nacional, el [Landsbyggefonden](https://lbf.dk/media/qf3llvxa/lbf_den-almene-boligsektor-og-kommunerne.pdf), que paga la reforma de las viviendas antiguas y ayuda a construir otras nuevas.
 
 ::: graphic card-denmark
 
@@ -176,7 +176,7 @@ Estocolmo lleva décadas con el alquiler estrictamente regulado. En 2025, quiene
 
 ### Help to Buy en Inglaterra
 
-Inglaterra prestaba a los compradores hasta el 40 % del precio de una vivienda nueva en Londres (el 20 % en el resto). En Londres, [investigadores de la LSE](https://researchonline.lse.ac.uk/id/eprint/120627) vieron que subió los precios y no añadió ni una vivienda más. Cerca de la frontera con Gales, donde es más fácil construir, sí añadió viviendas sin subir los precios.
+Desde 2013, el programa inglés Help to Buy prestaba a los compradores hasta el 20 % del precio de una vivienda nueva, y desde 2016 hasta el 40 % en Londres. En Londres, [investigadores de la LSE](https://researchonline.lse.ac.uk/id/eprint/120627) vieron que subió los precios y no añadió ni una vivienda más. Cerca de la frontera con Gales, donde es más fácil construir, sí añadió viviendas sin subir los precios.
 
 ::: graphic card-help-to-buy
 
@@ -194,7 +194,7 @@ Eso no los hace inútiles. Proteger a los inquilinos importa a quien ya alquila.
 
 ## Cuántas viviendas necesita España
 
-España necesita unas **240.000 viviendas nuevas al año** solo para seguir el ritmo de los hogares nuevos. Si se suman **75.000 al año** para cerrar el déficit de 750.000 en diez años, salen unas **315.000 al año**: más del triple de las 92.000 que terminó en 2025. Es nuestra propia estimación a partir de las cifras del Banco de España, y si el déficit supera de verdad el millón en 2028, la cifra sube.
+España necesita unas **240.000 viviendas nuevas al año** solo para seguir el ritmo de los hogares nuevos. Si se suman **75.000 al año** para cerrar el déficit de 750.000 en diez años, salen unas **315.000 al año**: más del triple de las 92.000 que terminó en 2025. Es nuestra propia estimación a partir de las cifras del Banco de España, y si el déficit llega de verdad a cerca de un millón en 2028, la cifra sube.
 
 > KEY: Para seguir el ritmo de los hogares nuevos **240.000** viviendas al año
 > KEY: Para cerrar el déficit en 10 años **+75.000** viviendas al año
@@ -202,7 +202,7 @@ España necesita unas **240.000 viviendas nuevas al año** solo para seguir el r
 
 ## Las seis herramientas de España, evaluadas
 
-España tiene seis herramientas. Aquí están, con la misma ficha que los países de arriba. La nueva entidad pública de vivienda, [Casa 47](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/solicitud-casa-47.aspx), prevé invertir 13.000 millones de euros en diez años y aspira a que la vivienda pública asequible llegue como mínimo al 8 % del parque.
+España tiene seis herramientas. Aquí están, con la misma ficha que los países de arriba. La nueva entidad pública de vivienda, [Casa 47](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/solicitud-casa-47.aspx), prevé invertir 13.000 millones de euros en diez años. Según el Gobierno, eso debe ayudar a que la vivienda pública llegue como mínimo al 8 % del parque.
 
 ::: graphic six-tools
 
@@ -218,13 +218,13 @@ Los países que lo consiguieron no eligieron entre el mercado y el Estado. Usaro
 
 ## Qué significa para quien vive en España
 
-Ningún gobierno puede abaratar la vivienda en una legislatura. Tras las elecciones del 29 de noviembre, el PP y Vox, que juntos tienen mayoría en el Congreso, negocian un gobierno. [Quieren derogar](/archive/2026-12-17) la ley de vivienda de 2023 y el decreto de vivienda de octubre de 2026, lo que acabaría con los topes en las zonas tensionadas y con el límite del 2 % a la actualización anual del alquiler, que dura hasta finales de 2027. A cambio, quieren ofrecer rebajas fiscales a inquilinos y caseros. Se piense lo que se piense, a cualquier promesa de vivienda le valen las mismas tres preguntas:
+Ningún gobierno puede abaratar la vivienda en una legislatura. Tras las elecciones del 29 de noviembre, el PP y Vox, que juntos tienen mayoría en el Congreso, negocian un gobierno. [Quieren derogar](/archive/2026-12-17) la ley de vivienda de 2023 y el decreto de vivienda de octubre de 2026, lo que acabaría con los topes en las zonas tensionadas y con el límite a la actualización anual del alquiler, que dura hasta finales de 2027: un 2 % como máximo, y ninguna subida si el alquiler supera el precio de referencia oficial. A cambio, quieren ofrecer rebajas fiscales a inquilinos y caseros. Se piense lo que se piense, a cualquier promesa de vivienda le valen las mismas tres preguntas:
 
 - **¿Cuántas viviendas añade?** Si la respuesta es ninguna, solo mueve la escasez de sitio.
 - **¿Cuánto cuesta?** Y quién acaba pagándolo.
 - **¿Cuándo lo notarán los inquilinos?** ¿En dos años, en seis o en diez?
 
-Para un joven que alquila hoy, eso significa: en dos años las cosas solo mejoran con un contrato protegido. En cinco o seis, si España empieza a construir ya, el alquiler podría dejar de subir más rápido que los sueldos. En diez, podría haber una opción real de vivienda asequible para siempre.
+Para un joven que alquila hoy, eso significa: en dos años las cosas solo mejoran con un contrato protegido, y solo si esas protecciones siguen en vigor. En cinco o seis, si España empieza a construir ya, el alquiler podría dejar de subir más rápido que los sueldos. En diez, podría haber una opción real de vivienda asequible para siempre.
 
 Tres cifras para recordar: faltan **750.000** viviendas, se terminan **92.000** al año, hacen falta **315.000** al año. Y un error que España repite: quedarse a medias, construir vivienda protegida y luego dejar que vuelva al mercado.
 
@@ -238,11 +238,11 @@ Sobre todo porque España construye muchas menos viviendas que hogares nuevos. E
 
 ### ¿Tienen la culpa los pisos turísticos de que suba el alquiler?
 
-Empeoran las cosas en algunos sitios, pero no son la causa principal. España tiene unos 341.000 pisos turísticos, según nuestra estimación alrededor de uno por cada diez pisos alquilados a precio de mercado, concentrados en las islas y la costa mediterránea. Allí empujan el alquiler al alza; en el conjunto del país, el problema mayor es la falta de viviendas nuevas.
+Empeoran las cosas en algunos sitios, pero no son la causa principal. España tiene unos 341.000 pisos turísticos, según nuestra estimación alrededor de uno por cada nueve pisos alquilados a precio de mercado, concentrados en las islas y la costa mediterránea. Allí empujan el alquiler al alza; en el conjunto del país, el problema mayor es la falta de viviendas nuevas.
 
 ### ¿Cuántas viviendas faltan en España?
 
-Unas 750.000, según el Banco de España, contando desde 2021. Más de la mitad del déficit está en Madrid, Barcelona, Alicante, Valencia, Murcia y Málaga, y el banco avisa de que podría crecer otras 300.000 hasta 2028, lo que según nuestra cuenta lo llevaría a superar el millón. Para cerrarlo en diez años y a la vez seguir el ritmo de los hogares nuevos, España tendría que construir unas 315.000 viviendas al año, más del triple de las que terminó en 2025.
+Unas 750.000, según el Banco de España, contando desde 2021. Más de la mitad del déficit está en Madrid, Barcelona, Alicante, Valencia, Murcia y Málaga, y el banco avisa de que podría crecer otras 300.000 hasta 2028, hasta cerca de un millón. Para cerrarlo en diez años y a la vez seguir el ritmo de los hogares nuevos, España tendría que construir unas 315.000 viviendas al año, más del triple de las que terminó en 2025.
 
 ### ¿Funcionan los topes al alquiler?
 
