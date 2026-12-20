@@ -4,6 +4,7 @@ title: How Spain Is Governed: King, Parliament and Prime Minister Explained
 meta_title: How Spain Is Governed: King, Cortes and PM Explained (2026)
 meta_description: A visual guide to Spain's political system: the King, Congress vs Senate, how laws and decree-laws are made, how the PM is chosen, the courts and the regions.
 date: 2026-10-27
+updated: 2026-12-20
 author: Dmytro Shvechikov
 excerpt: Who actually runs Spain — the King, the prime minister or parliament? A visual guide to who gets elected, who picks whom, and how they keep each other in check.
 story_keywords: decree-law, real decreto-ley, Diputación Permanente, BOE, dissolution, bill, investiture, motion of censure, censure motion, confidence vote, Constitutional Court, Article 155, CGPJ, General Council of the Judiciary, government formation
@@ -254,6 +255,10 @@ Once you know that the prime minister needs Congress, that Congress needs 176 vo
 ### Do Spaniards vote for the prime minister directly?
 
 No. Spaniards vote for party lists in Congress. After the election, the King consults party leaders and nominates a candidate, who must win an investiture vote in Congress: 176 votes in the first round, or a simple majority 48 hours later.
+
+### Does Spain have term limits for the prime minister?
+
+No. The Constitution sets no limit on how many terms a prime minister can serve. Congress is elected for four years at most ([art. 68](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68)), and after every general election the prime minister needs a new investiture vote to stay in office.
 
 ### What does the King of Spain actually do?
 

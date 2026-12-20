@@ -4,6 +4,7 @@ title: Cómo se gobierna España: el Rey, las Cortes y el presidente del Gobiern
 meta_title: Cómo se gobierna España: Rey, Cortes y presidente (2026)
 meta_description: Guía visual del sistema político español: el Rey, el Congreso y el Senado, cómo se hacen las leyes, cómo se elige al presidente y qué hacen las comunidades.
 date: 2026-10-27
+updated: 2026-12-20
 author: Dmytro Shvechikov
 excerpt: ¿Quién manda de verdad en España: el Rey, el presidente del Gobierno o las Cortes? Guía visual de quién se elige, quién nombra a quién y cómo se controlan entre sí.
 story_keywords: decreto-ley, decretos-leyes, real decreto-ley, Diputación Permanente, convalidación, disolución de las Cortes, investidura, moción de censura, cuestión de confianza, Tribunal Constitucional, artículo 155, CGPJ, Consejo General del Poder Judicial, formación de gobierno
@@ -254,6 +255,10 @@ Cuando sabes que el presidente necesita al Congreso, que el Congreso necesita 17
 ### ¿Los españoles votan directamente al presidente del Gobierno?
 
 No. Los españoles votan listas de partido al Congreso. Después de las elecciones, el Rey consulta a los líderes de los partidos y propone un candidato, que tiene que ganar una votación de investidura en el Congreso: 176 votos en la primera vuelta, o mayoría simple 48 horas después.
+
+### ¿Hay límite de mandatos para el presidente del Gobierno en España?
+
+No. La Constitución no limita cuántos mandatos puede cumplir un presidente del Gobierno. El Congreso se elige para cuatro años como máximo ([art. 68](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68)) y, después de cada elección general, el presidente necesita una nueva investidura para seguir en el cargo.
 
 ### ¿Qué hace realmente el Rey de España?
 

@@ -376,7 +376,7 @@ ES_STRINGS = {
     "Who it's for": "Para quién es",
     "People who live in Spain, are planning the move or are watching from afar.":
         "Para quien vive en España, prepara la mudanza o sigue el país desde fuera.",
-    "Which Spanish newspapers do we read?": "¿Qué periódicos leemos?",
+    "Spanish newspapers in English: what we read": "¿Qué periódicos leemos?",
     "Spain Daily is a newsletter, not a newspaper. We do not report the news ourselves: every day we aggregate the Spanish press, translate and summarize the stories in English, and link each one to its source.":
         "España al Día es una newsletter, no un periódico. No hacemos periodismo propio: cada día reunimos lo que publica la prensa española, lo resumimos y enlazamos cada noticia a su fuente.",
     "Sources": "Fuentes",
@@ -2147,6 +2147,8 @@ ES_STRINGS.update({
     "Property type": "Tipo de vivienda",
     "Reset to defaults": "Volver a los valores iniciales",
     "Personalise this calculation": "Personaliza este cálculo",
+    "Personalise it in the Spain salary calculator": "Personalízalo en la calculadora de sueldo neto",
+    "Spain Salary Calculator": "Calculadora de sueldo neto",
     "Versus Madrid": "Frente a Madrid",
     "reference": "referencia",
     "Lower": "Menos",
