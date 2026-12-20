@@ -4,6 +4,7 @@ title: Cómo cambiar de compañía de luz en España (y pagar menos de verdad)
 meta_title: Cómo cambiar de compañía de luz en España (2026)
 meta_description: Guía en primera persona para cambiar de compañía eléctrica en España: qué pasa en la llamada, cómo se lee la factura y el comparador gratuito de la CNMC.
 date: 2026-10-02
+updated: 2026-12-20
 author: Dmytro Shvechikov
 excerpt: Un año después de firmar con Naturgy, una subida del 20 % me empujó a probar en mi propia casa lo de cambiar de compañía. Esto es lo que pasó.
 image_alt: Factura de la luz española con el código QR y el enlace al comparador de la CNMC
@@ -98,6 +99,10 @@ La próxima vez que te llamen con una oferta, no tendrás que adivinar. Ten list
 ### ¿Es complicado cambiar de compañía de luz en España?
 
 No. La nueva compañía se encarga de todo el cambio. Aceptas en la llamada, te mandan el contrato y la antigua queda dada de baja.
+
+### ¿Hay penalización por cambiar de compañía de luz?
+
+Normalmente, no. Si eres un particular con la tarifa 2.0TD, la habitual en las viviendas, puedes irte cuando quieras sin penalización. Solo hay una excepción: los contratos a precio fijo que dejas antes de la primera prórroga anual. Si la compañía pierde dinero por ello, puede cobrarte una penalización. El límite es el 5 % de la energía estimada que le quedaba por suministrarte, y la compañía tiene que demostrar la pérdida. Lo dice el artículo 28.3 del reglamento aprobado por el [Real Decreto 88/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-3212). Revisa tu contrato antes de cambiar.
 
 ### ¿Necesito un español perfecto para cambiar?
 

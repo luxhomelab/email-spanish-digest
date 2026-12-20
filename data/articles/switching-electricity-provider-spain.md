@@ -4,6 +4,7 @@ title: How to Change Your Electricity Provider in Spain (and Actually Pay Less)
 meta_title: How to Change Electricity Provider in Spain (2026)
 meta_description: A first-hand guide to switching electricity providers in Spain: what happens on the call, how bills work, and the free CNMC tool on every invoice.
 date: 2026-10-02
+updated: 2026-12-20
 author: Dmytro Shvechikov
 excerpt: A year after signing with Naturgy, a 20% price hike pushed me to test switching providers on myself — here's what actually happened.
 image_alt: Spanish electricity bill showing the CNMC comparator QR code and link
@@ -98,6 +99,10 @@ So next time someone calls you with a deal, you don't have to guess. Have your c
 ### Is switching electricity providers in Spain complicated?
 
 No — the new provider handles the whole switch. You agree on the call, they send the contract, the old one is cancelled.
+
+### Is there a penalty for switching electricity companies in Spain?
+
+Usually not. If you are a private customer on the 2.0TD tariff, the normal one for homes, you can leave at any time without a penalty. There is one exception: a fixed-price contract that you leave before its first yearly renewal. If this costs the company money, it can charge you a penalty. The limit is 5% of the estimated energy it still had to supply, and the company has to prove its loss. The rule is in article 28.3 of the regulation approved by [Royal Decree 88/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-3212). Check your contract before you switch.
 
 ### Do I need perfect Spanish to switch?
 

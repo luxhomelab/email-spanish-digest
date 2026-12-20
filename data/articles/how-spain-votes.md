@@ -4,6 +4,7 @@ title: How Spain Votes: Elections, d'Hondt and the Senate Explained
 meta_title: How Spain Votes: d'Hondt, Districts and the Senate (2026)
 meta_description: A visual guide to Spanish general elections: two ballots, 52 districts, closed lists, the d'Hondt method step by step, blank votes, the Senate and who can vote.
 date: 2026-10-27
+updated: 2026-12-20
 author: Dmytro Shvechikov
 excerpt: You drop a ballot in the box, but you don't choose the prime minister, and a party with fewer votes can win more seats. A visual guide to how Spanish elections really work.
 story_keywords: general election, snap election, early election, early elections, election lists, electoral list, electoral lists, Electoral Board, d'Hondt, blank vote, polling station, postal vote
@@ -13,7 +14,7 @@ image_alt: The d'Hondt method worked through for a five-seat district: each part
 
 You drop a ballot in the box, but you don't actually choose the prime minister. And a party with fewer votes can end up with more seats than a bigger one.
 
-With a snap general election called for **29 November 2026**, this guide walks through the rules that turn Spanish votes into seats: the districts, the lists, the d'Hondt maths, what happens to a blank vote, and how the Senate works. No politics, just the mechanics. (For what happens once the seats are filled, who does what between the King, parliament and the Government, see our companion guide to [how Spain is governed](/articles/how-spain-is-governed).)
+Spain last held a general election on **29 November 2026**. This guide walks through the rules that turn Spanish votes into seats: the districts, the lists, the d'Hondt maths, what happens to a blank vote, and how the Senate works. No politics, just the mechanics. (For what happens once the seats are filled, who does what between the King, parliament and the Government, see our companion guide to [how Spain is governed](/articles/how-spain-is-governed).)
 
 ::: video 891GhtG_AkU
 
@@ -132,7 +133,7 @@ The details can be changed through the electoral law, the *Ley Orgánica del Ré
 
 Now, that salmon-coloured ballot. The Senate works completely differently from Congress.
 
-Every mainland province elects **four senators**, however many people live there: Soria and Madrid get the same four. The islands, Ceuta and Melilla have their own numbers: three each for Mallorca, Gran Canaria and Tenerife, one for each smaller island, and two each for Ceuta and Melilla. From this election, Formentera gets its own senator for the first time, separate from Ibiza.
+Every mainland province elects **four senators**, however many people live there: Soria and Madrid get the same four. The islands, Ceuta and Melilla have their own numbers: three each for Mallorca, Gran Canaria and Tenerife, one for each smaller island, and two each for Ceuta and Melilla. Since the 2026 election, Formentera has had its own senator, separate from Ibiza.
 
 You vote for people, not a list. You can tick **up to three names**, even from different parties. In practice that usually gives three seats to the winning party in the province and one to the runner-up.
 
@@ -163,7 +164,7 @@ Once the new Congress meets, it votes on a candidate for prime minister, nominat
 - **Second vote, 48 hours later:** more yes votes than no votes is enough.
 - **Two months with no prime minister:** parliament is dissolved and Spain votes again.
 
-So it's not necessarily the party that came first that governs. It's whoever can put a majority together. What the new prime minister can do then, and how Congress can remove them with a motion of censure, is covered in [how Spain is governed](/articles/how-spain-is-governed).
+So it's not necessarily the party that came first that governs. It's whoever can put a majority together. The 2026 election is a good example. PP came first with 134 seats, including two from a joint list with UPN in Navarre. That is 42 short of a majority. Together with Vox's 52 seats, it has 186. Votes from abroad matter too. They are counted a few days later. In 2026 they moved one seat in A Coruña from BNG to PSOE ([Infobae](https://www.infobae.com/espana/2026/12/05/el-voto-de-los-espanoles-en-el-extranjero-da-al-psoe-un-ultimo-escano-en-galicia-el-bng-se-queda-sin-el-en-la-provincia-de-a-coruna/)). What the new prime minister can do then, and how Congress can remove them with a motion of censure, is covered in [how Spain is governed](/articles/how-spain-is-governed).
 
 ::: graphic after-the-vote
 
@@ -173,17 +174,17 @@ If you live in Spain but aren't Spanish, the answer depends on your passport and
 
 - **Spanish citizens aged 18 and over** can vote in every election.
 - **EU citizens** can vote in municipal and European elections, if they've signed up to the electoral roll (*censo electoral*), which is kept by the [INE's electoral census office](https://www.ine.es/oficina_censo/).
-- **Countries with a reciprocity agreement** Citizens of countries such as the UK, Norway, Colombia or Ecuador can vote in municipal elections after a few years of legal residence, once registered.
+- **Countries with a reciprocity agreement:** citizens of countries such as the UK, Norway, Colombia or Ecuador can vote in municipal elections after a few years of legal residence, once registered.
 
-General and regional elections, including the 29 November vote, are for Spanish citizens only.
+General elections, like the one on 29 November 2026, are for Spanish citizens only. So are regional elections.
 
 ::: graphic who-can-vote
 
 ## The short version
 
-You vote for a party list in your province. Seats are shared out province by province with the d'Hondt method, small provinces weigh more, and the Senate has rules of its own. Then Congress, not the voters, picks the prime minister. To see what the 11 main parties promise for this election, and which promises could really happen, read our [ratings of the 2026 election promises](/articles/spain-election-2026-promises).
+You vote for a party list in your province. Seats are shared out province by province with the d'Hondt method, small provinces weigh more, and the Senate has rules of its own. Then Congress, not the voters, picks the prime minister. Who won in 2026? What did 12 parties promise, and which promises could really happen? Read our [ratings of the 2026 election promises](/articles/spain-election-2026-promises).
 
-Whether that's fair is an old debate in Spain. But now you know the rules. If you'd like to follow the election and everything after it in five minutes a day, in English, [Spain Daily](/subscribe) sends the news every morning for free.
+Whether that's fair is an old debate in Spain. But now you know the rules. If you'd like to follow what the new parliament does in five minutes a day, in English, [Spain Daily](/subscribe) sends the news every morning for free.
 
 ## FAQ
 
