@@ -53,6 +53,12 @@ describe('purchase tax', () => {
     assert.equal(t.taxType, 'IGIC+AJD')
     near(t.purchaseTax, 14000 + 1500)
   })
+  it('new build Ceuta and Melilla = IPSI (0.5% / 4%) + AJD 0.25%', () => {
+    const ceuta = calculatePurchaseTax(200000, region('ceuta'), 'new')
+    assert.equal(ceuta.taxType, 'IPSI+AJD')
+    near(ceuta.purchaseTax, 1000 + 500)
+    near(calculatePurchaseTax(200000, region('melilla'), 'new').purchaseTax, 8000 + 500)
+  })
   it('new build Pais Vasco = IVA only (AJD 0)', () => {
     near(calculatePurchaseTax(200000, region('pais_vasco'), 'new').purchaseTax, 20000)
   })

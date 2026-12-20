@@ -13,13 +13,14 @@ const LABELS = {
   itp: t('ITP (Transfer Tax)'),
   iva: t('VAT (IVA)'),
   igic: t('IGIC (Canary Islands VAT)'),
+  ipsi: t('IPSI (paid instead of VAT)'),
   ajd: t('Stamp Duty (AJD)'),
   notary: t('Notary fees (est.)'),
   registry: t('Land registry (est.)'),
 }
 
 const BAR_COLORS = {
-  itp: 'pseg-tax', iva: 'pseg-tax', igic: 'pseg-tax',
+  itp: 'pseg-tax', iva: 'pseg-tax', igic: 'pseg-tax', ipsi: 'pseg-tax',
   ajd: 'pseg-ajd', notary: 'pseg-fee', registry: 'pseg-fee2',
 }
 

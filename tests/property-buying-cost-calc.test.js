@@ -181,9 +181,19 @@ describe('calculateBuyingCost', () => {
     const r = calculateBuyingCost({ price: 200000, isNewBuild: false, regionId: 'ceuta' })
     assert.equal(r.primaryTaxAmount, 6000)
   })
-  it('Ceuta new-build €200k → AJD 0.25% = €500', () => {
+  it('Ceuta new-build €200k → IPSI 0.5% + AJD 0.25% = €1,500, total €3,250', () => {
     const r = calculateBuyingCost({ price: 200000, isNewBuild: true, regionId: 'ceuta' })
+    assert.equal(r.taxType, 'IPSI+AJD')
+    assert.equal(r.primaryTaxAmount, 1000)
     assert.equal(r.ajdAmount, 500)
+    assert.equal(r.totalCosts, 3250)
+    assert.deepEqual(r.breakdown.map(b => b.key), ['ipsi', 'ajd', 'notary', 'registry'])
+  })
+  it('Melilla new-build €200k → IPSI 4% + AJD 0.25% = €8,500, total €10,250', () => {
+    const r = calculateBuyingCost({ price: 200000, isNewBuild: true, regionId: 'melilla' })
+    assert.equal(r.taxType, 'IPSI+AJD')
+    assert.equal(r.primaryTaxAmount, 8000)
+    assert.equal(r.totalCosts, 10250)
   })
   it('País Vasco new-build omits AJD row (ajd 0%)', () => {
     const r = calculateBuyingCost({ price: 200000, isNewBuild: true, regionId: 'pais_vasco' })

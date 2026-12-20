@@ -13,6 +13,9 @@
  *   vivienda habitual rate (Ley Cantabria 5/2026, BOE-A-2026-10431).
  * - ceuta/melilla effective 3% ITP / 0.25% AJD: nominal 6% / 0.5%
  *   with mandatory 50% rebate (art.57 bis RDLeg 1/1993).
+ * - ceuta/melilla charge IPSI instead of IVA (Ley 8/1991 art.3). New homes:
+ *   Ceuta 0.5% (Ordenanza IPSI art.33.tres.a, BOCCE extra 16, 8 May 2025);
+ *   Melilla 4% (Ordenanza IPSI, BOME-B-2021-5857; 0.5% only for VPO).
  */
 
 export const MIN_PRICE = 10000
@@ -52,7 +55,7 @@ export const REGIONS = [
     { upTo: 1000000, rate: 9.0 }, { upTo: null, rate: 11.0 },
   ], ajd_standard: 1.4, igic_rate: null },
   // nominal 6% / 0.5% with mandatory 50% rebate (art.57 bis RDLeg 1/1993)
-  { id: 'ceuta', itp_standard: 3.0, ajd_standard: 0.25, igic_rate: null },
+  { id: 'ceuta', itp_standard: 3.0, ajd_standard: 0.25, igic_rate: null, ipsi_rate: 0.5 },
   { id: 'extremadura', itp_standard: 8.0, itp_brackets: [
     { upTo: 360000, rate: 8.0 }, { upTo: 600000, rate: 10.0 },
     { upTo: null, rate: 11.0 },
@@ -60,7 +63,7 @@ export const REGIONS = [
   { id: 'galicia', itp_standard: 8.0, ajd_standard: 1.5, igic_rate: null },
   { id: 'madrid', itp_standard: 6.0, ajd_standard: 0.75, igic_rate: null },
   // nominal 6% / 0.5% with mandatory 50% rebate (art.57 bis RDLeg 1/1993)
-  { id: 'melilla', itp_standard: 3.0, ajd_standard: 0.25, igic_rate: null },
+  { id: 'melilla', itp_standard: 3.0, ajd_standard: 0.25, igic_rate: null, ipsi_rate: 4.0 },
   { id: 'murcia', itp_standard: 7.75, ajd_standard: 1.5, igic_rate: null },
   { id: 'navarra', itp_standard: 6.0, ajd_standard: 0.5, igic_rate: null },
   // 4% residential — calculator prices housing (Alava NF 11/2003 art.43,
@@ -68,6 +71,13 @@ export const REGIONS = [
   { id: 'pais_vasco', itp_standard: 4.0, ajd_standard: 0.0, igic_rate: null },
   { id: 'la_rioja', itp_standard: 7.0, ajd_standard: 1.0, igic_rate: null },
 ]
+
+/** Indirect tax on a new build: IGIC in Canarias, IPSI in Ceuta and Melilla, IVA elsewhere. */
+export function newBuildTax(region) {
+  if (region?.igic_rate != null) return { name: 'IGIC', rate: region.igic_rate }
+  if (region?.ipsi_rate != null) return { name: 'IPSI', rate: region.ipsi_rate }
+  return { name: 'IVA', rate: IVA_RATE }
+}
 
 /**
  * Calculate ITP (property transfer tax) for a resale property.
@@ -114,19 +124,15 @@ export function estimateRegistryFee(price) {
 
 export function calculateBuyingCost({ price, isNewBuild, regionId }) {
   const region = REGIONS.find(r => r.id === regionId)
-  const ivaRate = IVA_RATE
-  if (ivaRate == null) {
-    console.error('calculateBuyingCost: IVA rate is missing')
-    return null
-  }
   if (!region || !price || price < MIN_PRICE) return null
 
-  let taxType, primaryTaxRate, primaryTaxAmount, ajdRate = null, ajdAmount = null
+  let taxType, primaryTaxKey = 'itp', primaryTaxRate, primaryTaxAmount, ajdRate = null, ajdAmount = null
 
   if (isNewBuild) {
-    const usesIgic = region.igic_rate != null
-    primaryTaxRate = usesIgic ? region.igic_rate : ivaRate
-    taxType = usesIgic ? 'IGIC+AJD' : 'IVA+AJD'
+    const tax = newBuildTax(region)
+    primaryTaxRate = tax.rate
+    taxType = `${tax.name}+AJD`
+    primaryTaxKey = tax.name.toLowerCase()
     primaryTaxAmount = price * primaryTaxRate / 100
     ajdRate = region.ajd_standard
     ajdAmount = price * ajdRate / 100
@@ -142,16 +148,8 @@ export function calculateBuyingCost({ price, isNewBuild, regionId }) {
   const totalCosts = totalTax + notaryFee + registryFee
   const totalPct = (totalCosts / price) * 100
 
-  const breakdown = []
-  if (taxType === 'ITP') {
-    breakdown.push({ key: 'itp', rate: primaryTaxRate, amount: primaryTaxAmount })
-  } else if (taxType === 'IVA+AJD') {
-    breakdown.push({ key: 'iva', rate: primaryTaxRate, amount: primaryTaxAmount })
-    if (ajdAmount > 0) breakdown.push({ key: 'ajd', rate: ajdRate, amount: ajdAmount })
-  } else {
-    breakdown.push({ key: 'igic', rate: primaryTaxRate, amount: primaryTaxAmount })
-    if (ajdAmount > 0) breakdown.push({ key: 'ajd', rate: ajdRate, amount: ajdAmount })
-  }
+  const breakdown = [{ key: primaryTaxKey, rate: primaryTaxRate, amount: primaryTaxAmount }]
+  if (ajdAmount > 0) breakdown.push({ key: 'ajd', rate: ajdRate, amount: ajdAmount })
   breakdown.push({ key: 'notary', rate: null, amount: notaryFee })
   breakdown.push({ key: 'registry', rate: null, amount: registryFee })
 

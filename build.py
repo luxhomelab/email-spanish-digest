@@ -2460,8 +2460,8 @@ ES_STRINGS.update({
         "Tu comunidad autónoma fija el tipo del ITP (del 3 al 13 %) y el del AJD (del 0 al 1,5 %). Madrid y Navarra están entre las más baratas, con un 6 % de ITP; Cataluña llega al 13 % en las viviendas de segunda mano más caras.",
     "ITP rates shown are general rates — reduced rates may apply for first homes, under-35s, families and rural areas.":
         "Los tipos de ITP son los generales; puede haber tipos reducidos para la primera vivienda, menores de 35 años, familias y zonas rurales.",
-    "Resale (second-hand) homes pay ITP transfer tax. New builds pay VAT — 10% IVA everywhere except the Canary Islands (7% IGIC) — plus AJD stamp duty. You never pay both.":
-        "La vivienda de segunda mano paga ITP. La obra nueva paga un 10 % de IVA en toda España salvo en Canarias (7 % de IGIC), más el AJD. Nunca se pagan los dos.",
+    "Resale (second-hand) homes pay ITP transfer tax. New builds pay 10% IVA plus AJD stamp duty. Instead of IVA, the Canary Islands charge 7% IGIC, and Ceuta (0.5%) and Melilla (4%) charge IPSI. You never pay both.":
+        "La vivienda de segunda mano paga ITP. La obra nueva paga un 10 % de IVA más el AJD. En lugar del IVA, Canarias cobra un 7 % de IGIC, y Ceuta (0,5 %) y Melilla (4 %) cobran el IPSI. Nunca se pagan los dos.",
     "Resale (second-hand)": "Segunda mano",
     "New build": "Obra nueva",
     "Calculate buying costs": "Calcular los gastos de compra",
@@ -2484,8 +2484,8 @@ ES_STRINGS.update({
         "El precio pactado de la vivienda. Los impuestos de compra se calculan sobre él. Mínimo 10.000 €.",
     "Your autonomous community sets the ITP transfer-tax rate (3–13%) and the AJD stamp-duty rate (0–1.5%) used for the purchase.":
         "Tu comunidad autónoma fija el tipo del ITP (del 3 al 13 %) y el del AJD (del 0 al 1,5 %) que se aplican a la compra.",
-    "Resale homes pay ITP transfer tax. New builds pay 10% IVA (7% IGIC in the Canary Islands) plus AJD stamp duty. You never pay both.":
-        "La segunda mano paga ITP. La obra nueva paga un 10 % de IVA (7 % de IGIC en Canarias) más el AJD. Nunca se pagan los dos.",
+    "Resale homes pay ITP transfer tax. New builds pay 10% IVA plus AJD stamp duty. Instead of IVA, the Canary Islands charge 7% IGIC, and Ceuta (0.5%) and Melilla (4%) charge IPSI. You never pay both.":
+        "La segunda mano paga ITP. La obra nueva paga un 10 % de IVA más el AJD. En lugar del IVA, Canarias cobra un 7 % de IGIC, y Ceuta (0,5 %) y Melilla (4 %) cobran el IPSI. Nunca se pagan los dos.",
     "Resale": "Segunda mano",
     "Closing costs": "Gastos de compraventa",
     "Notary, land registry, gestoría and valuation, as a percentage of the price. Purchase tax is added separately. 1.5–2.5% is typical.":
