@@ -4,6 +4,7 @@ title: Cómo se vota en España: elecciones, ley d'Hondt y Senado
 meta_title: Cómo se vota en España: d'Hondt, circunscripciones y Senado (2026)
 meta_description: Guía visual de las elecciones generales: dos papeletas, 52 circunscripciones, listas cerradas, la ley d'Hondt paso a paso, el voto en blanco y quién vota.
 date: 2026-10-27
+updated: 2026-12-20
 author: Dmytro Shvechikov
 excerpt: Metes la papeleta en la urna, pero no eliges al presidente del Gobierno, y un partido con menos votos puede sacar más escaños. Guía visual de cómo funcionan de verdad las elecciones en España.
 story_keywords: elecciones generales, elecciones anticipadas, adelanto electoral, listas electorales, Junta Electoral, ley d'Hondt, d'Hondt, voto en blanco, mesa electoral, colegio electoral, voto por correo, jornada de reflexión
@@ -13,7 +14,7 @@ image_alt: La ley d'Hondt aplicada a una circunscripción de cinco escaños: los
 
 Metes la papeleta en la urna, pero en realidad no eliges al presidente del Gobierno. Y un partido con menos votos puede acabar con más escaños que otro más grande.
 
-Con unas elecciones generales anticipadas convocadas para el **29 de noviembre de 2026**, esta guía repasa las reglas que convierten los votos en escaños: las circunscripciones, las listas, las cuentas de d'Hondt, qué pasa con el voto en blanco y cómo funciona el Senado. Nada de política, solo el mecanismo. (Para lo que pasa una vez repartidos los escaños, quién hace qué entre el Rey, las Cortes y el Gobierno, mira nuestra guía complementaria sobre [cómo se gobierna España](/articles/how-spain-is-governed).)
+Las últimas elecciones generales en España fueron el **29 de noviembre de 2026**. Esta guía repasa las reglas que convierten los votos en escaños: las circunscripciones, las listas, las cuentas de d'Hondt, qué pasa con el voto en blanco y cómo funciona el Senado. Nada de política, solo el mecanismo. (Para lo que pasa una vez repartidos los escaños, quién hace qué entre el Rey, las Cortes y el Gobierno, mira nuestra guía complementaria sobre [cómo se gobierna España](/articles/how-spain-is-governed).)
 
 ::: video 891GhtG_AkU
 
@@ -132,7 +133,7 @@ Los detalles se pueden cambiar con la ley electoral, la *Ley Orgánica del Régi
 
 Vamos con la papeleta sepia. El Senado funciona de forma completamente distinta al Congreso.
 
-Cada provincia peninsular elige **cuatro senadores**, tenga los habitantes que tenga: Soria y Madrid eligen los mismos cuatro. Las islas, Ceuta y Melilla tienen cifras propias: tres para Mallorca, Gran Canaria y Tenerife, uno para cada isla menor y dos para Ceuta y otros dos para Melilla. A partir de estas elecciones, Formentera elige por primera vez su propio senador, separado de Ibiza.
+Cada provincia peninsular elige **cuatro senadores**, tenga los habitantes que tenga: Soria y Madrid eligen los mismos cuatro. Las islas, Ceuta y Melilla tienen cifras propias: tres para Mallorca, Gran Canaria y Tenerife, uno para cada isla menor y dos para Ceuta y otros dos para Melilla. Desde las elecciones de 2026, Formentera elige su propio senador, separado de Ibiza.
 
 Se vota a personas, no a una lista. Puedes marcar **hasta tres nombres**, aunque sean de partidos distintos. En la práctica, eso suele dar tres escaños al partido ganador en la provincia y uno al segundo.
 
@@ -163,7 +164,7 @@ Cuando se constituye el nuevo Congreso, vota a un candidato a presidente del Gob
 - **Segunda votación, 48 horas después:** basta con más síes que noes.
 - **Dos meses sin presidente:** se disuelven las Cortes y España vuelve a votar.
 
-Así que no gobierna necesariamente el partido que queda primero, sino quien logra reunir una mayoría. Lo que puede hacer después el nuevo presidente, y cómo el Congreso puede apartarlo con una moción de censura, lo contamos en [cómo se gobierna España](/articles/how-spain-is-governed).
+Así que no gobierna necesariamente el partido que queda primero, sino quien logra reunir una mayoría. Las elecciones de 2026 son un buen ejemplo: el PP quedó primero con 134 escaños, a 42 de la mayoría, así que necesitaba los 52 de Vox. El voto exterior también cuenta. Se escruta unos días después, y en 2026 pasó un escaño de A Coruña del BNG al PSOE ([Infobae](https://www.infobae.com/espana/2026/12/05/el-voto-de-los-espanoles-en-el-extranjero-da-al-psoe-un-ultimo-escano-en-galicia-el-bng-se-queda-sin-el-en-la-provincia-de-a-coruna/)). Lo que puede hacer después el nuevo presidente, y cómo el Congreso puede apartarlo con una moción de censura, lo contamos en [cómo se gobierna España](/articles/how-spain-is-governed).
 
 ::: graphic after-the-vote
 
@@ -173,17 +174,17 @@ Si vives en España pero no eres español, depende de tu pasaporte y del tipo de
 
 - **Los españoles mayores de 18 años** pueden votar en todas las elecciones.
 - **Los ciudadanos de la UE** pueden votar en las municipales y en las europeas si se han inscrito en el *censo electoral*, que gestiona la [Oficina del Censo Electoral del INE](https://www.ine.es/oficina_censo/).
-- **Países con acuerdo de reciprocidad** Los ciudadanos de países como Reino Unido, Noruega, Colombia o Ecuador pueden votar en las municipales tras unos años de residencia legal, una vez inscritos.
+- **Países con acuerdo de reciprocidad:** los ciudadanos de países como Reino Unido, Noruega, Colombia o Ecuador pueden votar en las municipales tras unos años de residencia legal, una vez inscritos.
 
-Las generales y las autonómicas, incluidas las del 29 de noviembre, son solo para ciudadanos españoles.
+Las generales y las autonómicas, como las del 29 de noviembre de 2026, son solo para ciudadanos españoles.
 
 ::: graphic who-can-vote
 
 ## En resumen
 
-Votas una lista de partido en tu provincia. Los escaños se reparten provincia a provincia con la ley d'Hondt, las provincias pequeñas pesan más y el Senado tiene sus propias reglas. Después, el Congreso, y no los votantes, elige al presidente del Gobierno. Para ver qué prometen los 11 partidos principales en estas elecciones y qué promesas podrían cumplirse de verdad, lee nuestra [valoración de las promesas electorales de 2026](/articles/spain-election-2026-promises).
+Votas una lista de partido en tu provincia. Los escaños se reparten provincia a provincia con la ley d'Hondt, las provincias pequeñas pesan más y el Senado tiene sus propias reglas. Después, el Congreso, y no los votantes, elige al presidente del Gobierno. Para ver quién ganó en 2026, qué prometieron 12 partidos y qué promesas podrían cumplirse de verdad, lee nuestra [valoración de las promesas electorales de 2026](/articles/spain-election-2026-promises).
 
-Si es justo o no es un debate antiguo en España. Pero ahora ya conoces las reglas. Si quieres seguir las elecciones y todo lo que venga después en cinco minutos al día, [Spain Daily](/es/subscribe) te manda las noticias cada mañana, gratis y en español.
+Si es justo o no es un debate antiguo en España. Pero ahora ya conoces las reglas. Si quieres seguir lo que hagan las nuevas Cortes en cinco minutos al día, [Spain Daily](/es/subscribe) te manda las noticias cada mañana, gratis y en español.
 
 ## FAQ
 
