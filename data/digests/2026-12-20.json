@@ -1,0 +1,246 @@
+{
+  "items": [
+    {
+      "title": "Storm Diane brings red warnings for waves up to 12 metres",
+      "body": "Aemet has red warnings (extreme risk) for rough seas in País Vasco, Asturias, Cantabria, and Galicia on December 20, with waves of 8 to 12 metres. Storm Diane keeps 16 regions and Melilla under warnings, with gusts up to 110 km/h and mountain snow. Aemet warns of difficult driving on mountain passes as Christmas travel begins.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/el-tiempo/2026-12-20/la-borrasca-diane-se-aleja-pero-aun-mantiene-bajo-aviso-a-16-comunidades-y-melilla.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "New tax deduction aims to make minimum wage tax-free",
+      "body": "From January 1, 2027, a new IRPF (personal income tax) deduction worth up to €1,033.58 a year aims to make the €18,004 SMI (minimum wage) tax-free. It shrinks above that income and ends at €23,171.89. Congress validated Royal Decree-law 38/2026 on November 26. January payslips will still carry withholding, settled in the tax return.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-19/irpf-2027-deduccion-smi-salario-minimo-1033-euros-retenciones-nomina-1qrt_4485007/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Constitution and EU law limit Vox immigration plans",
+      "body": "Vox's 'national priority' plans face limits from the Constitution and EU law. The test is Valencia's PP-Vox law, which can mean up to 10 years of empadronamiento (municipal registration) for public housing or aid. The outgoing government took it to the Constitutional Court. EU rules bar residence requirements over five years.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP and Vox aim for coalition deal before December 23",
+      "body": "PP and Vox both say they want a coalition deal before December 23, when the new Cortes (parliament) are constituted. Both teams say talks are advancing, but the coalition is still uncertain. The hardest issues are 'remigración' (policies to make immigrants return), national priority, and alliances in Europe.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-llega-semana-decisiva-acuerdo-con-vox-con-traspaso-poderes-marcha-coalicion-aire_7074805_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Social Security contributions rise again in January",
+      "body": "Social Security contributions go up in 2027 for the third year in a row, with a triple increase. From January, payslips will show a bigger deduction. The higher the salary, the bigger the adjustment, with an extra hit for top earners. The money is meant to pay for the retirement wave of the baby boom generation.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/20/nuevo-ano-vuelve-traer-una-triple-subida-cuotas-para-los-que-mas-ganan-2078624.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Next government inherits €20 billion budget gap",
+      "body": "Airef (the fiscal watchdog) estimates Spain will miss its EU fiscal plan by about €20 billion to 2028. Spending grew too fast without extra revenue; finance ministry sources also blame the Middle East conflict and storms. The new government can submit a fresh plan by April 30, which would force a recalculation.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "First Spanish patients get new Alzheimer's drugs",
+      "body": "Dozens of patients in Spain have received donanemab and lecanemab, drugs that clear beta-amyloid plaques and slow cognitive decline. The Clínica Universidad de Navarra is the first Spanish hospital to give donanemab, which works in early stages. The drugs cost more than €60,000 and are not publicly funded; only 1% to 15% of patients are candidates.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Minimum income recipients can get cheaper phone and internet",
+      "body": "From January 1, 2027, all Ingreso Mínimo Vital (minimum income) recipients can apply for landline and internet tariffs 25% below average prices. The discount is not automatic: the CNMC (competition regulator) must first set reference prices. Rules approved in November also raise the minimum internet speed from 10 to 100 Mbps.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/20/asi-funcionara-enero-cambio-ingreso-minimo-vital-internet-telefono-fijo-descuento-2077383.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Madrid raises fines for landlords who skip the deposit",
+      "body": "Landlords in the Madrid region who fail to lodge the tenant's fianza (security deposit) now face fines of up to €12,000, up from a €6,010.12 cap set almost three decades ago. Regional Law 6/2026 has been in force since October 10. Tenants can ask the Agencia de Vivienda Social for proof of deposit or file a complaint.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261219/11712854/madrid-endurece-multas-caseros-depositan-fianza-alquiler.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Madrid teachers' strike reaches 68 days",
+      "body": "Madrid public-school teachers have been on indefinite strike since October 14, the longest in the region's education sector. They want fewer teaching hours, smaller classes and a €600 monthly raise. Regional president Isabel Díaz Ayuso's government calls the strike 'political' and so far refuses to negotiate with the strike committee.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Flu, covid and RSV stay at epidemic levels",
+      "body": "Spain has been above epidemic levels for respiratory viruses for two months, with flu, covid-19, and RSV all spreading. Unions warn of saturation problems in hospitals, and another peak is possible at Christmas. Health authorities are calling for more prevention, and more masks are visible in the street.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/12/20/los-virus-respiratorios-se-mantienen-niveles-epidemia-antes-un-posible-pico-navidad-2078649.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Pâtés, ready meals and peppers recalled over toxic seeds",
+      "body": "AESAN, Spain's food safety agency, has recalled foods containing highly toxic Abrus precatorius seeds. They include duck pâté with four peppers from Mitjans, Casa Forner, and Ametller Origen, Carrefour five-pepper chicken (lots up to L26349), and pink pepper from Brazil. Anyone with symptoms should go to a health centre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/todos-los-lotes-productos-retirados-por-aesan-tras-detectar-semillas-toxicas-que-causan-dolor-abdominal-vomitos_7075629_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spanish scientists help explain how plants sense sugar",
+      "body": "An international team with researchers from Universitat Politècnica de València and CSIC found how plants sense sugar to decide when to grow. Proteins act as sugar sensors and switch on growth when conditions are good. The study in Science, led by Oxford University's Elena Baena-González, could help crops cope with changing conditions.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/plantas-deben-crecer-estudio-espanol-descubre-mecanismo-molecular-posible-pm_1_13745910.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "engagement": "Storm Diane hits just as Christmas travel starts. Changing your plans? A) Yes B) No C) Staying home 👇",
+  "subject": "Storm Diane, minimum wage tax relief and PP-Vox talks",
+  "threads_hook": "Heading north for Christmas? Check the sea first. Aemet has red warnings for waves of up to 12 metres in Galicia, Asturias, Cantabria, and País Vasco on December 20. And a new storm forms on Tuesday.",
+  "variant": "Spain moved on today. Catch up in a minute.",
+  "headline": "Spain moved on today. Catch up in a minute.",
+  "date": "2026-12-20",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-20T07:02:48.867872+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 551,
+    "items_selected_pass1": 13,
+    "fact_sheets_extracted": 13,
+    "items_after_importance_filter": 13,
+    "items_in_digest": 13
+  },
+  "selection_reasons": {
+    "501": "2027 IRPF change: a new deduction that cuts withholding for workers earning the minimum wage, which directly affects residents' take-home pay",
+    "237": "Ingreso Mínimo Vital: January rule change giving 25% off internet and landline for households receiving IMV, a benefit many residents use",
+    "189": "Social Security contributions rise for 2027: maximum base up 4.7% to €5,340/month, hitting higher earners and employers",
+    "381": "Madrid doubles fines for landlords who fail to deposit rental bonds, a regional rule affecting all tenants and landlords in the region",
+    "2": "Constitutional and EU-law limits on Vox's 'remigración' and 'prioridad nacional' plans, directly relevant to foreigners' legal status",
+    "97": "PP–Vox coalition deal reaches its decisive week, with the Cortes constituted on December 23; sets the next government's direction",
+    "338": "Brussels warns of a possible excessive deficit procedure over a €20bn overspend the incoming government inherits, which raises the risk of future tax rises or spending cuts",
+    "275": "Storm Diane: red alerts across the north and the Basque Country, with waves up to 12 metres and 16 regions under warning, a nationwide weather event",
+    "260": "Madrid public-school teachers' strike has run 68 days, the longest in the region's history, with tens of thousands marching and disrupting schools",
+    "3": "Health: first Spanish patients slow Alzheimer's with donanemab and lecanemab, though the public system does not fund them, which matters for access and private costs",
+    "214": "Respiratory viruses (flu, COVID, RSV) are at epidemic levels before a possible Christmas peak, adding pressure on hospitals",
+    "119": "AESAN recall of over 30 lots of food products contaminated with toxic Abrus seeds, a consumer-safety alert for residents buying these products",
+    "81": "Positive news: Spanish scientists identify the molecular sensors that let plants switch on growth when sugar is available"
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.elconfidencial.com/economia/2026-12-19/irpf-2027-deduccion-smi-salario-minimo-1033-euros-retenciones-nomina-1qrt_4485007/",
+      "reason": "2027 IRPF change: a new deduction that cuts withholding for workers earning the minimum wage, which directly affects residents' take-home pay"
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/20/asi-funcionara-enero-cambio-ingreso-minimo-vital-internet-telefono-fijo-descuento-2077383.html",
+      "reason": "Ingreso Mínimo Vital: January rule change giving 25% off internet and landline for households receiving IMV, a benefit many residents use"
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/20/nuevo-ano-vuelve-traer-una-triple-subida-cuotas-para-los-que-mas-ganan-2078624.html",
+      "reason": "Social Security contributions rise for 2027: maximum base up 4.7% to €5,340/month, hitting higher earners and employers"
+    },
+    {
+      "url": "https://www.lavanguardia.com/economia/20261219/11712854/madrid-endurece-multas-caseros-depositan-fianza-alquiler.html",
+      "reason": "Madrid doubles fines for landlords who fail to deposit rental bonds, a regional rule affecting all tenants and landlords in the region"
+    },
+    {
+      "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+      "reason": "Constitutional and EU-law limits on Vox's 'remigración' and 'prioridad nacional' plans, directly relevant to foreigners' legal status"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/feijoo-llega-semana-decisiva-acuerdo-con-vox-con-traspaso-poderes-marcha-coalicion-aire_7074805_0.html",
+      "reason": "PP–Vox coalition deal reaches its decisive week, with the Cortes constituted on December 23; sets the next government's direction"
+    },
+    {
+      "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
+      "reason": "Brussels warns of a possible excessive deficit procedure over a €20bn overspend the incoming government inherits, which raises the risk of future tax rises or spending cuts"
+    },
+    {
+      "url": "https://elpais.com/el-tiempo/2026-12-20/la-borrasca-diane-se-aleja-pero-aun-mantiene-bajo-aviso-a-16-comunidades-y-melilla.html",
+      "reason": "Storm Diane: red alerts across the north and the Basque Country, with waves up to 12 metres and 16 regions under warning, a nationwide weather event"
+    },
+    {
+      "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html",
+      "reason": "Madrid public-school teachers' strike has run 68 days, the longest in the region's history, with tens of thousands marching and disrupting schools"
+    },
+    {
+      "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html",
+      "reason": "Health: first Spanish patients slow Alzheimer's with donanemab and lecanemab, though the public system does not fund them, which matters for access and private costs"
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/sociedad/2026/12/20/los-virus-respiratorios-se-mantienen-niveles-epidemia-antes-un-posible-pico-navidad-2078649.html",
+      "reason": "Respiratory viruses (flu, COVID, RSV) are at epidemic levels before a possible Christmas peak, adding pressure on hospitals"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/todos-los-lotes-productos-retirados-por-aesan-tras-detectar-semillas-toxicas-que-causan-dolor-abdominal-vomitos_7075629_0.html",
+      "reason": "AESAN recall of over 30 lots of food products contaminated with toxic Abrus seeds, a consumer-safety alert for residents buying these products"
+    },
+    {
+      "url": "https://www.eldiario.es/spin/plantas-deben-crecer-estudio-espanol-descubre-mecanismo-molecular-posible-pm_1_13745910.html",
+      "reason": "Positive news: Spanish scientists identify the molecular sensors that let plants switch on growth when sugar is available"
+    }
+  ]
+}

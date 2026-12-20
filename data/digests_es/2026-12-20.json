@@ -1,0 +1,167 @@
+{
+  "items": [
+    {
+      "title": "Aviso rojo por temporal marítimo en el Cantábrico y Galicia",
+      "body": "La Aemet mantiene el 20 de diciembre aviso rojo por temporal marítimo extraordinario en País Vasco, Asturias, Cantabria y Galicia, con olas de 8 a 12 metros. La borrasca Diane se aleja, pero 16 comunidades y Melilla siguen en aviso. Hay rachas de hasta 110 km/h y nieve que puede complicar puertos y autovías en la operación salida de Navidad.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/el-tiempo/2026-12-20/la-borrasca-diane-se-aleja-pero-aun-mantiene-bajo-aviso-a-16-comunidades-y-melilla.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Deducción del IRPF para que el SMI no tribute",
+      "body": "El Real Decreto-ley 38/2026, ya convalidado por el Congreso, crea una deducción de hasta 1.033,58 euros al año para que el SMI no tribute. En 2027 el SMI queda fijado en 18.004 euros. Desde enero de 2027 cambia la retención en nómina de los sueldos bajos. La ayuda se reduce 0,2 euros por cada euro adicional y desaparece a los 23.171,89 euros.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-19/irpf-2027-deduccion-smi-salario-minimo-1033-euros-retenciones-nomina-1qrt_4485007/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Constitución y derecho europeo acotan los planes migratorios de Vox",
+      "body": "Los votos de Vox podrán condicionar por primera vez la política estatal. Sin embargo, PP y Vox no suman para reformar la Constitución, y el derecho europeo limita la «prioridad nacional». La ley valenciana, que puede exigir hasta 10 años de empadronamiento para ayudas y vivienda pública, está recurrida por el Gobierno ante el Tribunal Constitucional.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP y Vox buscan pactar antes de constituirse las Cortes",
+      "body": "El líder del PP, Alberto Núñez Feijóo, y Vox quieren cerrar su acuerdo antes del 23 de diciembre de 2026, cuando se constituyen las Cortes. Ambos equipos aseguran que las negociaciones avanzan, pero la coalición sigue sin cerrarse. Los escollos son la «remigración», la prioridad nacional y los pactos en Europa.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-llega-semana-decisiva-acuerdo-con-vox-con-traspaso-poderes-marcha-coalicion-aire_7074805_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Triple subida de cotizaciones en las nóminas de 2027",
+      "body": "Las nóminas de enero de 2027 traerán, por tercer año consecutivo, una triple subida de las cotizaciones sociales. El recorte será mayor cuanto más alto sea el salario, y las rentas más altas sufrirán una merma adicional. El objetivo es financiar la oleada de jubilaciones de la generación del 'baby boom'.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/20/nuevo-ano-vuelve-traer-una-triple-subida-cuotas-para-los-que-mas-ganan-2078624.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Airef calcula un desvío fiscal de 20.000 millones hasta 2028",
+      "body": "El próximo Gobierno hereda una desviación de unos 20.000 millones entre 2026 y 2028 respecto al Plan Fiscal Estructural a Medio Plazo, según la Airef. La causa es un gasto que crece en exceso sin ingresos que lo compensen. Bruselas pide embridar el gasto, y Feijóo pretende presentar un plan nuevo; el plazo es el 30 de abril.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Primeros pacientes en España tratados con fármacos contra el alzhéimer",
+      "body": "Decenas de pacientes en España han recibido donanemab y lecanemab. Estos fármacos eliminan las placas de beta-amiloide y ralentizan el deterioro cognitivo en fases iniciales. Cuestan más de 60.000 euros, y el Gobierno no ha aprobado su financiación pública. Solo entre el 1% y el 15% de los enfermos serían candidatos.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Abono social con 25% de descuento para perceptores del IMV",
+      "body": "Desde el 1 de enero de 2027, los beneficiarios del Ingreso Mínimo Vital podrán pedir abonos sociales de teléfono fijo e internet con un 25% de descuento. Lo prevé el reglamento aprobado por el Gobierno en noviembre. No será automático: la CNMC fijará los precios de referencia y vigilará las ofertas de las operadoras.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/20/asi-funcionara-enero-cambio-ingreso-minimo-vital-internet-telefono-fijo-descuento-2077383.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Madrid eleva las multas por no depositar la fianza",
+      "body": "La Ley 6/2026 de la Comunidad de Madrid está en vigor desde el 10 de octubre y se publicó en el BOE el 19 de diciembre. Expone a multas de hasta 12.000 euros a los arrendadores que depositen tarde la fianza; el tope anterior era de 6.010,12 euros. El inquilino puede pedir a la Agencia de Vivienda Social que acredite el depósito.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261219/11712854/madrid-endurece-multas-caseros-depositan-fianza-alquiler.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La huelga docente de Madrid cumple 68 días sin negociación",
+      "body": "La huelga indefinida del profesorado madrileño, iniciada el 14 de octubre, es ya la más larga del sector en la región. Los docentes piden menos horas lectivas, ratios más bajas y 600 euros más al mes. El Ejecutivo de la presidenta madrileña, Díaz Ayuso, rechaza negociar con el comité de huelga y tacha el paro de «político».",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Gripe, covid y VRS mantienen el nivel de epidemia",
+      "body": "España lleva dos meses por encima de los niveles de epidemia por virus respiratorios: gripe, covid-19 y virus respiratorio sincitial. Los sindicatos alertan de saturación en los hospitales. Las autoridades sanitarias multiplican los avisos de prevención ante un posible repunte en Navidad.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/12/20/los-virus-respiratorios-se-mantienen-niveles-epidemia-antes-un-posible-pico-navidad-2078649.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Retiran patés y un plato de Carrefour por semillas tóxicas",
+      "body": "La AESAN ha ordenado retirar varios productos por contener semillas de Abrus precatorius, muy tóxicas: patés de pato a las cuatro pimientas y fondant de foie de Mitjans y otras marcas, y el pollo a las cinco pimientas de Carrefour. También alerta de pimienta rosa de Brasil. Ante síntomas tras consumirlos, hay que acudir a un centro de salud.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/todos-los-lotes-productos-retirados-por-aesan-tras-detectar-semillas-toxicas-que-causan-dolor-abdominal-vomitos_7075629_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Un estudio español descubre cómo las plantas detectan el azúcar",
+      "body": "Un equipo internacional con la UPV y el CSIC ha identificado proteínas que actúan como sensores del azúcar y activan el crecimiento de las plantas cuando las condiciones son favorables. Lo lidera la investigadora española Elena Baena-González desde Oxford, y se ha publicado en Science. Podría ayudar a mejorar la productividad agrícola.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/plantas-deben-crecer-estudio-espanol-descubre-mecanismo-molecular-posible-pm_1_13745910.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "engagement": "¿Viajarás en coche estas Navidades? A) Sí B) No C) Quizá",
+  "subject": "Aviso rojo en el Cantábrico, IRPF del SMI y pacto PP-Vox",
+  "lang": "es",
+  "date": "2026-12-20",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-12-20T07:06:42.456715+00:00"
+}
