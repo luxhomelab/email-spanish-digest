@@ -102,7 +102,7 @@ No. La nueva compañía se encarga de todo el cambio. Aceptas en la llamada, te 
 
 ### ¿Hay penalización por cambiar de compañía de luz?
 
-Normalmente, no. Un hogar con la tarifa de acceso 2.0TD puede irse cuando quiera sin penalización. La única excepción son los contratos a precio fijo que dejas antes de la primera prórroga anual: la compañía puede cobrarte como máximo el 5 % de la energía estimada pendiente de suministro, y tiene que demostrar la pérdida. Lo regula el artículo 28.3 del [Real Decreto 88/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-3212). Revisa tu contrato antes de cambiar.
+Normalmente, no. Si eres un particular con la tarifa 2.0TD, la habitual en las viviendas, puedes irte cuando quieras sin penalización. Solo hay una excepción: los contratos a precio fijo que dejas antes de la primera prórroga anual. Si la compañía pierde dinero por ello, puede cobrarte una penalización. El límite es el 5 % de la energía estimada que le quedaba por suministrarte, y la compañía tiene que demostrar la pérdida. Lo dice el artículo 28.3 del reglamento aprobado por el [Real Decreto 88/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-3212). Revisa tu contrato antes de cambiar.
 
 ### ¿Necesito un español perfecto para cambiar?
 

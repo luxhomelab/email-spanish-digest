@@ -164,7 +164,7 @@ Cuando se constituye el nuevo Congreso, vota a un candidato a presidente del Gob
 - **Segunda votación, 48 horas después:** basta con más síes que noes.
 - **Dos meses sin presidente:** se disuelven las Cortes y España vuelve a votar.
 
-Así que no gobierna necesariamente el partido que queda primero, sino quien logra reunir una mayoría. Las elecciones de 2026 son un buen ejemplo: el PP quedó primero con 134 escaños, a 42 de la mayoría, así que necesitaba los 52 de Vox. El voto exterior también cuenta. Se escruta unos días después, y en 2026 pasó un escaño de A Coruña del BNG al PSOE ([Infobae](https://www.infobae.com/espana/2026/12/05/el-voto-de-los-espanoles-en-el-extranjero-da-al-psoe-un-ultimo-escano-en-galicia-el-bng-se-queda-sin-el-en-la-provincia-de-a-coruna/)). Lo que puede hacer después el nuevo presidente, y cómo el Congreso puede apartarlo con una moción de censura, lo contamos en [cómo se gobierna España](/articles/how-spain-is-governed).
+Así que no gobierna necesariamente el partido que queda primero, sino quien logra reunir una mayoría. Las elecciones de 2026 son un buen ejemplo. El PP quedó primero con 134 escaños, incluidos dos de una candidatura conjunta con UPN en Navarra. Le faltaban 42 para la mayoría. Con los 52 de Vox suma 186. El voto de los españoles en el extranjero también importa. Se cuenta unos días después. En 2026 hizo que un escaño de A Coruña pasara del BNG al PSOE ([Infobae](https://www.infobae.com/espana/2026/12/05/el-voto-de-los-espanoles-en-el-extranjero-da-al-psoe-un-ultimo-escano-en-galicia-el-bng-se-queda-sin-el-en-la-provincia-de-a-coruna/)). Lo que puede hacer después el nuevo presidente, y cómo el Congreso puede apartarlo con una moción de censura, lo contamos en [cómo se gobierna España](/articles/how-spain-is-governed).
 
 ::: graphic after-the-vote
 
@@ -176,13 +176,13 @@ Si vives en España pero no eres español, depende de tu pasaporte y del tipo de
 - **Los ciudadanos de la UE** pueden votar en las municipales y en las europeas si se han inscrito en el *censo electoral*, que gestiona la [Oficina del Censo Electoral del INE](https://www.ine.es/oficina_censo/).
 - **Países con acuerdo de reciprocidad:** los ciudadanos de países como Reino Unido, Noruega, Colombia o Ecuador pueden votar en las municipales tras unos años de residencia legal, una vez inscritos.
 
-Las generales y las autonómicas, como las del 29 de noviembre de 2026, son solo para ciudadanos españoles.
+En las generales, como las del 29 de noviembre de 2026, solo pueden votar los ciudadanos españoles. En las autonómicas, también.
 
 ::: graphic who-can-vote
 
 ## En resumen
 
-Votas una lista de partido en tu provincia. Los escaños se reparten provincia a provincia con la ley d'Hondt, las provincias pequeñas pesan más y el Senado tiene sus propias reglas. Después, el Congreso, y no los votantes, elige al presidente del Gobierno. Para ver quién ganó en 2026, qué prometieron 12 partidos y qué promesas podrían cumplirse de verdad, lee nuestra [valoración de las promesas electorales de 2026](/articles/spain-election-2026-promises).
+Votas una lista de partido en tu provincia. Los escaños se reparten provincia a provincia con la ley d'Hondt, las provincias pequeñas pesan más y el Senado tiene sus propias reglas. Después, el Congreso, y no los votantes, elige al presidente del Gobierno. ¿Quién ganó en 2026? ¿Qué prometieron 12 partidos y qué promesas podrían cumplirse de verdad? Lee nuestra [valoración de las promesas electorales de 2026](/articles/spain-election-2026-promises).
 
 Si es justo o no es un debate antiguo en España. Pero ahora ya conoces las reglas. Si quieres seguir lo que hagan las nuevas Cortes en cinco minutos al día, [Spain Daily](/es/subscribe) te manda las noticias cada mañana, gratis y en español.
 

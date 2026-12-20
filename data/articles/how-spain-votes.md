@@ -164,7 +164,7 @@ Once the new Congress meets, it votes on a candidate for prime minister, nominat
 - **Second vote, 48 hours later:** more yes votes than no votes is enough.
 - **Two months with no prime minister:** parliament is dissolved and Spain votes again.
 
-So it's not necessarily the party that came first that governs. It's whoever can put a majority together. The 2026 election is a good example: PP came first with 134 seats, 42 short of a majority, so it needed Vox's 52. Votes from abroad matter too. They are counted a few days later, and in 2026 they moved one seat in A Coruña from BNG to PSOE ([Infobae](https://www.infobae.com/espana/2026/12/05/el-voto-de-los-espanoles-en-el-extranjero-da-al-psoe-un-ultimo-escano-en-galicia-el-bng-se-queda-sin-el-en-la-provincia-de-a-coruna/)). What the new prime minister can do then, and how Congress can remove them with a motion of censure, is covered in [how Spain is governed](/articles/how-spain-is-governed).
+So it's not necessarily the party that came first that governs. It's whoever can put a majority together. The 2026 election is a good example. PP came first with 134 seats, including two from a joint list with UPN in Navarre. That is 42 short of a majority. Together with Vox's 52 seats, it has 186. Votes from abroad matter too. They are counted a few days later. In 2026 they moved one seat in A Coruña from BNG to PSOE ([Infobae](https://www.infobae.com/espana/2026/12/05/el-voto-de-los-espanoles-en-el-extranjero-da-al-psoe-un-ultimo-escano-en-galicia-el-bng-se-queda-sin-el-en-la-provincia-de-a-coruna/)). What the new prime minister can do then, and how Congress can remove them with a motion of censure, is covered in [how Spain is governed](/articles/how-spain-is-governed).
 
 ::: graphic after-the-vote
 
@@ -176,13 +176,13 @@ If you live in Spain but aren't Spanish, the answer depends on your passport and
 - **EU citizens** can vote in municipal and European elections, if they've signed up to the electoral roll (*censo electoral*), which is kept by the [INE's electoral census office](https://www.ine.es/oficina_censo/).
 - **Countries with a reciprocity agreement:** citizens of countries such as the UK, Norway, Colombia or Ecuador can vote in municipal elections after a few years of legal residence, once registered.
 
-General and regional elections, like the one on 29 November 2026, are for Spanish citizens only.
+General elections, like the one on 29 November 2026, are for Spanish citizens only. So are regional elections.
 
 ::: graphic who-can-vote
 
 ## The short version
 
-You vote for a party list in your province. Seats are shared out province by province with the d'Hondt method, small provinces weigh more, and the Senate has rules of its own. Then Congress, not the voters, picks the prime minister. To see who won in 2026, what 12 parties promised and which promises could really happen, read our [ratings of the 2026 election promises](/articles/spain-election-2026-promises).
+You vote for a party list in your province. Seats are shared out province by province with the d'Hondt method, small provinces weigh more, and the Senate has rules of its own. Then Congress, not the voters, picks the prime minister. Who won in 2026? What did 12 parties promise, and which promises could really happen? Read our [ratings of the 2026 election promises](/articles/spain-election-2026-promises).
 
 Whether that's fair is an old debate in Spain. But now you know the rules. If you'd like to follow what the new parliament does in five minutes a day, in English, [Spain Daily](/subscribe) sends the news every morning for free.
 
