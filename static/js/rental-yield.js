@@ -1,5 +1,5 @@
 import { simulateProjection } from './rental-yield-calc.js'
-import { REGIONS } from './property-buying-cost-calc.js'
+import { REGIONS, newBuildTax } from './property-buying-cost-calc.js'
 import {
   sanitizeState, parseStateFromParams, stateToParams, clampField,
   DEFAULTS, FIELD_LIMITS,
@@ -93,10 +93,10 @@ function syncSeg(type) {
   })
 }
 
-// New builds pay IGIC instead of IVA in regions that define an igic_rate (Canarias).
+// New builds pay IGIC in Canarias and IPSI in Ceuta and Melilla instead of IVA.
 function syncNewBuildLabel(regionId) {
   const region = REGIONS.find(r => r.id === regionId)
-  $('f-newbuild-tax').textContent = region && region.igic_rate != null ? 'IGIC + AJD' : 'IVA + AJD'
+  $('f-newbuild-tax').textContent = `${newBuildTax(region).name} + AJD`
 }
 
 function applyVisibility(state) {

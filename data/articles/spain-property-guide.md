@@ -4,7 +4,7 @@ title: How to Buy, Own and Sell a Home in Spain: The Complete Guide
 meta_title: Buying Property in Spain in 2026: Costs, Taxes, Mortgage
 meta_description: Buying property in Spain, step by step: the real costs (8-12% on top), NIE, nota simple, arras, mortgages, ITP vs IVA, and what owning and selling cost.
 date: 2026-11-02
-updated: 2026-11-08
+updated: 2026-12-20
 author: Dmytro Shvechikov
 excerpt: Everything about property in Spain in one place: how to find a flat and check the price, which documents to look at, how contracts and mortgages work, and what buying, owning and selling cost.
 image_alt: Cover of the guide to buying a flat in Spain
@@ -434,6 +434,7 @@ The law: [Real Decreto Legislativo 1/1993 (ITPAJD)](https://www.boe.es/buscar/ac
 - **IVA 10%** On the price (4% for VPO régimen especial). You pay it to the developer with the price. A parking space and storage room sold with the flat (up to two parking spaces) are also at 10%.
 - **AJD (Actos Jurídicos Documentados)** A tax on the deed, usually 0.5% to 1.5% depending on the region (0.75% in Madrid, 1.4% in Comunitat Valenciana, 1.5% in Catalonia; the Basque Country doesn't charge it on home purchases).
 - **Canary Islands** IGIC applies instead of IVA.
+- **Ceuta and Melilla** A local tax called IPSI applies instead of IVA. On a new home it is [0.5% in Ceuta](https://www.ceuta.es/ceuta/component/jdownloads/finish/1955-mayo/22801-bocce-extra16-08-05-2025?Itemid=0) and [4% in Melilla](https://www.melilla.es/melillaportal/contenedor.jsp?codMenu=764&codMenuPN=601&codMenuSN=1&codMenuTN=182&codResi=1&codbusqueda=801&language=es&seccion=s_fdes_d4_v1.jsp).
 
 If you buy a flat in a new building from the first buyer rather than the developer, it counts as resale, and you pay ITP.
 

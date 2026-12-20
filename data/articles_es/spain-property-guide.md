@@ -4,7 +4,7 @@ title: Cómo comprar, tener y vender una vivienda en España: la guía completa
 meta_title: Comprar vivienda en España en 2026: gastos, impuestos e hipoteca
 meta_description: Comprar vivienda en España paso a paso: los gastos reales (un 8-12 % más), NIE, nota simple, arras, hipotecas, ITP o IVA, y lo que cuesta tenerla y venderla.
 date: 2026-11-02
-updated: 2026-11-08
+updated: 2026-12-20
 author: Dmytro Shvechikov
 excerpt: Todo sobre la vivienda en España en un solo sitio: cómo encontrar un piso y comprobar el precio, qué documentos mirar, cómo funcionan los contratos y las hipotecas, y cuánto cuesta comprar, tener y vender.
 image_alt: Portada de la guía para comprar un piso en España
@@ -434,6 +434,7 @@ La ley: [Real Decreto Legislativo 1/1993 (ITPAJD)](https://www.boe.es/buscar/act
 - **IVA del 10 %** Sobre el precio (4 % para VPO de régimen especial). Se lo pagas a la promotora junto con el precio. La plaza de garaje y el trastero vendidos con el piso (hasta dos plazas de garaje) también van al 10 %.
 - **AJD (Actos Jurídicos Documentados)** Un impuesto sobre la escritura, normalmente del 0,5 % al 1,5 % según la comunidad (0,75 % en Madrid, 1,4 % en la Comunitat Valenciana, 1,5 % en Cataluña; el País Vasco no lo cobra en la compra de vivienda).
 - **Canarias** Se aplica el IGIC en lugar del IVA.
+- **Ceuta y Melilla** Se aplica un impuesto local, el IPSI, en lugar del IVA. En una vivienda nueva es del [0,5 % en Ceuta](https://www.ceuta.es/ceuta/component/jdownloads/finish/1955-mayo/22801-bocce-extra16-08-05-2025?Itemid=0) y del [4 % en Melilla](https://www.melilla.es/melillaportal/contenedor.jsp?codMenu=764&codMenuPN=601&codMenuSN=1&codMenuTN=182&codResi=1&codbusqueda=801&language=es&seccion=s_fdes_d4_v1.jsp).
 
 Si compras un piso en un edificio nuevo al primer comprador y no a la promotora, cuenta como segunda mano, y pagas ITP.
 

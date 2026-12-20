@@ -3,6 +3,7 @@ export default {
   'ITP (Transfer Tax)': 'ITP (Impuesto de Transmisiones Patrimoniales)',
   'VAT (IVA)': 'IVA',
   'IGIC (Canary Islands VAT)': 'IGIC (el IVA de Canarias)',
+  'IPSI (paid instead of VAT)': 'IPSI (se paga en lugar del IVA)',
   'Stamp Duty (AJD)': 'Actos Jurídicos Documentados (AJD)',
   'Notary fees (est.)': 'Notaría (estimación)',
   'Land registry (est.)': 'Registro de la propiedad (estimación)',

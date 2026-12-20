@@ -6,7 +6,7 @@
  *
  * - Purchase taxes reuse REGIONS + calculateItpAmount from
  *   property-buying-cost-calc.js (QA 2026-09-16 table) instead of a second JSON copy.
- * - New build = IVA 10% (IGIC 7% in Canarias) PLUS AJD (the source charged IVA only).
+ * - New build = IVA 10% (IGIC 7% in Canarias, IPSI in Ceuta/Melilla) PLUS AJD (the source charged IVA only).
  * - Resident: rental-income reduction is user-selectable (art. 23.2 LIRPF after
  *   Ley 12/2023: 50% general, 60%, 70%, 90%; 100% kept for the RDL 29/2026 scale,
  *   BOE-A-2026-20823, in force since 08.10.2026,
@@ -26,7 +26,7 @@
  * Mortgage annuity, NOI, vacancy, growth, cash-on-cash, IRR bisection and ROI
  * are unchanged from the source.
  */
-import { REGIONS, IVA_RATE, calculateItpAmount } from './property-buying-cost-calc.js'
+import { REGIONS, newBuildTax, calculateItpAmount } from './property-buying-cost-calc.js'
 
 export const PROJECTION_YEARS = 50
 export const AMORTIZATION_RATE = 0.03
@@ -144,19 +144,19 @@ export function calculateIrrFromCashflows(cashflows) {
 }
 
 /**
- * Purchase tax for the region: resale ITP, or new build IVA/IGIC + AJD.
+ * Purchase tax for the region: resale ITP, or new build IVA/IGIC/IPSI + AJD.
  * Returns { purchaseTax, ivaRate, ajdRate, taxType }.
  */
 export function calculatePurchaseTax(price, region, propertyType) {
   if (!region || !(price > 0)) return { purchaseTax: 0, ivaRate: null, ajdRate: null, taxType: 'ITP' }
   if (propertyType === 'new') {
-    const ivaRate = region.igic_rate ?? IVA_RATE
+    const { name, rate: ivaRate } = newBuildTax(region)
     const ajdRate = region.ajd_standard || 0
     return {
       purchaseTax: price * ivaRate / 100 + price * ajdRate / 100,
       ivaRate,
       ajdRate,
-      taxType: region.igic_rate != null ? 'IGIC+AJD' : 'IVA+AJD',
+      taxType: `${name}+AJD`,
     }
   }
   return { purchaseTax: calculateItpAmount(price, region), ivaRate: null, ajdRate: region.ajd_standard || 0, taxType: 'ITP' }
