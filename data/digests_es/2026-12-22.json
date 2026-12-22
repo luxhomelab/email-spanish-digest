@@ -1,0 +1,155 @@
+{
+  "items": [
+    {
+      "title": "Las cotizaciones sociales cambian el 1 de enero de 2027",
+      "body": "El Real Decreto-ley 46/2026, ya publicado en el BOE, entrará en vigor el 1 de enero de 2027. Revisa las bases de cotización, el MEI y la cuota de solidaridad. Puede reducir el sueldo neto, sobre todo en los salarios más altos, aunque no en todos los casos. Los autónomos con derecho a cuota reducida seguirán pagando 80 euros.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/22/boe-confirma-cambio-cotizaciones-enero-asi-afectara-cobras-fin-mes-2078885.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "PP y Vox pactan: Congreso y Senado para los populares",
+      "body": "Es el primer acuerdo entre ambos partidos tras las elecciones del 29 de noviembre de 2026. Suman mayoría absoluta y Vox tendrá representación en las dos Mesas, aunque no se ha concretado con cuántos puestos. El PP no ha desvelado sus candidatos. Las Cortes se constituyen el 23 de diciembre de 2026, con la elección de ambas Mesas.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/pp-presidira-congreso-senado-tras-alcanzar-un-pacto-con-vox_7076226_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La vivienda, principal problema para el 55% de los españoles",
+      "body": "El 55% de los españoles ve la vivienda como el problema más grave del país, frente al 17% de los europeos, según el Eurobarómetro de otoño. Pesan el alza de precios en compra y alquiler y un parque público escaso, en torno al 2%. La compra se encareció un 12,8% interanual en el primer trimestre de 2026.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/12/22/6b290588fdddffb1468b4584.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Las ayudas por la crisis energética seguirán en enero de 2027",
+      "body": "El Gobierno en funciones aprobó el 21 de diciembre de 2026 prorrogar las ayudas durante enero; PP y Vox decidirán después si continúan. España ha destinado 12.000 millones de euros a paliar la crisis, el 0,7% del PIB, el mayor porcentaje de los países analizados por Bruegel. El cierre del estrecho de Ormuz disparó el petróleo y el gas.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Junts y PNV, cerca de prorrogar el gravamen bancario",
+      "body": "La diputación permanente del Congreso vota el 22 de diciembre de 2026 el real decreto-ley que lo prorroga un año, con 1.400 millones de recaudación prevista. A la izquierda, con 34 de 69 votos, le basta Junts o PNV. La banca lo considera inconstitucional y PP y Vox podrán derogarlo. También se decide la revalorización de las pensiones.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261222/11714349/junts-pnv-votaran-favor-prorrogar-impuesto-banca.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La residencia por arraigo supera el medio millón de personas",
+      "body": "A 30 de septiembre de 2026, 512.745 extranjeros tenían autorización por arraigo en vigor, un 36,6% más que un año antes, sin contar la regularización extraordinaria. De ellos, 343.468 estaban afiliados a la Seguridad Social, un 74% más. Trabajan sobre todo en hostelería (18%) y construcción (14%).",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-supera-medio-millon-migrantes-con-residencia-por-arraigo-tras-crecer-un-36-6-este-ano_7076417_0.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Carmen Maura recibirá el Goya de Honor 2027",
+      "body": "La Academia de Cine premia a la actriz madrileña, de 81 años, por cinco décadas de carrera y más de 150 películas. Ya ganó el Goya a la mejor actriz por títulos como «Volver» y «¡Ay, Carmela!». La gala se celebrará el 6 de febrero de 2027 en el Navarra Arena de Pamplona, y Maura también está nominada por «Calle Málaga».",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/cultura/cine/2026-12-21/la-actriz-carmen-maura-premio-goya-de-honor-2027-nunca-pense-en-que-queria-llegar-a-ningun-lado.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "El Gobierno propone el indulto parcial a García Ortiz",
+      "body": "La propuesta, elevada al Consejo de Ministros y pendiente del BOE, dejaría en un mes por cumplir la inhabilitación del ex fiscal general del Estado Álvaro García Ortiz. El Supremo lo condenó a dos años por revelar información reservada; el Ejecutivo alega que la pena podría ser desproporcionada. El efecto sería simbólico: no puede volver al cargo.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "El Tesoro prevé captar 60.000 millones netos en 2027",
+      "body": "Son 5.000 millones de euros más que en 2026, en pleno encarecimiento de la deuda: las nuevas emisiones cuestan un 3,05%, frente al 2,7% de 2025. La guerra en Irán disparó la inflación y el BCE ha subido los tipos del 2% al 2,75% en 2026. Los inversores extranjeros tienen el 51,7% de la deuda del Estado, máximo histórico.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/el-tesoro-eleva-a-60000-millones-la-emision-neta-para-2027-en-pleno-repunte-del-coste-de-la-deuda.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un décimo del Gordo deja 328.000 euros tras impuestos",
+      "body": "El décimo está premiado con 400.000 euros, pero Hacienda retiene el 20% de lo que supera los 40.000. Solo tributan los tres primeros premios de la Lotería de Navidad. Quienes comparten décimo deben cobrarlo juntos: si uno lo cobra y luego lo reparte, el dinero puede estar sujeto al impuesto de donación.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Santander rebaja a 1.730 los afectados por el ERE tecnológico",
+      "body": "La cifra es un 25% inferior a los 2.308 trabajadores planteados al inicio en sus filiales tecnológicas en España, que suman 6.577 empleados. El banco justifica el ajuste por su nueva plataforma única para todos los países. La recolocación externa se amplía de seis a 12 meses, pero CC OO ve el alcance «excesivo».",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "The Banker elige a Santander mejor banco del mundo",
+      "body": "La publicación del grupo Financial Times concede a Banco Santander el premio Global Bank of the Year 2026 por sus resultados, su rentabilidad internacional y su transformación tecnológica. La entidad ganó 14.100 millones de euros netos en 2025, un 12,1% más, y cerró el año con 180 millones de clientes, tras sumar ocho millones.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-21/cual-es-el-mejor-banco-del-mundo-en-2026-the-banker-elige-a-banco-santander.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "engagement": "¿Cómo sigues el sorteo del Gordo? A) Por televisión B) Trabajando C) Ni caso",
+  "subject": "Cotizaciones de 2027, pacto PP-Vox y ayudas energéticas",
+  "lang": "es",
+  "date": "2026-12-22",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-12-22T07:06:29.705232+00:00"
+}
