@@ -2791,9 +2791,11 @@ def attach_twin_links(lang, digests, en_digests, articles, amount_pages=None):
     Stories pair by a shared source URL (their stable identity across
     languages). 'Calculator:' lines copy the twin's calculator with an anchor
     in `lang`: STORY_TOOLS keywords and the amount regexes read English text.
-    'Explainer:' lines keep the keyword match on the translated articles
-    (attach_guides) and fall back to the twin's guide, with the translated
-    article title. digest.html localizes the URLs.
+    Each calculator is linked once per edition, as in attach_tools, also when
+    two translated stories share one twin. 'Explainer:' lines keep the keyword
+    match on the translated articles (attach_guides) and fall back to the
+    twin's guide, with the translated article title. digest.html localizes
+    the URLs.
     Run after attach_guides/attach_tools on both languages."""
     by_path = articles_by_path(articles)
     by_date = {d["date"]: d for d in en_digests}
@@ -2801,6 +2803,7 @@ def attach_twin_links(lang, digests, en_digests, articles, amount_pages=None):
         en = by_date.get(digest["date"]) or {}
         by_source = {s["url"]: item for item in en.get("stories", [])
                      for s in item.get("sources") or [] if s.get("url")}
+        used = set()  # calculators already linked in this edition
         for item in digest.get("stories", []):
             twin = next((by_source[s["url"]] for s in item.get("sources") or []
                          if s.get("url") in by_source), None)
@@ -2808,9 +2811,12 @@ def attach_twin_links(lang, digests, en_digests, articles, amount_pages=None):
             if not item.get("guide") and guide and guide["url"] in by_path:
                 item["guide"] = {"title": by_path[guide["url"]]["title"], "url": guide["url"]}
             tool = twin and twin.get("tool")
-            if not tool:
+            base = tool and (tool.get("base") or tool["url"])
+            if not tool or base in used:
                 item["tool"] = None
-            elif tool.get("base"):
+                continue
+            used.add(base)
+            if tool.get("base"):
                 text = f"{twin.get('title', '')} {twin.get('body', '')}"
                 link = _amount_page_link(text, (amount_pages or {}).get(tool["base"]), lang=lang)
                 item["tool"] = {**link, "base": tool["base"]}

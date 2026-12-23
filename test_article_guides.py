@@ -139,3 +139,18 @@ def test_twin_links_pair_by_source_and_translate_anchors():
                            "anchor": "sueldo neto con 1.200 € brutos al mes", "base": "/calculators/net-salary"}
     assert smi["guide"] == {"title": "Guía de autónomos", "url": "/articles/autonomo-taxes-spain"}
     assert other["tool"] is None and other["guide"] is None
+
+
+def test_twin_links_use_each_calculator_once_per_edition():
+    """One English story split in two in Spanish: only the first gets the line."""
+    src = [{"name": "X", "url": "https://a/1"}]
+    en = {"date": "2026-12-23", "stories": [
+        {"title": "Pension rise and bank tax", "body": "", "sources": src, "guide": None,
+         "tool": {"url": "/calculators/electricity-bill", "anchor": "check what your electricity bill should be"}}]}
+    es = {"date": "2026-12-23", "stories": [
+        {"title": "Las pensiones", "sources": src, "guide": None},
+        {"title": "La banca", "sources": src, "guide": None}]}
+    attach_twin_links("es", [es], [en], [], AMOUNTS)
+    first, second = es["stories"]
+    assert first["tool"]["url"] == "/calculators/electricity-bill"
+    assert second["tool"] is None
