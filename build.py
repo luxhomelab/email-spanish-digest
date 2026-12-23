@@ -3720,7 +3720,9 @@ def attach_twin_links(es_digests, en_digests, es_articles, amount_pages=None):
     Stories pair by a shared source URL (their stable identity across
     languages). 'Calculadora:' lines copy the twin's calculator with a
     Spanish anchor: STORY_TOOLS keywords and the amount regexes read
-    English text. 'Guía:' lines keep the Spanish keyword match
+    English text. Each calculator is linked once per edition, as in
+    attach_tools, also when two Spanish stories share one twin.
+    'Guía:' lines keep the Spanish keyword match
     (attach_guides) and fall back to the twin's guide, with the Spanish
     article title. digest.html localizes the URLs to the /es/ twins.
     Run after attach_guides/attach_tools on both languages."""
@@ -3730,6 +3732,7 @@ def attach_twin_links(es_digests, en_digests, es_articles, amount_pages=None):
         en = by_date.get(digest["date"]) or {}
         by_source = {s["url"]: item for item in en.get("stories", [])
                      for s in item.get("sources") or [] if s.get("url")}
+        used = set()  # calculators already linked in this edition
         for item in digest.get("stories", []):
             twin = next((by_source[s["url"]] for s in item.get("sources") or []
                          if s.get("url") in by_source), None)
@@ -3737,9 +3740,12 @@ def attach_twin_links(es_digests, en_digests, es_articles, amount_pages=None):
             if not item.get("guide") and guide and guide["url"] in es_by_path:
                 item["guide"] = {"title": es_by_path[guide["url"]]["title"], "url": guide["url"]}
             tool = twin and twin.get("tool")
-            if not tool:
+            base = tool and (tool.get("base") or tool["url"])
+            if not tool or base in used:
                 item["tool"] = None
-            elif tool.get("base"):
+                continue
+            used.add(base)
+            if tool.get("base"):
                 text = f"{twin.get('title', '')} {twin.get('body', '')}"
                 link = _amount_page_link(text, (amount_pages or {}).get(tool["base"]), lang="es")
                 item["tool"] = {**link, "base": tool["base"]}
