@@ -1,0 +1,179 @@
+{
+  "items": [
+    {
+      "title": "Ya son 36 los productos con pimienta contaminada",
+      "body": "La alerta por semillas tóxicas en pimienta rosa y mezclas de pimientas de Brasil alcanza ya 36 productos, de marcas como Carrefour, El Corte Inglés, Dani o Bonpreu. La Aesan pide no consumirlos y acudir de inmediato a un centro de salud si se han tomado y hay dolor abdominal, vómitos o diarrea. Sanidad no ha recibido ningún caso.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261222/11715188/son-36-productos-afectados-pimienta-contaminada-semillas-toxicas.html"
+        }
+      ],
+      "category": "health",
+      "important": true
+    },
+    {
+      "title": "El Constitucional suspende la «prioridad nacional» valenciana",
+      "body": "El Tribunal Constitucional admite el recurso del presidente del Gobierno en funciones, Pedro Sánchez, contra 16 artículos de una ley valenciana de PP y Vox. Quedan suspendidos, en principio cinco meses, salvo el de energías renovables. Uno de los suspendidos exigía al menos quince años empadronado en España para acceder a vivienda pública.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "El Congreso avala subir las pensiones un 3,5% en 2027",
+      "body": "La Diputación Permanente del Congreso convalida, con el apoyo de todos los partidos salvo Vox, el real decreto-ley que sube las pensiones un 3,5% con carácter general en 2027. Las mínimas subirán hasta un 14,2%; las no contributivas y el Ingreso Mínimo Vital, un 14,1%. También prorroga las cuotas de autónomos, por el bloqueo de su reforma.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/congreso-aprueba-subida-3-5-pensiones-prorroga-cuotas-autonomos-2027_1_13751573.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "El Congreso prorroga el impuesto a la banca",
+      "body": "La Diputación Permanente del Congreso ha convalidado cinco reales decretos-ley, entre ellos el que prorroga el impuesto a la banca, con apoyo del PNV. También salen adelante las ayudas al transporte para 2027, una rebaja fiscal a los autónomos y permisos de duelo de hasta 10 días por fallecimiento, estos últimos con la abstención del PNV.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/congreso-da-luz-verde-impuesto-banca-rebaja-fiscal-autonomos-ayudas-transporte_1_13753856.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La Renta 2027 recupera la deducción estatal por alquiler",
+      "body": "Los inquilinos que cumplan los requisitos podrán deducirse hasta 1.163 euros por alquilar su vivienda habitual en la declaración de 2027, del ejercicio 2026. La deducción, ya en vigor, se calcula sobre el 10 % del alquiler pagado, depende de la base imponible y es compatible con las ayudas autonómicas. Conviene guardar el contrato y los recibos.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/23/oficial-boe-hacienda-activa-nueva-deduccion-renta-hasta-euros-inquilinos-2079351.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Vox aplaza a enero el acuerdo con el PP",
+      "body": "El líder de Vox, Santiago Abascal, asegura que «la investidura está hecha», pero su partido sitúa el pacto programático con el PP en la primera quincena de enero de 2027. El líder del PP, Alberto Núñez Feijóo, lo esperaba para el 23 de diciembre. La fórmula de colaboración y el reparto de ministerios siguen sin cerrarse.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "El PP propone a Álvarez de Toledo para el Congreso",
+      "body": "El presidente del PP, Alberto Núñez Feijóo, ha elegido a la portavoz adjunta Cayetana Álvarez de Toledo para presidir el Congreso y al presidente del Senado en la última legislatura, Pedro Rollán, para repetir en el cargo. La votación es el 23 de diciembre de 2026: PP y Vox, con mayoría absoluta, pactaron que ambos cargos sean del PP.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-propone-cayetana-alvarez-toledo-para-presidir-congreso-pedro-rollan-para-senado_7076348_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "El Supremo confirma la condena a Rubiales por agresión sexual",
+      "body": "El Tribunal Supremo hace firme la condena al expresidente de la RFEF Luis Rubiales por el beso no consentido a la jugadora Jennifer Hermoso. Deberá pagar 10.800 euros de multa y 3.000 de indemnización, y no podrá acercarse a ella durante un año. La sentencia, con un voto particular, sienta jurisprudencia para casos similares.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "España recibe 21.300 millones del último pago europeo",
+      "body": "La Comisión Europea ha desembolsado a España 21.300 millones de euros del séptimo y último pago de los fondos europeos. Retiene una parte de lo solicitado porque no se cumplieron siete hitos y objetivos, entre ellos en energía limpia, sanidad y justicia. España tiene dos meses para alegar y aún puede cobrar todo o parte de lo retenido.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261222/11715155/bruselas-desembolsa-21-300-millones-espana-septimo-ultimo-pago-fondos-europeos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Las ONG piden recurrir el reglamento europeo de retorno",
+      "body": "Más de una treintena de ONG piden al Gobierno en funciones que recurra el reglamento ante el Tribunal de Justicia de la UE. El texto, en vigor desde el 16 de octubre de 2026, permite trasladar a personas en situación irregular a países sin vínculo con ellas. Está por ver si lo hará; el plazo vence el 29 de diciembre, ampliable al 8 de enero.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-23/las-ong-humanitarias-piden-a-sanchez-que-recurra-el-reglamento-europeo-de-retorno-que-permite-deportar-a-migrantes.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Así quedan las ayudas por hijo en 2027",
+      "body": "El Real Decreto-ley 46/2026, publicado en el BOE, fija las prestaciones por hijo desde el 1 de enero de 2027. Habrá 1.000 euros por nacimiento o adopción para familias numerosas, monoparentales o con madre o padre con discapacidad. El tope de ingresos para cobrarlos será de 15.894 euros al año; en familias numerosas parte de 23.918.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/prestaciones-seguridad-social-familias-hijos_7074216_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zapatero cierra 2026 imputado por cuatro delitos",
+      "body": "La Audiencia Nacional investiga al expresidente del Gobierno José Luis Rodríguez Zapatero por presuntos delitos de tráfico de influencias, blanqueo de capitales, fraude fiscal y contrabando. La causa abarca el rescate de Plus Ultra, de 53 millones de euros, y las joyas halladas en su despacho. Él niega las mordidas y la mediación.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ano-caida-zapatero-faro-moral-izquierda-negociador-gobierno-estar-imputado-por-cuatro-delitos_7073125_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Plus Ultra despide a casi toda su plantilla",
+      "body": "La aerolínea Plus Ultra ha comunicado un ERE que afecta a 648 trabajadores y salva a un retén de una treintena para conservar las licencias y buscar comprador. La crisis se debe al alza del combustible, la retención de ingresos por la Iata y el cierre de rutas. La empresa no puede pagar las indemnizaciones e intervendrá el Fogasa.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-22/plus-ultra-despide-a-toda-la-plantilla-y-deja-un-reten-para-preservar-las-licencias-de-vuelo-y-buscar-una-venta.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Cultura compra el legado documental de Ana María Matute",
+      "body": "El Ministerio de Cultura ha adquirido por 130.000 euros un fondo de la escritora Ana María Matute, con el manuscrito original de «Paraíso inhabitado» y más de 5.000 cartas. Hay correspondencia con autores como Vicente Aleixandre, Camilo José Cela o Carmen Martín Gaite. Parte se depositará temporalmente en la Biblioteca Nacional de España.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cultura/cinco-mil-cartas-ana-maria-matute-manuscrito-original-paraiso-inhabitado-pasan-manos-publicas_1_13752946.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "engagement": "¿Podrás aprovechar la nueva deducción por alquiler en la Renta? A) Sí B) No C) No alquilo",
+  "subject": "Pimienta contaminada, pensiones y deducción por alquiler",
+  "lang": "es",
+  "date": "2026-12-23",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-12-23T07:06:55.256152+00:00"
+}
