@@ -389,7 +389,7 @@ def language_links(lang, path=None):
 
     `href` is the page's twin when that language has one (indexed or not), else
     that language's home. `path` is the page's English path; pages without one
-    (quiz results, 404) link the homes."""
+    (search, 404) link the homes."""
     links = []
     for code, language in LANGS.items():
         target = path if path and has_twin(code, path) else "/"
@@ -1494,6 +1494,12 @@ def quiz_paths(lang="en"):
     return [f"/quiz/{q['slug']}" for q in load_quizzes(lang)]
 
 
+def quiz_flow_paths(lang="en"):
+    """English paths of the noindex pages around each quiz: signup steps and results."""
+    return [f"/quiz/{q['slug']}-{page}" for q in load_quizzes(lang)
+            for page in ["subscribed", "success"] + [f"result-{r['slug']}" for r in q.get("results", [])]]
+
+
 def load_quiz_cards(homepage=False, lang="en"):
     """Light metadata for every quiz (load_quizzes(lang)).
 
@@ -2521,7 +2527,8 @@ def render_quizzes(env, proof=None, latest_url=None, lang="en"):
             ("quiz-success.html", f"quiz/{slug}-success.html", None),
         ]
         for template_name, rel_dest, alt_path in pages:
-            output = env.get_template(template_name).render(alt_path=alt_path, **ctx)
+            output = env.get_template(template_name).render(
+                alt_path=alt_path, switch_path="/" + rel_dest[:-len(".html")], **ctx)
             dest = lang_out_dir(lang, rel_dest)
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             with open(dest, "w", encoding="utf-8") as out:
@@ -2546,6 +2553,7 @@ def render_quizzes(env, proof=None, latest_url=None, lang="en"):
                 other_quizzes=others,
                 page_lang=lang,
                 quiz_base=quiz_base,
+                switch_path=f"/quiz/{slug}-result-{result['slug']}",
             )
             dest_path = f"quiz/{slug}-result-{result['slug']}.html"
             output = result_template.render(**result_ctx)
@@ -3257,8 +3265,11 @@ def article_lastmod(article):
     return max(dates) if dates else None
 
 
-def calc_lastmod(calc, amount_page=False):
+def calc_lastmod(calc, amount_page=False, lang="en"):
     paths = CALC_SOURCES[calc] + (CALC_AMOUNT_SOURCES[calc] if amount_page else [])
+    # A language's long copy, when it is not in the shared template, counts for that language only.
+    copies = [path.replace("templates/", f"templates/calc-copy/{lang}/", 1) for path in paths if path.startswith("templates/")]
+    paths = paths + [path for path in copies if os.path.isfile(os.path.join(SCRIPT_DIR, path))]
     return git_lastmod(*paths)
 
 
@@ -3331,15 +3342,13 @@ def render_sitemap(digests, categories=(), articles=(), salary_pages=(), autonom
     urls.extend(article_sitemap_urls(articles))
     for slug in categories:
         urls.append((SITE_URL + f"/category/{slug}", category_lastmod.get(slug)))
-    calc_urls = [("/calculators/net-salary", calc_lastmod("net-salary"))]
-    calc_urls += [(path, calc_lastmod("net-salary", amount_page=True)) for path in salary_pages]
-    calc_urls.append(("/calculators/autonomo-tax", calc_lastmod("autonomo-tax")))
-    calc_urls += [(path, calc_lastmod("autonomo-tax", amount_page=True)) for path in autonomo_pages]
-    calc_urls.append(("/calculators/property-buying-cost", calc_lastmod("property-buying-cost")))
-    calc_urls.append(("/calculators/rental-yield", calc_lastmod("rental-yield")))
-    calc_urls += [(path, calc_lastmod("rental-yield", amount_page=True)) for path in rental_yield_pages]
-    calc_urls.append(("/calculators/electricity-bill", calc_lastmod("electricity-bill")))
-    urls.extend((SITE_URL + path, lastmod) for path, lastmod in calc_urls)
+    def calc_urls(lang):
+        found = [("/calculators/" + calc, calc_lastmod(calc, lang=lang)) for calc in CALC_SOURCES]
+        for calc, paths in (("net-salary", salary_pages), ("autonomo-tax", autonomo_pages), ("rental-yield", rental_yield_pages)):
+            found += [(path, calc_lastmod(calc, amount_page=True, lang=lang)) for path in paths]
+        return found
+
+    urls.extend((SITE_URL + path, lastmod) for path, lastmod in calc_urls("en"))
     # Only the canonical quiz landing page is indexable (quiz.html ships
     # index,follow). The -success / -subscribed / -result-* variants stay
     # noindex,nofollow and must never enter the sitemap.
@@ -3354,8 +3363,7 @@ def render_sitemap(digests, categories=(), articles=(), salary_pages=(), autonom
                       digest_sitemap_urls(twin["digests"], lang) + article_sitemap_urls(twin["articles"], lang)]
         lang_urls += [(f"/category/{slug}", lastmod)
                       for slug, lastmod in sorted(category_lastmods(twin["digests"]).items())]
-        # Calculators share their English twin's lastmod (same sources).
-        lang_urls += calc_urls + [(path, None) for path in quiz_paths(lang)]
+        lang_urls += calc_urls(lang) + [(path, None) for path in quiz_paths(lang)]
         urls.extend((SITE_URL + lang_path(lang, path), lastmod) for path, lastmod in lang_urls if indexable(lang, path))
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>']
@@ -3786,7 +3794,7 @@ def main():
     twins = {lang: load_twins(lang, digests, articles) for lang in TWIN_LANGS}
     for lang, twin in twins.items():
         register_twins(lang, twin["digests"], en_categories, twin["articles"], articles)
-        TWIN_PATHS[lang].update(calculator_paths() + quiz_paths(lang))
+        TWIN_PATHS[lang].update(calculator_paths() + quiz_paths(lang) + quiz_flow_paths(lang))
         # Guide lines match the translated articles' story_keywords (else the
         # English twin story's guide); calculator lines copy the twin's
         # calculator with translated anchors.

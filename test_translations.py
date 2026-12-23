@@ -241,3 +241,37 @@ def test_region_selects_are_alphabetical_in_the_page_language(pages, lang):
     if lang == "ru":
         assert labels == sorted(labels, key=lambda x: x.casefold().replace("-", " "))
         assert labels.index("Валенсийское сообщество") < labels.index("Галисия") < labels.index("Сеута") < labels.index("Эстремадура")
+
+
+@by_lang
+def test_quiz_flow_pages_switch_to_their_twins(pages, sitemap, lang):
+    """Signup steps and results: noindex, without hreflang, but the switcher keeps the reader on the page."""
+    paths = build.quiz_flow_paths(lang)
+    assert len(paths) >= 14
+    for path in paths:
+        url = SITE + build.lang_path(lang, path)
+        html = pages[lang][url]
+        assert meta(html, "robots") == ["noindex, nofollow"] and not hreflang(html) and url not in sitemap, url
+        for code in build.LANGS:
+            if code != lang:
+                assert build.lang_path(code, path) in switcher(html), url
+
+
+def test_search_is_noindex_and_crawlable(pages, sitemap):
+    """Google only sees the noindex when robots.txt lets it fetch the page."""
+    assert meta(pages["en"][SITE + "/search"], "robots") == ["noindex, nofollow"]
+    assert SITE + "/search" not in sitemap
+    assert "Disallow" not in (Path(build.SCRIPT_DIR) / "robots.txt").read_text(encoding="utf-8")
+
+
+def test_calculator_lastmod_follows_the_language_copy(monkeypatch):
+    """Editing the Russian copy dates the Russian page, not the others."""
+    monkeypatch.setattr(build, "git_lastmod", lambda *paths: paths)
+    for calc in build.CALC_SOURCES:
+        ru, en = build.calc_lastmod(calc, lang="ru"), build.calc_lastmod(calc)
+        extra = set(ru) - set(en)
+        assert len(extra) == 1 and extra.pop().startswith("templates/calc-copy/ru/calculator-"), calc
+        assert build.calc_lastmod(calc, lang="es") == en
+    for calc in build.CALC_AMOUNT_SOURCES:
+        assert any(p.startswith("templates/calc-copy/ru/") and p.endswith("-amount.html")
+                   for p in build.calc_lastmod(calc, amount_page=True, lang="ru")), calc

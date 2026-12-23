@@ -99,8 +99,8 @@ def test_es_flow_pages_are_spanish_noindex_and_link_es(dist, slug):
         assert '<html lang="es"' in html, rel
         assert 'content="noindex, nofollow"' in html, rel
         assert f'href="/es/quiz/{slug}"' in html, rel
-        # No alt_path on flow pages, so the switcher links "/" and no English quiz URL appears.
-        assert 'href="/quiz/' not in html, rel
+        # Only the language switcher links the English twin.
+        assert 'href="/quiz/' not in re.sub(r'<nav class="lang-switch".*?</nav>', "", html, flags=re.S), rel
     persona, res = next(iter(es["results"].items()))
     html = read(dist, f"es/quiz/{slug}-result-{persona}.html")
     assert f"<h1>{res['title']}</h1>" in html

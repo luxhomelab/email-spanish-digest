@@ -2,10 +2,11 @@
    code, opening a list of native names. language_links() in build.py gives one
    dict per language, in order: code ("ru"), label ("RU"), name ("Русский"),
    href (this page's twin when that language has it, else its home page) and
-   current. `alt_path` is the page's English path. A new language needs no
+   current. `alt_path` is the page's English path; noindex pages that must not
+   get hreflang from it (quiz results) set `switch_path` instead. A new language needs no
    change here or in the CSS. <details>, so it opens without JavaScript; the
    script in partials/header.html only adds the ways to close it. -#}
-{% set links = language_links(alt_path) -%}
+{% set links = language_links(alt_path or switch_path) -%}
 {% set here = links|selectattr("current")|first -%}
 <nav class="lang-switch" aria-label="{{ t('Language') }}">
  <details class="lang-drop">
