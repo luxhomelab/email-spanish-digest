@@ -1,0 +1,132 @@
+{
+  "headline": "О чём сегодня говорит вся Испания",
+  "engagement": "Вышли бы вы на всеобщую забастовку из-за стоимости жилья? A) Да B) Нет C) Возможно",
+  "date": "2026-10-03",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Конгресс отклонил декрет о жилье: защита от выселений и продление аренды отменены",
+      "body": "Конгресс проголосовал 178 голосами против 172 против королевского декрета-закона правительства о жилье; против выступили PP, Vox, Junts и UPN. Отмена декрета снимает защиту от выселений для уязвимых арендаторов, автоматическое продление истекающих договоров аренды и ограничения на покупку жилья инвестиционными фондами ниже 70% от оценочной рыночной стоимости. Декрет действовал всего 24 часа.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-congreso-rechaza-decreto-medidas-vivienda-votos-pp-vox-junts-upn-20261002153000.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/compensaciones-desahucio-alquiler-temporal-prorrogas-medidas-vivienda-decaen-no-junts_1_13555386.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Рекордные 22,4 млн застрахованных в системе социального страхования после роста в сентябре",
+      "body": "В сентябре в Испании добавилось 92 327 застрахованных в системе социального страхования (Seguridad Social) — рекорд для сентября, их общее число достигло 22 437 553. Из примерно 90 000 новых застрахованных 84 220 были иностранцами, что связано с процессом легализации мигрантов. Число зарегистрированных безработных выросло на 23 587 и достигло 2 379 505 — это минимум с сентября 2007 года.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-bate-un-nuevo-record-empleo-tras-sumar-92-300-afiliados-septiembre-mayoria-por-regularizacion-migrantes_7044005_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Санчес взвешивает досрочные выборы после провала декрета о жилье",
+      "body": "Педро Санчес проведёт выходные, анализируя провал обоих декретов о жилье и реакцию общества, прежде чем решит, назначать ли досрочные всеобщие выборы. Досрочное голосование заморозит ожидающие решения меры по жилью, ВНЖ и налогам, а также изменит законодательный график для иностранных резидентов.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-decidira-fin-semana-si-adelanta-elecciones-viendo-reaccion-calle-caida-decretos-20261002170301.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Опрос: 65% поддерживают приостановку закона о внуках (Ley de Nietos)",
+      "body": "Опрос Sigma Dos для El Mundo показал, что 65,1% согласны с предварительным решением Верховного суда о приостановке закона о внуках; среди избирателей PSOE его одобряют 45%. Приостановленный закон позволил бы потомкам испанцев, уехавших в 1936–1955 годах, подавать на гражданство и избирательные права, что потенциально добавило бы более 500 000 новых избирателей.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/10/03/6abff2f8e4d4d872598b45a8.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Отклонён налоговый план для пустующих вторых домов",
+      "body": "Королевский декрет-закон 26/2026 должен был с 2027 года изменить налогообложение пустующих вторых домов по IRPF, но 2 октября Конгресс его отклонил — изменений не будет. Владельцы продолжат платить налог с условного дохода в размере 2% от кадастровой стоимости (в некоторых случаях 1,1%) без новых надбавок к IBI.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-10-02/impuesta-pisos-vacios-segunda-residencia-1qrt_4436886/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "73% поддержали бы всеобщую забастовку из-за жилья",
+      "body": "Опрос Ateneo del Dato для El Diario показал, что 73% испанцев поддержали бы всеобщую забастовку из-за жилья, включая более 60% избирателей PP и Vox. Забастовку призвал профсоюз арендаторов Sindicato de Inquilinas; Comisiones Obreras и UGT рассматривают возможность её поддержать, а на выходные запланированы массовые акции.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/mayoria-ciudadanos-incluidos-votantes-derecha-apoyarian-huelga-general-vivienda_1_13557680.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Инфляция в еврозоне выросла до 3,8% из-за скачка цен на энергию",
+      "body": "Годовая инфляция в еврозоне в сентябре выросла до 3,8% — это максимум с сентября 2023 года, согласно предварительной оценке Евростата. Цены на энергию выросли на 18,8%, базовая инфляция достигла 2,5%. В Испании рост оказался самым большим среди крупных экономик ЕС — 4,6%, что усиливает давление на ставки ЕЦБ и Euribor.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-02/inflacion-eurozona-precios-energia-septiembre-1tps_4436870/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Новые испанские пенсионеры получают в среднем более 1 700 € в месяц",
+      "body": "Пенсионеры, оформившие пенсию в августе, начали получать в среднем 1 711,4 € в месяц, а средняя пенсия по системе в целом в сентябре составила 1 374,6 € — на 4,6% больше, чем год назад. Работники общего режима получают в среднем 1 734,7 €, а самозанятые (autónomos) — 1 062,8 €.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/02/subida-pensiones-espana-nuevos-jubilados-superaran-1700euros-media-mes-2027-2055234.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Сильный дождь оставил без занятий 400 000 школьников, 20 человек спасли",
+      "body": "Ливни в Средиземноморье выпали более 200 литров на квадратный метр, из-за чего занятия приостановлены для более чем 400 000 школьников в Валенсии. Около 20 человек спасли из автомобилей в Таррагоне и Мурсии; в Терра-де-л'Эбре вода поднялась до уровня зеркал заднего вида. Предупреждения действуют как минимум до воскресенья.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/02/las-fuertes-lluvias-hasta-200-litros-dejan-una-veintena-rescatados-mas-400-000-alumnos-sin-clase-espana-2056693.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Водители обязаны пропускать пешеходов даже без пешеходного перехода",
+      "body": "С 1 октября водители обязаны уступать дорогу пешеходам даже там, где нет пешеходного перехода, на улицах единой платформы (calles de plataforma única), где тротуар и проезжая часть находятся на одном уровне. Правило входит в Королевский декрет 518/2026, опубликованный в BOE (официальном вестнике), и включает новые правила для самокатов и мотоциклистов.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/02/oficial-vigor-gobierno-cambia-normas-conductores-deben-ceder-paso-peatones-aunque-no-haya-paso-cebra-2054062.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import jinja2
 import pytest
 
 import build
+import lang_es
 
 SITE = build.SITE_URL
 
@@ -27,23 +28,23 @@ PROOF = {"total_issues": 3, "first_issue": "October 15, 2026", "threads": 4100, 
 def site(tmp_path, monkeypatch):
     """Render the English and Spanish home pages (plus /es/subscribe) into tmp_path."""
     monkeypatch.setattr(build, "OUT_DIR", str(tmp_path))
-    monkeypatch.setattr(build, "ES_PATHS", set(build.ES_PATHS))
+    monkeypatch.setattr(build, "TWIN_PATHS", {k: set(v) for k, v in build.TWIN_PATHS.items()})
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(build.TEMPLATES_DIR), autoescape=True)
     build.register_i18n(env)
     env.globals.update(current_year=2026, asset_version="t", js_version="t", js_importmap="{}", site_url=SITE,
                        analytics_enabled=False, site_socials=[], turnstile_enabled=False, pub_date=build.pub_date,
-                       listmonk_form_action="/x", listmonk_list_uuid="u-en", listmonk_es_list_uuid="u-es")
+                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u-en", "es": "u-es", "ru": "u-ru"})
     en = [build.digest_context(_raw(d, "en")) for d in ("2026-10-17", "2026-10-16", "2026-10-15")]
     es = [build.digest_context(_raw(d, "es"), "es") for d in ("2026-10-17", "2026-10-16")]
     en_articles = build.load_articles()
     es_articles = [a for a in build.load_articles("es") if a["slug"] in {x["slug"] for x in en_articles}]
-    build.register_es_paths(es, build.collect_categories(en), es_articles, en_articles)
+    build.register_twins("es", es, build.collect_categories(en), es_articles, en_articles)
     en_html = env.get_template("index.html").render(
         latest=en[0], topics=[{"name": "Work", "slug": "work"}], faq=build.FAQ_ITEMS, proof=PROOF,
-        quizzes=[], articles=en_articles[:3], alt_path=build.es_alt_path("/"))
+        quizzes=[], articles=en_articles[:3], alt_path="/")
     (tmp_path / "index.html").write_text(en_html, encoding="utf-8")
-    build.render_es_home(env, es, es_articles, PROOF)
-    build.render_es_pages(env, PROOF)
+    build.render_lang_home(env, "es", es, es_articles, PROOF)
+    build.render_lang_pages(env, "es", PROOF, es)
     return lambda rel: (tmp_path / rel).read_text(encoding="utf-8")
 
 
@@ -77,7 +78,7 @@ def test_es_home_spanish_content_and_links(site):
     html = site("es/index.html")
     assert "Las noticias de España, cada mañana: España al Día" in html
     assert "Los alquileres siguen subiendo" in html and "17 de octubre de 2026" in html
-    assert "Preguntas frecuentes" in html and build.ES_FAQ_ITEMS[0][0] in html
+    assert "Preguntas frecuentes" in html and lang_es.FAQ_ITEMS[0][0] in html
     hrefs = _hrefs(html)
     assert {"/es/", "/es/subscribe", "/es/archive/", "/es/archive/2026-10-17", "/es/articles/"} <= hrefs
     assert {"/es/category/housing", "/es/category/work"} <= {h for h in hrefs if h.startswith("/es/category/")}
@@ -95,7 +96,7 @@ def test_es_home_json_ld(site):
     assert nodes["WebSite"]["url"] == f"{SITE}/es/" and nodes["WebSite"]["inLanguage"] == "es"
     assert nodes["Periodical"]["name"] == "España al Día" and nodes["Periodical"]["inLanguage"] == "es"
     assert nodes["FAQPage"]["inLanguage"] == "es"
-    assert nodes["FAQPage"]["mainEntity"][0]["name"] == build.ES_FAQ_ITEMS[0][0]
+    assert nodes["FAQPage"]["mainEntity"][0]["name"] == lang_es.FAQ_ITEMS[0][0]
 
 
 def test_es_home_subscribe_flow_uses_spanish_list(site):

@@ -47,14 +47,46 @@ describe('createI18n Spanish', () => {
   })
 })
 
+describe('createI18n Russian', () => {
+  const I = createI18n('ru', {
+    '{n} children': { one: '{n} ребёнок', few: '{n} ребёнка', many: '{n} детей' },
+    '{n} parents': { one: '', few: '', many: '' },
+    Empty: '',
+  })
+  it('groups thousands with a no-break space, from 1 000', () => {
+    assert.equal(I.num(300000), `300${NBSP}000`)
+    assert.equal(I.num(1500), `1${NBSP}500`)
+    assert.equal(I.num(1234.5, 2), `1${NBSP}234,50`)
+    assert.equal(I.gap, NBSP)
+  })
+  it('uses a decimal comma and no space before %', () => {
+    assert.equal(I.pct(0.077, 1), '7,7%')
+    assert.equal(I.pctOf(21, 0), '21%')
+    assert.equal(I.rawPct(7.5), '7,5%')
+  })
+  it('picks the plural form by n', () => {
+    const out = [1, 2, 5, 11, 21, 22].map(n => I.t('{n} children', { n }))
+    assert.deepEqual(out, ['1 ребёнок', '2 ребёнка', '5 детей', '11 детей', '21 ребёнок', '22 ребёнка'])
+  })
+  it('falls back to the English key while a value is empty', () => {
+    assert.equal(I.t('Empty'), 'Empty')
+    assert.equal(I.t('{n} parents', { n: 2 }), '2 parents')
+  })
+})
+
 describe('pageLang / loadDict', () => {
   it('reads <html lang>', () => {
     assert.equal(pageLang({ documentElement: { lang: 'es' } }), 'es')
     assert.equal(pageLang({ documentElement: { lang: 'es-ES' } }), 'es')
     assert.equal(pageLang({ documentElement: { lang: 'en' } }), 'en')
+    assert.equal(pageLang({ documentElement: { lang: 'ru' } }), 'ru')
     assert.equal(pageLang(undefined), 'en')
   })
-  it('loads the dictionary only on Spanish pages', async () => {
+  it('asks for the page language and survives a missing file', async () => {
+    assert.deepEqual(await loadDict('ru', async lang => ({ default: { lang } })), { lang: 'ru' })
+    assert.deepEqual(await loadDict('fr', lang => import(`../static/js/autonomo-${lang}.js`)), {})
+  })
+  it('loads no dictionary on English pages', async () => {
     let calls = 0
     const loader = async () => { calls += 1; return { default: { a: 'b' } } }
     assert.deepEqual(await loadDict('en', loader), {})
@@ -120,4 +152,23 @@ describe('Spanish calculator dictionaries', () => {
     const missing = strings.filter(s => !Object.prototype.hasOwnProperty.call(dict, s))
     assert.deepEqual(missing, [])
   })
+})
+
+// Russian dictionaries: the Spanish keys, '' until translated. A value may be
+// { one, few, many }; every form keeps the placeholders of the key.
+describe('Russian calculator dictionaries', () => {
+  for (const calc of ['electricity', 'net-salary', 'autonomo', 'property-buying-cost', 'rental-yield']) {
+    it(`${calc}-ru.js has the keys of ${calc}-es.js and keeps placeholders`, async () => {
+      const ru = (await import(`../static/js/${calc}-ru.js`)).default
+      const es = (await import(`../static/js/${calc}-es.js`)).default
+      assert.deepEqual(Object.keys(ru).sort(), Object.keys(es).sort())
+      const vars = s => (s.match(/\{\w+\}/g) || []).sort()
+      for (const [en, value] of Object.entries(ru)) {
+        if (typeof value === 'object') assert.deepEqual(Object.keys(value).sort(), ['few', 'many', 'one'], en)
+        for (const s of typeof value === 'object' ? Object.values(value) : [value]) {
+          if (s) assert.deepEqual(vars(s), vars(en), en)
+        }
+      }
+    })
+  }
 })

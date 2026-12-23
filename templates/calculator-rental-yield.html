@@ -1,10 +1,12 @@
 {% extends "base.html" %}
 {% block body_class %} class="page-calculator"{% endblock %}
 {# Shared by /calculators/rental-yield and /es/calculators/rental-yield (page_lang).
-   Short UI strings go through t() (ES_STRINGS, "ES: calculators" block in build.py);
-   the long copy (meta, FAQ, explainer) is written per language below.
+   Short UI strings go through t() (STRINGS in lang_<code>.py);
+   the long copy (meta, FAQ, explainer) is written below for en/es and in
+   calc-copy/<lang>/ for every other language.
    Region <option> labels stay {{ t("English") }}: build.py parses them (select_options). #}
 {% set es = page_lang == "es" %}
+{% if page_lang|default("en") not in ("en", "es") %}{% import "calc-copy/" ~ page_lang ~ "/calculator-rental-yield.html" as copy with context %}{% endif %}
 {% if es %}
 {% set page_title = "Calculadora de rentabilidad del alquiler " ~ calc_year ~ " | Spanified" %}
 {% set page_desc = "Calcula la rentabilidad bruta y neta de un piso en alquiler en España, el flujo de caja y la TIR tras IBI, ITP, hipoteca e impuestos. Datos de " ~ calc_year ~ "." %}
@@ -18,6 +20,11 @@
  ("¿Cómo funciona la amortización?", "Las normas fiscales (art. 14 RIRPF) permiten amortizar el edificio al 3 % anual sobre el mayor entre el coste de adquisición (precio + impuestos + gastos) y el valor catastral, sin contar el suelo. La calculadora usa (precio + impuestos de compra + gastos de compraventa) × el porcentaje de construcción, más la reforma si la hay, y limita la amortización total a esa base. El porcentaje de construcción es la parte del valor catastral que corresponde a la construcción en tu recibo del IBI (70 % por defecto). La amortización que hayas aplicado también reduce el valor de adquisición al vender, lo que aumenta la ganancia que tributa."),
  ("¿Qué precisión tienen estos resultados?", "Es un modelo orientativo, no asesoramiento fiscal. No tiene en cuenta las deducciones autonómicas, las normas locales, los convenios de doble imposición ni el detalle de tu declaración. Última revisión de los datos fiscales: octubre de 2026."),
 ] %}
+{% elif copy %}
+{% set page_title = copy.page_title %}
+{% set page_desc = copy.page_desc %}
+{% set faqs = copy.faqs %}
+{% set og_desc = copy.og_desc %}
 {% else %}
 {% set page_title = "Spain Rental Yield Calculator " ~ calc_year ~ ": Net Yield After Tax | Spanified" %}
 {% set page_desc = "Free Spain rental yield calculator: gross and net rental yield, cash-on-cash, IRR and monthly cash flow after IBI, ITP, mortgage and resident or non-resident tax. Updated for " ~ calc_year ~ "." %}
@@ -67,7 +74,7 @@
   "description": {{ page_desc|tojson }},
   "inLanguage": "{{ page_lang|default('en') }}",
   "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}},
- {"@type": "FAQPage",{% if es %} "inLanguage": "es",{% endif %} "mainEntity": [
+ {"@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %} "mainEntity": [
 {% for q, a in faqs %}  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}
 {% endfor %} ]}
 ]}
@@ -87,6 +94,7 @@
       <div class="field">
        <label for="f-regionId">{{ lbl(t('Region'), t('Your autonomous community sets the ITP transfer-tax rate (3–13%) and the AJD stamp-duty rate (0–1.5%) used for the purchase.')) }}</label>
        <select id="f-regionId">
+{% filter alphabetical %}
         <option value="andalucia">{{ t("Andalusia") }}</option>
         <option value="aragon">{{ t("Aragon") }}</option>
         <option value="asturias">{{ t("Asturias") }}</option>
@@ -106,6 +114,7 @@
         <option value="murcia">{{ t("Murcia") }}</option>
         <option value="navarra">{{ t("Navarre") }}</option>
         <option value="comunidad_valenciana">{{ t("Valencian Community") }}</option>
+{% endfilter %}
        </select>
       </div>
       <div class="field">
@@ -285,7 +294,7 @@
      </div>
 
      <div class="card burden ry-summary">
-      <p class="calc-kicker">{{ t("Over") }} <span id="r-hold-label">30</span> {{ t("years") }}</p>
+      <p class="calc-kicker" id="r-hold-label">{{ t("Over {n} years", n=30) }}</p>
       <div class="card sheet">
        <table>
         <thead><tr><th>{{ t("Item") }}</th><th class="num">{{ t("Amount") }}</th></tr></thead>
@@ -317,6 +326,7 @@
    <p>La <strong>rentabilidad bruta</strong> (alquiler ÷ precio) es la que dan los anuncios, así que sirve para comparar ofertas. No tiene en cuenta impuestos, gastos ni meses vacíos, por lo que exagera lo que te queda. La <strong>rentabilidad neta</strong> divide el alquiler tras los meses vacíos, los gastos y el impuesto sobre la renta entre todo lo que has pagado (precio, impuesto de compra, gastos de compraventa, reforma), y por eso es la cifra justa para comparar un piso en Madrid con otro en Valencia. La <strong>rentabilidad sobre lo invertido</strong> y la <strong>TIR</strong> importan cuando hay hipoteca o piensas vender: miden lo que rinde el dinero que pones de verdad, y la TIR suma la revalorización de la vivienda y el impuesto de la venta.</p>
    <p>Dos cosas son las que más mueven el resultado en España: el impuesto de compra (el ITP es del 6 % en Madrid, pero llega al 10 u 11 % en algunas comunidades) y tu residencia fiscal. Los residentes pagan IRPF tras una reducción por alquiler de vivienda habitual; los no residentes pagan un 19 % fijo (UE/EEE, sobre el rendimiento neto) o un 24 % (resto del mundo, sobre la renta bruta), así que el mismo piso puede dejar cifras muy distintas a cada propietario. Antes de comprar para alquilar, nuestra <a href="{{ lang_url('/articles/spain-property-guide') }}">guía para comprar vivienda en España</a> repasa los documentos que hay que revisar, la hipoteca, los impuestos de compra y las normas de los pisos turísticos. Y para entender por qué los alquileres siguen subiendo, lee nuestra <a href="{{ lang_url('/articles/spain-housing-crisis') }}">explicación de la crisis de la vivienda en España</a>.</p>
    <p class="src">Fuentes: BOE-A-2026-20823 (RDL 29/2026); art. 23.2 LIRPF; arts. 24.6 y 25 TRLIRNR; art. 14 RIRPF (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" target="_blank" rel="noopener">RD 439/2007</a>); criterios de la AEAT sobre la <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c04-rendimientos-capital-inmobiliario/gastos-deducibles/cantidades-destinadas-amortizacion.html" target="_blank" rel="noopener">amortización del alquiler</a> y la <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/determinacion-importe-ganancias-perdidas-patrimon-generales/derivadas-transmisiones-onerosas-lucrativas/reglas-generales-calculo.html" target="_blank" rel="noopener">ganancia patrimonial en la venta</a>; Audiencia Nacional 28.07.2025 (rec. 636/2021); escala del ahorro 2026 (guiafiscal.es). Última revisión de los datos fiscales: octubre de 2026. Esta calculadora es una simulación orientativa, no asesoramiento fiscal ni jurídico.</p>
+{% elif copy %}{{ copy.explainer() }}
 {% else %}
    <h2>Which yield number should you use?</h2>
    <p><strong>Gross yield</strong> (rent ÷ price) is what listings quote, so use it to compare ads. It ignores taxes, costs and vacancy, so it overstates what you keep. <strong>Net yield</strong> divides your rent after vacancy, running costs and income tax by everything you paid (price, purchase tax, closing costs, renovation), which makes it the fair number for comparing a flat in Madrid with one in Valencia. <strong>Cash-on-cash</strong> and <strong>IRR</strong> matter once you use a mortgage or plan to sell: they measure the return on the cash you actually put in, and IRR adds property value growth and the tax on the sale.</p>

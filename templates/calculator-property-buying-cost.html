@@ -1,9 +1,11 @@
 {% extends "base.html" %}
 {% block body_class %} class="page-calculator"{% endblock %}
 {# Shared by /calculators/property-buying-cost and /es/calculators/property-buying-cost (page_lang).
-   Short UI strings go through t() (ES_STRINGS, "ES: calculators" block in build.py);
-   the long copy (meta, FAQ, explainer) is written per language below. #}
+   Short UI strings go through t() (STRINGS in lang_<code>.py);
+   the long copy (meta, FAQ, explainer) is written below for en/es and in
+   calc-copy/<lang>/ for every other language. #}
 {% set es = page_lang == "es" %}
+{% if page_lang|default("en") not in ("en", "es") %}{% import "calc-copy/" ~ page_lang ~ "/calculator-property-buying-cost.html" as copy with context %}{% endif %}
 {% if es %}
 {% set page_title = "Gastos de compra de vivienda " ~ calc_year ~ ": ITP, IVA y AJD | Spanified" %}
 {% set page_desc = "Calcula los impuestos y gastos de comprar casa en España: ITP, IVA o IGIC y AJD, más notaría y registro, según tu comunidad autónoma. Gratis." %}
@@ -15,6 +17,11 @@
  ("¿Cuánto cuestan la notaría y el registro de la propiedad en España?", "Los aranceles notariales están regulados por el Gobierno y suelen ir de 600 € a 1.200 € según el valor de la vivienda. El registro de la propiedad cuesta de 400 € a 1.000 €. Los dos son obligatorios en cualquier compra y cuestan más o menos lo mismo en todas las comunidades."),
  ("¿Cuánto hay que sumar al precio al comprar una casa en España?", "Hay que sumar los impuestos, la notaría y el registro. En una vivienda de segunda mano de 200.000 €, son entre un 7 y un 11 % del precio en la mayoría de las comunidades. En el País Vasco son cerca del 5 %, y en Ceuta y Melilla, cerca del 4 %. En una vivienda nueva son entre un 11 y un 12 % en la mayoría de las comunidades, porque se paga un 10 % de IVA. En Canarias son cerca del 9 %, porque allí se paga un 7 % de IGIC. En Ceuta son cerca del 2 % y en Melilla, cerca del 5 %, porque allí se paga el IPSI. Ejemplo: una vivienda de 200.000 € en Madrid suma unos 13.800 € en segunda mano y unos 23.300 € si es nueva."),
 ] %}
+{% elif copy %}
+{% set page_title = copy.page_title %}
+{% set page_desc = copy.page_desc %}
+{% set og_desc = copy.og_desc %}
+{% set faqs = copy.faqs %}
 {% else %}
 {% set page_title = "Spain Property Buying Cost Calculator " ~ calc_year ~ " — ITP, IVA/IGIC & AJD by Region — Spanified" %}
 {% set page_desc = "Free Spain property buying cost calculator: estimate ITP transfer tax, IVA/IGIC and AJD stamp duty plus notary and registry fees by region. In English." %}
@@ -50,7 +57,7 @@
   "description": {{ page_desc|tojson }},
   "inLanguage": "{{ page_lang|default('en') }}",
   "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}},
- {"@type": "FAQPage",{% if es %} "inLanguage": "es",{% endif %} "mainEntity": [
+ {"@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %} "mainEntity": [
 {% for q, a in faqs %}  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}
 {% endfor %} ]}
 ]}
@@ -71,6 +78,7 @@
     <div class="field">
      <label for="f-region">{{ t("Region") }} <span class="tip" title="{{ t('Your autonomous community sets the ITP transfer-tax rate (3–13%) and the AJD stamp-duty rate (0–1.5%). Madrid and Navarre are among the cheapest at 6% ITP; Catalunya tops out at 13% on high-value resales.') }}">?</span></label>
      <select id="f-region">
+{% filter alphabetical %}
       <option value="andalucia">{{ t("Andalusia") }}</option>
       <option value="aragon">{{ t("Aragon") }}</option>
       <option value="asturias">{{ t("Asturias") }}</option>
@@ -90,6 +98,7 @@
       <option value="murcia">{{ t("Murcia") }}</option>
       <option value="navarra">{{ t("Navarre") }}</option>
       <option value="comunidad_valenciana">{{ t("Valencian Community") }}</option>
+{% endfilter %}
      </select>
      <p class="field-note">{{ t("ITP rates shown are general rates — reduced rates may apply for first homes, under-35s, families and rural areas.") }}</p>
     </div>
@@ -156,6 +165,7 @@
    <h2>Cuánto cuesta comprar vivienda en España: impuestos y gastos</h2>
    <p>En una vivienda de 200.000 €, los impuestos y gastos suman entre un 7 y un 11 % del precio si es de segunda mano. Si es nueva, entre un 11 y un 12 %. Son cifras para la mayoría de las comunidades. Si compras de segunda mano, pagas el ITP (del 3 al 13 % según la comunidad). Si compras obra nueva, pagas un 10 % de IVA (en Canarias, un 7 % de IGIC; en Ceuta y Melilla, el IPSI) más el AJD (del 0 al 1,5 %). En los dos casos pagas también la notaría y el registro de la propiedad, con precios regulados. Esta calculadora lo estima todo para cualquier comunidad de España. Para el proceso completo, del NIE y la nota simple a las arras, la hipoteca y la notaría, lee nuestra <a href="{{ lang_url('/articles/spain-property-guide') }}">guía completa para comprar vivienda en España</a>. <a href="{{ lang_url('/subscribe') }}">Recibe cada mañana las noticias de vivienda en España</a>. ¿Compras para alquilar? Calcula la rentabilidad con la <a href="{{ lang_url('/calculators/rental-yield') }}">calculadora de rentabilidad del alquiler</a>.</p>
    <p class="src">Tipos: escalas generales de ITP y AJD de cada comunidad autónoma, 2026. No incluye los tipos reducidos para primera vivienda, jóvenes y familias (mira el aviso de arriba).</p>
+{% elif copy %}{{ copy.explainer() }}
 {% else %}
    <h2>The cost of buying property in Spain: taxes and fees</h2>
    <p>On a €200,000 home, taxes and fees add about 7–11% to the price if it is a resale (second-hand). If it is new, they add about 11–12%. These figures are for most regions. On a resale you pay ITP, the transfer tax (3–13% depending on the region). On a new build you pay 10% IVA (7% IGIC in the Canary Islands, IPSI in Ceuta and Melilla) plus AJD, the stamp duty (0–1.5%). In both cases you also pay the notary and the land registry, whose fees are regulated. This calculator estimates all of this for any region in Spain. For the whole process, from the NIE and the nota simple to the arras, the mortgage and the notary, read our <a href="/articles/spain-property-guide">complete guide to buying property in Spain</a>. <a href="/subscribe">Get Spain property news in English every morning</a>. Buying to let? Work out the return with our <a href="/calculators/rental-yield">Rental Yield Calculator</a>.</p>

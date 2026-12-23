@@ -1,0 +1,145 @@
+{
+  "subject": "PP предлагает НДС 4% на новое жильё до выборов",
+  "headline": "В Испании сегодня ничего не произошло. Кроме этого.",
+  "engagement": "Отпугнут ли вас дополнительные сборы за посылки из-за пределов ЕС? A) Да B) Нет C) Зависит",
+  "date": "2026-11-02",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Пуэнте требуют отставки после катастрофы в Урде",
+      "body": "Партии, имеющие 35 из 69 мест в постоянной комиссии Конгресса, 3 ноября потребуют отставки министра транспорта Оскара Пуэнте. В катастрофе в Урде погибли 69 человек; 41 человек остаётся в больнице, поиски останков продолжаются. Правительство поддерживает министра и, как ожидается, 3 ноября одобрит королевский декрет о помощи пострадавшим.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/cifra-fallecidos-se-mantiene-69-41-heridos-siguen-hospitales-mientras-no-cesa-busqueda-restos-biologicos-los-trenes_7056066_0.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-02/la-mayoria-de-la-diputacion-permanente-del-congreso-exige-la-dimision-de-puente-por-el-accidente-de-urda.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Сбор ЕС за обработку посылок уже в силе",
+      "body": "Постоянный сбор ЕС в 2 € за обработку теперь применяется к посылкам из-за пределов ЕС, которые отправляются напрямую потребителям. Он добавляется к временной пошлине 3 € на посылки низкой стоимости, действующей с июля 2026 года. Сбор должен финансировать таможенные службы.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/11/01/entra-vigor-nueva-tasa-europea-dos-euros-pequenos-envios.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "PP предлагает снизить НДС на новое жильё до 4%",
+      "body": "Предвыборная программа PP предусматривает снижение НДС на новое жильё с 10% до 4% и ипотеку до 50 лет в отдельных случаях. Партия обещает миллион домов и отмену закона о жилье (Ley de Vivienda). Это предложения, а не закон: выборы в Испании 29 ноября.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/11/02/juan-bravo-pp-derogara-toda-intervencion-gobierno-sobre-vivienda.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Самозанятые всё ещё ждут ставок взносов на 2027 год",
+      "body": "Реформа взносов для самозанятых (autónomos) заблокирована, и 3,5 млн человек не знают, сколько будут платить в 2027 году. Правительство заморозило ставки на 2026 год после критики предложенного роста. Переговоры теперь ждут следующего правительства после выборов 29 ноября.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-autonomos-afrontan-2027-con-reforma-sistema-cotizacion-bloqueada_7055925_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Судья отправил подозреваемого в мародёрстве в Барселоне в тюрьму",
+      "body": "Судья отправил в тюрьму 18-летнего парня за предполагаемую роль в организации мародёрства в Барселоне 24 октября, когда разграбили около 30 магазинов и задержали 133 человека. Усиленные меры полиции предотвратили повторные инциденты 31 октября. 1 ноября полиция во Фуэнхироле задержала двух молодых людей за призывы к мародёрству.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-11-01/el-juez-envia-a-prision-a-un-detenido-en-barcelona-como-ideologo-de-blocus.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Договоры становятся короче, несмотря на трудовую реформу",
+      "body": "Средняя длительность договоров сократилась с 54 до 45 дней в 2021–2026 годах, говорится в отчёте профсоюза USO. Доля бессрочных договоров выросла с 10,6% до 42% от всех подписанных, но 21% договоров длятся неделю или меньше. Согласованный рост зарплат на 17,89% не угнался за накопленной инфляцией в 25,9%.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/01/6ae490d121efa051508b45b5.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Исторический магазин Fargas в Барселоне откроется 5 ноября",
+      "body": "Чемпион World Chocolate Masters Ллюк Крусельяс взял в управление магазин Fargas в Готическом квартале Барселоны. Магазин откроется в четверг, 5 ноября, сохранив защищённые деревянные прилавки, старую мельницу и шоколад, изготовленный на каменных жерновах. Действующая аренда даёт этому историческому бизнесу 10 лет стабильности.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/gastronomia/2026-11-02/lluc-crusellas-salva-la-chocolateria-fargas-de-barcelona-a-punto-de-cumplir-200-anos.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Работодатели хотят вернуть увольнение за прогулы",
+      "body": "Организация работодателей CEOE хочет, чтобы правительство вернуло увольнение за прогулы, и призывает срочно заняться ростом больничных. Переговоры с министерством социального страхования не продвинулись, переговоры с профсоюзами застопорились. Тем временем металлургический сектор сокращает доплаты к больничным.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/02/metal-recorta-complementos-bajas-laborales-ceoe-despido-absentismo-2064954.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Планируемые правила питания изменят меню в больницах",
+      "body": "Совет министров должен 3 ноября одобрить королевский декрет о более здоровом питании в больницах, домах престарелых, яслях и госучреждениях. Торговые автоматы должны будут содержать не менее 70% здоровых продуктов; в меню появятся фрукты и овощи каждый день. Правила вступят в силу через год после публикации в BOE (официальном вестнике государства).",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-11-02/consumo-prohibe-que-los-hospitales-y-escuelas-infantiles-sirvan-alimentos-grasientos-o-muy-azucarados-a-ninos-y-adolescentes.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Всеобщая забастовка из-за жилья назначена на 11 ноября",
+      "body": "Всеобщая забастовка из-за жилья назначена на 11 ноября, накануне всеобщих выборов в Испании 29 ноября. Видеоразбор El País помещает её в более широкий цикл протестов.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/videos/estaba-yo-pensando/2026-11-02/una-huelga-general-en-tiempos-de-quemar-contenedores.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Валенсийский скульптор Мигель Наварро умер в 81 год",
+      "body": "Скульптор Мигель Наварро, известный такими работами, как El Parotet и La Pantera Rosa, умер 1 ноября в возрасте 81 года. В 1986 году он получил национальную премию Испании в области изобразительных искусств. Прощание пройдёт 2 ноября в его музее в Мислате.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/cultura/muere-miquel-navarro-premio-nacional-artes-plasticas-escultor-valenciano-reconocido_1_13630586.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

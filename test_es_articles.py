@@ -20,17 +20,17 @@ def site(tmp_path_factory):
     mp = pytest.MonkeyPatch()
     mp.setattr(build, "OUT_DIR", str(out))
     mp.setattr(build, "ARTICLES_DIR", str(out / "articles"))
-    mp.setattr(build, "ES_PATHS", set(build.ES_PATHS))
+    mp.setattr(build, "TWIN_PATHS", {k: set(v) for k, v in build.TWIN_PATHS.items()})
     mp.setattr(build, "_election_cache", None)
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(build.TEMPLATES_DIR), autoescape=True)
     build.register_i18n(env)
     env.globals.update(current_year=2026, asset_version="t", js_version="t", js_importmap="{}", site_url=SITE,
                        analytics_enabled=False, site_socials=[], turnstile_enabled=False, pub_date=build.pub_date,
-                       listmonk_form_action="/x", listmonk_list_uuid="u-en", listmonk_es_list_uuid="u-es",
+                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u-en", "es": "u-es", "ru": "u-ru"},
                        video_embed=build.video_embed)
     en = build.load_articles()
     es = build.load_articles("es")
-    build.register_es_paths([], None, es, en)
+    build.register_twins("es", articles=es, en_articles=en)
     for articles, lang in ((en, "en"), (es, "es")):
         build.render_articles_list(env, articles, lang=lang)
         build.render_article_pages(env, articles, lang=lang)
@@ -140,25 +140,27 @@ def test_es_graphics_are_spanish(site):
     assert "Our assessment" not in election and "Nuestra valoración." in election
 
 
-def test_every_graphic_has_a_spanish_copy_with_the_same_markup():
+@pytest.mark.parametrize("lang", build.TWIN_LANGS)
+def test_every_graphic_has_a_translated_copy_with_the_same_markup(lang):
     def tags(s):
         s = re.sub(r"\{#.*?#\}", "", s, flags=re.S)
         return [re.sub(r'\s(?:title|aria-label|alt|placeholder|href|data-[a-z-]+)="[^"]*"', "", t)
-                for t in re.findall(r"<[^>]+>", s)]
+                for t in re.findall(r"<[^>]+>", s) if t != "<br>"]  # line breaks follow the text
     for en_path in glob.glob(os.path.join(build.ARTICLE_GRAPHICS_DIR, "*", "*.html")):
-        es_path = os.path.join(os.path.dirname(en_path), "es", os.path.basename(en_path))
+        es_path = os.path.join(os.path.dirname(en_path), lang, os.path.basename(en_path))
         assert os.path.isfile(es_path), es_path
         with open(en_path, encoding="utf-8") as a, open(es_path, encoding="utf-8") as b:
             assert tags(a.read()) == tags(b.read()), es_path
 
 
-def test_spanish_election_data_matches_english(monkeypatch):
+@pytest.mark.parametrize("lang, day", [("es", "29 de noviembre de 2026"), ("ru", "29 ноября 2026 года")])
+def test_translated_election_data_matches_english(monkeypatch, lang, day):
     monkeypatch.setattr(build, "_election_cache", None)
-    en, es = build.load_election_2026(), build.load_election_2026("es")
+    en, twin = build.load_election_2026(), build.load_election_2026(lang)
     assert [(p["id"], p["f"], p["t"], p["n"], [s["u"] for s in p["s"]]) for p in en["promises"]] == \
-           [(p["id"], p["f"], p["t"], p["n"], [s["u"] for s in p["s"]]) for p in es["promises"]]
-    assert all(a["title"] != b["title"] for a, b in zip(en["promises"], es["promises"]))
-    assert es["election_display"] == "29 de noviembre de 2026"
+           [(p["id"], p["f"], p["t"], p["n"], [s["u"] for s in p["s"]]) for p in twin["promises"]]
+    assert all(a["title"] != b["title"] for a, b in zip(en["promises"], twin["promises"]))
+    assert twin["election_display"] == day
 
 
 def test_es_articles_list(site):
@@ -173,7 +175,7 @@ def test_es_articles_list(site):
 
 
 def test_sitemap_alternates_for_articles(monkeypatch):
-    monkeypatch.setattr(build, "ES_PATHS", {"/articles/how-spain-votes"})
+    monkeypatch.setattr(build, "TWIN_PATHS", {"es": {"/articles/how-spain-votes"}, "ru": set()})
     for url in (f"{SITE}/articles/how-spain-votes", f"{SITE}/es/articles/how-spain-votes"):
         links = build.sitemap_hreflang(url)
         assert f'hreflang="es" href="{SITE}/es/articles/how-spain-votes"' in links

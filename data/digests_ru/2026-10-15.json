@@ -1,0 +1,180 @@
+{
+  "headline": "В Испании сегодня ничего не произошло. Кроме этого.",
+  "engagement": "Скидка на топливо 20 центов сохранится до ноября. Вы стали меньше ездить? A) Да B) Нет C) Нет машины",
+  "date": "2026-10-15",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Правительство: пересмотреть дела по закону о внуках невозможно",
+      "body": "Правительство заявляет, что не может выполнить решение Верховного суда о пересмотре более 160 000 дел о гражданстве, выданном по закону о внуках до выборов. 76 000 дел в цифровом виде, а 80 000 бумажных дел в консульствах требуют ручной проверки, что делает своевременный пересмотр невозможным, сообщает El Diario. Жители, чьи документы остаются непроверенными, могут лишиться права голоса.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-ve-imposible-cumplir-auto-supremo-revisar-mano-80-000-expedientes-ley-nietos_1_13584531.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Рекорд: 3 635 979 иностранных застрахованных в социальном страховании Испании",
+      "body": "Число иностранных застрахованных в социальном страховании достигло рекордных 3 635 979 человек в сентябре: на 84 220 больше, чем в августе, и на 17,7% больше в годовом выражении. Иностранные работники теперь составляют 16,2% всех застрахованных. Всего 421 306 человек зарегистрировались через чрезвычайную регуляризацию, из них 326 256 — в общем режиме (Régimen General) и 22 681 — самозанятые (autónomos).",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/regularizacion-conduce-empleo-extranjero-un-nuevo-record-septiembre-tras-sumar-84-200-cotizantes_7048590_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Налоговые льготы для аренды обойдутся в 1 200 млн €; арендодатели сняли с рынка 4 235 квартир",
+      "body": "Правительство оценивает, что запланированные налоговые льготы по подоходному налогу для собственников, сдающих жильё ниже рыночной цены, и для арендаторов с доходом до 33 000 € обойдутся в 1 200 млн €. Частично их компенсирует 230 млн € от повышения НДС на туристические квартиры до 10%. За десять дней собственники сняли с рынка аренды 4 235 жилых единиц и заблокировали 1 523 сделки, ссылаясь на правовую неопределённость.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-preve-coste-1-200-millones-bonificaciones-caseros-e-inquilinos-recaudar-200-iva-pisos-turisticos_1_13576221.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/15/los-pequenos-propietarios-reaccionan-los-decretos-retiran-mas-4-200-pisos-mercado-alquiler-2059467.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Покупки жилья иностранными нерезидентами упали на 18%, но цены остаются высокими",
+      "body": "Иностранные нерезиденты купили 22 940 жилых объектов в Испании в первом полугодии 2026 года — на 18% меньше, чем годом ранее, и это самый низкий показатель с пандемии. Они платили в среднем на 77% больше, чем испанские покупатели. Валенсийское сообщество обеспечило 40,3% сделок, за ним следуют Андалусия и Канарские острова.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/compra-vivienda-por-extranjeros-que-viven-fuera-pais-cae-un-18-aunque-pagan-precios-un-77-mas-alto-que-los-espanoles_7048693_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "IPC в сентябре подтверждён на уровне 4,9%; скидка на топливо сохранится до ноября",
+      "body": "INE подтвердил, что IPC в сентябре закрылся на уровне 4,9%, на шесть десятых выше, чем в августе, из-за роста цен на бензин. Правительство сохранит скидку на топливо 20 центов за литр до ноября, вместо того чтобы сократить её до 13 центов, как планировалось.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ine-confirma-ipc-cerro-4-9-septiembre-mantiene-rebaja-20-centimos-gasolina-diesel-noviembre_1_13583669.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "США предлагают сбор 180 000 € за каждое испанское судно",
+      "body": "Федеральная морская комиссия США пришла к выводу, что Испания применяет ограничительные портовые практики в отношении судов под флагом США, и предложила сбор 200 000 долларов (180 000 €) за рейс для испанских судов. Также предложены ограничения на импорт испанских товаров. Предложение передано администрации Трампа.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-eeuu-acusa-espana-danar-comercio-maritimo-propone-tasa-180000-euros-todo-barco-espanol-20261014190034.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Carrefour передал Cruz Roja школьные принадлежности на 297 482 €",
+      "body": "Carrefour и его Solidarity Foundation передали Испанскому Красному Кресту (Cruz Roja Española) школьные принадлежности на 297 482 € в рамках кампании «Vuelta al Cole Solidaria». Помощь получат более 10 000 детей из уязвимых семей в 47 провинциях и двух автономных городах в этом учебном году.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/sociedad/2026-10-14/carrefour-cruz-roja-material-escolar-1hms-1svm_4444742/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Клиенты на регулируемом газе должны вернуть разницу с процентами",
+      "body": "Правительство ограничило рост регулируемого газового тарифа (TUR) примерно до 15%, не допустив повышения более чем на 45% для около 3,1 млн потребителей. Разница между фактическими и применёнными затратами останется нерешённой и должна быть возвращена позже с процентами.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/14/ya-oficial-hogares-tarifa-regulada-gas-tendran-devolver-intereses-parte-ayuda-recibido-marzo-2058156.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Пять ошибок, из-за которых самозанятые могут переплатить налоги",
+      "body": "Налоговый консультант Хосе Мануэль Орта предупреждает, что самозанятым (autónomos) стоит проверить доходы, расходы, счета, амортизацию и остатки до 31 декабря, чтобы не переплатить налоги. Несверенные счета, пропущенные вычитаемые убытки или плохой учёт запасов могут увеличить налоговый счёт за 2026 год.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/errores-pueden-hacer-autonomo-pague-mas-impuestos_7048595_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Государственный план жилья: помощь с арендой до 50% для семей",
+      "body": "Региональные программы Plan Estatal de Vivienda могут компенсировать до 50% ежемесячной аренды для домохозяйств с детьми или иждивенцами, а не обычные 40%. Помощь обычно составляет от 300 до 450 € в месяц, а арендная плата, как правило, не должна превышать 600–900 € в месяц.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hasta-50-alquiler-jovenes-hijos-solicitar-ayuda-plan-estatal-vivienda_7045867_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Пенсионеры со стажем 40 лет требуют закона до выборов",
+      "body": "Пенсионеры со стажем более 40 лет, но с урезанными пенсиями из-за коэффициентов досрочного выхода на пенсию, добиваются закона об отмене этих уменьшений до выборов. Один житель Барселоны вышел на пенсию в 61 год с урезанием на 27%. Это требование остаётся невыполненным.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-jubilados-con-40-anos-cotizados-pension-reducida-quieren-que-su-ley-se-apruebe-antes-las-elecciones-podria-vivir-mas-holgada_7047190_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Частное медицинское страхование приближается к 14,6 млн клиентов",
+      "body": "По итогам первого полугодия 2026 года частным медицинским страхованием застраховано 14,62 млн человек, примерно на 300 000 больше, чем годом ранее. Объём страховых премий достиг 7 200 млн €, рост составил 7,4%. Цены выросли более чем на 67% с 2020 года, а страховщики с 1 января пересмотрят премии по полисам.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/seguro-salud-polizas_7048776_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "До 10 000 € налоговой экономии при годовой декларации (Renta) за 2027 год",
+      "body": "TaxDown и Roams перечислили 20 мер, которые могут снизить налог на доходы за 2027 год, потенциально экономя до 10 000 €. Среди них гибкие льготы от работодателя, пожертвования с вычетом 80%, взносы на пенсию до 1 500 € и вычеты для электромобилей.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trucos-ahorrar-euros-proxima-declaracion-renta_7048738_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Аудиозаписи: солдаты хвастаются избиениями мигрантов в Сеуте",
+      "body": "El Diario опубликовал аудиозаписи, на которых как минимум трое испанских военных, дежуривших в Сеуте, описывают нападения на мигрантов и смеются над унизительным обращением. Разговор состоялся в ночь с 21 на 22 сентября. Amnesty International сообщила о пытках со стороны военнослужащих испанских вооружённых сил.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/audios-militares-presumen-risas-palizas-migrantes-ceuta-guantes-mola_1_13586164.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

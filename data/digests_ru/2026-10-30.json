@@ -1,0 +1,129 @@
+{
+  "subject": "ЕЦБ сохранил ставку 2,5%, но повышение в декабре вероятно",
+  "headline": "В Испании сегодня ничего не произошло. Кроме этого.",
+  "engagement": "Для поездок по Испании что вы предпочитаете? A) Поезд B) Автобус C) Машину",
+  "date": "2026-10-30",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Урда: компенсации, выводы и давление на министра",
+      "body": "Обязательная страховка покрывает 72 121 € за каждую смерть и 2 400–84 000 € за травмы после катастрофы в Урде, в которой уже погибли 69 человек. Выплаты должны быть произведены менее чем через три месяца. Следователи оценивают скорость столкновения в 160–200 км/ч после сбоя сигнализации. Министр транспорта Оскар Пуэнте столкнулся с требованиями об отставке и выступит в Конгрессе 3 ноября.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261029/11671580/primer-informe-senala-ave-choco-iryo-velocidad-160-200-km-h.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/30/pedro-sanchez-elude-cese-oscar-puente-pese-presion-creciente-sus-propios-aliados-2064234.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-30/hasta-84000-euros-para-victimas-con-graves-secuelas-asi-seran-las-indemnizaciones-por-la-tragedia-ferroviaria.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-congreso-pone-fecha-comparecencia-puente-accidente-urda-noviembre-20261029180346.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "ЕЦБ сохранил ставки, но намекнул на повышение в декабре",
+      "body": "ЕЦБ оставил ставки на уровне 2,5% 29 октября, поскольку рост доходности облигаций уже ужесточил условия заимствования. Президент ЕЦБ Кристин Лагард намекнула на вероятное повышение в декабре, но сказала, что у банка нет фиксированного плана. Инфляция в сентябре составила 3,8% при цели 2%.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/2026/10/29/bce-deja-tipos-2-5-presion-mercado-deuda.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Забастовки Renfe 10–12 ноября",
+      "body": "Профсоюз машинистов Semaf объявил полную забастовку Renfe 10 ноября и частичные остановки 12 ноября — вокруг всеобщей забастовки 11 ноября. Пассажиры столкнутся с тремя днями сбоев. Semaf говорит, что переговоры о безопасности зашли в тупик; Renfe утверждает, что выполнила свои обязательства.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/29/los-maquinistas-convocan-dos-nuevas-jornadas-huelga-renfe-para-10-12-noviembre-2064199.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Бюджет 2023 года, продлённый три раза, тормозит инфраструктуру",
+      "body": "Испания по-прежнему работает по государственному бюджету 2023 года после трёх продлений. Бывший председатель Счётной палаты Мария Хосе де ла Фуэнте говорит, что это сдерживает модернизацию инфраструктуры и ремонт, поскольку финансирование не покрывает растущие расходы. По её словам, неопределённость с госинвестициями также мешает региональным и местным властям планировать работу.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/10/30/ausencia-presupuestos-generales-castiga-inversion-infraestructuras.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "15 лет стажа дают право на пенсию по старости",
+      "body": "По действующим правилам 15 лет стажа дают право на пенсию в размере 50% от регулируемой базы, с выходом на пенсию в 66 лет и 10 месяцев. В 2026 году доплаты с учётом доходов могут довести ежемесячную выплату до 1 256,60 € при наличии супруга на иждивении, 936,20 € для одиночного домохозяйства или 888,70 € без супруга на иждивении.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/30/seguridad-social-confirma-aquellos-hayan-cotizado-15-anos-podran-cobrar-pension-minima-888-euros-cambia-edad-jubilacion-2027-2062737.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Уход Лагард открывает гонку за пост главы ЕЦБ",
+      "body": "Кристин Лагард покинет пост президента ЕЦБ 7 февраля, почти за девять месяцев до окончания срока. Бывший глава Банка Испании Пабло Эрнандес де Кос и бывший глава центробанка Нидерландов Клаас Кнот лидируют в гонке за преемство. По мнению экспертов, их шансы почти равны.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-29/christine-lagarde-dejara-la-presidencia-del-bce-el-7-de-febrero-y-abre-la-carrera-por-su-sucesion.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Сарагоса стала Европейской зелёной столицей 2028 года",
+      "body": "Европейская комиссия назвала Сарагосу Европейской зелёной столицей 2028 года. Мэр Натализа Чуэка говорит, что награда признаёт десятилетия местной климатической политики. Электробусы составляют 60% городского парка, а 250 000 деревьев высажены в рамках цели в 700 000. Программа 2028 года будет сосредоточена на борьбе с изменением климата и адаптации к нему.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-10-30/natalia-chueca-alcaldesa-de-zaragoza-todos-vivimos-las-consecuencias-del-cambio-climatico-y-negar-la-obviedad-tiene-poco-recorrido.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Ограничения на покупку жилья в Каталонии ещё обсуждаются",
+      "body": "Каталонский законопроект всё ещё на стадии поправок; пленарное голосование ожидается в декабре. Предложенные Comuns изменения освободили бы от ограничений на покупку владельцев менее пяти жилых объектов в зонах с напряжённым рынком жилья. Региональное правительство пока не согласовало это и хочет регулировать жилое использование, а не продажи.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-10-30/comuns-suaviza-su-ley-contra-la-compra-especulativa-para-los-pequenos-propietarios-pero-rechaza-el-plan-del-govern.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Милей может приехать на саммит в Мадрид 4 ноября",
+      "body": "Президент Аргентины Хавьер Милей планирует приехать на Ибероамериканский саммит в Мадриде 4–5 ноября, сообщают источники аргентинского правительства, с оговоркой о официальном подтверждении. В саммите участвуют лидеры 22 стран. Этот визит последует за оскорблениями в адрес премьер-министра Педро Санчеса во время его недавнего визита в Мадрид.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/argentina/2026-10-30/milei-vuelve-a-espana-despues-de-sacudir-la-campana-con-sus-insultos-a-pedro-sanchez.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

@@ -15,7 +15,7 @@ related: /calculators/autonomo-tax, /calculators/net-salary, /articles/spain-pro
 
 Te has hecho freelance en España, quizá con el visado de nómada digital. Ahora eres *autónomo*. ¿Cuánto te queda de verdad de cada euro?
 
-La respuesta corta: una diseñadora autónoma en Madrid que factura **40.000 €** en 2026 y gasta **8.000 €** en el negocio se queda con unos **22.400 €**. Alrededor de **5.100 €** van a la Seguridad Social y **4.450 €** al IRPF. Esta guía explica adónde va cada uno de esos euros y por qué, con las cifras de 2026: los tramos de la cuota, cómo se calcula el IRPF, el IVA, qué puedes deducir, los modelos y las fechas. Puedes hacer tus propias cuentas en nuestra [calculadora de impuestos para autónomos](/calculators/autonomo-tax), gratuita, mientras lees.
+La respuesta corta: una diseñadora autónoma en Madrid que factura **40.000 €** en 2026 y gasta **8.000 €** en el negocio se queda con unos **22.800 €**. Alrededor de **5.100 €** van a la Seguridad Social y **4.080 €** al IRPF. Esta guía explica adónde va cada uno de esos euros y por qué, con las cifras de 2026: los tramos de la cuota, cómo se calcula el IRPF, el IVA, qué puedes deducir, los modelos y las fechas. Puedes hacer tus propias cuentas en nuestra [calculadora de impuestos para autónomos](/calculators/autonomo-tax), gratuita, mientras lees.
 
 ::: video fvvdUkobE9I
 
@@ -192,7 +192,7 @@ La misma autónoma con otros niveles de rendimiento, en Madrid, en 2026. La part
 
 ::: graphic levels
 
-El primer año, la tarifa plana cambia mucho las cosas con ingresos pequeños: con 15.000 € de rendimiento, la cuota baja de 3.212 € a 1.064 € y a la autónoma le quedan 12.567 € en lugar de 10.806 €.
+El primer año, la tarifa plana cambia mucho las cosas con ingresos pequeños: con 15.000 € de rendimiento, la cuota baja de 3.212 € a 1.064 € y a la autónoma le quedan 12.710 € en lugar de 10.912 €.
 
 Tu propia cifra, con tu comunidad, tu familia y tu primer año: [calculadora de impuestos para autónomos](/calculators/autonomo-tax). También hay páginas ya hechas para cantidades habituales, como [30.000 €](/calculators/autonomo-tax-30000-euros), [50.000 €](/calculators/autonomo-tax-50000-euros) o [3.000 € netos al mes](/calculators/autonomo-take-home-3000-euros-per-month).
 
@@ -246,7 +246,7 @@ Una de las mejores ventajas fiscales de un autónomo: un plan de pensiones priva
 - **1.500 €** En cualquier *plan de pensiones individual*.
 - **4.250 € más** En un plan pensado para autónomos, el *plan de pensiones de empleo simplificado* (PPES), que ofrecen bancos y gestoras desde 2023.
 
-Hay un límite: la reducción no puede superar **el 30 % de la suma de tus rendimientos netos del trabajo y de actividades económicas**. Con 15.000 € de rendimiento, eso te limita a unos 3.400 €.
+Hay un límite: la reducción no puede superar **el 30 % de la suma de tus rendimientos netos del trabajo y de actividades económicas**. Con 15.000 € de rendimiento, eso te limita a unos 3.180 €.
 
 Ahorras a tu tipo más alto. Para nuestra diseñadora en Madrid, con 24.186 € de base imponible, aportar los 5.750 € completos le baja el IRPF unos **1.530 €**. Con 60.000 € de rendimiento, donde el tipo marginal ronda el 36 %, ahorra unos **2.060 €** al año.
 

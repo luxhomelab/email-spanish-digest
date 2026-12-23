@@ -1,32 +1,25 @@
-"""Internal-link audit over a full build. Hard rule: /es/ pages never link
-an English page (only hreflang alternates and the language switcher may),
-every /es/ URL resolves with its #anchor, English pages never link into /es/,
-and Spanish pages carry the same suggestion blocks as their English twins."""
+"""Internal-link audit over a full build. Hard rule: translated pages (/es/,
+/ru/) never link an English page (only hreflang alternates and the language
+switcher may), every such URL resolves with its #anchor, English pages never
+link into a translation, and translated pages carry the same suggestion blocks
+as their English twins."""
 import html
 import json
 import re
-import subprocess
-import sys
 from collections import Counter
-from pathlib import Path
 from urllib.parse import urldefrag, urlsplit
 
 import pytest
 
-ROOT = Path(__file__).parent
+import build
+
+by_lang = pytest.mark.parametrize("lang", build.TWIN_LANGS)
+
 SITE = "https://spanified.com"
 ASSET_RE = re.compile(r"\.(css|js|json|png|jpe?g|webp|svg|ico|xml|txt|mp3|woff2?|pdf|webmanifest)$", re.I)
 HREF_RE = re.compile(r"""<a\b[^>]*?\shref\s*=\s*(?:"([^"]*)"|'([^']*)')[^>]*>""", re.I | re.S)
 ID_RE = re.compile(r"""\sid\s*=\s*(?:"([^"]*)"|'([^']*)')""", re.I)
 SWITCH_RE = re.compile(r"""<nav\b[^>]*lang-switch[^>]*>.*?</nav>""", re.S | re.I)
-
-
-@pytest.fixture(scope="module")
-def dist(tmp_path_factory):
-    out = tmp_path_factory.mktemp("dist")
-    subprocess.run([sys.executable, str(ROOT / "build.py"), "--out", str(out)], cwd=ROOT, check=True,
-                   capture_output=True)
-    return out
 
 
 def url_to_file(dist, path):
@@ -81,7 +74,7 @@ def pages(dist, sub):
         if rel.endswith("index"):
             rel = rel[:-5]
         path = "/" + rel.strip("/")
-        if sub == "" and (path == "/es" or path.startswith("/es/")):
+        if sub == "" and is_translated(path):
             continue
         yield path, f
 
@@ -103,8 +96,12 @@ JS_PATH_RE = re.compile(r"""["'`](/[^"'`\s]*|https://spanified\.com[^"'`\s]*)["'
 EMBEDDED_URL_RE = re.compile(r"""\]\((/[^)\s]*|https://spanified\.com[^)\s]*)\)|(https://spanified\.com[^\s"')\]]*[^\s"')\].,;:!?])""")
 
 
-def is_es(path):
-    return path == "/es" or path.startswith("/es/")
+def in_lang(path, lang):
+    return path == f"/{lang}" or path.startswith(f"/{lang}/")
+
+
+def is_translated(path):
+    return any(in_lang(path, lang) for lang in build.TWIN_LANGS)
 
 
 def json_strings(node, key=""):
@@ -151,9 +148,10 @@ def internal_urls(text, page_path):
                 yield f"<{name} {m.group(1)}>", *n
 
 
-def test_spanish_pages_never_link_english(dist):
-    """Hard rule: no English internal URL anywhere on /es/ pages (noindex
-    flow pages included), and every /es/ URL resolves, #anchors included."""
+@by_lang
+def test_translated_pages_never_link_english(dist, lang):
+    """Hard rule: no URL of another language anywhere on /<lang>/ pages (noindex
+    flow pages included), and every /<lang>/ URL resolves, #anchors included."""
     problems = Counter()
     examples = {}
     ids_cache = {}
@@ -167,15 +165,15 @@ def test_spanish_pages_never_link_english(dist):
             ids_cache[f] = ids_of(f.read_text(encoding="utf-8"))
         return ids_cache[f]
 
-    for f in sorted((dist / "es").rglob("*.html")):
+    for f in sorted((dist / lang).rglob("*.html")):
         src = page_path_of(f, dist)
         for where, path, frag in internal_urls(f.read_text(encoding="utf-8"), src):
-            if not is_es(path):
-                fail(f"English URL in {where}", src, path)
+            if not in_lang(path, lang):
+                fail(f"foreign URL in {where}", src, path)
                 continue
             target = url_to_file(dist, path)
             if target is None:
-                fail(f"broken /es URL in {where}", src, path)
+                fail(f"broken URL in {where}", src, path)
             elif frag and where not in ("script", "json-ld @id") and frag not in page_ids(target):
                 fail(f"missing anchor in {where}", src, f"{path}#{frag}")
     assert not problems, "\n".join(f"{k}: {n}\n  " + "\n  ".join(examples[k][:15]) for k, n in problems.items())
@@ -197,7 +195,7 @@ def test_guard_catches_english_urls():
 <iframe src="/calculators/net-salary"></iframe><img src="/static/img/x.png">
 <script>location.assign('/archive/')</script>
 <a href="/es/archive/">ok</a></body></html>"""
-    found = sorted((w, p) for w, p, _ in internal_urls(page, "/es/x") if not is_es(p))
+    found = sorted((w, p) for w, p, _ in internal_urls(page, "/es/x") if not in_lang(p, "es"))
     assert found == sorted([
         ("<link href>", "/terms"), ("<meta content>", "/quiz/ai-or-real"),
         ("json-ld @id", "/"), ("json-ld", "/"), ("json-ld", "/category/work"),
@@ -207,22 +205,22 @@ def test_guard_catches_english_urls():
     ])
 
 
-def test_english_pages_do_not_link_to_es(dist):
+def test_english_pages_do_not_link_to_translations(dist):
     bad = []
     for f in sorted(dist.rglob("*.html")):
         src = page_path_of(f, dist)
-        if src == "/es" or src.startswith("/es/"):
+        if is_translated(src):
             continue
         for path, _ in page_links(f.read_text(encoding="utf-8"), src):
-            if path == "/es" or path.startswith("/es/"):
+            if is_translated(path):
                 bad.append(f"{src} -> {path}")
     assert not bad, "\n".join(bad[:30])
 
 
-# --- EN/ES linking parity ----------------------------------------------------
+# --- Linking parity with English ----------------------------------------------------
 # Suggestion blocks, counted per page by their markup. Digest story lines come
-# from the English twin story (attach_twin_links) plus the Spanish keyword
-# match, so a Spanish digest has at least the English count; every other page
+# from the English twin story (attach_twin_links) plus the keyword match of
+# its own language, so a translated digest has at least the English count; every other page
 # type renders the same blocks from shared data, so the counts are equal.
 BLOCKS = {
     "guide line": 'class="story-guide"',
@@ -239,11 +237,11 @@ LINK_KIND_RE = re.compile(r"""<a\b[^>]*\shref="(?:https://spanified\.com)?(/[^"#
 
 
 def link_profile(f):
-    """Block counts plus body links by section (/es prefix dropped)."""
+    """Block counts plus body links by section (language prefix dropped)."""
     text = f.read_text(encoding="utf-8")
     prof = Counter({k: text.count(v) for k, v in BLOCKS.items()})
     for path in LINK_KIND_RE.findall(CHROME_RE.sub("", text)):
-        path = re.sub(r"^/es(?=/|$)", "", path) or "/"
+        path = re.sub(rf"^/(?:{'|'.join(build.TWIN_LANGS)})(?=/|$)", "", path) or "/"
         if not ASSET_RE.search(path) and not path.startswith(("/static/", "/og/")):
             prof["links to /" + (path.split("/")[1] or "")] += 1
     return prof
@@ -260,14 +258,15 @@ SAMPLE = [
     "subscribe", "confirm", "success", "unsubscribe", "terms",
 ]
 # Deliberate content gaps: the podcast player (English audio) is not on
-# Spanish digests.
+# translated digests.
 SKIP = {"links to /podcast"}
 
 
-def test_linking_parity_sample(dist):
+@by_lang
+def test_linking_parity_sample(dist, lang):
     bad = []
     for rel in SAMPLE:
-        en, es = dist / f"{rel}.html", dist / "es" / f"{rel}.html"
+        en, es = dist / f"{rel}.html", dist / lang / f"{rel}.html"
         assert en.is_file() and es.is_file(), rel
         a, b = link_profile(en), link_profile(es)
         digest = rel.startswith("archive/20")
@@ -277,25 +276,28 @@ def test_linking_parity_sample(dist):
             if digest and k in ("guide line", "calculator line", "calculator card", "guide card",
                                 "links to /articles", "links to /calculators"):
                 continue  # compared as a total below
+            if k == "links to /articles" and b[k] > a[k]:
+                continue  # a translation's own copy may point to one more guide
             if a[k] != b[k]:
-                bad.append(f"{rel}: {k} en={a[k]} es={b[k]}")
+                bad.append(f"{rel}: {k} en={a[k]} {lang}={b[k]}")
         if digest:
             if a["calculator line"] != b["calculator line"]:
-                bad.append(f"{rel}: calculator lines en={a['calculator line']} es={b['calculator line']}")
+                bad.append(f"{rel}: calculator lines en={a['calculator line']} {lang}={b['calculator line']}")
             keys = ("guide line", "calculator line", "calculator card", "guide card")
             if sum(b[k] for k in keys) < sum(a[k] for k in keys):
-                bad.append(f"{rel}: fewer suggestions en={[a[k] for k in keys]} es={[b[k] for k in keys]}")
+                bad.append(f"{rel}: fewer suggestions en={[a[k] for k in keys]} {lang}={[b[k] for k in keys]}")
     assert not bad, "\n".join(bad)
 
 
-def test_every_spanish_digest_has_the_english_suggestions(dist):
+@by_lang
+def test_every_translated_digest_has_the_english_suggestions(dist, lang):
     """All digests: same calculator lines, and no fewer suggestion links."""
     keys = ("guide line", "calculator line", "calculator card", "guide card")
     bad = []
-    for es in sorted((dist / "es" / "archive").glob("20??-??-??.html")):
-        a, b = link_profile(dist / "archive" / es.name), link_profile(es)
+    for page in sorted((dist / lang / "archive").glob("20??-??-??.html")):
+        a, b = link_profile(dist / "archive" / page.name), link_profile(page)
         if a["calculator line"] != b["calculator line"] or sum(b[k] for k in keys) < sum(a[k] for k in keys):
-            bad.append(f"{es.stem}: en={[a[k] for k in keys]} es={[b[k] for k in keys]}")
+            bad.append(f"{page.stem}: en={[a[k] for k in keys]} {lang}={[b[k] for k in keys]}")
     assert not bad, "\n".join(bad[:20])
 
 
@@ -313,7 +315,7 @@ def test_spanish_header_and_socials(dist):
               dist / "es" / "calculators" / "net-salary.html", dist / "es" / "about.html"]:
         text = f.read_text(encoding="utf-8")
         nav = [a or b for a, b in HREF_RE.findall(SITE_NAV_RE.search(text).group(0))]
-        assert all(is_es(h) for h in nav), (f, nav)
+        assert all(in_lang(h, "es") for h in nav), (f, nav)
         assert len(nav) == len(en_nav) - 1, (f, nav)  # all but /search
         assert FOOTER_SOC_RE.findall(text) == [
             "https://www.threads.com/@spaindailyes", "https://www.reddit.com/r/EspanaAlDia/"], f

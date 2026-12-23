@@ -9,7 +9,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ meta_title|safe }}">
 <meta name="twitter:description" content="{{ meta_description|safe }}">
-<meta name="robots" content="max-image-preview:large">{% endblock %}
+{% if not noindex(alt_path) %}<meta name="robots" content="max-image-preview:large">{% endif %}{% endblock %}
 
 {% block canonical %}<link rel="canonical" href="{{ site_url }}{{ canonical_path }}">{% endblock %}
 {% block extra_head %}{% if alt_path %}{% include "partials/hreflang.html" %}{% endif %}{% endblock %}
@@ -17,13 +17,13 @@
 {% include "partials/breadcrumbs.html" %}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "ItemList",
- "name": {{ t("{name} news in Spain", name=category_name)|tojson }},{% if page_lang == "es" %} "inLanguage": "es",{% endif %}
+ "name": {{ t("{name} news in Spain", name=category_name)|tojson }},{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %}
  "itemListElement": [{% for s in stories %}
   {"@type": "ListItem", "position": {{ loop.index }}, "item": {"@type": "NewsArticle", "headline": {{ s.title|tojson }}, "url": "{{ site_url }}{{ lang_url('/archive/' ~ s.date) }}", "datePublished": "{{ pub_date(s.date) }}"}}{% if not loop.last %},{% endif %}{% endfor %}
  ]}
 </script>
  <div class="cat-list">
-  <h1>{{ category_name }}</h1>
+  <h1>{{ category_h1 }}</h1>
   <p class="cat-sub">{{ t("{n} news · newest first · updated every morning", n=stories|length) }}</p>
   {% if category_description %}<p class="cat-desc">{{ category_description }}</p>{% endif %}
   <a class="cat-subscribe" href="{{ lang_url('/subscribe') }}">{{ t("Get {name} news in your inbox every morning →", name=category_name|lower) }}</a>

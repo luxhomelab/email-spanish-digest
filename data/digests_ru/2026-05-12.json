@@ -1,0 +1,96 @@
+{
+  "headline": "🇪🇸 Испания — 12.05.2026",
+  "engagement": "Как Жилищный закон повлиял на вашу аренду? 💬 Поделитесь опытом ниже.",
+  "date": "2026-05-12",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Новые договоры аренды в 2024 году выросли на 8,8%, несмотря на Жилищный закон",
+      "body": "По данным INE (национальный статистический институт), новые договоры аренды в 2024 году выросли на 8,8%: почти вдвое больше роста в 4,1% в 2023 году и почти втрое больше роста в 2,8% по действующим договорам. Жилищный закон, призванный защитить арендаторов, не сдержал рост цен: стоимость новых договоров выросла на 12,9% за пять лет.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevos-contratos-alquiler-subieron-8-8-2024-doble-ley-vivienda_1_13212470.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Saudi Aramco предупреждает о затяжном энергокризисе; в Испании ждут рост пенсий и спор о налогах",
+      "body": "Глава Saudi Aramco предупредил, что сбои на нефтяном рынке из-за блокады Ормузского пролива могут затянуть нормализацию до 2027 года, а прибыль компании выросла на 25%, до 32 млрд $. Пенсии в Испании, по прогнозам, вырастут более чем на 3% из-за инфляции, что добавит около 2 млрд € расходов. Тем временем правительство отложило предложенный налог на сверхприбыль электрокомпаний, но может повысить налоги на газ и топливо.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ormuz-retrasa-presion-mercado-petrolero_6969062_0.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/12/pensiones-factura-guerra-pensiones-subiran-gasto-2019380.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-aparca-impuesto-por-ganancias-extraordinarias-las-electricas-por-guerra-pero-apunta-subirlos-gas-carburantes_6968820_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Испания подтвердила первый случай хантавируса, но госагентство здравоохранения пока не работает",
+      "body": "Гражданин Испании дал положительный результат на хантавирус и переведён в изолятор высокого уровня в больнице Гомес-Улья в Мадриде. Случай высветил пробелы в готовности: Государственное агентство общественного здравоохранения Испании (AESAP), одобренное Конгрессом в июле 2025 года, всё ещё не имеет устава, финансирования и штаб-квартиры, что мешает координации оповещений о здоровье.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/05/11/6a023a7dfc6c831a1b8b45a4.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/agencia-salud-publica-sigue-sin-estatutos-fondos-ni-sede-pese-que-su-creacion-se-aprobo-hace-casi-un-ano_6968845_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Nissan сокращает 211 рабочих мест в Каталонии, а экономист ждёт 500 000 новых в 2026 году",
+      "body": "Nissan объявила ERE (план сокращения персонала), который затронет 211 работников в Каталонии, то есть 37% её местного персонала. В противовес этому экономист Гонсало Бернардос прогнозирует, что в этом году Испания создаст более 500 000 новых рабочих мест, несмотря на недавний рост безработицы выше 10%.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nissan-prepara-ere-211-trabajadores-catalunya-31-plantilla_1_13212464.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-11/economista-ano-vamos-generar-nuevos-puestos-trabajo_4353257/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Госадвокаты против приостановки декрета о легализации мигрантов",
+      "body": "Государственная адвокатура попросила Верховный суд отклонить предварительную приостановку экстраординарной легализации мигрантов, утверждённой правительством. Они доказывают, что заявители не получают немедленно необратимых прав, а мера способствует интеграции и взносам в систему социального страхования.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/abogacia-opone-supremo-pueda-rechazar-suspension-regularizacion-migrantes_1_13210780.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Атомная подводная лодка США зашла в Гибралтар рядом с испанским побережьем",
+      "body": "Баллистическая ракетоносная подводная лодка ВМС США класса «Огайо», самая крупная во флоте, 10 мая 2026 года зашла в порт Гибралтара. Вокруг судна установлена запретная зона 200 м, что подчёркивает присутствие НАТО вблизи испанских вод.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/05/11/6a02267521efa03f408b45b1.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

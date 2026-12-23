@@ -1,7 +1,8 @@
 {% extends "base.html" %}
 {% block body_class %} class="page-calculator"{% endblock %}
-{# English and Spanish (page_lang="es"); p.* is formatted per language in autonomo_page_context. #}
+{# Every language (page_lang); long copy: en/es here, others in calc-copy/<lang>/. p.* is formatted per language in autonomo_page_context. #}
 {% set es = page_lang == "es" %}
+{% if page_lang|default("en") not in ("en", "es") %}{% import "calc-copy/" ~ page_lang ~ "/calculator-autonomo-amount.html" as copy with context %}{% endif %}
 {% block title %}{{ p.title }}{% endblock %}
 {% block description %}<meta name="description" content="{{ p.description }}">
 <meta property="og:type" content="website">
@@ -28,7 +29,7 @@
   "dateModified": "{{ build_date }}",
   "isPartOf": {"@type": "WebPage", "name": {{ t("Autónomo Tax Calculator Spain")|tojson }}, "url": "{{ site_url }}{{ lang_url('/calculators/autonomo-tax') }}"},
   "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}},
- {"@type": "FAQPage",{% if es %} "inLanguage": "es",{% endif %} "mainEntity": [
+ {"@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %} "mainEntity": [
 {% for q, a in p.faqs %}  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}
 {% endfor %} ]}
 ]}
@@ -93,6 +94,7 @@
 {% if es %}
    <h2>Tu primer año con tarifa plana</h2>
    <p>Los autónomos nuevos pagan una cuota fija de 80 € al mes más el MEI (unos 88,65 € en total) durante los primeros 12 meses ({{ p.tp_ss_year }} al año). Con {{ p.revenue }} de rendimiento neto te quedan {{ p.tp_net_month }} al mes después de {{ p.tp_irpf }} de IRPF, {{ p.tp_gain_month }} más cada mes que con la cuota normal.{% if p.kind == "monthly" %} Para llevarte {{ p.target }} al mes, ese primer año te bastarían {{ p.tp_needed }} de rendimiento neto al año.{% endif %}</p>
+{% elif copy %}{{ copy.first_year() }}
 {% else %}
    <h2>Your first year on tarifa plana</h2>
    <p>New autónomos pay a flat €80 a month plus the MEI levy (about €88.65 in total) for the first 12 months ({{ p.tp_ss_year }} a year). At {{ p.revenue }} of net revenue that leaves {{ p.tp_net_month }} a month after IRPF of {{ p.tp_irpf }}, which is {{ p.tp_gain_month }} more each month than the regular quota.{% if p.kind == "monthly" %} To take home {{ p.target }} a month you would need only {{ p.tp_needed }} of net revenue a year during that first year.{% endif %}</p>
@@ -113,11 +115,17 @@
   </div>
 
   <div class="card seobox">
+{% set video = video_embed("fvvdUkobE9I", page_lang) %}
+{% if video %}
    <h2>{{ t("How autónomo tax works, on video") }}</h2>
    <p>{{ t("The Social Security brackets, tarifa plana and IRPF behind these figures, with worked examples at different revenues.") }}</p>
-   {{ video_embed("fvvdUkobE9I", page_lang) }}
+   {{ video }}
+{% else %}
+   <h2>{{ t("How autónomo tax works") }}</h2>
+{% endif %}
 {% if es %}
    <p>Cada paso por escrito, con las deducciones, el IVA, los modelos 130 y 303 y el calendario fiscal: <a href="{{ lang_url('/articles/autonomo-taxes-spain') }}">la guía completa de impuestos de autónomos en España</a>. Explica <a href="{{ lang_url('/articles/autonomo-taxes-spain') }}#seguridad-social-los-15-tramos">cómo se elige tu tramo de la Seguridad Social</a>, <a href="{{ lang_url('/articles/autonomo-taxes-spain') }}#la-regularizacion-anual">la regularización un año después</a>, <a href="{{ lang_url('/articles/autonomo-taxes-spain') }}#que-puedes-deducir">qué gastos puedes deducir</a> antes de llegar al rendimiento neto y <a href="{{ lang_url('/articles/autonomo-taxes-spain') }}#un-plan-de-pensiones-hasta-5-750-menos-de-base-imponible">cómo un plan de pensiones rebaja el IRPF</a> de estas cifras.</p>
+{% elif copy %}{{ copy.article_links() }}
 {% else %}
    <p>Every step written out, with deductions, IVA, forms 130 and 303 and the tax calendar: <a href="/articles/autonomo-taxes-spain">the complete guide to autónomo taxes in Spain</a>. It explains <a href="/articles/autonomo-taxes-spain#social-security-the-15-brackets">how your Social Security bracket is chosen</a>, <a href="/articles/autonomo-taxes-spain#the-yearly-regularizacion">the regularización a year later</a>, <a href="/articles/autonomo-taxes-spain#what-you-can-deduct">which expenses you can deduct</a> before you get to net revenue, and <a href="/articles/autonomo-taxes-spain#a-private-pension-plan-up-to-5-750-off-your-taxable-income">how a pension plan cuts the IRPF</a> on these figures.</p>
 {% endif %}
@@ -148,6 +156,7 @@
    </ul>
 {% if es %}
    <p class="src">Estimación basada en la tabla de cuotas de autónomos de {{ p.calc_year }} (<a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296" target="_blank" rel="noopener">Orden PJC/297/2026</a>) y en las escalas de IRPF de la AEAT; no incluye las deducciones autonómicas. No es asesoramiento fiscal.</p>
+{% elif copy %}{{ copy.source() }}
 {% else %}
    <p class="src">Estimate based on the {{ p.calc_year }} autónomo quota table (<a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296" target="_blank" rel="noopener">Orden PJC/297/2026</a>) and AEAT IRPF scales; regional deductions are not included. Not tax advice.</p>
 {% endif %}

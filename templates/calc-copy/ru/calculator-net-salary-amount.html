@@ -1,0 +1,7 @@
+{# Long copy of calculator-net-salary-amount.html for /ru/ (short UI strings live in lang_ru.py).
+   Same variables and macros in every templates/calc-copy/<lang>/; context: calc_year, p (formatted figures), t(), lang_url(). #}
+{% macro assumptions() %}  <p class="field-note ns-seo-assume">Расчёт по правилам {{ p.calc_year }} года: вы живёте в Мадриде, без иждивенцев, договор бессрочный, возраст до 65 лет. «На руки» здесь — то, что остаётся у вас после Renta; до неё в расчётном листке сумма чуть {% if p.refund_value > 0 %}меньше{% else %}больше{% endif %}.</p>
+{% endmacro %}
+{% macro explainer() %}   <h2>Если {{ p.amount_label }} платят 14 раз в год</h2>
+   <p>{{ p.amount_label }} × 14 выплат — это {{ p.alt.gross }} в год. На руки выходит {{ p.alt.payslip }} в каждой из 12 обычных выплат плюс две дополнительные по {{ p.alt.extra }}, всего {{ p.alt.net_year }} в год (в среднем {{ p.alt.net_month }} в месяц после Renta).</p>
+{% endmacro %}

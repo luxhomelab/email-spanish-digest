@@ -47,7 +47,7 @@ Qué cambia el resultado para las promesas de esta guía:
 ## Lo esencial
 
 - **Los programas de pasos pequeños puntúan alto y los de grandes cambios, bajo.** PP, PSOE y Coalición Canaria tienen entre el 81 % y el 86 % de sus promesas valoradas como realistas. Sumar, Adelante Andalucía, Vox y el BNG se quedan entre el 34 % y el 42 %. Eso mide lo difícil que es cumplirlas, no si son buenas.
-- **Ocho partidos prometen reformar la Constitución**: PSOE, Sumar, Podemos, ERC, EH Bildu, BNG, Adelante Andalucía y Vox. Cada reforma necesita una mayoría de tres quintos o de dos tercios. En la práctica, eso siempre ha exigido que estén de acuerdo PP y PSOE.
+- **Ocho partidos prometen reformar la Constitución:** PSOE, Sumar, Podemos, ERC, EH Bildu, BNG, Adelante Andalucía y Vox. Cada reforma necesita una mayoría de tres quintos o de dos tercios. En la práctica, eso siempre ha exigido que estén de acuerdo PP y PSOE.
 - **176 votos deciden mucho.** Los cambios en la ley de extranjería, en el Consejo General del Poder Judicial y en la "ley mordaza" requieren ley orgánica. Una ley orgánica necesita mayoría absoluta: 176 de los 350 diputados.
 - **Vivienda y sanidad dependen de las comunidades autónomas.** Muchas promesas nacionales sobre alquiler, construcción y listas de espera significan en realidad "más dinero, y que las comunidades estén de acuerdo".
 - **El derecho de la UE pone límites firmes.** Sobre todo en las normas que tratan distinto a las personas según su nacionalidad, en el IVA y en la libre circulación de capitales, que también protege a los compradores de fuera de la UE.

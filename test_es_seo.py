@@ -4,29 +4,17 @@ canonicals, reciprocal hreflang, JSON-LD language, sitemap coverage and
 llms.txt. See seo/audits/2026-11-24-es-pages.md."""
 import json
 import re
-import subprocess
-import sys
 from collections import defaultdict
 from html import unescape
-from pathlib import Path
 
 import pytest
 
-ROOT = Path(__file__).parent
 SITE = "https://spanified.com"
 # Digest titles are story-led and cut at 82 characters in both languages
 # (digest_meta_title); every other page keeps to the usual ~60-70.
 DIGEST_TITLE_MAX = 82
 TITLE_MAX = 70
 DESC_MIN, DESC_MAX = 100, 160
-
-
-@pytest.fixture(scope="module")
-def dist(tmp_path_factory):
-    out = tmp_path_factory.mktemp("dist")
-    subprocess.run([sys.executable, str(ROOT / "build.py"), "--out", str(out)], cwd=ROOT, check=True,
-                   capture_output=True)
-    return out
 
 
 def page_url(dist, f):
@@ -120,10 +108,12 @@ def test_canonical_og_and_hreflang_pairs(dist, indexable):
     for url, html in indexable.items():
         assert canonical(html) == [url], url
         assert meta(html, "og:url") == [url], url
-        assert meta(html, "og:locale:alternate") == ["en_GB"], url
+        # Russian digests, archive lists and categories are noindex, so nothing names them.
+        ru = not url.startswith((f"{SITE}/es/archive/", f"{SITE}/es/category/"))
+        assert meta(html, "og:locale:alternate") == ["en_GB"] + ["ru_RU"] * ru, url
         assert meta(html, "og:title") and meta(html, "og:description"), url
         alt = hreflang(html)
-        assert set(alt) == {"en", "es", "x-default"} and alt["es"] == url, (url, alt)
+        assert set(alt) == {"en", "es", "x-default"} | ({"ru"} if ru else set()) and alt["es"] == url, (url, alt)
         assert alt["x-default"] == alt["en"], url
         en_file = url_file(dist, alt["en"])
         assert en_file, (url, alt["en"])
@@ -131,7 +121,7 @@ def test_canonical_og_and_hreflang_pairs(dist, indexable):
         assert hreflang(en_html) == alt, (url, alt["en"])
         assert canonical(en_html) == [alt["en"]], alt["en"]
         assert meta(en_html, "og:locale") == ["en_GB"], alt["en"]
-        assert meta(en_html, "og:locale:alternate") == ["es_ES"], alt["en"]
+        assert meta(en_html, "og:locale:alternate") == ["es_ES"] + ["ru_RU"] * ru, alt["en"]
 
 
 def test_json_ld_parses_and_is_spanish(indexable):

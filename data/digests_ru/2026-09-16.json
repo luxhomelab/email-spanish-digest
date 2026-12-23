@@ -1,0 +1,152 @@
+{
+  "headline": "В Испании сегодня ничего не произошло. Кроме этого.",
+  "engagement": "Что сильнее ударило по бюджету в последнее время: топливо или продукты?",
+  "date": "2026-09-16",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Инфляция в Испании достигла 4,3% из-за резкого роста цен на топливо",
+      "body": "Инфляция в августе выросла до 4,3% — это максимум с начала 2023 года. Главный драйвер — рост цен на бензин на 16,9% в годовом выражении. Базовая инфляция без энергии и свежих продуктов замедлилась до 2,9%, а продукты подорожали на 2,3%. Домохозяйствам приходится платить больше и за топливо, и за еду.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ine-confirma-inflacion-cerro-4-3-agosto-maximo-2023-rebaja-diesel_1_13510110.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Новые правила прозрачности трудовых отношений вступят в силу 5 октября",
+      "body": "С 5 октября компании обязаны предоставлять работникам больше информации о зарплатах, графиках, испытательных сроках, а также о том, используют ли они алгоритмы или ИИ в решениях о зарплате, повышении или увольнении. Действующие сотрудники могут запросить эти данные; работодателям дают 30 рабочих дней на ответ. Декрет переносит в испанское право директиву ЕС 2019 года.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/llega-nueva-transparencia-laboral-trabajadores-datos-salarios-horarios-e-ia-partir-5-octubre_1_13510302.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Конгресс во второй раз отклонил закон Sumar о запрете продажи жилья фондам",
+      "body": "Конгресс повторно отказался запретить продажу жилья юридическим лицам — предложение Sumar должно было остановить массовые покупки компаний для сдачи в аренду. Против проголосовали PP, Vox и Junts; PSOE и PNV воздержались. Жилищная политика пока остаётся прежней.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/vivienda-vuelve-dividir-gobierno-psoe-abstiene-ley-sumar-prohibir-compra-pisos-fondos_1_13512576.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "ЕС упростит работникам доступ к социальному обеспечению в разных странах",
+      "body": "Еврокомиссия утвердила правила справедливой мобильности труда, в том числе цифровой европейский паспорт социального обеспечения. Работники и компании в ЕС до конца года смогут в цифровом виде запрашивать и получать такие документы, как Европейская карта медицинского страхования и форма A1.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ue-permitira-trabajadores-reclamar-seguridad-social-seguro-enfermedad-pais-ue_1_13510953.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Боланьос обвиняет Верховный суд в искажении избирательного реестра",
+      "body": "Министр Феликс Боланьос обвинил Верховный суд в искажении избирательного реестра: суд приостановил избирательные права людям, зарегистрированным в CERA, которые получили гражданство по «закону о внуках». Он потребовал окончательного решения до 2027 года и заявил, что в Испании появились испанцы первого и второго сорта.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/bolanos-acusa-supremo-alterar-censo-electoral-con-su-decision-sobre-ley-nietos-le-exige-resolverla-antes-2027_7037221_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Фейхоо предлагает лишать гражданства за тяжкие преступления",
+      "body": "Лидер PP Альберто Нуньес Фейхоо объявил о законе, который лишит испанского гражданства иностранцев, осуждённых за убийство, терроризм или неоднократное изнасилование. Он назвал гражданство «актом доверия», который нужно сохранять.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/09/15/feijoo-plantea-retirar-nacionalidad-extranjeros-delitos-graves-asesinos-terroristas-violadores-reincidentes-2052023.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Остатки диплодока найдены в Теруэле — впервые за пределами Северной Америки",
+      "body": "Исследователи в Теруэле определили 14 хвостовых позвонков позднеюрского периода, возрастом около 150 млн лет, как принадлежащие роду диплодок. Если находка подтвердится, это будет первое свидетельство этого динозавра в Европе. Окаменелости нашли в местности Ла-Техерия в Эль-Кастельяре.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/ciencia/diplodocus-cruzo-atlantico-hallan-teruel-los-primeros-restos-este-dinosaurio-fuera-norteamerica_7036871_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Кризис в Сеуте выходит на уровень ЕС: PP добивается внимания к роли Марокко",
+      "body": "PP подтолкнула Европейскую народную партию к тому, чтобы та подняла вопрос о роли Марокко в сеутском пограничном кризисе в институтах ЕС. 30 и 31 июля в Сеуту вошли около 80 000 человек, а Марокко предложило принять обратно 10 000 мигрантов. PP называет поведение Марокко «гибридной войной».",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-09-16/defensa-marruecos-psoe-resquebraja-equilibrios-ue-ceuta_4424028/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Мадридские больницы обвиняют в манипуляциях со списками ожидания",
+      "body": "Одна из мадридских больниц понизила приоритет 57 пациентам, ожидающим операции, чтобы улучшить статистику очередей. Профсоюз врачей Amyts говорит, что такая практика распространена, а министр здравоохранения заявил, что она «не нова и не наказывается». Реальное ожидание пациентов может быть дольше официальных цифр.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/incentivos-perversos-sanidad-madrid-maquillar-listas-espera-pone-pelos-punta_1_13512500.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Bankinter поднял ставку по цифровому счёту до 3% TAE",
+      "body": "Bankinter повысил проценты по цифровому счёту для новых клиентов до 3% TAE с 2,5% — на остатки до 100 000 €. Акция идёт с 15 сентября по 28 октября. Клиенты с зачислением зарплаты могут получить до 600 € до вычета налогов в первый год. Счёт без комиссий, с бесплатной дебетовой картой.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/mercados/2026-09-15/bankinter-rentabilidad-cuenta-digital-pago-nomina_4423999/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Испания продлила пограничный контроль с Италией на 15 дней",
+      "body": "Правительство продлило контроль на воздушных и морских рейсах из Италии на 15 дней. Это ответ на аналогичную меру Италии после наплыва мигрантов в Сеуту. Временный контроль может осложнить поездки между Испанией и Италией.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-prorroga-15-dias-controles-fronterizos-italia-respuesta-medida-ejecutivo-meloni-20260915154357.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Aena вложит почти 13 млрд € в аэропорты до 2031 года",
+      "body": "Совет министров утвердил DORA III — регуляторную рамку Aena: почти 13 млрд € инвестиций на 2027–2031 годы и рост аэропортовых сборов в среднем на 0,33% в год. Изменения тарифов могут повлиять на цены на авиабилеты.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-gobierno-aprueba-dora-iii-aena-invertira-13000-millones-2031-subida-tasas-033-20260915133342.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

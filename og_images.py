@@ -7,11 +7,12 @@ Generated at build time into <out_dir>/og/:
   - og-default.png fallback for the homepage and static pages
 
 Fonts: DejaVu Sans (preinstalled on Debian/Ubuntu incl. CI runners).
-Falls back to Pillow's built-in bitmap font if DejaVu is missing.
+Falls back to Liberation Sans or Arial, then to Pillow's built-in font.
 """
 
 import os
 import re
+import sys
 import textwrap
 
 from PIL import Image, ImageDraw, ImageFont
@@ -45,37 +46,21 @@ FONT_REGULAR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
 # Same DejaVu typeface on Windows dev machines (fonts ship in C:\Windows\Fonts).
 # Linux/CI paths come first so server output never changes.
-FONT_BOLD_CANDIDATES = (FONT_BOLD, r"C:\Windows\Fonts\DejaVuSans-Bold.ttf")
-FONT_REGULAR_CANDIDATES = (FONT_REGULAR, r"C:\Windows\Fonts\DejaVuSans.ttf")
+# Without DejaVu, Liberation Sans/Arial still cover Latin and Cyrillic; Pillow's
+# built-in font does not (Cyrillic becomes boxes), so using it prints a warning.
+FONT_BOLD_CANDIDATES = (FONT_BOLD, r"C:\Windows\Fonts\DejaVuSans-Bold.ttf",
+                        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+                        r"C:\Windows\Fonts\arialbd.ttf")
+FONT_REGULAR_CANDIDATES = (FONT_REGULAR, r"C:\Windows\Fonts\DejaVuSans.ttf",
+                           "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+                           r"C:\Windows\Fonts\arial.ttf")
 
-# Card copy per edition. Spanish cards are written to og/es/ (see
-# render_og_images) so /es/ pages never share the English image.
-LABELS = {
-    "en": {
-        "brand": "SPAIN DAILY",
-        "guide": "GUIDE",
-        "calculator": "CALCULATOR",
-        "story": "story",
-        "stories": "stories",
-        "read": "5-minute read",
-        "article_read": "{n}-minute read",
-        "default_date": "Every morning",
-        "default_headline": "Spain's top news, in English.",
-        "default_stories": ["Curated and summarized", "Free forever, 5-minute read"],
-    },
-    "es": {
-        "brand": "ESPAÑA AL DÍA",
-        "guide": "GUÍA",
-        "calculator": "CALCULADORA",
-        "story": "noticia",
-        "stories": "noticias",
-        "read": "5 minutos de lectura",
-        "article_read": "{n} min de lectura",
-        "default_date": "Cada mañana",
-        "default_headline": "Las noticias de España, resumidas.",
-        "default_stories": ["Seleccionadas y resumidas", "Gratis, 5 minutos de lectura"],
-    },
-}
+
+def _english(text, **kw):
+    """Default label translator. Other languages pass build.og_text(lang), and
+    their cards go to og/<lang>/ so a translated page never shares the English image."""
+    return text.format(**kw) if kw else text
+
 
 _font_cache = {}
 
@@ -90,6 +75,8 @@ def _font(bold, size):
             except OSError:
                 continue
         else:
+            print("WARN: no DejaVu/Liberation/Arial font for OG cards; Cyrillic text will not render",
+                  file=sys.stderr)
             _font_cache[key] = ImageFont.load_default()
     return _font_cache[key]
 
@@ -143,7 +130,7 @@ def _wrap_to_width(draw, text, font, max_width):
     return lines
 
 
-def render_digest_card(date_display, headline, stories, topics=None, lang="en"):
+def render_digest_card(date_display, headline, stories, topics=None, t=_english):
     """Render a 1200x630 OG card built for Reddit-cropped link previews.
 
     Same visual language as render_subscribe_card(): kicker, compact date
@@ -154,9 +141,8 @@ def render_digest_card(date_display, headline, stories, topics=None, lang="en"):
     """
     headline = _strip_emoji(headline)
     date_display = _strip_emoji(date_display)
-    stories = [_strip_emoji(t) for t in (stories or [])]
-    topics = [t for t in (_strip_emoji(t) for t in (topics or [])) if t]
-    labels = LABELS[lang]
+    stories = [_strip_emoji(title) for title in (stories or [])]
+    topics = [topic for topic in map(_strip_emoji, topics or []) if topic]
     img = Image.new("RGB", (W, H), CREAM)
     draw = ImageDraw.Draw(img)
     cx = W // 2
@@ -171,7 +157,7 @@ def render_digest_card(date_display, headline, stories, topics=None, lang="en"):
     draw.line([SAFE_RIGHT, 26, SAFE_RIGHT, H - 26], fill=GOLD, width=3)
 
     # Kicker, centred.
-    kicker = labels["brand"]
+    kicker = t("SPAIN DAILY")
     kf = _font(True, 30)
     tracking = 6
     kw = sum(draw.textlength(ch, font=kf) for ch in kicker) + tracking * (len(kicker) - 1)
@@ -217,13 +203,13 @@ def render_digest_card(date_display, headline, stories, topics=None, lang="en"):
     # Summary: one centred line — count plus topics, or reading time.
     # (Replaces the 26pt 3-bullet list, unreadable in feed crops.)
     count = len(stories)
-    noun = labels["story"] if count == 1 else labels["stories"]
+    counted = t("{n} story" if count == 1 else "{n} stories", n=count)
     if topics:
-        summary = f"{count} {noun}  •  " + ", ".join(t.lower() for t in topics[:3])
+        summary = f"{counted}  •  " + ", ".join(topic.lower() for topic in topics[:3])
         if draw.textlength(summary, font=_font(False, 32)) > max_w:
-            summary = f"{count} {noun}  •  " + ", ".join(t.lower() for t in topics[:2])
+            summary = f"{counted}  •  " + ", ".join(topic.lower() for topic in topics[:2])
     else:
-        summary = f"{count} {noun}  •  {labels['read']}"
+        summary = f"{counted}  •  {t('5-minute read')}"
     sum_font = _font(False, 32)
     if draw.textlength(summary, font=sum_font) > max_w:
         sum_font = _font(False, 28)
@@ -261,17 +247,16 @@ def render_digest_card(date_display, headline, stories, topics=None, lang="en"):
     return img
 
 
-def render_article_card(title, reading_time, date_display, lang="en"):
+def render_article_card(title, reading_time, date_display, t=_english):
     """OG card for a guide article: GUIDE kicker, title, "X-minute read • date"."""
-    labels = LABELS[lang]
-    summary = labels["article_read"].format(n=reading_time) + f"  •  {_strip_emoji(date_display)}"
-    return _render_titled_card(labels["guide"], title, summary)
+    summary = t("{n}-minute read", n=reading_time) + f"  •  {_strip_emoji(date_display)}"
+    return _render_titled_card(t("GUIDE"), title, summary)
 
 
-def render_calculator_card(title, summary, lang="en"):
+def render_calculator_card(title, summary, t=_english):
     """OG card for a calculator page: CALCULATOR kicker, page title, key result
     or tagline as the summary line (built in build.py, already localized)."""
-    return _render_titled_card(LABELS[lang]["calculator"], title, summary)
+    return _render_titled_card(t("CALCULATOR"), title, summary)
 
 
 def _render_titled_card(kicker, title, summary):
@@ -452,28 +437,28 @@ def render_subscribe_card():
     return img
 
 
-def render_default_card(lang="en"):
+def render_default_card(t=_english):
     """Fallback OG card for homepage / static pages."""
-    labels = LABELS[lang]
-    return render_digest_card(labels["default_date"], labels["default_headline"],
-                              labels["default_stories"], lang=lang)
+    # The card only shows how many stories there are, not these two titles.
+    return render_digest_card(t("Every morning"), t("Spain's top news, in English."),
+                              ["Curated and summarized", "Free forever"], t=t)
 
 
-def save_calculator_card(out_dir, lang, slug, title, summary):
-    """Write og/[es/]calc-<slug>.png and return its site path."""
+def save_calculator_card(out_dir, lang_dir, slug, title, summary, t=_english):
+    """Write og/[<lang>/]calc-<slug>.png (lang_dir "" or "es/") and return its site path."""
     if not SLUG_RE.match(slug):
         raise ValueError(f"bad calculator slug for og card: {slug!r}")
-    rel = "/".join(["og"] + (["es"] if lang == "es" else []) + [f"calc-{slug}.png"])
+    rel = f"og/{lang_dir}calc-{slug}.png"
     path = os.path.join(out_dir, *rel.split("/"))
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    render_calculator_card(title, summary, lang).save(path)
+    render_calculator_card(title, summary, t).save(path)
     return "/" + rel
 
 
-def render_og_images(digests, articles, out_dir, lang="en"):
+def render_og_images(digests, articles, out_dir, lang_dir="", t=_english):
     """Render per-digest + per-article cards + default card into <out_dir>/og/
-    (lang="es": <out_dir>/og/es/, same file names). Returns total count."""
-    og_dir = os.path.join(out_dir, "og", *(["es"] if lang == "es" else []))
+    (lang_dir "es/": <out_dir>/og/es/, same file names). Returns total count."""
+    og_dir = os.path.join(out_dir, "og", *filter(None, lang_dir.split("/")))
     os.makedirs(og_dir, exist_ok=True)
     count = 0
     for digest in digests:
@@ -484,7 +469,7 @@ def render_og_images(digests, articles, out_dir, lang="en"):
             continue
         stories = [s.get("title", "") for s in digest.get("stories", [])]
         img = render_digest_card(digest["date_display"], digest["headline"], stories,
-                                 topics=digest.get("tag_categories"), lang=lang)
+                                 topics=digest.get("tag_categories"), t=t)
         img.save(os.path.join(og_dir, f"{digest['date']}.png"))
         count += 1
     for article in articles or []:
@@ -494,13 +479,13 @@ def render_og_images(digests, articles, out_dir, lang="en"):
             print(f"  WARN: skipping article og card, bad slug: {article.get('slug')!r}")
             continue
         img = render_article_card(article["title"], article["reading_time"],
-                                  article["date_display"], lang=lang)
+                                  article["date_display"], t=t)
         img.save(os.path.join(og_dir, f"article-{article['slug']}.png"))
         count += 1
-    render_default_card(lang).save(os.path.join(og_dir, "og-default.png"))
-    if lang == "es":
-        # /es/subscribe uses static/img/social/subscribe-es.jpg instead.
-        print(f"  wrote {count} Spanish og cards + og-default.png into og/es/")
+    render_default_card(t).save(os.path.join(og_dir, "og-default.png"))
+    if lang_dir:
+        # Translated /subscribe pages set their own og:image or use og-default.png.
+        print(f"  wrote {count} og cards + og-default.png into og/{lang_dir}")
         return count
     render_subscribe_card().save(os.path.join(og_dir, "og-subscribe.png"))
     print(f"  wrote {count} og cards + og-default.png + og-subscribe.png")

@@ -7,10 +7,10 @@ import {
 import { createI18n, pageLang, loadDict } from './calc-i18n.js'
 
 const LANG = pageLang()
-const I = createI18n(LANG, await loadDict(LANG, () => import('./rental-yield-es.js')))
+const I = createI18n(LANG, await loadDict(LANG, lang => import(`./rental-yield-${lang}.js`)))
 const { t } = I
 // A percentage typed by the user (tax rate, reduction), shown as entered.
-const rawPct = v => (I.es ? `${I.num(Number(v), 0, 2)}${I.NBSP}%` : `${v}%`)
+const rawPct = I.rawPct
 
 const STORAGE_KEY = 'ry-calculator-state'
 const MIN_PRICE = 10000
@@ -32,7 +32,7 @@ function fmtEur(n) {
   const num = Number(n)
   if (!Number.isFinite(num)) return '—'
   const r = Math.round(num)
-  return `${(r < 0 ? '−' : '')}${I.num(Math.abs(r), 0)}${I.es ? I.NBSP : ' '}€`
+  return `${(r < 0 ? '−' : '')}${I.num(Math.abs(r), 0)}${I.gap}€`
 }
 
 function fmtPct(n, digits = 1) {
@@ -43,8 +43,8 @@ function fmtPct(n, digits = 1) {
 function fmtCompact(n) {
   const abs = Math.abs(n)
   const sign = n < 0 ? '−' : ''
-  if (abs >= 1e6) return `${sign}${I.fixed(abs / 1e6, abs >= 1e7 ? 0 : 1).replace(/[.,]0$/, '')}M`
-  if (abs >= 1e3) return `${sign}${Math.round(abs / 1e3)}k`
+  if (abs >= 1e6) return `${sign}${t('{n}M', { n: I.fixed(abs / 1e6, abs >= 1e7 ? 0 : 1).replace(/[.,]0$/, '') })}`
+  if (abs >= 1e3) return `${sign}${t('{n}k', { n: Math.round(abs / 1e3) })}`
   return `${sign}${Math.round(abs)}`
 }
 
@@ -331,6 +331,8 @@ function renderChart(r) {
   lo = Math.floor(lo / step) * step
   hi = Math.ceil(hi / step) * step
 
+  // Axis labels are longer in some languages ("−200 тыс.").
+  for (let v = lo; v <= hi + step / 2; v += step) m.l = Math.max(m.l, 12 + 6 * fmtCompact(v).length)
   const pw = W - m.l - m.r
   const ph = H - m.t - m.b
   const x = y => m.l + (n === 0 ? 0 : (y / n) * pw)
@@ -435,7 +437,7 @@ function render(state) {
   $('r-outlay-sub').textContent = t('incl. {amount} {tax}', { amount: fmtEur(r.purchaseTax), tax: r.taxType })
 
   $('r-taxnote').textContent = taxNote(state, r)
-  $('r-hold-label').textContent = String(r.holdYears)
+  $('r-hold-label').textContent = t('Over {n} years', { n: r.holdYears })
 
   renderRows('r-summary', summaryRows(r, state))
   renderRows('r-taxrows', taxRows(r, state))
@@ -472,7 +474,7 @@ function wireShareCopy() {
       if (label) label.textContent = t('Copied!')
       btn.classList.add('is-copied')
       setTimeout(() => {
-        if (label) label.textContent = t('Copy link')
+        if (label) label.textContent = t('Copy')
         btn.classList.remove('is-copied')
       }, 1500)
     }

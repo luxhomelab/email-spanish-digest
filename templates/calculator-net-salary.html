@@ -1,10 +1,12 @@
 {% extends "base.html" %}
 {% block body_class %} class="page-calculator"{% endblock %}
 {# Shared by /calculators/net-salary and /es/calculators/net-salary (page_lang).
-   Short UI strings go through t() (ES_STRINGS, "ES: calculators" block in build.py);
-   the long copy (meta, FAQ, explainer) is written per language below.
+   Short UI strings go through t() (STRINGS in lang_<code>.py);
+   the long copy (meta, FAQ, explainer) is written below for en/es and in
+   calc-copy/<lang>/ for every other language.
    Region <option> labels stay {{ t("English") }}: build.py parses them (select_options). #}
 {% set es = page_lang == "es" %}
+{% if page_lang|default("en") not in ("en", "es") %}{% import "calc-copy/" ~ page_lang ~ "/calculator-net-salary.html" as copy with context %}{% endif %}
 {% if es %}
 {% set page_title = "Calculadora de sueldo neto " ~ calc_year ~ ": de bruto a neto | Spanified" %}
 {% set page_desc = "Calcula tu sueldo neto en " ~ calc_year ~ ": nómina tras Seguridad Social e IRPF, lo que sale en la Renta y todas las comunidades, en 12 o 14 pagas, con Ley Beckham." %}
@@ -18,6 +20,11 @@
  ("¿La retribución flexible ahorra impuestos?", "La tarjeta restaurante (hasta 11 € por día laborable), el transporte público (hasta 1.500 € al año), el seguro médico (hasta 500 € por persona) y la guardería están exentos de IRPF cuando se pagan en lugar de sueldo. Siguen cotizando a la Seguridad Social, así que el ahorro es tu tipo marginal de IRPF sobre el importe exento. La calculadora lo muestra tanto si sale de tu sueldo como si se paga además."),
  ("¿Qué precisión tiene esta calculadora?", "Sigue los tipos de la Seguridad Social de " ~ calc_year ~ ", el algoritmo de retenciones de la AEAT y las tablas autonómicas de la AEAT, y reproduce al céntimo los ejemplos publicados. No incluye las deducciones autonómicas (alquiler, nacimiento, etc.) ni otras rentas. Para Navarra y el País Vasco aplica sus propias escalas forales de 2026, deducciones y tablas de retención (normas de Bizkaia para el País Vasco; las deducciones familiares de Álava son algo más altas), sin declaración conjunta. Es una estimación, no asesoramiento fiscal. Última revisión: octubre de " ~ calc_year ~ "."),
 ] %}
+{% elif copy %}
+{% set page_title = copy.page_title %}
+{% set page_desc = copy.page_desc %}
+{% set og_desc = copy.og_desc %}
+{% set faqs = copy.faqs %}
 {% else %}
 {% set page_title = "Spain Net Salary Calculator " ~ calc_year ~ ": Gross to Net Pay | Spanified" %}
 {% set page_desc = "Free Spain net salary calculator for " ~ calc_year ~ ": your payslip after Social Security and IRPF, the refund at the Renta, every region compared, Navarre and the Basque Country included, 12 or 14 payslips, family, flexible pay and the Beckham law." %}
@@ -29,7 +36,7 @@
  ("Which region pays the least income tax on a salary?", "Madrid leaves the most take-home pay at every salary, thanks to the lowest regional scale and higher personal minimums. Catalonia leaves the least up to about €40,000; above that Extremadura and Valencia join it at the bottom. Residents of Ceuta and Melilla pay only 40% of the IRPF. The comparison table under the results ranks all regions for your exact profile."),
  ("How does the Beckham law change my net salary?", "Under the special regime for workers moving to Spain (art. 93 LIRPF) employment income is taxed at a flat 24% up to €600,000 and 47% above, with no deductions or family minimums. Social Security is unchanged. For a single person it starts to pay off at roughly €60,000 gross, sooner in high-tax regions; compare both regimes with the switch above. You must apply within six months of registering with Social Security."),
  ("Does flexible pay save tax?", "Meal cards (up to €11 a working day), public transport (up to €1,500 a year), health insurance (up to €500 a person) and nursery fees are exempt from IRPF when paid instead of salary. They still count for Social Security, so the saving is your marginal IRPF rate on the exempt amount. The calculator shows it either taken from your salary or paid on top."),
- ("How accurate is this calculator?", "It follows the " ~ calc_year ~ " Social Security rates, the AEAT withholding algorithm and the AEAT regional tables, and reproduces published examples to the cent. It does not cover regional deductions (rent, birth, etc.), other income, For Navarre and the Basque Country it applies their own 2026 foral scales, deductions and withholding tables (Bizkaia rules for the Basque Country; Álava's family deductions are slightly higher), without joint returns. It is an estimate, not tax advice. Last verified: October " ~ calc_year ~ "."),
+ ("How accurate is this calculator?", "It follows the " ~ calc_year ~ " Social Security rates, the AEAT withholding algorithm and the AEAT regional tables, and reproduces published examples to the cent. It does not cover regional deductions (rent, birth, etc.), other income. For Navarre and the Basque Country it applies their own 2026 foral scales, deductions and withholding tables (Bizkaia rules for the Basque Country; Álava's family deductions are slightly higher), without joint returns. It is an estimate, not tax advice. Last verified: October " ~ calc_year ~ "."),
 ] %}
 {% endif %}
 {% block title %}{{ page_title }}{% endblock %}
@@ -95,7 +102,7 @@
   "description": {{ page_desc|tojson }},
   "inLanguage": "{{ page_lang|default('en') }}",
   "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}},
- {"@type": "FAQPage",{% if es %} "inLanguage": "es",{% endif %} "mainEntity": [
+ {"@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %} "mainEntity": [
 {% for q, a in faqs %}  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}
 {% endfor %} ]}
 ]}
@@ -133,6 +140,7 @@
       <div class="field">
        <label for="f-region">{{ lbl(t('Where you live'), t('Your tax residence is the region where you spent the most days of the year; it sets the regional half of IRPF. Ceuta and Melilla residents pay 40% of the IRPF.')) }}</label>
        <select id="f-region">
+{% filter alphabetical %}
         <option value="andalucia">{{ t("Andalusia") }}</option>
         <option value="aragon">{{ t("Aragon") }}</option>
         <option value="asturias">{{ t("Asturias") }}</option>
@@ -152,6 +160,7 @@
         <option value="navarra">{{ t("Navarre") }}</option>
         <option value="pais_vasco">{{ t("Basque Country") }}</option>
         <option value="comunidad_valenciana">{{ t("Valencian Community") }}</option>
+{% endfilter %}
        </select>
        <p class="field-note">{{ t("Payslip withholding uses one national table, so it is the same in every region; the regional difference shows up at the Renta. The Basque Country and Navarre are different: they run their own (foral) IRPF and withholding tables, and the Beckham law does not apply there.") }}</p>
       </div>
@@ -222,7 +231,7 @@
       </div>
       <p class="field-note" id="r-pension-warn" role="status" hidden></p>
       <div class="field-row">
-       {{ num('hoursPerWeek', t('Hours a week'), t('Used for your net hourly pay (hours × 52 weeks).'), 'h', '0.5') }}
+       {{ num('hoursPerWeek', t('Hours a week'), t('Used for your net hourly pay (hours × 52 weeks).'), t('h'), '0.5') }}
        {{ num('atRate', t('Accident insurance'), t('Workplace accident premium (AT/EP) your employer pays. It depends on the activity: about 1.5% for offices, up to 7% for construction.'), '%', '0.05') }}
       </div>
      </div>
@@ -249,6 +258,7 @@
       </table>
       <div class="ns-ps-net">
 {% if es %}       <p class="ns-ps-net-label">Líquido a percibir</p>
+{% elif copy %}{{ copy.payslip_net_label() }}
 {% else %}       <p class="ns-ps-net-label">Take-home pay <span class="ns-es" lang="es">líquido a percibir</span></p>
 {% endif %}       <p class="ns-ps-net-val" id="r-ps-net">—</p>
        <p class="ns-ps-net-extra" id="r-ps-extra"></p>
@@ -332,7 +342,7 @@
     <p class="field-note" id="r-scale-note"></p>
     <div class="ry-table-wrap" tabindex="0" role="region" aria-label="{{ t('IRPF brackets, scrolls horizontally') }}">
      <table class="ry-table ns-sc-table">
-      <thead><tr><th>{{ t("Taxable base") }}</th><th class="num">{{ t("State") }}</th><th class="num">{{ t("Regional") }}</th><th class="num">Total</th><th class="ns-sc-barcol" aria-hidden="true"></th></tr></thead>
+      <thead><tr><th>{{ t("Taxable base") }}</th><th class="num">{{ t("State") }}</th><th class="num">{{ t("Regional") }}</th><th class="num">{{ t("Total") }}</th><th class="ns-sc-barcol" aria-hidden="true"></th></tr></thead>
       <tbody id="r-scale"></tbody>
      </table>
     </div>
@@ -360,6 +370,7 @@
    <p>Tu empresa no conoce toda tu situación fiscal, así que retiene el IRPF con el algoritmo estatal de la AEAT. La Renta de primavera ajusta la cifra real con la escala y las deducciones de tu comunidad. Por eso a mucha gente en Madrid le sale a devolver y a muchos en Cataluña o la Comunidad Valenciana les toca pagar algo más.</p>
    {{ video_embed("_ZzFIR-Zl5A", page_lang) }}
    <p class="src">Fuentes: Orden PJC/297/2026 (bases y tipos de cotización); Ley 35/2006 del IRPF, arts. 19, 20, 56–61, 68.4, 84, 93 y DA 61ª; RD 439/2007, art. 81; <a href="https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf" target="_blank" rel="noopener">algoritmo de retenciones 2026</a> de la AEAT; Manual Renta 2025 de la AEAT: <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico.html" target="_blank" rel="noopener">escalas autonómicas</a> y <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html" target="_blank" rel="noopener">mínimos autonómicos</a>. No incluye las deducciones autonómicas. Última revisión: octubre de {{ calc_year }}. Es una estimación, no asesoramiento fiscal.</p>
+{% elif copy %}{{ copy.explainer() }}
 {% else %}
    <h2>From gross to net in Spain</h2>
    <p>Two deductions take you from the gross in your contract to the money in your account. <strong>Social Security</strong> is a flat 6.50% on a permanent contract, up to a ceiling of €5,101.20 a month; above it you only pay a small solidarity fee. <strong>IRPF</strong> is progressive and split in two halves: the state scale is the same everywhere, the regional scale depends on where you live. Before the scales apply, you deduct Social Security, a €2,000 expense allowance and, on low salaries, a reduction of up to €7,302; your personal and family minimum is then taxed at 0%.</p>

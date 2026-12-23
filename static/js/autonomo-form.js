@@ -112,7 +112,7 @@ export function personalMinimumText({ personalMinimum, regionalPersonalMinimum }
   if (!(personalMinimum > 0)) return ''
   const { t } = i18n
   const fmt = n => i18n.num(n, 0, 3)
-  const sp = i18n.es ? i18n.NBSP : ' '
+  const sp = i18n.gap
   const lo = fmt(Math.round(personalMinimum * 0.19))
   const hi = fmt(Math.round(personalMinimum * 0.37))
   const regional = regionalPersonalMinimum !== undefined && regionalPersonalMinimum !== personalMinimum

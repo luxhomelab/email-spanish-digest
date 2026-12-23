@@ -44,9 +44,9 @@
     el.setAttribute('role', 'button');
     el.setAttribute('aria-expanded', 'false');
     if (!el.getAttribute('aria-label')) {
-      // Spanish calculator pages (/es/) render with <html lang="es">.
-      var es = (document.documentElement.lang || '').toLowerCase().indexOf('es') === 0;
-      el.setAttribute('aria-label', es ? 'Ver ayuda' : 'Show hint');
+      // Page language from <html lang>; a missing or empty label is English.
+      var lang = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
+      el.setAttribute('aria-label', { es: 'Ver ayuda', ru: 'Показать подсказку' }[lang] || 'Show hint');
     }
   }
 

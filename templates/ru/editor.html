@@ -1,0 +1,59 @@
+{% extends "ru/base.html" %}
+{% set alt_path = "/editor" %}
+{% block body_class %} class="page-editor"{% endblock %}
+{% block title %}Дмитрий Швечиков, основатель и редактор | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Дмитрий Швечиков редактирует дайджест «Испания за день»: отбирает новости, проверяет пересказы ИИ и сверяет их с оригинальными публикациями.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Дмитрий Швечиков, основатель и редактор Spanified">
+<meta property="og:description" content="Инженер-программист, который живёт в Испании и каждый день редактирует дайджест испанской прессы.">
+<meta property="og:url" content="{{ site_url }}/ru/editor">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Дмитрий Швечиков, основатель и редактор Spanified">
+<meta name="twitter:description" content="Инженер-программист, который живёт в Испании и каждый день редактирует дайджест испанской прессы.">
+<meta name="twitter:image" content="{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg">
+<meta name="twitter:image:alt" content="Портрет Дмитрия Швечикова">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block og_image %}<meta property="og:image" content="{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg">
+ <meta property="og:image:width" content="480">
+ <meta property="og:image:height" content="480">
+ <meta property="og:image:alt" content="Портрет Дмитрия Швечикова">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/ru/editor">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ProfilePage",
+ "name": "Дмитрий Швечиков, основатель и редактор Spanified",
+ "url": "{{ site_url }}/ru/editor",
+ "inLanguage": "ru",
+ "isPartOf": {"@id": "{{ site_url }}/ru/#website"},
+ "mainEntity": {"@type": "Person", "name": "Дмитрий Швечиков", "alternateName": "Dmytro Shvechikov",
+  "jobTitle": "Основатель и редактор",
+  "image": "{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg",
+  "description": "Старший инженер-программист с более чем 10-летним опытом коммерческой разработки. Живёт в Испании и активно изучает возможности для инвестиций в испанскую недвижимость. Редактирует «Испанию за день» от Spanified.",
+  "url": "{{ site_url }}/ru/editor",
+  "sameAs": ["https://www.linkedin.com/in/dshvechikov"],
+  "worksFor": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/ru/"}}}
+</script>
+ <div class="editor">
+  <img class="editor-photo" src="/static/img/editor/dmytro-shvechikov-320.webp?v={{ asset_version }}" srcset="/static/img/editor/dmytro-shvechikov-160.webp?v={{ asset_version }} 160w, /static/img/editor/dmytro-shvechikov-320.webp?v={{ asset_version }} 320w, /static/img/editor/dmytro-shvechikov-480.webp?v={{ asset_version }} 480w" sizes="160px" alt="Портрет Дмитрия Швечикова" width="160" height="160" fetchpriority="high" decoding="async">
+  <h1>Дмитрий Швечиков</h1>
+  <p class="subtitle">Основатель и редактор дайджеста «Испания за день» от Spanified</p>
+
+  <div class="card">
+   <h2>Кто я</h2>
+   <p>Привет! Меня зовут Дмитрий, я программист, пишу код уже больше 10 лет. Живу в Испании и слежу за тем, что здесь происходит, а к рынку недвижимости присматриваюсь ещё и как инвестор. Испанские газеты я и так читаю каждый день. Вот и подумал: почему бы не собирать главное в одном месте, чтобы на всё уходило пять минут? Так появился Spanified.</p>
+  </div>
+
+  <div class="card">
+   <h2>Что я здесь делаю</h2>
+   <p>Каждое утро сажусь за <a href="{{ lang_url('/') }}">«Испанию за день»</a>: смотрю, какие новости отобрались, сверяю пересказы с оригиналами и выкидываю всё лишнее. Да, пересказывать и переводить мне помогает ИИ. Но без моей проверки в выпуск ничего не идёт. Я сам здесь живу, так что все эти налоги, аренда и новые законы касаются и меня. <a href="{{ lang_url('/about') }}">Как делается дайджест</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>Как меня найти</h2>
+   <p>Нашли ошибку? Хотите, чтобы я о чём-то рассказал? <a href="{{ lang_url('/contact') }}">Напишите</a>, я читаю все письма. А ещё я есть в <a href="https://www.linkedin.com/in/dshvechikov" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  </div>
+ </div>
+{% endblock %}

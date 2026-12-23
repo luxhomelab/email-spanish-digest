@@ -24,16 +24,25 @@ export const MESSAGES = {
     network: 'Error de conexión: revísala e inténtalo de nuevo.',
     busy: 'Suscribiendo…',
   },
+  ru: {
+    fallback: 'Что-то пошло не так. Попробуйте ещё раз.',
+    captchaFailed: 'Не удалось проверить капчу. Попробуйте ещё раз.',
+    captchaMissing: 'Чтобы подписаться, пройдите капчу.',
+    network: 'Ошибка сети: проверьте соединение и попробуйте ещё раз.',
+    busy: 'Подписываем…',
+  },
 }
 
 export function messagesFor(lang) {
-  return MESSAGES[lang] || MESSAGES.en
+  if (lang === 'en' || !MESSAGES[lang]) return MESSAGES.en
+  const own = Object.entries(MESSAGES[lang]).filter(([, text]) => text)
+  return { ...MESSAGES.en, ...Object.fromEntries(own) }
 }
 
 // Redirect target when a form has no `next` field: the confirm page in the
-// form's own language, so a Spanish form never lands on an English page.
+// form's own language, so a translated form never lands on an English page.
 export function confirmPath(lang) {
-  return lang === 'es' ? '/es/confirm' : '/confirm'
+  return lang !== 'en' && MESSAGES[lang] ? `/${lang}/confirm` : '/confirm'
 }
 
 const DEFAULT_ERROR = MESSAGES.en.fallback

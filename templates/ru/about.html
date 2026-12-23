@@ -1,0 +1,80 @@
+{% extends "ru/base.html" %}
+{% set alt_path = "/about" %}
+{% block body_class %} class="page-about"{% endblock %}
+{% block title %}О проекте «Испания за день» | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Как «Испания за день» превращает испанскую прессу в сводку на 5 минут: источники, проверка человеком и правила использования ИИ.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="О проекте «Испания за день» | Spanified">
+<meta property="og:description" content="Как «Испания за день» превращает испанскую прессу в сводку на 5 минут: источники, проверка человеком и правила использования ИИ.">
+<meta property="og:url" content="{{ site_url }}/ru/about">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="О проекте «Испания за день» | Spanified">
+<meta name="twitter:description" content="Как «Испания за день» превращает испанскую прессу в сводку на 5 минут: источники, проверка человеком и правила использования ИИ.">
+<meta name="twitter:image" content="https://spanified.com/logo.jpg">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/ru/about">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "AboutPage",
+ "name": "О проекте «Испания за день» | Spanified",
+ "url": "{{ site_url }}/ru/about",
+ "description": "Как «Испания за день» превращает испанскую прессу в сводку на 5 минут: источники, проверка человеком и правила использования ИИ.",
+ "inLanguage": "ru",
+ "isPartOf": {"@id": "{{ site_url }}/ru/#website"},
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/ru/",
+  "contactPoint": {"@type": "ContactPoint", "email": "support@spanified.com",
+   "contactType": "customer support", "availableLanguage": ["Russian", "English"]}}}
+</script>
+ <div class="about">
+  <h1>О проекте Spanified</h1>
+  <p class="subtitle">Что происходит в Испании — на русском, за пять минут в день.</p>
+
+  <div class="card">
+   <h2>Кто мы</h2>
+   <p>Spanified — независимое медиа для тех, кто живёт в Испании, готовится к переезду или просто следит за страной и хочет читать о ней по-русски. Аренда, налоги, визы, работа: новостей каждый день много, и мы пересказываем главное коротко, простым языком и без кликбейта.</p>
+  </div>
+
+  <div class="card" id="products">
+   <h2>Что мы делаем</h2>
+   <p><strong><a href="{{ lang_url('/') }}">«Испания за день»</a></strong> — наш главный продукт: бесплатный ежедневный дайджест самых важных новостей Испании. Он выходит каждый день на этом сайте и по email для <a href="{{ lang_url('/subscribe') }}">подписчиков</a>. Прошлые выпуски — в <a href="{{ lang_url('/archive/') }}">архиве</a>.</p>
+   <p><strong><a href="{{ lang_url('/calculators/autonomo-tax') }}">Калькулятор налогов autónomo</a></strong> считает взносы в Seguridad Social и подоходный налог (IRPF) самозанятого с учётом региона, дохода и семейного положения. Бесплатно и без регистрации.</p>
+   <p>Мы готовим новые практические инструменты и гиды о жизни в Испании.</p>
+  </div>
+
+  <div class="card">
+   <h2>Как мы работаем</h2>
+   <ol class="steps">
+    <li><strong>Читаем.</strong> Каждое утро мы просматриваем ведущие СМИ Испании: общенациональные газеты, информационные агентства и региональную прессу.</li>
+    <li><strong>Отбираем.</strong> Берём самые значимые новости дня о политике, экономике, миграции, культуре и спорте.</li>
+    <li><strong>Пересказываем.</strong> С помощью ИИ каждая новость превращается в краткий пересказ. Только факты, без комментариев.</li>
+    <li><strong>Даём ссылки на источники.</strong> У каждой новости есть ссылка на оригинал, и всё можно проверить самому в один клик.</li>
+    <li><strong>Проверяем.</strong> <a href="{{ lang_url('/editor') }}">Редактор</a> читает каждый выпуск перед публикацией: сверяет новости, пересказы и источники и убирает то, что не дотягивает.</li>
+   </ol>
+  </div>
+
+  <div class="card pipeline-card">
+   <h2>Как идёт процесс</h2>
+   <div class="flow">
+    <div class="flow-node"><span class="flow-ico">📰</span><strong>Источники</strong><span>20 Minutos, elDiario.es, El Confidencial, Europa Press, El Mundo и другие</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node"><span class="flow-ico">🤖</span><strong>ИИ</strong><span>Отбирает и пересказывает новости</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node"><span class="flow-ico">🧑‍💻</span><strong>Проверка человеком</strong><span><a href="{{ lang_url('/editor') }}">Редактор</a> проверяет каждую новость</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node flow-node-last"><span class="flow-ico">📢</span><strong>Публикация</strong><span>Выпуск выходит на сайте</span></div>
+   </div>
+  </div>
+
+  <div class="card">
+   <h2>Как мы используем ИИ</h2>
+   <p>Мы говорим об этом прямо в каждом выпуске: пересказы основаны на реальных новостях, сделаны с помощью ИИ и проверены человеком. Перевод на русский тоже делает ИИ. Мы никогда не выдумываем события, цитаты и цифры, а ссылки на источники всегда позволяют это проверить. Если заметите ошибку, <a href="{{ lang_url('/contact') }}">напишите нам</a>, и мы её исправим.</p>
+  </div>
+
+  <div class="card">
+   <h2>Бесплатно и без регистрации</h2>
+   <p>Сайт и архив можно читать бесплатно. Рассылка по email тоже бесплатна: <a href="{{ lang_url('/subscribe') }}">подписаться</a> можно в один шаг, <a href="{{ lang_url('/unsubscribe') }}">отписаться</a> — в любой момент.</p>
+  </div>
+ </div>
+{% endblock %}

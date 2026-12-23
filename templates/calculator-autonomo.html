@@ -1,10 +1,12 @@
 {% extends "base.html" %}
 {% block body_class %} class="page-calculator"{% endblock %}
 {# Shared by /calculators/autonomo-tax and /es/calculators/autonomo-tax (page_lang).
-   Short UI strings go through t() (ES_STRINGS, "ES: calculators" block in build.py);
-   the long copy (meta, FAQ, explainer) is written per language below.
+   Short UI strings go through t() (STRINGS in lang_<code>.py);
+   the long copy (meta, FAQ, explainer) is written below for en/es and in
+   calc-copy/<lang>/ for every other language.
    Region <option> labels stay {{ t("English") }}: build.py parses them (select_options). #}
 {% set es = page_lang == "es" %}
+{% if page_lang|default("en") not in ("en", "es") %}{% import "calc-copy/" ~ page_lang ~ "/calculator-autonomo.html" as copy with context %}{% endif %}
 {% if es %}
 {% set page_title = "Calculadora de impuestos para autónomos " ~ calc_year ~ " | Spanified" %}
 {% set page_desc = "Calcula cuánto paga un autónomo en España en cuota de la Seguridad Social e IRPF, según tu comunidad, tus ingresos y tu situación familiar. Gratis." %}
@@ -16,6 +18,11 @@
  ("¿Cómo se calcula el IRPF de un autónomo?", "El IRPF es el impuesto sobre la renta. En los autónomos, la base imponible es el rendimiento neto menos las cuotas a la Seguridad Social, menos un 10 % de gastos de difícil justificación sobre lo que queda (máximo 3.000 € en 2026), y después se aplica el mínimo personal. Esa base tributa con tramos progresivos repartidos entre una parte estatal y otra autonómica que fija cada comunidad."),
  ("¿Los padres a cargo y la discapacidad reducen el IRPF?", "Sí. Cada ascendiente mayor de 65 años (o con discapacidad, a cualquier edad) que conviva contigo suma 1.150 € a tu mínimo personal, y 1.400 € más si tiene más de 75 (debe vivir contigo y ganar menos de 8.000 € al año). La discapacidad suma 3.000 € a partir del 33 % (6.000 € con movilidad reducida) y 12.000 € a partir del 65 %. Los residentes en Ceuta y Melilla pagan solo el 40 % del IRPF (bonificación del 60 %, art. 68.4 LIRPF)."),
 ] %}
+{% elif copy %}
+{% set page_title = copy.page_title %}
+{% set page_desc = copy.page_desc %}
+{% set og_desc = copy.og_desc %}
+{% set faqs = copy.faqs %}
 {% else %}
 {% set page_title = "Autónomo Tax Calculator Spain " ~ calc_year ~ " for Freelancers — Spanified" %}
 {% set page_desc = "Free autónomo tax calculator for Spain: see what a freelancer or self-employed worker pays in Social Security and IRPF, by region, income and family situation. In English." %}
@@ -51,7 +58,7 @@
   "description": {{ page_desc|tojson }},
   "inLanguage": "{{ page_lang|default('en') }}",
   "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}},
- {"@type": "FAQPage",{% if es %} "inLanguage": "es",{% endif %} "mainEntity": [
+ {"@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %} "mainEntity": [
 {% for q, a in faqs %}  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}
 {% endfor %} ]}
 ]}
@@ -72,6 +79,7 @@
     <div class="field">
       <label for="f-region">{{ t("Tax region") }} <span class="tip" title="{{ t('Your autonomous community determines the regional half of your IRPF. Each region sets its own tax brackets and rates independently. Madrid is the lowest (top rate ~20.5%), Valencia among the highest (top rate ~29.5%).') }}">?</span></label>
       <select id="f-region">
+{% filter alphabetical %}
        <option value="andalucia">{{ t("Andalusia") }}</option>
        <option value="aragon">{{ t("Aragon") }}</option>
        <option value="asturias">{{ t("Asturias") }}</option>
@@ -89,6 +97,7 @@
        <option value="melilla">{{ t("Melilla") }}</option>
        <option value="murcia">{{ t("Murcia") }}</option>
        <option value="comunidad_valenciana">{{ t("Valencian Community") }}</option>
+{% endfilter %}
       </select>
       <p class="field-note">{{ t("Navarre and the Basque Country use a separate foral tax system and aren't supported yet.") }}</p>
     </div>
@@ -227,6 +236,7 @@
       </ul>
       <p class="curbase" id="irpf-base" hidden></p>
       <p class="note">Nota: esta calculadora usa la estimación directa simplificada. Los resultados son estimaciones orientativas. Consulta a un gestor o asesor fiscal para tu declaración.</p>
+{% elif copy %}{{ copy.irpf_explainer() }}
 {% else %}
       <h4>What is IRPF?</h4>
       <p>IRPF (Impuesto sobre la Renta de las Personas Físicas) is the Spanish personal income tax. For autonomos it applies to your net profit — revenue after deducting general expenses and Social Security contributions, which become your taxable base (base imponible).</p>
@@ -273,6 +283,7 @@
     <li><a href="{{ lang_url('/articles/autonomo-taxes-spain') }}#la-tarifa-plana-para-nuevos-autonomos">La tarifa plana para nuevos autónomos</a> y las ayudas autonómicas que la devuelven.</li>
    </ul>
    <p class="src">Fuente de las cuotas: <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296" target="_blank" rel="noopener">Orden PJC/297/2026 (BOE-A-2026-7296)</a>. Gastos de difícil justificación: <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" target="_blank" rel="noopener">Real Decreto-ley 43/2026 (BOE-A-2026-24701)</a></p>
+{% elif copy %}{{ copy.explainer() }}
 {% else %}
    <h2>How autónomo taxes work in Spain</h2>
    <p>Since 2023, Spanish autónomos pay social security contributions based on their actual net income through a 15-bracket system. On top of SS, autónomos pay IRPF (income tax) on their remaining net income. This calculator estimates both SS contributions and IRPF for any region in Spain.</p>

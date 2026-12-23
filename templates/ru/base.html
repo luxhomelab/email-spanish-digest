@@ -1,0 +1,8 @@
+{# Russian layout for the Russian-only /ru/ templates (subscribe flow, legal).
+   Sets page_lang = "ru" for <html lang>, the cookie banner and any partial
+   that branches on it, and swaps in the Russian footer. Shared templates
+   rendered in Russian (digest, archive, category) get page_lang from
+   build.py instead. #}
+{% extends "base.html" %}
+{% set page_lang = "ru" %}
+{% block site_footer %}{% include "partials/ru/footer.html" %}{% endblock %}

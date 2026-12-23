@@ -1,0 +1,133 @@
+{
+  "subject": "Инфляция 4,9%, пенсии и налоговые обещания перед выборами",
+  "headline": "Обычный день в Испании. Что считать обычным?",
+  "engagement": "Как вы сокращаете расходы на продукты? A) Акции B) Товары собственной марки C) Никак",
+  "date": "2026-11-14",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Кабмин ускорил ежегодное повышение пенсий",
+      "body": "Кабинет министров 13 ноября одобрил срочное рассмотрение ежегодного повышения пенсий. Ожидается рост примерно на 3,6%, если предварительные данные по инфляции за ноябрь, которые выйдут 27 ноября, будут соответствовать последним показателям. Королевский декрет-закон о повышении ещё не утверждён и позже потребует голосования в Конгрессе.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-13/el-gobierno-aprueba-el-tramite-de-urgencia-para-la-revalorizacion-de-las-pensiones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Инфляция держится на уровне 4,9% из-за скидок на топливо",
+      "body": "Инфляция в октябре осталась на уровне 4,9% из-за стоимости топлива и газа, связанной с конфликтом на Ближнем Востоке и нехваткой нефтепродуктов. Дизель подорожал на 36,2% за год, бензин — на 20,7%, оба показателя выше порога в 15%. Скидка 20 центов за литр на оба вида топлива действует до 31 декабря 2026 года.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-13/la-inflacion-se-mantiene-en-octubre-en-el-4-9-por-los-combustibles-y-el-gas_4464135/"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/descuento-20-centimos-gasolina-diesel-mantendra-vigor-final-ano_1_13660815.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Налоговый трибунал признал выплаты при добровольном досрочном выходе на пенсию налогооблагаемыми",
+      "body": "Центральный налоговый трибунал постановил, что выплаты при добровольном досрочном выходе на пенсию по обоюдному согласию облагаются подоходным налогом (IRPF). Он поддержал отказ налоговой (Agencia Tributaria) в освобождении для сотрудника банка. Освобождение действует только в рамках процедуры коллективного увольнения.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/hacienda-dictamina-indemnizacion-prejubilacion-voluntaria-tributa-irpf_1_13660666.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Партии предлагают конкурирующие жилищные планы перед выборами",
+      "body": "Перед выборами 29 ноября PP предлагает построить 1 000 000 домов. PSOE и Frente Amplio поддерживают продление договоров аренды и налоговые меры из недавних королевских декретов о жилье. Vox в число приоритетов включает «реэмиграцию» и сокращение спроса на жильё, связанного с иммиграцией.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-psoe-frente-amplio-defienden-prorrogas-alquiler-pp-apuesta-construir-vox-reinmigracion-20261113225830.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Франция и Германия близки к сделке по руководству ЕЦБ",
+      "body": "Французские и немецкие СМИ сообщают, что Париж и Берлин дорабатывают сделку о поддержке испанца Пабло Эрнандеса де Кос, кандидата на пост президента ЕЦБ, против голландского кандидата Класа Кнота. Переговоры не завершены. Правительства имеют до 18 ноября, чтобы выдвинуть кандидатов. Лидеры ЕС планируют решить вопрос 26–27 ноября.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alemania-francia-reparto-poder-cupula-bce-favorito-espana_7060934_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Экономика Испании опережает крупных партнёров на фоне замедления еврозоны",
+      "body": "Экономика Испании в третьем квартале выросла на 0,6% — больше, чем 0,2% в Германии, нулевой рост в Италии и падение на 0,1% во Франции. Рост еврозоны замедлился до 0,4% из-за более дорогой энергии и товаров, а также повышения ставок ЕЦБ. Занятость в еврозоне стагнировала.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pib-eurozona-freno-tercer-trimestre-empleo-se-estanco-plena-escalada-los-precios_7060682_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP и Vox обещают налоговые снижения перед выборами",
+      "body": "PP и Vox пообещали налоговые снижения в ходе экономических дебатов перед выборами 29 ноября. PSOE и Frente Amplio спросили, как они избегут сокращения госуслуг. Vox заявил, что снизит нижние ставки подоходного налога (IRPF) без сокращения услуг; это пока предвыборные предложения.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/fiscal-00347/noticia-pp-vox-prometen-bajar-impuestos-psoe-frente-amplio-cuestionan-haran-recortar-servicios-20261113234025.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Дебаты Санчеса и Фейхоо назначены на 19 ноября",
+      "body": "Кандидаты в премьер-министры Педро Санчес от PSOE и Альберто Нуньес Фейхоо от PP встретятся в дебатах в четверг, 19 ноября. Модерировать будет президент Телевизионной академии Мария Касадо. Всеобщие выборы пройдут 29 ноября.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-cara-cara-pedro-sanchez-alberto-nunez-feijoo-sera-proximo-jueves-moderado-maria-casado-20261113155313.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Frente Amplio предлагает за три года вывести туристические квартиры",
+      "body": "Предвыборное предложение Frente Amplio предполагает за три года вывести лицензии на туристические квартиры в жилых домах и районах с напряжённым рынком жилья. Тони Валеро, кандидат от IU во Frente Amplio, сказал, что после этого квартиры будут ликвидированы навсегда. План также направлен на мошеннические краткосрочные аренды.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/frente-amplio-quiere-extinguir-los-pisos-turisticos-bloques-residenciales-zonas-tensionadas_7060881_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Сбор продуктов Gran Recapte в Каталонии завершается 14 ноября",
+      "body": "Сбор продуктов Gran Recapte в Каталонии завершается 14 ноября: около 15 000 волонтёров собирают пожертвования в более чем 2 000 продуктовых магазинах. Акция ориентирована на людей с работой, которым трудно сводить концы с концами, семьи, которых давит аренда, и пенсионеров, живущих одни. Можно пожертвовать продукты или деньги, в том числе через Bizum на номер 33596.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/barcelona/20261114/11683790/gran-recapte-lanza-15-000-voluntarios-pobreza-proximidad.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

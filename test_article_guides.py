@@ -131,7 +131,7 @@ def test_twin_links_pair_by_source_and_translate_anchors():
     ]}
     es_articles = [{"title": "Guía de autónomos", "url": "/es/articles/autonomo-taxes-spain",
                     "path": "/articles/autonomo-taxes-spain"}]
-    attach_twin_links([es], [en], es_articles, AMOUNTS)
+    attach_twin_links("es", [es], [en], es_articles, AMOUNTS)
     luz, smi, other = es["stories"]
     assert luz["tool"] == {"url": "/calculators/electricity-bill",
                            "anchor": "comprueba cuánto debería costar tu factura de la luz"}
@@ -150,7 +150,7 @@ def test_twin_links_use_each_calculator_once_per_edition():
     es = {"date": "2026-12-23", "stories": [
         {"title": "Las pensiones", "sources": src, "guide": None},
         {"title": "La banca", "sources": src, "guide": None}]}
-    attach_twin_links([es], [en], [], AMOUNTS)
+    attach_twin_links("es", [es], [en], [], AMOUNTS)
     first, second = es["stories"]
     assert first["tool"]["url"] == "/calculators/electricity-bill"
     assert second["tool"] is None

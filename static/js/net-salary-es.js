@@ -143,8 +143,8 @@ export default {
   'Same': 'Igual',
   '/mo': '/mes',
   '{name} runs its own (foral) IRPF: one scale, no state half.': '{name} tiene su propio IRPF foral: una sola escala, sin mitad estatal.',
-  '{name} applies the state scale to both halves, then a 60% deduction: you pay {share} of the combined rate shown.':
-    '{name} aplica la escala estatal a las dos mitades y después una deducción del 60 %: pagas el {share} del tipo conjunto que ves.',
+  '{name} applies the state scale to both halves, then a 60% deduction. The Total column already includes it: it is the {share} you pay.':
+    '{name} aplica la escala estatal a las dos mitades y después una deducción del 60 %. La columna Total ya la incluye: es el {share} que pagas.',
   'The state scale is the same everywhere; the regional half is set by {name}. Applied to the taxable base after your personal minimum.':
     'La escala estatal es igual en todas partes; la mitad autonómica la fija {name}. Se aplica a la base liquidable, después de tu mínimo personal.',
   'From {amount}': 'Desde {amount}',
@@ -152,10 +152,12 @@ export default {
   'disability': 'discapacidad',
   'joint return': 'declaración conjunta',
   'moved': 'traslado',
-  'child': 'hijo',
-  'children': 'hijos',
-  'parent': 'ascendiente',
-  'parents': 'ascendientes',
+  '{n} child': '{n} hijo',
+  '{n} children': '{n} hijos',
+  '{n} parent': '{n} ascendiente',
+  '{n} parents': '{n} ascendientes',
+  'Deductions': 'Deducciones',
+  'Earnings': 'Devengos',
   'pension': 'pensiones',
   'You need {amount} gross a year': 'Necesitas {amount} brutos al año',
   '{amount} a year.': '{amount} al año.',

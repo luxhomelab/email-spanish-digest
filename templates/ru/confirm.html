@@ -1,0 +1,29 @@
+{% extends "ru/base.html" %}
+{% block body_class %} class="page-confirm"{% endblock %}
+{% block title %}Подтвердите подписку | Испания за день{% endblock %}
+{% block description %}<meta name="description" content="Подтвердите подписку на «Испанию за день», чтобы каждое утро получать главные новости Испании.">
+<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+ <div class="centered-page">
+  <div class="card confirm-card">
+  <p class="confirm-kicker">Почти готово</p>
+  <h1>Подтвердите email</h1>
+  <p class="confirm-lead">Мы только что отправили вам письмо. Перейдите по ссылке в этом письме, и подписка оформлена.</p>
+  <ol class="confirm-steps">
+   <li><div><strong>Откройте письмо</strong> от «Испании за день» (приходит в течение минуты)</div></li>
+   <li><div><strong>Перейдите по ссылке для подтверждения</strong></div></li>
+   <li><div><strong>Готово</strong>: завтрашний выпуск уже в пути</div></li>
+  </ol>
+  <p class="confirm-note">Пока вы не перешли по этой ссылке, вы <strong>ещё не</strong> подписаны.</p>
+  <div class="confirm-trouble" role="note">
+   <p class="confirm-trouble-title"><span aria-hidden="true">⚠️</span> Не можете найти письмо?</p>
+   <ul>
+    <li>Проверьте папки <strong>«Спам»</strong> и <strong>«Промоакции»</strong>: письмо часто попадает туда.</li>
+    <li>Если нашли, отметьте его как <strong>«не спам»</strong> или переместите во «Входящие».</li>
+   </ul>
+   <p class="confirm-trouble-retry">Ошиблись в адресе? <a href="{{ lang_url('/subscribe') }}">Попробуйте ещё раз</a>.</p>
+  </div>
+ </div>
+ </div>
+{% endblock %}

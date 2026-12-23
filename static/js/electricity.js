@@ -6,7 +6,7 @@ import {
 import { createI18n, pageLang, loadDict } from './calc-i18n.js'
 
 const LANG = pageLang()
-const I = createI18n(LANG, await loadDict(LANG, () => import('./electricity-es.js')))
+const I = createI18n(LANG, await loadDict(LANG, lang => import(`./electricity-${lang}.js`)))
 const { t } = I
 
 const STORAGE_KEY = 'elec-calculator-state'
@@ -28,7 +28,7 @@ function escapeHtml(v) {
 function fmtEur(n) {
   const num = Number(n)
   if (Number.isNaN(num)) return '—'
-  return `${I.num(num, 2)}${I.es ? I.NBSP : ' '}€`
+  return `${I.num(num, 2)}${I.gap}€`
 }
 
 function fmtNum(n, decimals = 5) {
@@ -37,10 +37,10 @@ function fmtNum(n, decimals = 5) {
   return String(Number(num.toFixed(decimals)))
 }
 
-// fmtNum for display (labels): decimal comma on Spanish pages.
+// fmtNum for display (labels): decimal comma outside English.
 function showNum(n, decimals = 5) {
   const v = Number(fmtNum(n, decimals))
-  return I.es ? I.num(v, 0, decimals) : String(v)
+  return I.raw(v, decimals)
 }
 
 // ── State persistence (URL → localStorage → defaults) ────────────────────────
@@ -222,6 +222,7 @@ function bindNumber(id, key, min, max) {
 // ── Results: ranking table + per-provider breakdown ──────────────────────────
 function breakdownRows(p, b) {
   const c = state.consumption
+  const periodUse = (period, kwh, price) => t('{period}: {kwh} kWh × {price}', { period, kwh: showNum(kwh, 0), price: showNum(price) })
   const rows = [
     {
       label: t('Power term P1 ({rate} €/kW/day × {days} days × {kw} kW)', { rate: showNum(p.potenciaP1), days: showNum(c.days, 0), kw: showNum(c.contractedKw, 2) }),
@@ -240,9 +241,9 @@ function breakdownRows(p, b) {
           label: t('Energy term (time-of-use)'),
           value: b.terminoEnergia,
           detail: [
-            `Punta: ${showNum(c.kwhPunta, 0)} kWh × ${showNum(p.energiaPunta)}`,
-            `Llano: ${showNum(c.kwhLlano, 0)} kWh × ${showNum(p.energiaLlano)}`,
-            `Valle: ${showNum(c.kwhValle, 0)} kWh × ${showNum(p.energiaValle)}`,
+            periodUse('Punta', c.kwhPunta, p.energiaPunta),
+            periodUse('Llano', c.kwhLlano, p.energiaLlano),
+            periodUse('Valle', c.kwhValle, p.energiaValle),
           ].join(' · '),
         },
     b.bonoSocial > 0 ? { label: 'Bono Social', value: b.bonoSocial } : null,
@@ -408,7 +409,7 @@ function wireShareCopy() {
       if (label) label.textContent = t('Copied!')
       btn.classList.add('is-copied')
       setTimeout(() => {
-        if (label) label.textContent = t('Copy link')
+        if (label) label.textContent = t('Copy')
         btn.classList.remove('is-copied')
       }, 1500)
     }

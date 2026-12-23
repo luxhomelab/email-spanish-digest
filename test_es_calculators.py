@@ -10,6 +10,7 @@ import jinja2
 import pytest
 
 import build
+import lang_es
 
 SITE = build.SITE_URL
 NBSP = " "
@@ -20,25 +21,24 @@ def site(tmp_path_factory):
     out = tmp_path_factory.mktemp("site")
     mp = pytest.MonkeyPatch()
     mp.setattr(build, "OUT_DIR", str(out))
-    mp.setattr(build, "ES_PATHS", set(build.ES_PATHS))
-    build.register_es_calculator_paths()
+    mp.setattr(build, "TWIN_PATHS", {k: set(v) for k, v in build.TWIN_PATHS.items()})
+    build.TWIN_PATHS["es"].update(build.calculator_paths() + build.quiz_paths("es"))
     # Pages the calculators link to whose Spanish twins the full build registers.
-    build.ES_PATHS.update(a["path"] for a in build.load_articles("es"))
+    build.TWIN_PATHS["es"].update(a["path"] for a in build.load_articles("es"))
     # Header nav targets (partials/header.html) the full build registers too.
-    build.ES_PATHS.update(["/", "/archive/", "/articles/", "/about", "/contact"])
-    build.register_es_quiz_paths()
+    build.TWIN_PATHS["es"].update(["/", "/archive/", "/articles/", "/about", "/contact"])
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(build.TEMPLATES_DIR), autoescape=True)
     build.register_i18n(env)
     env.globals.update(site_url=SITE, pub_date=build.pub_date, video_embed=build.video_embed, asset_version="1",
                        js_importmap="{}", turnstile_enabled=False, analytics_enabled=False, site_socials=[],
-                       listmonk_form_action="/x", listmonk_list_uuid="u", listmonk_es_list_uuid="ues", current_year=2026)
+                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u", "es": "ues", "ru": "u-ru"}, current_year=2026)
     build._untranslated.clear()
     build.render_calculators(env)
     ns = build.render_net_salary_pages(env)
     au = build.render_autonomo_pages(env)
     ry = build.render_rental_yield_pages(env)
     build.render_sitemap([], (), (), ns, au, ry)
-    untranslated = set(build._untranslated)
+    untranslated = set(build._untranslated["es"])
     yield Path(out), untranslated
     mp.undo()
 
@@ -181,9 +181,9 @@ def test_spanish_copy_has_no_english_labels_or_bare_region_names(site):
 
 
 def test_es_region_adds_article():
-    assert build.es_region("País Vasco") == "el País Vasco"
-    assert build.es_region("Comunidad Valenciana") == "la Comunidad Valenciana"
-    assert build.es_region("Madrid") == "Madrid"
+    assert lang_es.region_with_article("País Vasco") == "el País Vasco"
+    assert lang_es.region_with_article("Comunidad Valenciana") == "la Comunidad Valenciana"
+    assert lang_es.region_with_article("Madrid") == "Madrid"
 
 
 def test_spanish_pages_load_the_calculator_scripts(site):

@@ -11,8 +11,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ digest.meta_title }}">
 <meta name="twitter:description" content="{{ digest.meta_description }}">
-<meta name="twitter:image" content="{{ site_url }}/og/{{ 'es/' if page_lang == 'es' }}{{ digest.date }}.png">
-<meta name="robots" content="max-image-preview:large">
+<meta name="twitter:image" content="{{ site_url }}/og/{{ site_lang().dir }}{{ digest.date }}.png">
+{% if not noindex(alt_path) %}<meta name="robots" content="max-image-preview:large">{% endif %}
 {% if podcast %}<meta property="og:audio" content="{{ podcast.audio_url }}">
 <meta property="og:audio:type" content="audio/mpeg">{% endif %}
 {% for tag in digest.tag_categories %}
@@ -21,7 +21,7 @@
 
 {% block canonical %}<link rel="canonical" href="{{ site_url }}{{ digest.url }}">{% endblock %}
 {% block extra_head %}{% if alt_path %}{% include "partials/hreflang.html" %}{% endif %}{% endblock %}
-{% block og_image %}<meta property="og:image" content="{{ site_url }}/og/{{ 'es/' if page_lang == 'es' }}{{ digest.date }}.png">
+{% block og_image %}<meta property="og:image" content="{{ site_url }}/og/{{ site_lang().dir }}{{ digest.date }}.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">{% endblock %}
 {% block content %}
@@ -32,7 +32,7 @@
  "description": {{ t("Spain Daily Digest for {date} — the day's top stories from Spain, summarized in English.", date=digest.date_display)|tojson }},
  "datePublished": "{{ pub_date(digest.date) }}",
  "dateModified": "{{ pub_date(digest.date) }}",
- "author": {"@type": "Person", "name": "Dmytro Shvechikov", "url": "{{ site_url }}{{ lang_url('/editor') }}", "jobTitle": "Founder and Editor", "image": "{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg", "sameAs": ["https://www.linkedin.com/in/dshvechikov"]},
+ "author": {"@type": "Person", "name": {{ t("Dmytro Shvechikov")|tojson }}, "url": "{{ site_url }}{{ lang_url('/editor') }}", "jobTitle": {{ t("Founder and Editor")|tojson }}, "image": "{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg", "sameAs": ["https://www.linkedin.com/in/dshvechikov"]},
  "publisher": {"@type": "Organization", "name": "Spanified", "logo": {"@type": "ImageObject", "url": "{{ site_url }}/logo.jpg", "width": 640, "height": 640}},
  "inLanguage": "{{ page_lang|default('en') }}",
  "wordCount": {{ digest.word_count }},
@@ -40,7 +40,7 @@
  "mainEntityOfPage": "{{ site_url }}{{ digest.url }}",{% if podcast %}
  "audio": {"@type": "AudioObject", "name": {{ podcast.title|tojson }}, "contentUrl": "{{ podcast.audio_url }}", "encodingFormat": "audio/mpeg", "duration": "{{ podcast.iso_duration }}"},{% endif %}
  "hasPart": [{% for item in digest.stories %}
-  {"@type": "NewsArticle", "headline": {{ item.title|tojson }}, "articleSection": {{ (t(item.category.capitalize()) if page_lang == "es" and item.category else (item.category or "news"))|tojson }}, "url": "{{ site_url + digest.url }}#news-{{ loop.index }}", "datePublished": "{{ pub_date(digest.date) }}", "image": "{{ site_url }}/og/{{ 'es/' if page_lang == 'es' }}{{ digest.date }}.png", "inLanguage": "{{ page_lang|default('en') }}", "publisher": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}, "author": {"@type": "Person", "name": "Dmytro Shvechikov", "url": "{{ site_url }}{{ lang_url('/editor') }}"}{% if item.sources %}, "isBasedOn": {"@type": "CreativeWork", "name": {{ item.sources[0].name|tojson }}, "url": {{ item.sources[0].url|tojson }}}{% endif %}}{% if not loop.last %},{% endif %}{% endfor %}
+  {"@type": "NewsArticle", "headline": {{ item.title|tojson }}, "articleSection": {{ (t(item.category.capitalize()) if page_lang|default("en") != "en" and item.category else (item.category or "news"))|tojson }}, "url": "{{ site_url + digest.url }}#news-{{ loop.index }}", "datePublished": "{{ pub_date(digest.date) }}", "image": "{{ site_url }}/og/{{ site_lang().dir }}{{ digest.date }}.png", "inLanguage": "{{ page_lang|default('en') }}", "publisher": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}, "author": {"@type": "Person", "name": {{ t("Dmytro Shvechikov")|tojson }}, "url": "{{ site_url }}{{ lang_url('/editor') }}"}{% if item.sources %}, "isBasedOn": {"@type": "CreativeWork", "name": {{ item.sources[0].name|tojson }}, "url": {{ item.sources[0].url|tojson }}}{% endif %}}{% if not loop.last %},{% endif %}{% endfor %}
  ]}
 </script>
  <div class="digest" data-pagefind-sort="date:{{ digest.date }}">
@@ -48,7 +48,7 @@
    <h1 class="email-red-band">{{ t("Spain Daily Digest:") }} <time datetime="{{ pub_date(digest.date) }}">{{ digest.date_display }}</time></h1>
    <div class="email-gold-band"></div>
    <div class="email-subheader">{{ digest.headline }}</div>
-   <div class="byline"><img class="byline-avatar" src="/static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }}" srcset="/static/img/editor/dmytro-shvechikov-48.webp?v={{ asset_version }} 48w, /static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }} 96w, /static/img/editor/dmytro-shvechikov-160.webp?v={{ asset_version }} 160w" sizes="24px" alt="" width="24" height="24" decoding="async">{{ t("Edited by") }} <a href="{{ lang_url('/editor') }}">Dmytro Shvechikov</a> · {{ digest.date_display }} · {{ t("{n} story" if digest.story_count == 1 else "{n} stories", n=digest.story_count) }}</div>
+   <div class="byline"><img class="byline-avatar" src="/static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }}" srcset="/static/img/editor/dmytro-shvechikov-48.webp?v={{ asset_version }} 48w, /static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }} 96w, /static/img/editor/dmytro-shvechikov-160.webp?v={{ asset_version }} 160w" sizes="24px" alt="" width="24" height="24" decoding="async">{{ t("Edited by") }} <a href="{{ lang_url('/editor') }}">{{ t("Dmytro Shvechikov") }}</a> · {{ digest.date_display }} · {{ t("{n} story" if digest.story_count == 1 else "{n} stories", n=digest.story_count) }}</div>
    {% if podcast %}{% include "partials/podcast-player.html" %}{% endif %}
 
    <div class="email-body">

@@ -1,0 +1,37 @@
+{% extends "ru/base.html" %}
+{% set alt_path = "/contact" %}
+{% block body_class %} class="page-contact"{% endblock %}
+{% block title %}Контакты | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Напишите нам: вопросы, исправления, отзывы, идеи для новостей и запросы прессы. Читаем всё и обычно отвечаем за пару дней.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Контакты | Spanified">
+<meta property="og:description" content="Вопросы, исправления, отзывы или запросы прессы: пишите на support@spanified.com. Обычно отвечаем за пару дней.">
+<meta property="og:url" content="{{ site_url }}/ru/contact">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Контакты | Spanified">
+<meta name="twitter:description" content="Вопросы, исправления, отзывы или запросы прессы: пишите на support@spanified.com. Обычно отвечаем за пару дней.">
+<meta name="twitter:image" content="https://spanified.com/logo.jpg">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/ru/contact">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ContactPage",
+ "name": "Контакты | Spanified",
+ "url": "{{ site_url }}/ru/contact",
+ "description": "Напишите нам: вопросы, исправления, отзывы, идеи для новостей и запросы прессы. Читаем всё и обычно отвечаем за пару дней.",
+ "inLanguage": "ru",
+ "isPartOf": {"@id": "{{ site_url }}/ru/#website"},
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/ru/",
+  "contactPoint": {"@type": "ContactPoint", "email": "support@spanified.com",
+   "contactType": "customer support", "availableLanguage": ["Russian", "English"]}}}
+</script>
+ <div class="contact">
+  <h1>Напишите нам</h1>
+  <p class="subtitle">Вопросы, отзывы, исправления, запросы прессы: мы читаем всё.</p>
+  <div class="card">
+   <a class="mail-link" href="mailto:support@spanified.com">support@spanified.com</a>
+   <p class="note">Обычно отвечаем за пару дней.</p>
+  </div>
+ </div>
+{% endblock %}

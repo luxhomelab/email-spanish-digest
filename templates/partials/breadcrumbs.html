@@ -1,6 +1,6 @@
 {# Breadcrumb trail. Expects `crumbs`: list of {"name", "url", "current"?}. #}
 {% if crumbs %}
-<nav class="breadcrumbs" aria-label="Breadcrumb">
+<nav class="breadcrumbs" aria-label="{{ t('Breadcrumb') }}">
  {% for c in crumbs %}
   {% if not loop.first %}<span class="crumb-sep" aria-hidden="true">/</span>{% endif %}
   {% if c.current %}

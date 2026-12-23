@@ -1,0 +1,112 @@
+{
+  "headline": "🇪🇸 Испания: что нового? 🤔 26.05.2026",
+  "engagement": "Знали ли вы, что наследство недвижимости в Испании не облагается подоходным налогом IRPF? Расскажите о своём опыте уплаты налогов на наследство 💬",
+  "date": "2026-05-26",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "За унаследованную недвижимость не платят IRPF, говорит эксперт",
+      "body": "Наследование недвижимости в Испании не облагается подоходным налогом IRPF (налогом на доходы физических лиц), так как это было бы двойным налогообложением, объясняет налоговый юрист Давид Хименес. Применяется только налог на наследство (Impuesto de Sucesiones), ставки которого различаются по регионам.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-26/david-jimenez-bienes-adquiridos-herencia-no-tributan-irpf-doble-tributacion_4361351/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Полицейский отчёт обвиняет дочерей Сапатеро в торговле влиянием",
+      "body": "В полицейском отчёте UDEF говорится, что компания дочерей бывшего премьера Сапатеро Whathefav не предоставляла «технической ценности», а служила для перевода платежей от двух фирм, связанных с Венесуэлой, на сумму более 800 000 €. По данным следствия, компания лишь оформляла отчёты и отправляла их клиентам, которых предоставлял Сапатеро.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/sumario-caso-zapatero-atribuye-hijas-presidente-puesto-clave-red-trafico-influencias_1_13249498.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Нефть подешевела на 6% на фоне надежд на мир, а война добавит 6,2 млрд € к пенсиям",
+      "body": "Брент подешевел почти на 6%, до 97 $, на фоне признаков мирной сделки между США и Ираном, что снизит цены на топливо. Тем временем испанское правительство обдумывает продление антикризисного щита, так как конфликт разгоняет инфляцию до 3,1%. По прогнозам, он увеличит годовые расходы на пенсии на 6,2 млрд €, а средняя пенсия по старости вырастет до 1 630 €.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/petroleo-cae-6-97-dolares-posible-acuerdo-paz-eeuu-e-iran_1_13247104.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-reunira-con-los-agentes-sociales-para-decidir-si-amplia-modifica-las-medidas-contra-guerra_6974845_0.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/26/6a144097e85ece14148b4593.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Законопроект о сокращении классов сильнее выгоден богатым школам, чем бедным",
+      "body": "Правительственный законопроект о сокращении наполняемости классов и рабочего времени учителей, по оценке доклада EsadeEcPol, обойдётся в 2,8 млрд € в год, но больше средств направит в школы богатых районов. Закон, который ещё ждёт одобрения в Конгрессе, может усилить неравенство в образовании.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/proyecto-bajar-ratios-tramita-gobierno-destinara-fondos-colegios-ricos-pobres_1_13248594.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Всё больше призывов к Санчесу назначить досрочные выборы на фоне коррупционных скандалов",
+      "body": "Народная партия, ПНВ, CC (Канарская коалиция) и бывший премьер Фелипе Гонсалес призывают премьер-министра Педро Санчеса ускорить всеобщие выборы. Поводом стали несколько расследований коррупции, в которых фигурирует правительство, включая «дело Сапатеро» и «дело масок».",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-aumentan-voces-pidiendo-sanchez-adelante-elecciones-pp-pnv-cc-felipe-gonzalez-garcia-page-20260525183104.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Санчес представил климатический план на 9 млрд € с 4,7 млрд € на жильё",
+      "body": "Социальный климатический план, который сейчас проходит общественное обсуждение, выделяет 4,7 млрд € на помощь уязвимым домохозяйствам в энергоэффективном ремонте жилья и 4,3 млрд € на декарбонизацию транспорта. Цель — снизить счета за энергию и выбросы.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/sanchez-lanza-plan-social-clima-9-000-millones-4-700-rehabilitar-vivienda_1_13248052.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "«Мост RETA» для мутуалистов застрял в Конгрессе из-за риска для других самозанятых",
+      "body": "Реформа, которая позволит части специалистов перейти из частных мутуалий в RETA (Régimen Especial de Trabajadores Autónomos, особый режим для самозанятых), снова отложена. Ассоциация ATA предупреждает, что переход должен оставаться финансово нейтральным, иначе пострадают нынешние самозанятые.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-25/pasarela-reta-mutualistas-autonomos-pensiones-1hms-1svm_4361146/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "В карантине на круизном лайнере нашли новый случай хантавируса, пациент без симптомов",
+      "body": "Ещё один контакт, находившийся на карантине в госпитале Гомес Улья, дал положительный результат на хантавирус после вспышки на круизном лайнере Hondius. Пациент не имеет симптомов и переведён в отделение изоляции высокого уровня.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.infosalus.com/asistencia/noticia-nuevo-positivo-hantavirus-personas-aisladas-hospital-gomez-ulla-mantiene-asintomatico-20260525195530.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

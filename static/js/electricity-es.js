@@ -37,6 +37,7 @@ export default {
   'Power term P2 ({rate} €/kW/day × {days} days × {kw} kW)': 'Término de potencia P2 ({rate} €/kW/día × {days} días × {kw} kW)',
   'Energy term ({kwh} kWh × {price} €/kWh)': 'Término de energía ({kwh} kWh × {price} €/kWh)',
   'Energy term (time-of-use)': 'Término de energía (por franjas)',
+  '{period}: {kwh} kWh × {price}': '{period}: {kwh} kWh × {price}',
   'Subtotal': 'Subtotal',
   'Electricity special tax ({rate})': 'Impuesto especial sobre la electricidad ({rate})',
   'Meter rental (alquiler de contador)': 'Alquiler de contador',
@@ -54,5 +55,5 @@ export default {
   'Spain Electricity Bill Calculator — compare electricity tariffs in Spain — Spanified':
     'Calculadora de la factura de la luz: compara tarifas de electricidad en España | Spanified',
   'Copied!': '¡Copiado!',
-  'Copy link': 'Copiar enlace',
+  'Copy': 'Copiar',
 }

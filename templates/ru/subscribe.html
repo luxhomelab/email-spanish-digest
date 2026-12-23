@@ -1,0 +1,106 @@
+{% extends "ru/base.html" %}
+{% set alt_path = "/subscribe" %}
+{# Russian /subscribe: hero + form with the latest Russian edition, how it
+   is made, editor, FAQ. Skips the English page's social counters and Reddit
+   testimonials, which would show English text. Built only once a Russian
+   mailing list exists. #}
+{% block title %}Рассылка новостей Испании на русском | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Бесплатная рассылка «Испания за день»: главные новости на русском, одно письмо в день, 5 минут на чтение. Отписаться можно в любой момент.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Рассылка новостей Испании на русском | Spanified">
+<meta property="og:description" content="Бесплатная рассылка «Испания за день»: главные новости на русском, одно письмо в день, 5 минут на чтение. Отписаться можно в любой момент.">
+<meta property="og:url" content="{{ site_url }}/ru/subscribe">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Рассылка новостей Испании на русском | Spanified">
+<meta name="twitter:description" content="Бесплатная рассылка «Испания за день»: главные новости на русском, одно письмо в день, 5 минут на чтение. Отписаться можно в любой момент.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+{% block extra_head %}
+{% include "partials/hreflang.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage", "@id": "{{ site_url }}/ru/subscribe#webpage", "name": "Подписка на рассылку «Испания за день»",
+ "url": "{{ site_url }}/ru/subscribe", "inLanguage": "ru",
+ "isPartOf": {"@id": "{{ site_url }}/ru/#website"}, "about": {"@id": "{{ site_url }}/ru/#spain-daily"},
+ "publisher": {"@id": "{{ site_url }}/ru/#org"}, "isAccessibleForFree": true}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "@id": "{{ site_url }}/ru/subscribe#faq", "inLanguage": "ru", "mainEntity": [{% for q, a in faq %}
+  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}{% endfor %}
+ ]}
+</script>
+{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/ru/subscribe">{% endblock %}
+{% block body_class %} class="page-subscribe"{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<section class="sub-hero">
+ <div class="sub-hero-main">
+  <h1>Подпишитесь на рассылку «Испания за день»</h1>
+  <p class="sub-lede">Главные новости Испании на русском, коротко и понятно. Одно бесплатное письмо в день, около 08:00 по Мадриду.</p>
+  {% set btn_label = "Подписаться бесплатно" %}
+  {% set btn_icon = true %}
+  {% set success_url = lang_url('/confirm') %}
+  {% set turnstile_appearance = "interaction-only" %}
+  {% include "partials/subscribe-form.html" %}
+  <div class="reader-proof">
+   <div class="reader-proof-text">
+    <strong>«Испания за день» выходит каждый день</strong>
+    <span>Выпусков в архиве: {{ proof.total_issues_ru }}, первый — от {{ proof.first_issue_ru }}</span>
+   </div>
+  </div>
+  <ul class="sub-promises">
+   <li>Бесплатно, все материалы открыты</li>
+   <li>Отписка в один клик из любого письма</li>
+   <li>Ваш email нужен только для отправки «Испании за день» (<a href="{{ lang_url('/privacy') }}">конфиденциальность</a>)</li>
+  </ul>
+ </div>
+ {% if latest %}{% include "partials/latest-edition-preview.html" %}{% endif %}
+</section>
+
+<section class="sub-steps" aria-labelledby="sub-steps-title">
+ <h2 id="sub-steps-title">Как делается каждый выпуск</h2>
+ <ol>
+  <li><strong>Читаем испанскую прессу</strong><span>Каждое утро: общенациональные и региональные газеты и агентство Europa Press.</span></li>
+  <li><strong>Отбираем важное для Испании</strong><span>В первую очередь аренда, налоги, визы, работа и политика. Мировые новости — только если они касаются Испании.</span></li>
+  <li><strong>Переводим и пересказываем</strong><span>С помощью ИИ, простым языком и со ссылкой на каждый оригинал.</span></li>
+  <li><strong>Редактор проверяет</strong><span>Отбор новостей и пересказы проверяет человек, перевод на русский делает ИИ. Около 08:00 письмо уходит вам.</span></li>
+ </ol>
+ <p class="sub-outlets">Среди источников: El País, Cinco Días, El Mundo, La Vanguardia, elDiario.es, El Confidencial, 20 Minutos, Heraldo, Diario Sur, Expansión и Europa Press.</p>
+</section>
+
+<section class="sub-people">
+ <div class="sub-who">
+  <h2>Для кого «Испания за день»</h2>
+  <p>Для всех, кто хочет знать, что происходит в Испании, и не читать ради этого десяток сайтов: живёте вы здесь, планируете переезд или следите за страной издалека. Политика, экономика, общество, культура и повседневная жизнь — за пять минут и со ссылкой на каждый источник.</p>
+  {% if latest %}<p class="subscribe-sample">Ещё сомневаетесь? Сначала <a href="{{ latest.url }}">прочитайте последний выпуск ({{ latest.date_display }})</a>, регистрация не нужна.</p>
+  {% else %}<p class="subscribe-sample">Ещё сомневаетесь? Сначала <a href="{{ lang_url('/archive/') }}">посмотрите прошлые выпуски</a>, регистрация не нужна.</p>{% endif %}
+ </div>
+ <div class="sub-editor">
+  <div class="sub-editor-top">
+   <img class="sub-editor-avatar" src="/static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }}" srcset="/static/img/editor/dmytro-shvechikov-48.webp?v={{ asset_version }} 48w, /static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }} 96w, /static/img/editor/dmytro-shvechikov-160.webp?v={{ asset_version }} 160w" sizes="52px" alt="" width="52" height="52" loading="lazy" decoding="async">
+   <div>
+    <p class="sub-editor-name"><a href="{{ lang_url('/editor') }}">Дмитрий Швечиков</a></p>
+    <p class="sub-editor-role">Основатель и редактор, живёт в Испании</p>
+   </div>
+  </div>
+  <p>Дмитрий проверяет каждый выпуск перед отправкой. Заметили ошибку или есть вопрос? <span class="sub-nowrap">Пишите на <a href="mailto:support@spanified.com">support@spanified.com</a>.</span></p>
+  <p class="sub-editor-links"><a href="{{ lang_url('/editor') }}">О редакторе</a><a href="https://www.linkedin.com/in/dshvechikov" target="_blank" rel="noopener">LinkedIn</a></p>
+ </div>
+</section>
+
+<section class="sub-faq hm-faq" aria-labelledby="sub-faq-title">
+ <div class="hm-faq-head">
+  <h2 id="sub-faq-title">Перед подпиской</h2>
+  <p>О чём обычно спрашивают читатели. Остались вопросы? <a href="{{ lang_url('/contact') }}">Напишите нам</a>.</p>
+ </div>
+ <div class="hm-faq-list">
+  {% for q, a in faq %}
+  <details>
+   <summary>{{ q }}</summary>
+   <p>{{ a }}</p>
+  </details>
+  {% endfor %}
+ </div>
+</section>
+
+<script type="module" src="/static/js/subscribe-form.js?v={{ js_version }}"></script>
+{% endblock %}

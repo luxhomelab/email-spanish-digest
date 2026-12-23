@@ -1,0 +1,160 @@
+{
+  "headline": "Испания сегодня за минуту",
+  "engagement": "Переехали бы вы в небольшой город ради более дешёвого жилья? A) Да B) Нет C) Возможно",
+  "date": "2026-10-19",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Наводнения в Валенсии и на Балеарах: объявлена чрезвычайная ситуация",
+      "body": "Правительство Валенсии 19 октября ввело чрезвычайную ситуацию уровня 2: наводнения обрушились на Ла-Сафор и Марина-Альта. Aemet объявил красное предупреждение о дожде для части Майорки. Занятия 19 октября отменены на Майорке, в Эйвиссе и Форментере. Следите за официальными оповещениями, избегайте районов, подверженных наводнениям, и не спускайтесь в подвалы и гаражи.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-10-19/maxima-alerta-en-gandia-y-denia-por-las-lluvias-torrenciales-y-las-inundaciones-que-activa-a-la-ume.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/govern-balear-suspende-clases-mallorca-eivissa-formentera-lunes-pide-ayuda-ume_1_13595662.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Правительство планирует повысить пенсии после данных по инфляции за ноябрь",
+      "body": "Правительство собирается утвердить повышение пенсий на 2027 год после данных по инфляции, которые выйдут 27 ноября. Первый вице-президент и министр экономики Карлос Куэрпо говорит, что действующий закон гарантирует повышение. По его мнению, правительство, исполняющее полномочия до формирования нового, может утвердить королевский декрет-закон до конца 2026 года.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/cuerpo-asegura-que-subida-las-pensiones-esta-asegurada-por-una-ley-que-pp-rechazo_7050174_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "С 1 января 2027 года меняются пороги пенсионного возраста",
+      "body": "С 1 января 2027 года вступают в силу изменения правил выхода на пенсию. Чтобы выйти на полную пенсию в 65 лет, потребуется не менее 38 лет и 6 месяцев взносов; в противном случае стандартный возраст составит 67 лет. Добровольный досрочный выход на пенсию остаётся возможным за срок до 24 месяцев, но с сокращением выплат.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/19/ya-es-oficial-jubilacion-cambiara-mayor-edad-retiro-nuevos-calculos-subida-mei-2027-2059757.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Кабинет готовит декрет о пособиях на 20 октября",
+      "body": "Королевский декрет-закон о социальном страховании (Seguridad Social), который планируется одобрить кабинетом 20 октября, улучшит ряд пособий. Жертвы гендерного насилия на больничном будут получать 60% базовой зарплаты до 20-го дня и 75% после. Постоянная комиссия парламента должна подтвердить его в течение месяца; правительству нужна поддержка левых сил и PNV.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-19/el-gobierno-arranca-los-martes-sociales-con-un-decreto-para-mejorar-las-prestaciones-por-viudedad-incapacidad-para-victimas-del-terrorismo-y-de-violencia-de-genero.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Суд рассматривает жалобу на приостановку права голоса потомков",
+      "body": "Конституционный суд 19 октября начинает рассматривать, принимать ли жалобу омбудсмена на лишение права голоса более 160 000 испанцев за рубежом по закону Ley de Nietos. Временное постановление Верховного суда остаётся в силе. МИД сообщает, что некоторые консульства не могут собрать все данные до выборов 29 ноября.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-19/el-constitucional-discute-si-intervenir-ya-en-la-controversia-sobre-la-suspension-del-derecho-al-voto-de-160000-espanoles-por-la-ley-de-nietos.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/10/19/6ad51e63e85eceb80e8b458c.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Декрет о НДС на туристические квартиры ждёт одобрения парламента",
+      "body": "Декрет, опубликованный в BOE (официальном вестнике) и ожидающий подтверждения парламентом, введёт НДС (IVA) 10% на все туристические квартиры с 1 декабря 2026 года. Владельцы смогут также вычитать НДС с расходов, например на уборку и ремонт. Такие вычеты могут ослабить эффект меры, направленной на перевод жилья в долгосрочную аренду.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/10/19/6ad2072c21efa0481e8b457c.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Строительство жилья сильно отстаёт от роста числа домохозяйств",
+      "body": "С июля 2025 по июнь 2026 года в Испании построили 81 109 домов, а новых домохозяйств образовалось 238 585: разрыв составил 157 476. Только Касерес и Сория избежали дефицита. Нехватка предложения подталкивает вверх цены покупки и аренды, особенно в самых густонаселённых районах.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-crea-157-500-viviendas-menos-que-hogares-ultimo-ano-con-escasez-general-todas-las-provincias-salvo-dos_7047011_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Опрос прогнозирует 201 место для PP и Vox",
+      "body": "Опрос Sigma Dos для El Mundo прогнозирует 201 место для PP и Vox вместе на выборах 29 ноября. Самый вероятный сценарий даёт PP 136 мест, Vox — 65, против 117 у PSOE, Frente Amplio и Podemos. Опрос проводился в первой половине октября.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2026/10/19/6ad4f168e9cf4a2c7a8b458b.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Задержка данных о работниках оставляет пробел в картине безработицы",
+      "body": "Министерство экономики отложило статистику INE (национального статистического института), которая опаздывает уже больше чем на год. По оценкам экспертов, от 800 000 до 900 000 работников с постоянными договорами и прерывистой работой неактивны, но не учитываются в статистике безработицы. Более широкое использование таких договоров с 2021 года делает пробел в данных ещё заметнее.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/10/18/6ad24cb721efa0ea438b45ab.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "UGT: работодатели блокируют удалённую работу для миллионов",
+      "body": "По исследованию UGT, более 3,4 млн человек могли бы работать удалённо, но работодатели этого не разрешают. Они составляют 16,1% занятых по данным опроса 2025 года. Профсоюз винит культуру присутствия в офисе; более трёх миллионов человек уже работают удалённо.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/3-4-millones-personas-teletrabajar-no-permiten-empresas_1_13590326.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Фейхоо просит поддержки Каталонии для смены правительства",
+      "body": "Лидер PP и кандидат в премьер-министры Альберто Нуньес Фейхоо 18 октября призвал Каталонию дать большое большинство для смены правительства. Обращение прозвучало перед всеобщими выборами 29 ноября.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-feijoo-pide-catalunya-impulse-gran-mayoria-decencia-si-sanchez-no-20261018125450.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Руфиан извинился за неудачу объединить левых",
+      "body": "Кандидат ERC и представитель фракции в Конгрессе Габриэль Руфиан извинился за то, что левые не смогли объединиться перед выборами 29 ноября. В интервью, вышедшем 17 октября, он призвал разочарованных сторонников прийти на выборы и сказал, что хотел бы, чтобы Podemos и Frente Amplio договорились.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/rufian-se-disculpa-por-ridiculo-izquierda-pide-voto-aunque-sea-desilusionado-cabreado-29n_7050101_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

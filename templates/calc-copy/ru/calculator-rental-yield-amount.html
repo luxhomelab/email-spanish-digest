@@ -1,0 +1,4 @@
+{# Long copy of calculator-rental-yield-amount.html for /ru/ (short UI strings live in lang_ru.py).
+   Same variables and macros in every templates/calc-copy/<lang>/; context: calc_year, p (formatted figures), t(), lang_url(). #}
+{% macro assumptions() %}  <p class="field-note ns-seo-assume">Расчёт для {{ p.calc_year }} года: вторичная квартира в Мадриде без ипотеки, IBI {{ p.ibi }} в год, взнос на содержание дома (comunidad) {{ p.community }} в месяц, простой 5%, обслуживание 5%, расходы на сделку 2%, собственник — резидент Испании, который платит с аренды 30% после вычета 50%. Всё это можно изменить в калькуляторе.</p>
+{% endmacro %}
