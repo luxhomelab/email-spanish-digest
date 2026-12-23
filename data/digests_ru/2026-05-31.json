@@ -1,0 +1,80 @@
+{
+  "headline": "🇪🇸 Испания: что нового? 🤔 31.05.2026",
+  "engagement": "Правительство обещало 15 дней на оформление легализации. Вы ещё ждёте? Расскажите о своём опыте ниже.",
+  "date": "2026-05-31",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Задержки с легализацией оставляют сотни мигрантов в подвешенном состоянии",
+      "body": "Из 549 596 заявок на экстраординарную легализацию лишь 91 905 получили одобрение на временную работу. Более 50 000 человек ждут сверх обещанных 15 дней. Многие мигранты сообщают, что ждут ответа больше 40 дней, и это вызывает тревогу и неопределённость.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/retrasos-regularizacion-inquietan-cientos-migrantes-15-dias-llevamos-40-respuesta_1_13261196.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Цены на жильё не падают, несмотря на замедление рынка",
+      "body": "В 2025 году цены на жильё выросли на 12,5%, и показатель нагрузки на доходы достиг 8 лет дохода — максимума с 2011 года. Продажи замедлились, но эксперты прогнозируют «охлаждение» без снижения цен из-за инфляции и растущих процентных ставок.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/cambio-ciclo-vivienda-enfriamiento-no-caida-precios-compra_1_13261297.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Автономо теперь могут работать и получать полную пенсию",
+      "body": "Новый закон позволяет самозанятым вернуться к работе после выхода на пенсию без потери выплат, если они не были зарегистрированы как автономо последние три года. Годичный период ожидания также отменён, и гибкая пенсия становится доступнее.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/31/cambios-normativa-jubilacion-flexible-autonomos-jubilados-podran-trabajar-sin-perder-pension-2024344.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Птичий грипп вызвал рост цен на яйца в Испании",
+      "body": "С осени в Испании из-за птичьего гриппа уничтожили 2,7 млн кур-несушек (5,6% поголовья), из-за чего производство яиц сократилось на 32,5 млн дюжин. Нехватка товара подстёгивает рост цен на яйца в супермаркетах.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gripe-aviar-impulsa-alza-precio-huevo-espana-tras-sacrificar-2-7-millones-aves_6977063_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Цены на нефть скачут на фоне войны в Иране и надежд на перемирие",
+      "body": "Продолжающийся конфликт в Иране и угрозы Ормузскому проливу сделали цены на нефть похожими на американские горки. Каждое изменение дипломатических заявлений Трампа вызывает скачки или падение цен, влияя на стоимость жизни во всём мире.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/petroleo-cotiza-riesgo-geopolitico-esperanza-alto-fuego-desatasque-colapso-ormuz_129_13259764.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Экс-секретарь PSOE обвиняется в заговоре против следователей по делам о коррупции",
+      "body": "Бывший организационный секретарь PSOE Сантос Сердан находится под следствием по подозрению в организации заговора с целью найти компромат на Гражданскую гвардию и прокуроров, расследующих коррупцию в социалистической партии. В заговоре участвовали член партии и предприниматель, а финансировала его, по сообщениям, сама PSOE.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/santos-cerdan-impulso-trama-conspiranoica-investigadores-corrupcion-socialista_1_13261462.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

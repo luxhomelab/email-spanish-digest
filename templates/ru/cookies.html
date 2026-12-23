@@ -1,0 +1,94 @@
+{% extends "ru/base.html" %}
+{% set alt_path = "/cookies" %}
+{# Russian translation of templates/cookies.html. Keep the two in sync
+   (cookie names and retention periods must match). Button names quoted
+   below must match the Russian banner in partials/cookie-banner.html. #}
+{% block body_class %} class="page-legal"{% endblock %}
+{% block title %}Политика использования cookie | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Политика использования cookie на Spanified: какие cookie и данные в браузере использует сайт, на что нужно ваше согласие и как изменить свой выбор.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Политика использования cookie | Spanified">
+<meta property="og:description" content="Какие cookie использует Spanified и как изменить свой выбор.">
+<meta property="og:url" content="{{ site_url }}/ru/cookies">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Политика использования cookie | Spanified">
+<meta name="twitter:description" content="Какие cookie использует Spanified и как изменить свой выбор.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/ru/cookies">
+{% include "partials/hreflang.html" %}{% endblock %}
+{% block content %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage",
+ "name": "Политика использования cookie | Spanified",
+ "url": "{{ site_url }}/ru/cookies",
+ "description": "Какие cookie и данные в браузере использует Spanified, на что нужно ваше согласие и как изменить свой выбор.",
+ "inLanguage": "ru",
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/ru/"}}
+</script>
+ <div class="legal">
+  <h1>Политика использования cookie</h1>
+  <p class="subtitle">Действует с 6 ноября 2026 года. Аналитические и рекламные cookie загружаются, только если вы согласны.</p>
+
+  <div class="card">
+   <h2>Что такое cookie</h2>
+   <p>Файлы cookie и похожие технологии (например, локальное хранилище браузера) — это небольшие фрагменты данных, которые сайт сохраняет на вашем устройстве. Законодательство ЕС (директива ePrivacy, а в Испании — статья 22.2 LSSI) разрешает сайту без спроса использовать только строго необходимые из них. Для всех остальных сначала нужно ваше согласие.</p>
+  </div>
+
+  <div class="card" id="settings">
+   <h2>Ваш выбор</h2>
+   <p>При первом посещении баннер спрашивает, можно ли использовать аналитические и маркетинговые cookie. Отказаться («Отклонить») так же просто, как согласиться («Принять»), и ничего необязательного не загружается, пока вы не сделали выбор. Мы помним ваш ответ 12 месяцев, потом спрашиваем снова.</p>
+   <p>Изменить или отозвать согласие можно в любой момент: <a href="#settings" data-cookie-settings>откройте настройки cookie</a> (такая же ссылка есть внизу каждой страницы). Если вы отзываете согласие, мы удаляем аналитические и маркетинговые cookie на нашем домене и перезагружаем страницу.</p>
+  </div>
+
+  <div class="card">
+   <h2>Строго необходимые (всегда включены)</h2>
+   <p>Без них не работают функции, которыми вы пользуетесь. Эти данные не покидают ваш браузер, кроме отмеченных случаев, и не используются для слежки.</p>
+   <table class="cc-table">
+    <thead><tr><th>Название</th><th>Тип</th><th>Назначение</th><th>Срок хранения</th></tr></thead>
+    <tbody>
+     <tr><td><code>spanified_cookie_consent</code></td><td>Локальное хранилище</td><td>Запоминает ваш выбор по cookie, в том числе отказ</td><td>12 месяцев</td></tr>
+     <tr><td><code>*-calculator-state</code></td><td>Локальное хранилище</td><td>Восстанавливает данные, которые вы ввели в калькулятор</td><td>Пока вы не удалите</td></tr>
+     <tr><td><code>spanified_quiz_*</code></td><td>Локальное хранилище</td><td>Сохраняет ваш счёт в тесте, чтобы показать его на странице результата</td><td>Пока вы не удалите</td></tr>
+     <tr><td><code>spanified_subscribed</code></td><td>Локальное хранилище</td><td>Запоминает, что вы подписались (вместе с указанным email), чтобы открыть результаты тестов</td><td>Пока вы не удалите</td></tr>
+     <tr><td><code>spanified:podcast:*</code></td><td>Локальное хранилище</td><td>Позволяет продолжить аудиовыпуск с того места, где вы остановились</td><td>Пока выпуск не закончится</td></tr>
+     <tr><td>Cloudflare Turnstile</td><td>Сторонняя служба (Cloudflare)</td><td>Проверка на ботов в формах подписки. Работает только при подписке и не используется для слежки.</td><td>Сессия</td></tr>
+    </tbody>
+   </table>
+  </div>
+
+  <div class="card">
+   <h2>Аналитика (нужно согласие)</h2>
+   <table class="cc-table">
+    <thead><tr><th>Название</th><th>Поставщик</th><th>Назначение</th><th>Срок хранения</th></tr></thead>
+    <tbody>
+     <tr><td><code>_ga</code></td><td>Google Analytics 4</td><td>Различает посещения, чтобы мы могли считать читателей</td><td>2 года</td></tr>
+     <tr><td><code>_ga_*</code></td><td>Google Analytics 4</td><td>Хранит состояние текущего посещения</td><td>2 года</td></tr>
+    </tbody>
+   </table>
+   <p>Поставщик: Google Ireland Ltd. Данные могут обрабатываться в США в рамках соглашения EU–US Data Privacy Framework. См. <a href="https://policies.google.com/privacy?hl=ru" target="_blank" rel="noopener">политику конфиденциальности Google</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>Маркетинг (нужно согласие)</h2>
+   <table class="cc-table">
+    <thead><tr><th>Название</th><th>Поставщик</th><th>Назначение</th><th>Срок хранения</th></tr></thead>
+    <tbody>
+     <tr><td><code>_fbp</code></td><td>Пиксель Meta</td><td>Считает, сколько подписок приходит с нашей рекламы в Facebook и Instagram</td><td>3 месяца</td></tr>
+     <tr><td><code>_fbc</code></td><td>Пиксель Meta</td><td>Сохраняет клик по рекламе, который привёл вас сюда</td><td>3 месяца</td></tr>
+    </tbody>
+   </table>
+   <p>Поставщик: Meta Platforms Ireland Ltd. Данные могут обрабатываться в США в рамках соглашения EU–US Data Privacy Framework. См. <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">политику конфиденциальности Meta</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>Встроенные видео</h2>
+   <p>На страницах калькуляторов в английской и испанской версиях сайта вместо видео показывается только картинка-превью, пока вы не нажмёте кнопку воспроизведения. Лишь после этого плеер загружается с домена YouTube с усиленной защитой конфиденциальности (youtube-nocookie.com), и YouTube может сохранять данные на вашем устройстве в соответствии с <a href="https://policies.google.com/privacy?hl=ru" target="_blank" rel="noopener">политикой конфиденциальности Google</a>. Нажимая кнопку, вы сами выбираете загрузку плеера.</p>
+  </div>
+
+  <div class="card">
+   <h2>Вопросы</h2>
+   <p>Ваши права по Общему регламенту ЕС о защите данных (GDPR) описаны в нашей <a href="{{ lang_url('/privacy') }}">политике конфиденциальности</a>; можно также написать на <a href="mailto:support@spanified.com">support@spanified.com</a>. Удалить cookie и данные локального хранилища можно в любой момент в настройках браузера.</p>
+  </div>
+ </div>
+{% endblock %}

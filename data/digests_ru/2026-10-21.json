@@ -1,0 +1,180 @@
+{
+  "headline": "Что произошло в Испании, пока вы были заняты",
+  "engagement": "Растёт ли ваша зарплата автоматически вместе с инфляцией? A) Да B) Нет C) Не знаю",
+  "date": "2026-10-21",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Шторм Adam унёс шесть жизней, Валенсия одобрила помощь",
+      "body": "Шторм Adam с 17 октября унёс жизни шести человек по всей Испании. Правительство Валенсии одобрило помощь на 23,5 млн €, включая 6 000 € за повреждённое основное жильё и 3 000 € за вторые дома. Семьи, потерявшие основное жильё, могут получать по 800 € в месяц в течение 12 месяцев на переселение.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/10/20/6ad7b3dffdddff6a428b45b5.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/valencia/20261020/11663993/consell-aprueba-primer-paquete-ayudas-23-5-millones-euros-afectados-dana-adam.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Предложенная компенсация за аренду, вероятно, будет отклонена в парламенте",
+      "body": "Королевский декрет-закон 28/2026 опубликован, но вступление в силу зависит от голосования в парламенте, которое вряд ли пройдёт. Собственники, отказавшиеся продлевать договор, должны будут выплатить арендатору не менее 12 месяцев аренды за аналогичное жильё. После минимальных сроков договоры продлевались бы на пять лет, а если собственник — юрлицо, то на семь, если только не получено законное уведомление.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/20/confirmado-nuevo-decreto-incluye-indemnizaciones-inquilinos-casero-no-renueva-alquiler-2057837.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Верховный суд амнистировал четырёх каталонских лидеров",
+      "body": "Верховный суд даровал амнистию бывшему вице-президенту Каталонии и лидеру ERC Ориолю Хункерасу, а также бывшим министрам Каталонии Рауло Ромеве, Хорди Турюлю и Долорс Бассе. Решение следует за одобрением амнистии за растрату Конституционным судом — именно за неё все четверо были осуждены.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-amnistia-junqueras-romeva-turull-bassa-dirigentes-proces-condenados-malversacion-20261020125615.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Верховный суд требует осматривать интерьер при оценке недвижимости",
+      "body": "Верховный суд постановил, что эксперты налоговой (Agencia Tributaria) должны осматривать как внутреннюю, так и внешнюю часть недвижимости при её оценке. Одних кадастровых данных, Google Maps и аэрофотоснимков недостаточно. Решение отменяет решение Высшего суда Эстремадуры от июля 2024 года.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-20/supremo-exige-visita-inmueble-hacienda-1tps_4448701/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Правительство удвоило помощь жилью для регионов с ограничением аренды",
+      "body": "Правительство одобрило 180 млн € для пяти регионов, применяющих закон о жилье (Ley de Vivienda). Это вдвое больше суммы, объявленной в сентябре. Средства могут поддержать доступное жильё и покрыть неоплаченную аренду в 317 муниципалитетах, где живут около девяти миллионов человек.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vivienda-duplica-subvencion-comunidades-aplican-ley-vivienda-180-millones_1_13599587.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Цены растут быстрее зарплат, пока переговоры буксуют",
+      "body": "Инфляция опережает средние зарплатные индексации, поскольку коллективные переговоры застопорились. Шесть из 10 отраслевых или корпоративных соглашений об оплате труда не содержат пункта, который автоматически индексирует зарплаты при росте цен.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-21/la-brecha-entre-salarios-y-precios-se-ensancha-por-el-pico-de-la-inflacion-y-la-paralisis-en-los-convenios.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Суд подтвердил налоговую льготу при покупке жилья во время беременности",
+      "body": "Верховный суд поддержал ставку 4% налога на передачу имущества (ITP) в Мадриде вместо 6% для семей, у которых третий ребёнок был зачат к моменту подписания договора, при условии рождения живого ребёнка. Удостоверение многодетной семьи не обязательно на момент подписания. Семьи, которые в похожих случаях заплатили 6%, могут требовать возврата.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/fiscal/2026/10/21/rebaja-fiscal-compra-vivienda-tercer-hijo-camino.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Кабинет одобрил пенсии для переживших незарегистрированных партнёров",
+      "body": "Кабинет одобрил королевский декрет-закон, который дал бы незарегистрированным партнёрам, уже подавшим заявление, право на вдовью пенсию. Он охватывает прошлые случаи смерти, если у пары были дети, они жили вместе больше двух лет и не были в браке или зарегистрированном партнёрстве. Парламент должен утвердить его в течение месяца.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/igualdad/noticia-parejas-hijos-fallecimientos-pasados-tendran-ano-acceder-pension-viudedad-si-reclamado-20261020140203.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Правительство гарантирует рост зарплат госслужащих на 4,5% с января",
+      "body": "Правительство гарантировало повышение зарплат на 4,5% с 1 января 2027 года в рамках действующего соглашения, которое касается более трёх миллионов госслужащих. Профсоюзы хотят официального утверждения до выборов 29 ноября. Дополнительные 0,5% за 2026 год зависят от того, достигнет ли инфляция к концу года не менее 1,5%.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-garantiza-sindicatos-sueldo-funcionarios-subira-45-enero-20261020194527.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Родители с совместной опекой получили право на вычет алиментов",
+      "body": "Верховный суд постановил, что родители с совместной опекой могут вычитать выплаты алиментов на детей из подоходного налога (IRPF). Решение исправляет позицию налоговой. Суд отверг идею, что уход за детьми и выплата алиментов должны влечь налоговый штраф.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/mis-derechos/2026-10-20/el-supremo-corrige-a-hacienda-los-padres-con-custodia-compartida-si-pueden-deducirse-el-irpf-de-la-pension-de-alimentos.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Arquia предлагает 3% по приветственным вкладам на 12 месяцев",
+      "body": "Вклад Arquia Banca на 12 месяцев с приветственной ставкой приносит 3% годовых на суммы от 10 000 до 200 000 €, переведённые из других банков; заявки принимаются до 30 октября. Проценты выплачиваются при закрытии вклада; при досрочном закрытии все проценты теряются, а частичное снятие не разрешено. Гарантия вкладов в Испании покрывает до 100 000 € на владельца.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/ahorro/2026/10/21/6ad7fc6ee5fdea43348b456f.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Союзы в Сенате становятся полем битвы предвыборной кампании",
+      "body": "PP и Vox, по сообщениям, обсуждают союз в Сенате после того, как PSOE и Frente Amplio зарегистрировали коалицию, которая стремится лишить PP абсолютного большинства. Сенат помогает выбирать членов Конституционного суда и других ключевых органов, для которых нужно усиленное большинство.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/senado-se-convierte-nuevo-campo-batalla-electoral-para-frenar-contrario-hacer-nombramientos-estrategicos_7051173_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Консульства проверяют право голоса по закону Ley de Nietos",
+      "body": "Всего 48 консульских учреждений полностью или частично проверили право на голосование для граждан, получивших гражданство по закону о внуках (Ley de Nietos). По решению Верховного суда голосовать на выборах 29 ноября 2026 года смогут только те, кто подтверждён как потомки изгнанников.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-casi-medio-centenar-consulados-remitido-ya-informacion-nacionalizaciones-ley-nietos-20261020130255.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Уличные протесты разделяют партии во время кампании",
+      "body": "Уличные протесты и возможная всеобщая забастовка стали предвыборной темой перед выборами 29 ноября. Правительство видит в левой мобилизации полезный фактор, а противники критикуют протесты, проводя параллели с Францией.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-21/la-calle-juega-en-campana-ayuso-se-lanza-contra-las-protestas-mientras-el-gobierno-abraza-incluso-la-huelga-general.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

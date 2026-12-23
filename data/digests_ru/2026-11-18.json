@@ -1,0 +1,161 @@
+{
+  "subject": "Налоговые льготы на аренду, минимальная зарплата и работа в Севилье",
+  "headline": "Испания сегодня, пока ваш кофе с молоком не остыл",
+  "engagement": "Ваша зарплата успевает за ростом цен? A) Да B) Нет C) Не уверен(а)",
+  "date": "2026-11-18",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Налоговые льготы для аренды начнут действовать с 1 декабря",
+      "body": "Опубликован королевский декрет-закон 29/2026, изменения вступают в силу 1 декабря; его ещё должен одобрить парламент. Собственники, которые снижают аренду более чем на 5%, могут получить до 100% налогового освобождения с чистого арендного дохода по IRPF (подоходному налогу) при соблюдении условий. Подходящие арендаторы смогут запросить продление на один или два года.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/17/ya-oficial-propietarios-podran-reducir-irpf-bajan-alquiler-respecto-contrato-previo-2067612.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Кабмин одобрил повышение минимальной зарплаты на 5,3%",
+      "body": "Кабинет министров одобрил повышение минимальной зарплаты (SMI) на 5,3% — до 18 004 € в год с января 2027 года. Вычет по подоходному налогу (IRPF) в 1 033,58 € освободит такую зарплату от налога и будет постепенно сходить на нет при доходе 23 172 €. Налоговый декрет ещё должен получить одобрение парламента до 29 ноября. Работники с минимальной зарплатой также не будут иметь ежемесячного удержания.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-17/el-gobierno-elimina-las-retenciones-del-irpf-al-salario-minimo-para-que-la-subida-llegue-integra-desde-enero.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-17/gobierno-sube-smi-18-000-euros-elimina-retenciones-irpf_4466629/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Приостановка Верховным судом касается 113 326 избирателей по «Закону о внуках»",
+      "body": "Предварительная приостановка Верховного суда не позволяет 113 326 гражданам, получившим гражданство по «Закону о внуках», голосовать 29 ноября, поскольку они не доказали происхождение от изгнанников. Партия Iustitia Europa попросит суд проверить соблюдение требований и уточнить другие избирательные записи.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-ine-cifra-113326-nacionalizados-ley-nietos-no-podran-votar-elecciones-20261117132128.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Кабмин одобрил повышение зарплаты госслужащим на 4,5%",
+      "body": "Кабинет министров одобрил королевский декрет-закон о повышении зарплат на 4,5% в 2027 году для более чем трёх миллионов госслужащих. Сотрудники центральной администрации получат надбавку в зарплате за январь 2027 года.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprueba-subir-45-sueldo-funcionarios-indemnizaciones-razon-residencia-20261117132300.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Брюссель повысил прогноз роста на фоне сохраняющейся инфляции",
+      "body": "Европейская комиссия прогнозирует рост экономики Испании на 2,6% в 2026 году и на 2,1% в 2027 году благодаря экспорту, связанному с ИИ, и устойчивому рынку труда. Средняя инфляция по IPC в 2026 году, по её оценке, составит 3,9%: сбои в Ормузском проливе искажают рынки нефти и газа. Более высокие процентные ставки делают заимствования дороже.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-17/bruselas-mejora-las-previsiones-economicas-de-la-zona-euro-y-espana-pese-a-la-guerra-y-la-inflacion.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Продажи жилья падают из-за сокращения защищённого фонда",
+      "body": "В сентябре продажи жилья упали на 13,4% за год, до 54 548, из-за высоких цен и ограниченного предложения. Доля защищённого жилья в продажах снизилась с 10,25% в 2016 году до 6,39% за январь–сентябрь 2026 года. Снижению способствуют мало новых защищённых застроек и дома, теряющие защищённый статус.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-17/la-tension-del-mercado-provoca-una-caida-de-la-venta-de-viviendas-del-134-en-septiembre.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-18/la-vivienda-protegida-pierde-peso-en-el-mercado-inmobiliario-en-plena-crisis-habitacional.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ryanair планирует центр обслуживания двигателей в Севилье за 500 млн €",
+      "body": "Ryanair планирует инвестировать 500 млн € в свой первый европейский центр обслуживания двигателей в Севилье, где будет создано 600 квалифицированных рабочих мест. Площадка в 28 000 м² должна начать работу в середине 2029 года. В городе также откроется инженерная академия авиакомпании.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/companias/2026-11-17/el-primer-centro-europeo-de-mantenimiento-de-motores-de-ryanair-se-instalara-en-sevilla.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Программы партий расходятся в вопросе гарантий индексации пенсий",
+      "body": "PP, PSOE и Frente Amplio обещают индексировать пенсии по IPC; в программе Vox такого обещания нет. PSOE и Frente Amplio также предлагают конституционную гарантию. Для неё понадобилась бы поддержка двух третей парламента, что намного больше, чем показывают опросы.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-18/pensiones-la-derecha-evita-hablar-de-sus-dudas-sobre-el-sistema-y-la-izquierda-promete-reforzarlo-pese-a-la-tension-de-las-cuentas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Испания просит изменить правила Frontex для Канарских островов",
+      "body": "Испания просит ЕС изменить правила Frontex, чтобы корабли и самолёты могли патрулировать у берегов Сенегала и Гамбии. Официальный запрос о развёртывании пока не подан, и понадобилось бы согласие Сенегала. Шаг последовал за 12 121 нелегальным прибытием по канарскому маршруту с начала ноября.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261118/11686899/espana-presiona-ue-desplegar-buques-aviones-frontex-frenar-cayucos-canarias.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP предлагает налог 20% для приезжающих IT-специалистов",
+      "body": "Предвыборная программа PP предлагает ставку налога 20% на шесть лет для работников, переезжающих в Испанию для крупных технологических проектов. По образцу закона Бекхэма она также будет распространяться на испанцев, возвращающихся из-за рубежа. Предложение не является законом; программа также обещает персональные чеки на обучение ИИ для работников.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/11/17/6af60134e9cf4a93598b45c1.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Дебаты Санчеса и Фейхоо 19 ноября",
+      "body": "Кандидат от PSOE Педро Санчес и кандидат от PP Альберто Нуньес Фейхоо встретятся 19 ноября в 22:00 в двухчасовых телевизионных дебатах. В повестке — жильё, налоги, госуслуги, коррупция и миграция. Трансляцию проведут RTVE, Atresmedia, Mediaset и региональные каналы до выборов 29 ноября.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asi-sera-cara-cara-pedro-sanchez-feijoo-debate-electoral-mas-esperado-elecciones-generales-29n_7062051_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Воспитание ребёнка сейчас стоит 835 € в месяц",
+      "body": "Воспитание ребёнка в Испании стоит в среднем 835 € в месяц — на 2,7% больше, чем в 2024 году, сообщает Save the Children. Главная статья расходов — жильё; вместе с едой они составляют почти половину суммы. Примерно 847 000 семей с детьми не имеют достаточного дохода, чтобы покрыть эти расходы.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gasto-asociado-vivienda-crece-un-61-desde-2018-empuja-hasta-los-835-euros-coste-criar-un-hijo_7062166_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

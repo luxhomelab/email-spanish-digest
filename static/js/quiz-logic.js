@@ -5,7 +5,7 @@
 import { markSubscribed, isSubscribed } from './subscription-store.js'
 
 // UI strings the quiz scripts build at runtime, per page language
-// (<html lang>: "en" on /quiz/, "es" on /es/quiz/). Quiz content (questions,
+// (<html lang>: "en" on /quiz/, "es" on /es/quiz/...). Quiz content (questions,
 // personas, share lines, button labels) comes from the quiz JSON instead.
 // {name} placeholders are filled by fillText().
 export const QUIZ_STRINGS = {
@@ -51,13 +51,35 @@ export const QUIZ_STRINGS = {
     pageShare: '{title} | Spanified',
     defaultShare: 'He hecho el test ¿Real o IA? de Spanified, para distinguir noticias reales de España de bulos de IA',
   },
+  ru: {
+    realLabel: 'Правда — так и было',
+    fakeLabel: 'Фейк — выдумка ИИ',
+    lastTime: 'В прошлый раз: <strong>{score}/{total}</strong> — {title}',
+    playAgain: 'Пройти ещё раз',
+    hint: 'Выберите ответ. Вердикт и источник появятся здесь.',
+    stampReal: 'Правда',
+    stampFake: 'Фейк',
+    right: 'Угадали.',
+    wrongReal: 'Не угадали. Это правда.',
+    wrongFake: 'Не угадали. Это фейк.',
+    source: 'Источник: ',
+    invented: 'Выдумано в Spanified. Источник — наша фантазия.',
+    next: 'Следующий вопрос',
+    seeResult: 'Мой результат',
+    step: 'Вопрос {n} из {total}',
+    scoreLine: 'Ваш счёт: {score} из {total}',
+    copied: 'Скопировано!',
+    pageShare: '{title} | Spanified',
+    defaultShare: 'Тест «Правда или ИИ?»: отличаю настоящие новости Испании от выдумок ИИ — Spanified',
+  },
 }
 
 // Strings for a page language ("es", "es-ES", "en"...): unknown languages
-// and missing keys fall back to English.
+// and missing or empty keys fall back to English.
 export function quizStrings(lang) {
   const base = String(lang || 'en').toLowerCase().split('-')[0]
-  return { ...QUIZ_STRINGS.en, ...(QUIZ_STRINGS[base] || {}) }
+  const own = Object.entries(QUIZ_STRINGS[base] || {}).filter(([, text]) => text)
+  return { ...QUIZ_STRINGS.en, ...Object.fromEntries(own) }
 }
 
 // fillText('Story {n} of {total}', { n: 3, total: 10 }) -> 'Story 3 of 10'.

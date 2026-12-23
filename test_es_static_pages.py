@@ -7,6 +7,7 @@ import jinja2
 import pytest
 
 import build
+import lang_es
 
 TWINS = ["about", "editor", "contact"]
 LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
@@ -18,8 +19,7 @@ def _env():
     build.register_i18n(env)
     env.globals.update(current_year=2026, asset_version="t", js_version="t", js_importmap="{}",
                        site_url=build.SITE_URL, analytics_enabled=False, site_socials=[],
-                       turnstile_enabled=False, listmonk_form_action="/x", listmonk_list_uuid="u",
-                       listmonk_es_list_uuid="u-es")
+                       turnstile_enabled=False, listmonk_form_action="/x", listmonk_list_uuids={"en": "u", "es": "u-es", "ru": "u-ru"})
     return env
 
 
@@ -28,12 +28,12 @@ PROOF = {"first_issue_es": "1 de enero de 2026", "total_issues_es": "1.234"}
 
 @pytest.fixture(scope="module")
 def latest_es():
-    return build.digest_context(build.load_digests(build.ES_DATA_DIR)[0], "es")
+    return build.digest_context(build.load_digests("es")[0], "es")
 
 
 def _subscribe(env, latest, template="es/subscribe.html", lang="es"):
     return env.get_template(template).render(
-        page_lang=lang, proof=PROOF, faq=build.ES_SUBSCRIBE_FAQ_ITEMS, latest=latest,
+        page_lang=lang, proof=PROOF, faq=lang_es.SUBSCRIBE_FAQ_ITEMS, latest=latest,
         emoji=build.CATEGORY_EMOJI, default_emoji=build.DEFAULT_EMOJI)
 
 
@@ -63,7 +63,7 @@ def test_english_subscribe_preview_unchanged():
 
 def test_twins_registered():
     for name in TWINS:
-        assert f"/{name}" in build.ES_PATHS
+        assert f"/{name}" in build.TWIN_PATHS["es"]
         assert build.localize("es", f"/{name}") == f"/es/{name}"
         assert f'hreflang="es" href="{build.SITE_URL}/es/{name}"' in build.sitemap_hreflang(
             f"{build.SITE_URL}/{name}")

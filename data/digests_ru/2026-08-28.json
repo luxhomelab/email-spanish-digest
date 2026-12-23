@@ -1,0 +1,120 @@
+{
+  "headline": "В Испании сегодня ничего не произошло. Кроме этого.",
+  "engagement": "Кто уже настроил Cl@ve для социального страхования? Срок в 10 дней начинается 1 сентября.",
+  "date": "2026-08-28",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "⚠️ Кризис в Сеуте обостряется: военные ищут разрешение на применение силы",
+      "body": "От 8 000 до 10 000 мигрантов живут на улицах Сеуты, а жители жгут лагеря и блокируют машины Красного Креста. Полиция разгоняла протестующих; четверо военных ранены, когда около 30 мигрантов забросали их камнями в Бенсу, 12 граждан Марокко задержаны. Военная ассоциация AUME просит правительство разрешить «соразмерную» силу; в Сеуте работают более 400 полицейских и сотрудников Гражданской гвардии.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/polvorin-ceuta-se-inflama-los-militares-piden-gobierno-poder-hacer-uso-fuerza-guardia-civil-exige-mano-dura_7029987_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-policia-carga-contra-manifestantes-ceuta-quemar-asentamientos-migrantes-playa-20260827200007.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "С 1 сентября часть уведомлений от социального страхования — только в цифровом виде",
+      "body": "С 1 сентября социальное страхование (Seguridad Social) перестаёт отправлять бумажные письма по временной и постоянной нетрудоспособности, больничным и семейным пособиям. Уведомления будут доступны только в электронном Sede Electrónica, с SMS или письмом на почту. Получатели имеют 10 календарных дней, чтобы открыть документы через Cl@ve, цифровой сертификат или электронный DNI. Бумажные письма остаются только для срочных случаев, личной выдачи или тех, у кого нет телефона и почты.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-27/cambio-seguridad-social-1-septiembre-personas-baja-laboral-incapacidad-1qrt_4413116/"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/27/adios-correo-postal-seguridad-social-notificara-electronicamente-trabajadores-septiembre-2047537.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Новые правила гибкой пенсии вступают в силу в пятницу",
+      "body": "Новая схема гибкой пенсии начинает работать в пятницу: пенсионеры смогут совмещать неполную занятость с пенсией, не дожидаясь. Теперь в неё входят автономо. Неполный рабочий день может составлять от 33% до 80% полной ставки, раньше — от 25 до 75%. Тем, кто работает на 55–80% и начинает не раньше чем через шесть месяцев после выхода на пенсию, полагается надбавка к пенсии в 25%; в остальных случаях пенсия уменьшается пропорционально.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-es-nueva-jubilacion-flexible-que-entra-vigor-este-viernes-mas-incentivos-economicos-podran-pedirla-tambien-los-autonomos_7030124_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Покупка жилья через компанию — налоговая ловушка",
+      "body": "Налоговый юрист Луис Мигель Ларриба предупреждает: если купить жильё через испанскую компанию, оно становится активом компании, а не личной собственностью. Если потом передать его владельцу, возникают налоги — обычно при продаже или распределении дивидендов. Проживание в таком жилье считается личным использованием корпоративного актива. Многие предприниматели обращаются за помощью только спустя годы, когда исправить уже дорого.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-08-27/experto-abogado-fiscalista-luis-miguel-larriba-fiscalidad-vivienda-ley-vivienda-declaracion-de-la-renta_4403859/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Правительство и регионы спорят о переселении мигрантов из Сеуты",
+      "body": "Правительство и 14 автономных сообществ одобрили 25 млн € на уход за детьми-мигрантами в Сеуте, а Арагон, Эстремадура и Кастилия и Леон отказались участвовать. Правительство предложило четыре правовых механизма, чтобы перевезти около 1 500 несовершеннолетних без сопровождения на материк; регионы во главе с PP отвергают любое распределение. Министр территориальной политики Анхель Виктор Торрес сказал, что приспособить объекты, которые предложила Сеута, для жилья займёт месяцы.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/migracion/noticia-gobierno-ccaa-aprueban-ayuda-25-millones-atencion-menores-migrantes-ceuta-20260827122652.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/que-hacer-con-los-1-500-menores-ceuta-estas-son-las-cuatro-opciones-que-propone-gobierno-para-trasladarlos-peninsula_7030058_0.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/torres-advierte-que-los-espacios-ofrecidos-por-ceuta-para-acoger-migrantes-tardarian-meses-ser-habitables_7030147_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Вакцинация мигрантов в Сеуте начнётся на следующей неделе",
+      "body": "Министр здравоохранения Моника Гарсия сообщила, что вакцинация мигрантов в Сеуте начнётся на следующей неделе: 45 000 доз, из них 15 000 против MMR и по 10 000 против дифтерии и столбняка, ветряной оспы и полиомиелита. Она заявила, что мигранты сами по себе болезней не приносят, а риск для жителей низкий, хотя среди мигрантов из-за переполненности и плохой гигиены риск передачи умеренный. Она раскритиковала предложение лидера PP Фейхоо изолировать мигрантов.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/monica-garcia-anuncia-que-vacunacion-los-migrantes-ceuta-arrancara-proxima-semana_7029998_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Потребители: первое дело о скрытых сборах за обслуживание",
+      "body": "Министерство по делам потребителей (Consumer Affairs) открыло первое дело о санкциях против продавца транспортных билетов за то, что он не включал сборы за обслуживание в начальную цену; эта практика запрещена с декабря. Компании может грозить штраф до 100 000 € или в шесть–восемь раз больше незаконной прибыли. Дело находится на стадии открытия по обновлённому Закону о клиентском обслуживании.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-27/consumo-primer-expediente-ocultar-gastos-gestion_4413015/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "DGT опровергает изменения теста на права с 1 октября",
+      "body": "DGT (Главное управление дорожного движения) заявляет, что вирусные утверждения о новом теоретическом экзамене на права с 1 октября ложны. Экзамен остаётся из 30 вопросов с выбором ответа, допускается не более трёх ошибок за 30 минут. Изменение правил с 1 октября касается дорожных правил, а не экзамена. Видеоролики о восприятии риска изучаются, но процесс не начат.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/08/27/6a9049e4fc6c83bb1e8b45c1.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

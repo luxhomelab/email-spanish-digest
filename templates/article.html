@@ -13,13 +13,13 @@
 {% endif %}<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ article.meta_title }}">
 <meta name="twitter:description" content="{{ article.meta_description }}">
-<meta name="twitter:image" content="{{ site_url }}/og/{{ 'es/' if page_lang == 'es' }}article-{{ article.slug }}.png">
+<meta name="twitter:image" content="{{ site_url }}/og/{{ site_lang().dir }}article-{{ article.slug }}.png">
 <meta name="robots" content="max-image-preview:large">
 {% endblock %}
 
 {% block canonical %}<link rel="canonical" href="{{ site_url }}{{ article.url }}">{% endblock %}
 {% block extra_head %}{% if alt_path %}{% include "partials/hreflang.html" %}{% endif %}{% endblock %}
-{% block og_image %}<meta property="og:image" content="{{ site_url }}/og/{{ 'es/' if page_lang == 'es' }}article-{{ article.slug }}.png">
+{% block og_image %}<meta property="og:image" content="{{ site_url }}/og/{{ site_lang().dir }}article-{{ article.slug }}.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 {% if article.image_alt %}<meta property="og:image:alt" content="{{ article.image_alt }}">{% endif %}{% endblock %}
@@ -29,7 +29,7 @@
 {"@context": "https://schema.org", "@type": "Article",
  "headline": {{ article.title|tojson }},
  "description": {{ article.meta_description|tojson }},
- "image": {"@type": "ImageObject", "url": "{{ site_url }}/og/{{ 'es/' if page_lang == 'es' }}article-{{ article.slug }}.png", "width": 1200, "height": 630},
+ "image": {"@type": "ImageObject", "url": "{{ site_url }}/og/{{ site_lang().dir }}article-{{ article.slug }}.png", "width": 1200, "height": 630},
  "datePublished": "{{ pub_date(article.date) }}",
  "dateModified": "{{ pub_date(article.updated) }}",
  "author": {"@type": "Person", "name": "Dmytro Shvechikov", "url": "{{ site_url }}{{ lang_url('/editor') }}", "jobTitle": {{ t("Founder and Editor")|tojson }}, "image": "{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg", "sameAs": ["https://www.linkedin.com/in/dshvechikov"]},
@@ -45,7 +45,7 @@
 </script>
 {% if article.faq %}
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage",{% if page_lang == "es" %} "inLanguage": "es",{% endif %}
+{"@context": "https://schema.org", "@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %}
  "mainEntity": [{% for faq in article.faq %}
   {"@type": "Question", "name": {{ faq.q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ faq.a|tojson }}} }{% if not loop.last %},{% endif %}{% endfor %}
  ]}
@@ -74,8 +74,8 @@
        here so no build.py change is needed. #}
     {{ article.body_html
        | replace('<blockquote>KEY: ', '<blockquote class="art-fig">')
-       | replace('<blockquote>TAKE: ', '<blockquote class="art-take">')
-       | replace('<blockquote>TIP: ', '<blockquote class="art-tip">')
+       | replace('<blockquote>TAKE: ', '<blockquote class="art-take" data-label="' ~ t("Key takeaway") ~ '">')
+       | replace('<blockquote>TIP: ', '<blockquote class="art-tip" data-label="' ~ t("Good to know") ~ '">')
        | safe }}
    </div>
 

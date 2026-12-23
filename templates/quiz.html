@@ -1,13 +1,13 @@
 {% extends "base.html" %}
 {# Quiz app — multi-quiz ready. One template renders every data/quizzes/*.json,
-   in English (/quiz/<slug>) and Spanish (/es/quiz/<slug>, page_lang "es",
-   text from data/quizzes/es/<slug>.json). quiz_base is this page's own path. #}
+   in English (/quiz/<slug>) and every other language (/<lang>/quiz/<slug>,
+   text from data/quizzes/<lang>/<slug>.json). quiz_base is this page's own path. #}
 {# SUBSCRIBE FORM: native Listmonk form (partials/subscribe-form.html).
    Same flow as the main /subscribe page: on success redirect to the
    quiz-specific confirm page (<quiz_base>-subscribed), result stays
    LOCKED until the double opt-in click lands on <quiz_base>-success,
-   which reveals the result (score comes from localStorage). Spanish pages
-   post to the Spanish list (the form follows page_lang). #}
+   which reveals the result (score comes from localStorage). Each
+   language posts to its own list (the form follows page_lang). #}
 {% set quiz_url = site_url ~ quiz_base %}
 {% set meta_desc = quiz.meta_description or (quiz.title ~ " — a 2-minute, 10-question quiz. Half of it really happened in Spain. Can you tell which half?") %}
 {% set og_desc = quiz.meta_description or (quiz.title ~ " — 10 questions, 2 minutes. Half of it really happened in Spain. Can you tell which half?") %}

@@ -1,16 +1,23 @@
-{# Language switcher (both headers). The target comes from `alt_path`, the
-   same value that drives the hreflang tags: the English path of a page whose
-   /es/ twin exists (ES_PATHS, see the i18n note in build.py). Pages without
-   a twin (calculators, quizzes, about...) have no alt_path, so the other
-   language's link goes to its home page. Plain links, no redirect.
-   Visible text is the language code; screen readers get the full name. -#}
-{% set _es = page_lang == "es" -%}
-<nav class="lang-switch" aria-label="{{ 'Idioma' if _es else 'Language' }}">
- {% if _es -%}
- <a href="{{ alt_path or '/' }}" hreflang="en" lang="en" aria-label="English">EN</a>
- <span aria-current="true" lang="es"><span aria-hidden="true">ES</span><span class="sr-only">Español</span></span>
- {%- else -%}
- <span aria-current="true" lang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></span>
- <a href="{{ '/es' ~ alt_path if alt_path else '/es/' }}" hreflang="es" lang="es" aria-label="Español">ES</a>
- {%- endif %}
+{# Language switcher (header, every page): a closed control with the current
+   code, opening a list of native names. language_links() in build.py gives one
+   dict per language, in order: code ("ru"), label ("RU"), name ("Русский"),
+   href (this page's twin when that language has it, else its home page) and
+   current. `alt_path` is the page's English path. A new language needs no
+   change here or in the CSS. <details>, so it opens without JavaScript; the
+   script in partials/header.html only adds the ways to close it. -#}
+{% set links = language_links(alt_path) -%}
+{% set here = links|selectattr("current")|first -%}
+<nav class="lang-switch" aria-label="{{ t('Language') }}">
+ <details class="lang-drop">
+  <summary><span class="sr-only">{{ t('Language') }}: <span lang="{{ here.code }}">{{ here.name }}</span> </span>{{ here.label }}</summary>
+  <ul class="lang-list">
+   {%- for l in links %}
+   {%- if l.current %}
+   <li><span aria-current="true" lang="{{ l.code }}">{{ l.name }}</span></li>
+   {%- else %}
+   <li><a href="{{ l.href }}" hreflang="{{ l.code }}" lang="{{ l.code }}">{{ l.name }}</a></li>
+   {%- endif %}
+   {%- endfor %}
+  </ul>
+ </details>
 </nav>

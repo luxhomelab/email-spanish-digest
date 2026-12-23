@@ -50,6 +50,9 @@ export default {
   'Chart: total net position, equity, cumulative net cash flow and invested capital by year':
     'Gráfico: posición neta total, patrimonio, flujo de caja neto acumulado y capital invertido por año',
   'net position positive from day one': 'posición neta positiva desde el primer día',
+  '{n}M': '{n}M',
+  '{n}k': '{n}k',
+  'Over {n} years': 'En {n} años',
   'break-even in year {n}': 'se recupera la inversión el año {n}',
   'no break-even within {n} years': 'no se recupera la inversión en {n} años',
   'Year {n}': 'Año {n}',
@@ -62,5 +65,5 @@ export default {
   'Spain Rental Yield Calculator — net yield, cash-on-cash, IRR & taxes — Spanified':
     'Calculadora de rentabilidad del alquiler: neta, sobre lo invertido, TIR e impuestos | Spanified',
   'Copied!': '¡Copiado!',
-  'Copy link': 'Copiar enlace',
+  'Copy': 'Copiar',
 }

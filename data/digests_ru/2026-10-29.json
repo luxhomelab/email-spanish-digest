@@ -1,0 +1,125 @@
+{
+  "subject": "Ипотечный ориентир движется к 3,2% в октябре",
+  "headline": "В Испании сегодня ничего не произошло. Кроме этого.",
+  "engagement": "Что важнее всего при поиске жилья? A) Цена B) Расположение C) Площадь",
+  "date": "2026-10-29",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Аудио из Урды: диспетчер велел ехать с обычной скоростью",
+      "body": "Аудиозапись показывает, что диспетчер Adif велел AVE продолжать движение с обычной скоростью до столкновения с остановившимся Iryo возле Урды (Толедо) 28 октября. Погибли не менее 68 человек, ранены 58. Правительство винит человеческий фактор после сбоя системы безопасности. Большинство партий приостановили предвыборные мероприятия.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/10/28/6ae2476ee85ece54498b456d.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-29/un-error-humano-a-las-836-la-cadena-de-fallos-y-decisiones-con-las-que-el-gobierno-explica-la-nueva-tragedia-en-la-linea-madrid-sevilla.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/accidente-toledo-da-un-vuelco-campana-un-mes-las-elecciones-generales-29-n_7054665_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Euribor идёт к 3,2%, ЕЦБ заседает",
+      "body": "12-месячный Euribor, главный ориентир для ипотек с плавающей ставкой, движется к 3,2% в октябре, с 3,3% в сентябре. ЕЦБ заседает 29 октября; рынки ожидают, что ставка по депозитам останется на уровне 2,5%. Инвестиционная компания Pimco прогнозирует рост до 2,75% в декабре.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-estabiliza-prevision-bce-aplazara-subida-tipos_7054637_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Инвесторы жилья жалуются на задержки из-за неопределённости с декретами",
+      "body": "Один из двух жилищных декретов, одобренных 6 октября, уже действует: он продлевает определённые аренды на два года и ограничивает покупки компаниями и крупными владельцами. Парламентское одобрение ещё ожидается. Инвестиционные фирмы говорят, что из-за неопределённости вокруг декретов застопорились финансирование, застройка и заключение новых арендных договоров.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/2026/10/29/fondos-congelan-inversiones-espana-decretos-vivienda.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Правительство расширяет условия пенсии вдовам",
+      "body": "Правительство одобрило реформу, которая распространит пенсии вдовам на незарегистрированные пары с детьми. Число пенсий вдов за год снизилось на 0,2%: всё больше женщин получают пенсию по старости, а браков становится меньше. Средняя пенсия вдовы составляет 977 € в месяц, против 1 578 € у пенсии по старости.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-29/cada-vez-mas-pensiones-pero-no-de-viudedad-por-que-estas-prestaciones-no-avanzan-al-ritmo-de-las-jubilaciones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Добровольные уходы могут учитываться при коллективном увольнении",
+      "body": "Верховный суд постановил, что добровольные уходы, связанные с реструктуризацией, учитываются при пороге коллективного увольнения. Он признал недействительными 31 увольнение в Avanade Spain, включая 16 добровольных уходов, и постановил восстановить работников с выплатой зарплаты за время вынужденного прогула. Компании с более чем 300 работниками обязаны проводить процедуру коллективного увольнения при 30 увольнениях за 90 дней.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/mis-derechos/2026-10-28/el-supremo-impide-a-las-empresas-esquivar-un-despido-colectivo-mediante-bajas-voluntarias.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Верховный суд поднял компенсацию по делу картеля автомобилей до 5%",
+      "body": "Верховный суд повысил компенсацию с 2% до 5% от цены покупки для группы покупателей Citroën, пострадавших от картеля по сговору цен на автомобили. Его решение от 22 октября против Stellantis España укрепляет требования о компенсации других покупателей.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/supremo-eleva-indemnizacion-afectados-cartel-marcas-coches_1_13622907.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Шесть испанских банков столкнутся с более жёсткими требованиями к капиталу",
+      "body": "ЕЦБ с 1 января 2027 года потребует от шести крупнейших банков Испании держать около 4 млрд € дополнительного высококачественного капитала. Бо́льшая часть роста связана с повышением Банком Испании буфера на экономические риски — с 0,5% до 1%. Банки и так держат значительные превышения сверх минимума.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-29/el-bce-eleva-en-4000-millones-los-requerimientos-de-capital-a-la-gran-banca-espanola-para-2027.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "ЕС ограничит наличные, но в Испании лимит строже",
+      "body": "Принятое правило ЕС ограничивает оплату наличными в бизнесе 10 000 € с 10 июля 2027 года. В Испании уже действует лимит 1 000 €, если участвует компания, а для нерезидентов, действующих как частные лица, — 10 000 €. Платежи между частными лицами под ограничение ЕС не попадают.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/28/union-europea-modifica-normativa-nuevo-limite-pagos-efectivo-entra-vigor-2027-2061605.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Конкуренты Telefónica оспаривают предложенные тарифы на оптоволокно",
+      "body": "Telefónica предлагает заменить регулируемый доступ к своим кабельным каналам для оптоволокна добровольными обязательствами. Конкуренты говорят, что стоимость оптоволокна вырастет на 1,50 € в месяц на клиента; Telefónica утверждает, что рост составит до 8 центов на линию. Конкуренты просят регулятора CNMC отклонить план. Окончательное решение ещё не принято.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-29/los-rivales-de-telefonica-alertan-de-que-desregular-los-conductos-encarecera-internet-hasta-3-euros-al-mes.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

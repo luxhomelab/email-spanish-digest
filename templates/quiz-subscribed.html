@@ -3,7 +3,7 @@
 {# Quiz analogue of /confirm: shown right after the gate form submit.
    The result stays LOCKED until the double opt-in click lands on
    <quiz_base>-success, which reveals the persona (score from localStorage).
-   Rendered in English and (page_lang "es") Spanish. #}
+   Rendered in every language (page_lang). #}
 {% block title %}{{ t("Quiz signup received — Spanified") }}{% endblock %}
 {% block description %}<meta name="description" content="{{ t('Quiz signup received. Confirm your email to reveal your result.') }}">
 <meta name="robots" content="noindex, nofollow">{% endblock %}

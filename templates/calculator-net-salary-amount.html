@@ -1,7 +1,8 @@
 {% extends "base.html" %}
 {% block body_class %} class="page-calculator"{% endblock %}
-{# English and Spanish (page_lang="es"); p.* is formatted per language in net_salary_page_context. #}
+{# Every language (page_lang); long copy: en/es here, others in calc-copy/<lang>/. p.* is formatted per language in net_salary_page_context. #}
 {% set es = page_lang == "es" %}
+{% if page_lang|default("en") not in ("en", "es") %}{% import "calc-copy/" ~ page_lang ~ "/calculator-net-salary-amount.html" as copy with context %}{% endif %}
 {% block title %}{{ p.title }}{% endblock %}
 {% block description %}<meta name="description" content="{{ p.description }}">
 <meta property="og:type" content="website">
@@ -28,7 +29,7 @@
   "dateModified": "{{ build_date }}",
   "isPartOf": {"@type": "WebPage", "name": {{ t("Spain Net Salary Calculator")|tojson }}, "url": "{{ site_url }}{{ lang_url('/calculators/net-salary') }}"},
   "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}},
- {"@type": "FAQPage",{% if es %} "inLanguage": "es",{% endif %} "mainEntity": [
+ {"@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %} "mainEntity": [
 {% for q, a in p.faqs %}  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}
 {% endfor %} ]}
 ]}
@@ -38,6 +39,7 @@
   <p class="subtitle">{{ p.answer }}</p>
 {% if es %}
   <p class="field-note ns-seo-assume">Con las normas de {{ p.calc_year }}, residencia en Madrid, sin hijos, contrato indefinido y menos de 65 años. El neto que ves aquí es lo que te queda después de la Renta; la nómina muestra algo {% if p.refund_value > 0 %}menos{% else %}más{% endif %} hasta que se regulariza.</p>
+{% elif copy %}{{ copy.assumptions() }}
 {% else %}
   <p class="field-note ns-seo-assume">Assumes {{ p.calc_year }} rules, living in Madrid, no dependants, a permanent contract and under 65. Net pay here is what you keep after the Renta; your payslip shows slightly {% if p.refund_value > 0 %}less{% else %}more{% endif %} until it is settled.</p>
 {% endif %}
@@ -85,6 +87,7 @@
 {% if es %}
    <h2>Si tus {{ p.amount_label }} se cobran en 14 pagas</h2>
    <p>{{ p.amount_label }} × 14 pagas son {{ p.alt.gross }} al año. Te quedan {{ p.alt.payslip }} en cada una de las 12 nóminas ordinarias más dos pagas extra de {{ p.alt.extra }}, o {{ p.alt.net_year }} netos al año ({{ p.alt.net_month }} al mes de media, después de la Renta).</p>
+{% elif copy %}{{ copy.explainer() }}
 {% else %}
    <h2>If your {{ p.amount_label }} is paid in 14 payments</h2>
    <p>{{ p.amount_label }} × 14 payments is {{ p.alt.gross }} a year. That leaves {{ p.alt.payslip }} on each of 12 regular payslips plus two extra payslips of {{ p.alt.extra }}, or {{ p.alt.net_year }} net a year ({{ p.alt.net_month }} a month on average, after the Renta).</p>
@@ -104,11 +107,14 @@
    </div>
   </div>
 
+{% set video = video_embed("_ZzFIR-Zl5A", page_lang) %}
+{% if video %}
   <div class="card seobox">
    <h2>{{ t("How salary tax works, on video") }}</h2>
    <p>{{ t("The Social Security contribution, IRPF withholding, 12 or 14 payslips and the Renta behind these figures, with one worked salary.") }}</p>
-   {{ video_embed("_ZzFIR-Zl5A", page_lang) }}
+   {{ video }}
   </div>
+{% endif %}
 
   <nav class="ns-seo-nav" aria-label="{{ t('Neighbouring wages') }}">
 {% if p.prev %}   <a class="ns-seo-prev" href="{{ lang_url('/calculators/' ~ p.prev.slug) }}" rel="prev"><span>{{ t("Lower") }}</span> {{ p.prev.label }}</a>{% else %}   <span></span>{% endif %}

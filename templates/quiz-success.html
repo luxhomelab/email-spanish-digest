@@ -2,8 +2,8 @@
 {# Final page after the double opt-in click. The gate form redirects here
    via /quiz/<slug>-subscribed; the result is revealed here (score comes
    from localStorage) and the opt-in record is written so the quiz page
-   unlocks on revisit. Rendered in English and (page_lang "es") Spanish;
-   quiz_base = /quiz/<slug> or /es/quiz/<slug>. #}
+   unlocks on revisit. Rendered in every language (page_lang);
+   quiz_base = /quiz/<slug> or /<lang>/quiz/<slug>. #}
 {% block body_class %} class="page-quiz page-success"{% endblock %}
 {% block title %}{{ t("Subscribed — your quiz result — Spanified") }}{% endblock %}
 {% block description %}<meta name="description" content="{{ t("You're subscribed — see your {title} quiz result.", title=quiz.title) }}">

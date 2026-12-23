@@ -1,0 +1,120 @@
+{
+  "headline": "🇪🇸 Испания: сегодня в двух словах ⚡ 09.06.2026",
+  "engagement": "Закон об аренде должен был сдержать цены, но он же сокращает предложение. Повлиял ли он на ваш поиск жилья? Расскажите.",
+  "date": "2026-06-09",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Фонд, которому Испания должна 77 млн €, нацелился на сборную за несколько дней до чемпионата мира",
+      "body": "Фонд Blasket, которому Испания задолжала 77 млн € из-за отмены субсидий на возобновляемую энергетику, зарегистрировал судебное решение США, чтобы арестовать платежи, идущие федерации футбола Испании и спонсорам, включая Adidas. Давление растёт за считаные дни до чемпионата мира 2026 года.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/fondo-que-espana-debe-77-millones-por-hachazo-renovable-sube-presion-judicial-eeuu-contra-roja-3-dias-mundial_6980621_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Цены на жильё выросли на 12,9%, закон об аренде сокращает предложение",
+      "body": "В первом квартале 2026 года цены на жильё в Испании выросли на 12,9%. Это одиннадцатый год подряд роста, несмотря на падение продаж на 2,2%. Исследование FEDEA показало, что закон об аренде сдерживал рост цен в зонах с напряжённым рынком, но резко сократил предложение и усилил конкуренцию между арендаторами.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/precio-vivienda-compra-sigue-disparado-aumenta-12-44-trimestres-alza_1_13283217.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ley-vivienda-modera-alza-alquiler-pero-reduce-oferta-eleva-competencia-no-mejora-las-condiciones-acceso_6980590_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "ЕЦБ поднимет ставку до 2,25% из-за инфляции после войны в Иране",
+      "body": "Европейский центральный банк, по ожиданиям, поднимет ставки на 25 базисных пунктов до 2,25% 11 июня. Это первое повышение с начала войны в Иране, так как инфляция в еврозоне достигла 3,2%. Ипотечные кредиты и займы подорожают, хотя экономический рост слабый.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bce-prepara-primera-subida-tipos-interes-guerra-iran-impacto-precios_1_13282935.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Путешественникам из стран вне ЕС грозят длинные очереди в аэропортах из-за новой системы EES",
+      "body": "Ryanair предупреждает, что с 10 апреля владельцы паспортов стран вне ЕС будут ждать на границах Шенгена дольше. Причина — система регистрации въезда и выезда (EES), которая требует биометрической проверки: отпечатков пальцев и фотографий. Сильнее всего пострадают рейсы из Великобритании, Ирландии и других стран вне ЕС.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/viajes/2026/06/08/nueva-normativa-europea-ryanair-advierte-colas-prolongadas-nuevo-sistema-control-viajes-verano-2027147.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Санчес выступит в Конгрессе по коррупционным делам на фоне скандала в PSOE",
+      "body": "Премьер-министр Педро Санчес 24 июня выступит в Конгрессе депутатов по судебным делам, которые касаются его партии, после обысков в штаб-квартире PSOE. Бывший премьер Сапатеро также вызван как подозреваемый по делу Plus Ultra о торговле влиянием.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-comparecera-24-junio-congreso-para-explicar-los-casos-presunta-corrupcion-que-salpican-psoe_6980655_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Иран и Израиль договорились прекратить взаимные атаки",
+      "body": "Иран и Израиль договорились остановить взаимные атаки под давлением администрации Трампа. Это произошло через 100 дней конфликта, который начался с войны Израиля против ХАМАСа и «Хезболлы».",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/06/09/iran-israel-acuerdan-parar-sus-ataques-cruzados-por-presion-trump-2027417.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Марокканские силы убили высокопоставленного лидера Полисарио",
+      "body": "Лахбиб Мохамед Абдельазис, сын основателя фронта Полисарио и член его секретариата, погиб вместе с двумя другими бойцами в результате атаки марокканских сил в Западной Сахаре.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/06/08/tres-miembros-frente-polisario-ellos-alto-dirigente-mueren-ataque-marroqui-2027324.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "UGT отменил забастовку водителей грузовиков после договорённости о пенсиях",
+      "body": "Профсоюз UGT отменил бессрочную забастовку водителей грузовиков после того, как госсекретарь по социальному страхованию согласился рассмотреть запросы о досрочной пенсии в этом секторе. Забастовку первоначально назначили на 22 июня.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ugt-desconvoca-huelga-indefinida-transporte-carretera-22-junio-jubilacion-anticipada_1_13284892.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Срок подачи налоговой декларации 30 июня: на 3,2% больше тех, кому придётся платить",
+      "body": "Испанские налогоплательщики должны подать декларации IRPF (подоходный налог) до 30 июня. В Арагоне ожидается 820 000 деклараций: 272 660 из них с доплатой (на 10,4% больше) и 504 162 с возвратом (на 2,3% меньше).",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/09/guia-rapida-declaracion-renta-para-quienes-todavia-no-han-presentado-2027144.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    }
+  ]
+}

@@ -225,8 +225,9 @@ describe('initSubscribeForm', () => {
 
 // ── confirmPath ─────────────────────────────────────────────────────────
 describe('confirmPath', () => {
-  it('keeps a Spanish form on the Spanish confirm page when `next` is missing', () => {
+  it('keeps a form on the confirm page of its language when `next` is missing', () => {
     assert.equal(confirmPath('es'), '/es/confirm')
+    assert.equal(confirmPath('ru'), '/ru/confirm')
     assert.equal(confirmPath('en'), '/confirm')
     assert.equal(confirmPath(undefined), '/confirm')
   })

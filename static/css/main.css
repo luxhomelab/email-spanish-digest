@@ -1,6 +1,11 @@
-/* Display face for headings site-wide (loaded in base.html); metric-adjusted
-   Georgia fallback keeps the swap from shifting layout. */
-@font-face { font-family: "Source Serif Fallback"; src: local("Georgia"); size-adjust: 96%; ascent-override: 98%; }
+/* Display face for headings site-wide (loaded in base.html, 600 and 700). The
+   metric-adjusted Georgia Bold fallback keeps the swap from shifting layout:
+   same line widths within about 2% in Latin and Cyrillic, same baseline. */
+@font-face {
+ font-family: "Source Serif Fallback"; font-weight: 600 700;
+ src: local("Georgia Bold"), local("Georgia-Bold");
+ size-adjust: 95%; ascent-override: 109%; descent-override: 35%; line-gap-override: 0%;
+}
 :root { --heading-color: #1F2A37; --font-display: "Source Serif 4", "Source Serif Fallback", Georgia, serif; }
 @charset "UTF-8";
 /* Spanified shared styles — linked from templates/base.html.
@@ -40,7 +45,7 @@ a { color: inherit; }
 .brand { display: flex; align-items: center; text-decoration: none; color: var(--heading-color); }
 .brand-text { display: flex; flex-direction: column; }
 .brand-logo { display: block; width: 120px; height: auto; }
-.brand-tag { font-size: 12px; line-height: 1.3; color: #5F6B7A; margin-top: 3px; letter-spacing: .01em; }
+.brand-tag { font-size: 12px; line-height: 1.3; color: #5F6B7A; margin-top: 3px; letter-spacing: .01em; text-wrap: balance; }
 .site-nav {
  display: flex; align-items: center; gap: 22px;
  font-size: 15px;
@@ -83,29 +88,39 @@ a { color: inherit; }
  line-height: 0;
 }
 .nav-toggle:hover { background: #f0f3f6; }
-/* Language switcher (partials/lang-switch.html): quiet text codes after the
-   nav, set apart by a hairline. The current language carries the wordmark
-   red as an underline; the other is a plain muted link. */
-.lang-switch {
- display: flex; align-items: center; gap: 2px;
- padding-left: 14px; margin-left: -14px; border-left: 1px solid #C0CCD9;
+/* Language switcher (partials/lang-switch.html): the current code at the
+   end of the row, opening a list of native names. Its width does not depend
+   on the number of languages; a long list scrolls inside itself. */
+.lang-switch { flex: none; margin-left: -14px; }
+.lang-drop { position: relative; }
+.lang-drop summary {
+ display: flex; align-items: center; justify-content: center; gap: 5px;
+ min-width: 48px; min-height: 36px; padding: 0 8px; border-radius: 4px;
  font-size: 13px; font-weight: 700; letter-spacing: .06em; line-height: 1;
+ color: #3C4858; cursor: pointer; list-style: none;
 }
-/* Spanish header: no nav to separate from. */
-.brand + .lang-switch { margin-left: 0; padding-left: 0; border-left: none; }
-.lang-switch > a, .lang-switch > span {
- display: inline-flex; align-items: center; justify-content: center;
- min-width: 32px; min-height: 32px; padding: 0 6px;
- border-radius: 4px; text-decoration: none;
+.lang-drop summary::-webkit-details-marker { display: none; }
+.lang-drop summary::after { content: "\25BE"; content: "\25BE" / ""; font-size: 12px; letter-spacing: 0; }
+.lang-drop summary:hover, .lang-drop[open] summary { color: #1A1A16; background: #f0f3f6; }
+.lang-drop summary:focus-visible, .lang-list a:focus-visible { outline: 2px solid #AA151B; outline-offset: 1px; }
+.lang-list {
+ position: absolute; top: calc(100% + 8px); right: 0; z-index: 60;
+ min-width: 176px; max-width: calc(100vw - 88px); padding: 6px; list-style: none;
+ max-height: calc(100vh - 96px); max-height: calc(100dvh - 96px);
+ overflow-y: auto; overscroll-behavior: contain;
+ background: #ffffff; border: 1px solid #E3D9C6; border-radius: 8px;
+ box-shadow: 0 8px 24px rgba(60,40,20,0.12);
+ font-size: 15px; line-height: 1.35;
 }
-.lang-switch > a { color: #5F6B7A; }
-.lang-switch > a:hover { color: #1A1A16; background: #f0f3f6; }
-.lang-switch > a:focus-visible { outline: 3px solid rgba(170,21,27,0.4); outline-offset: 1px; }
-.lang-switch > [aria-current] {
- color: var(--heading-color);
- text-decoration: underline; text-decoration-color: #AA151B;
- text-decoration-thickness: 2px; text-underline-offset: 5px;
+.lang-list a, .lang-list [aria-current] {
+ display: flex; align-items: center; justify-content: space-between; gap: 16px;
+ min-height: 44px; padding: 6px 12px; border-radius: 6px;
+ color: #3C4858; text-decoration: none;
 }
+.lang-list a:hover { color: #1A1A16; background: #FAF7F0; }
+.lang-list a:focus-visible { outline-offset: -2px; }
+.lang-list [aria-current] { color: var(--heading-color); font-weight: 700; }
+.lang-list [aria-current]::after { content: "\2713"; content: "\2713" / ""; color: #AA151B; }
 
 /* ---------- Content ---------- */
 .content {
@@ -182,6 +197,18 @@ a { color: inherit; }
 }
 .card p:last-child { margin-bottom: 0; }
 
+/* Headings in translated pages. Other languages have longer words than
+   English, and a word wider than the screen pushes the page sideways: on
+   phones the big headings follow the screen width. A word that is still too
+   long gets a &shy; in its template; breaking anywhere is the last resort. */
+html:not([lang="en"]) :is(h1, h2, h3) { overflow-wrap: break-word; }
+@media (max-width: 420px) {
+ html:not([lang="en"]) :is(body.page-legal .legal, body.page-about .about, body.page-contact .contact, body.page-archive .archive, body.page-category .cat-list) h1 { font-size: clamp(28px, 9vw, 38px); }
+ html:not([lang="en"]) .confirm-card h1 { font-size: clamp(24px, 7.8vw, 32px); }
+ html:not([lang="en"]) body.page-legal .legal .card h2 { font-size: clamp(20px, 6.4vw, 22px); }
+ html:not([lang="en"]) .cat-item h2 { font-size: clamp(17px, 5.5vw, 19px); }
+}
+
 /* ---------- Full-bleed iframe pages (subscribe / unsubscribe) ---------- */
 html.iframe-page, html.iframe-page body { height: auto; }
 html.iframe-page body { min-height: 100vh; }
@@ -212,29 +239,35 @@ body.page-unsubscribe iframe, html.iframe-page .page-unsubscribe iframe {
 }
 
 /* ---------- Header breakpoints ----------
-   The desktop row (brand + 7 links + 2 dropdowns + search + Subscribe +
-   EN/ES codes) needs ~930px of content width even at the denser gaps below —
-   narrower, it wraps the tagline, the carets or touches the logo.
-   961–1000px: same row, denser item gaps. ≤960px: burger menu, with the
-   EN/ES codes kept on the brand row. */
-@media (min-width: 961px) and (max-width: 1000px) {
- .site-nav { gap: 14px; }
- /* Room for the language codes without squeezing the brand tagline. */
+   One row at every width and in every language; nothing here may depend on
+   the length of one language's labels.
+   961-1100px: the nav takes the room between brand and language and shares
+   it out as gaps (10px at least, about 23px at most), so longer labels tighten
+   the row instead of wrapping the tagline. If a language is longer still, the
+   nav keeps its width and the tagline breaks into two even lines.
+   961-1000px: also slightly smaller labels.
+   ≤960px: burger menu, with the language control kept on the brand row. */
+@media (min-width: 961px) and (max-width: 1100px) {
  .header-inner { gap: 20px; }
- .lang-switch { padding-left: 6px; margin-left: -12px; }
- .lang-switch > a, .lang-switch > span { min-width: 28px; padding: 0 4px; }
+ .site-nav { flex: 1 1 auto; justify-content: space-between; gap: 10px; min-width: min-content; max-width: 690px; }
+ .lang-switch { margin-left: -8px; }
+}
+@media (min-width: 961px) and (max-width: 1000px) {
+ .site-nav { font-size: 14px; }
 }
 @media (max-width: 960px) {
  .header-inner { flex-wrap: wrap; padding: 12px 24px; gap: 0; }
  .brand-logo { width: 112px; }
  /* Brand shrinks (tagline wraps) instead of pushing the burger onto its own
-    line: the Spanish tagline is too long for 320px next to EN/ES + burger.
+    line: the Spanish tagline is too long for 320px next to the controls.
     Basis 0 keeps the row from wrapping; max-content stops the link growing. */
  .brand { flex: 1 1 0; min-width: 0; max-width: max-content; }
- .brand-tag { text-wrap: balance; }
  .nav-toggle { display: block; order: 1; }
- /* Brand, language codes, burger on one row; the open menu wraps below. */
- .lang-switch { margin: 0 10px 0 auto; padding-left: 0; border-left: none; }
+ /* Brand, language, burger on one row; the open menu wraps below. The two
+    controls are a pair: same outline, same 44px height. */
+ .lang-switch { margin: 0 8px 0 auto; }
+ .lang-drop summary { min-width: 52px; min-height: 44px; border: 1px solid #C0CCD9; }
+ .nav-toggle { padding: 9px; }
  .site-nav {
   display: none;
   flex-basis: 100%; flex-direction: column; align-items: stretch;
@@ -259,10 +292,6 @@ body.page-unsubscribe iframe, html.iframe-page .page-unsubscribe iframe {
   flex-direction: column; gap: 8px; text-align: center;
  }
  .footer-social { justify-content: center; }
-}
-@media (max-width: 360px) {
- .lang-switch { margin-right: 6px; gap: 0; }
- .lang-switch > a, .lang-switch > span { min-width: 28px; padding: 0 4px; }
 }
 
 /* ============================================================
@@ -644,6 +673,11 @@ body.page-calculator .calc h1 { font-size: 38px; letter-spacing: -0.5px; }
  .calc .seg { flex-wrap: wrap; }
  .calc .seg button { flex: 1 1 100%; min-height: 44px; }
 }
+@media (max-width: 360px) {
+ /* Longer row labels than in English: give them the cell padding. */
+ html:not([lang="en"]) .calc .sheet th, html:not([lang="en"]) .calc .sheet td { padding-left: 8px; padding-right: 8px; }
+ html:not([lang="en"]) .calc .sheet .ind { padding-left: 18px; }
+}
 
 /* ---------- Electricity calculator (calculator-electricity.html) ---------- */
 /* Step flow: 1 consumption + hero → 2 suppliers grid → 3 comparison → 4 breakdown */
@@ -677,23 +711,26 @@ body.page-calculator .calc h1 { font-size: 38px; letter-spacing: -0.5px; }
 /* — Step 2: suppliers — */
 .calc .elec-suppliers { margin-bottom: 20px; }
 .calc .elec-suppliers .notice { margin-top: 14px; }
-.elec-prov-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.elec-prov-grid { display: grid; gap: 16px 12px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
 .calc .prov {
-  background: #FAF7F0; border: 1px solid #EFE7D8; border-radius: 12px;
+  position: relative; background: #FAF7F0; border: 1px solid #EFE7D8; border-radius: 12px;
   padding: 16px; margin-bottom: 0; min-width: 0;
   display: flex; flex-direction: column;
 }
 .calc .prov.is-best { border-color: #0E7A3D; box-shadow: 0 0 0 1px #0E7A3D; }
-.calc .prov-head { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
-.calc .prov-title { margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #6C7A89; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.calc .prov-title span { color: #3C4858; }
+.calc .prov-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.calc .prov-title { margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #6C7A89; flex: 1; min-width: 0; }
+/* The supplier's name has its own line and may wrap. */
+.calc .prov-title span { display: block; margin-top: 2px; font-size: 15px; line-height: 1.3; letter-spacing: 0; text-transform: none; color: #3C4858; overflow-wrap: anywhere; }
+/* Sits on the card's top edge, so it takes no room from the name and the
+   cards keep their rows aligned whichever one is the cheapest. */
 .calc .prov-badge {
-  flex: none; font-size: 10px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase;
-  color: #0A5C2E; background: rgba(47,163,95,0.15); border-radius: 999px; padding: 3px 10px;
+  position: absolute; top: -11px; left: 12px; font-size: 10px; line-height: 14px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; white-space: nowrap;
+  color: #0A5C2E; background: #E3F2E7; border: 1px solid #0E7A3D; border-radius: 999px; padding: 3px 10px;
 }
 .calc .prov-badge[hidden] { display: none; }
 .calc .prov-remove:hover { color: #8A1A1A; }
-.calc .prov-remove { flex: none; background: none; border: none; color: #B03A3A; font-size: 12px; font-weight: 600; cursor: pointer; padding: 8px 6px; min-height: 44px; }
+.calc .prov-remove { flex: none; background: none; border: none; color: #B03A3A; font-size: 12px; font-weight: 600; cursor: pointer; padding: 8px 6px; min-height: 44px; margin: -10px -6px 0 0; }
 .calc .prov-total { margin: 0 0 12px 0; font-size: 22px; font-weight: 800; color: #0A5C2E; letter-spacing: -0.5px; }
 .calc .prov-total .prov-per { font-size: 12px; font-weight: 400; color: #8A94A0; letter-spacing: 0; }
 .calc .prov input[type="text"] {
@@ -746,6 +783,9 @@ body.page-calculator .calc h1 { font-size: 38px; letter-spacing: -0.5px; }
 .elec-card-total { margin: 0; font-size: 22px; font-weight: 800; color: #0A5C2E; letter-spacing: -0.5px; white-space: nowrap; }
 .elec-card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-bottom: 10px; }
 .elec-card-grid div { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; background: #FAF7F0; border-radius: 8px; padding: 7px 10px; }
+/* Longer labels than in English: a pair that does not fit takes a row each. */
+html:not([lang="en"]) .elec-card-grid { display: flex; flex-wrap: wrap; }
+html:not([lang="en"]) .elec-card-grid div { flex: 1 1 calc(50% - 6px); white-space: nowrap; }
 .elec-card-grid span { color: #8A94A0; }
 .elec-card-grid b { color: #3C4858; font-variant-numeric: tabular-nums; }
 .elec-card-save { margin: 0; font-size: 13px; font-weight: 700; color: #0A5C2E; }
@@ -963,7 +1003,8 @@ body.page-article .byline-avatar { width: 28px; height: 28px; margin: 0; }
 .about .card p { font-size: 15px; line-height: 24px; color: #3C4858; }
 .about .card a { color: #B91C1C; text-decoration: none; }
 .about .card a:hover { text-decoration: underline; }
-.about .steps { margin: 0; padding-left: 22px; font-size: 15px; line-height: 26px; color: #3C4858; }
+/* The numbers hang in the column gap, so the gap must hold them. */
+.about .steps { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(220px, 28%)), 1fr)); gap: 12px 42px; margin: 0; padding-left: 22px; font-size: 15px; line-height: 26px; color: #3C4858; }
 
 /* Legal pages (privacy, terms) — same editorial style as about */
 .legal { max-width: 1200px; width: 100%; margin: 0 auto; }
@@ -1111,6 +1152,7 @@ body.page-article .byline-avatar { width: 28px; height: 28px; margin: 0; }
    to fit and trim the leftover layout height so the gap stays even. */
 @media (max-width: 370px) {
   .subscribe-form-btn { font-size: 1rem; padding: 15px 18px; }
+  html:not([lang="en"]) .subscribe-form-btn { line-height: 1.25; white-space: normal; text-wrap: balance; }
   .subscribe-form-btn--icon { gap: 10px; padding: 12px 12px 12px 18px; }
   .subscribe-form-btn-icon { width: 28px; height: 28px; padding: 6px; }
   .subscribe-form .cf-turnstile > div { transform: scale(0.8); transform-origin: top left; }
@@ -1265,6 +1307,10 @@ body.page-archive .latest-badge {
  position: absolute; top: 24px; right: 28px;
  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
  color: #ffffff; background-color: #AA151B; border-radius: 999px; padding: 4px 12px;
+}
+@media (max-width: 380px) {
+ /* Longer dates than in English: the badge goes above instead of over them. */
+ html:not([lang="en"]) body.page-archive .latest-badge { position: static; display: inline-block; margin-bottom: 10px; }
 }
 body.page-archive .pagination { margin-top: 36px; }
 body.page-archive .pagination a, body.page-archive .pagination .current { border-radius: 999px; }
@@ -1814,6 +1860,17 @@ button.cta-button { border: none; cursor: pointer; font-family: inherit; }
 .share-wrap .share-btn:focus-visible, .share-wrap .share-copy:focus-visible { outline: 2px solid #AA151B; outline-offset: 2px; }
 .share-wrap .share-copy.is-copied { border-color: #0E7A3D; color: #0E7A3D; }
 .share-wrap .share-copy.is-copied svg { fill: #0E7A3D; }
+/* Names of the networks only where all six fit whole (Russian needs 718px). */
+.share-wrap { container-type: inline-size; }
+.quiz-share .share-wrap { container-type: normal; }
+@container (max-width: 719px) {
+ .share-wrap .share-btn, .share-wrap .share-copy { flex: none; justify-content: center; gap: 0; width: 36px; height: 36px; padding: 0; border-radius: 50%; }
+ .share-wrap .share-btn span, .share-wrap .share-copy span { display: none; }
+}
+/* The 44px-high rows of these calculators: full circles, not ovals. */
+@container (min-width: 300px) and (max-width: 719px) {
+ .ry-calc .share-wrap .share-btn, .ry-calc .share-wrap .share-copy { width: 44px; height: 44px; }
+}
 @media (max-width: 560px) {
  .share-wrap { gap: 6px; }
  /* Icon-only circles: 6x34px + gaps = 234px, fits ~270px on a 360px screen with slack. */
@@ -2006,6 +2063,10 @@ body.page-search #search { --pagefind-ui-primary: #AA151B; --pagefind-ui-text: #
 .ns-flex-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: end; }
 .ns-flex-row:has(> :nth-child(2)) { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
 .ns-flex .field { margin-bottom: 8px; }
+@media (max-width: 360px) {
+ html:not([lang="en"]) .ns-flex label { letter-spacing: 0; font-size: 10.5px; }
+ html:not([lang="en"]) .ns-dislist-head { flex-wrap: wrap; }
+}
 .ns-dislist-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .ns-dislist-head .flabel { margin-bottom: 0; }
 .ns-calc .ns-add { flex: none; min-height: 40px; padding: 0 14px; border: 1px dashed #D9C9A8; border-radius: 8px; background: #FFFDF8; color: #AA151B; font-size: 13px; font-weight: 700; cursor: pointer; }
@@ -2492,6 +2553,11 @@ a.quiz-retake-btn{display:inline-block;text-decoration:none}
  .quiz-sub-cta{flex-direction:column;align-items:stretch;padding:20px 18px}
  .quiz-share-block .quiz-share .share-wrap{gap:7px}
  .quiz-share-block .quiz-share .share-wrap .share-btn,.quiz-share-block .quiz-share .share-wrap .share-copy{width:40px;height:40px}
+}
+/* Six circles in one row down to 320px. */
+@media (max-width:360px){
+ .quiz-share-block .quiz-share .share-wrap{gap:4px}
+ .quiz-share-block .quiz-share .share-wrap .share-btn,.quiz-share-block .quiz-share .share-wrap .share-copy{width:35px;height:35px}
 }
 .quiz-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px;min-width:0;max-width:100%}
 .quiz-cta-row > *{min-width:0}
@@ -3170,9 +3236,10 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  content: ""; position: absolute; left: 26px; bottom: 0; width: 2px; height: 30px;
  background-color: #CFC6B3;
 }
-.ag-inv-row:nth-child(2)::after,
-.ag-inv-row:nth-child(3)::after {
- content: "No"; position: absolute; left: 36px; bottom: 6px;
+/* The words in ::before/::after come from data attributes, so each language
+   brings its own. */
+.ag-inv-row[data-no]::after {
+ content: attr(data-no); position: absolute; left: 36px; bottom: 6px;
  font-size: 12.5px; font-weight: 700; color: #6C7A89;
 }
 .ag-inv-node {
@@ -3565,7 +3632,7 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
 .ag-hd-dots i { flex: var(--n) 1 0; border-radius: 4px; }
 /* Majority line at seat 35 of 69, labelled under the bar. */
 .ag-hd-dots::after {
- content: "35 for a majority"; position: absolute; left: calc(35 / 69 * 100%); top: -4px; height: 46px;
+ content: attr(data-majority); position: absolute; left: calc(35 / 69 * 100%); top: -4px; height: 46px;
  display: flex; align-items: flex-end; padding-left: 6px; border-left: 2px solid #1A1A16;
  font-size: 12px; font-weight: 700; line-height: 1; color: #1A1A16; white-space: nowrap;
 }
@@ -3856,12 +3923,13 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
 .ag-day-polls { grid-column: 12 / 17; grid-row: 2; background-color: #EEF0F2; color: #5B6775; }
 .ag-day-refl { grid-column: 16; grid-row: 1; border-radius: 6px; background: repeating-linear-gradient(-45deg, #E9DFC9 0 4px, #F6F1E6 4px 8px); }
 .ag-day-vote { grid-column: 17; grid-row: 1 / 3; border-radius: 6px; background-color: #1A1A16; }
-.ag-day-ticks { position: relative; height: 38px; margin-top: 8px; font-size: 13px; line-height: 1.3; }
-.ag-day-ticks > span { position: absolute; top: 0; display: flex; flex-direction: column; }
+/* Each label ends under its day; a wide last label pushes the one before it. */
+.ag-day-ticks { position: relative; display: flex; height: 38px; margin-top: 8px; font-size: 13px; line-height: 1.3; }
+.ag-day-ticks > span { display: flex; flex-direction: column; }
 .ag-day-ticks i { font-size: 12.5px; color: #6C7A89; }
-.ag-day-t0 { left: 0; color: #6C7A89; }
-.ag-day-t1 { right: calc(100% / 17); text-align: right; font-weight: 700; color: #1A1A16; }
-.ag-day-t2 { right: 0; text-align: right; font-weight: 700; color: #1A1A16; }
+.ag-day-t0 { left: 0; margin-right: auto; color: #6C7A89; }
+.ag-day-t1 { text-align: right; font-weight: 700; color: #1A1A16; }
+.ag-day-t2 { right: 0; min-width: calc(100% / 17); text-align: right; font-weight: 700; color: #1A1A16; }
 .ag-day-t1 { padding-right: 10px; }
 .ag-day-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 20px; }
 .ag-day-card { display: flex; flex-direction: column; gap: 1px; padding: 12px 14px; border-radius: 10px; background-color: #F6F2EA; font-size: 13.5px; line-height: 1.4; }
@@ -3912,6 +3980,8 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  .ag-dh-table { table-layout: fixed; border-spacing: 6px; margin: 0 -6px; }
  .ag-dh-table thead th:first-child { width: 34px; }
  .ag-dh-table thead th:last-child { width: 44px; }
+ /* "Партия", "Escaños": wider first and last columns than "Party" and "Seats" need. */
+ html:not([lang="en"]) .ag-dh-table thead th:first-child, html:not([lang="en"]) .ag-dh-table thead th:last-child { width: 46px; padding-left: 0; padding-right: 0; font-size: 11.5px; letter-spacing: -0.02em; }
  .ag-dh-table td { padding: 10px 2px; font-size: 17px; }
  .ag-dh-n { display: none; }
  .ag-dh-k { display: inline; }
@@ -3935,7 +4005,8 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  /* the polls bar is too short for its label: hang the label to its left */
  .ag-day-polls { position: relative; overflow: visible; }
  .ag-day-polls span { position: absolute; right: calc(100% + 8px); }
- .ag-day-ticks { height: 64px; }
+ .ag-day-ticks { display: block; height: 64px; }
+ .ag-day-ticks > span { position: absolute; top: 0; }
  .ag-day-ticks > .ag-day-t1 { top: 22px; right: 0; padding-right: 0; flex-direction: row; gap: 6px; }
  .ag-day-ticks > .ag-day-t2 { flex-direction: row; gap: 6px; }
 }
@@ -4365,6 +4436,32 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  .article-body .ag-run-table thead th { letter-spacing: 0.5px; white-space: normal; vertical-align: bottom; }
 }
 
+/* Graphics in translated pages: room for words longer than the English ones. */
+@media (min-width: 521px) and (max-width: 800px) {
+ /* the polls bar is too short for its label: hang the label to its left */
+ html:not([lang="en"]) .ag-day-polls { position: relative; overflow: visible; }
+ html:not([lang="en"]) .ag-day-polls span { position: absolute; right: calc(100% + 8px); }
+}
+@media (min-width: 521px) and (max-width: 760px) {
+ html:not([lang="en"]) .ag-state-pillars { gap: 8px; margin: 10px 0; }
+ html:not([lang="en"]) .ag-state-pillar { padding: 16px 2px; }
+ html:not([lang="en"]) .ag-state-who { font-size: 2.5vw; }
+}
+@media (min-width: 641px) {
+ html:not([lang="en"]) .article-body .ag-lv-row { grid-template-columns: 76px minmax(0, 1fr) 162px; }
+}
+@media (max-width: 640px) {
+ html:not([lang="en"]) .ag-levels-voters span { white-space: normal; text-align: center; }
+}
+@media (max-width: 400px) {
+ html:not([lang="en"]) .ag-who-table tr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ /* The tax calendar: the date goes under what is due. */
+ html:not([lang="en"]) .ag-tx-cal thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+ html:not([lang="en"]) .ag-tx-cal :is(tbody, tr, tbody th, td) { display: block; }
+ html:not([lang="en"]) .article-body .ag-tx-cal tbody th { padding-bottom: 2px; border-bottom: 0; }
+ html:not([lang="en"]) .article-body .ag-tx-cal td { min-width: 0; padding: 0 0 10px 20px; text-align: left; }
+}
+
 /* Plain gold-dot list (unchanged signature style) */
 .article-body ul {
  list-style: none; margin: 0 0 1.5em 0; padding: 0;
@@ -4432,7 +4529,7 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  text-wrap: pretty;
 }
 .article-body blockquote.art-take::before {
- content: "Key takeaway";
+ content: attr(data-label);
  display: block;
  font-family: Roboto, Helvetica, sans-serif;
  font-size: 11.5px; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase;
@@ -4451,7 +4548,7 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  font-size: 15.5px; line-height: 1.65; color: #3C5A80;
 }
 .article-body blockquote.art-tip::before {
- content: "Good to know";
+ content: attr(data-label);
  display: block;
  font-family: Roboto, Helvetica, sans-serif;
  font-size: 11px; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase;
@@ -5408,7 +5505,8 @@ body.page-article .article-faq-answer a:hover { color: #8A1019; background-color
 @media (max-width: 640px) {
  .cookie-banner { left: 8px; right: 8px; bottom: 8px; grid-template-columns: 1fr; gap: 10px; padding: 11px 12px 11px 19px; }
  .cookie-banner .cc-text { font-size: 13.5px; line-height: 19px; }
- .cookie-banner .cc-actions { justify-content: flex-start; }
+ /* Long labels (ru, es) at 320px: the third button wraps, Reject and Accept stay side by side. */
+ .cookie-banner .cc-actions { flex-wrap: wrap; row-gap: 2px; justify-content: center; }
  .cookie-banner .cc-btn { flex: 1 1 0; padding: 0 10px; }
 }
 /* Cookie policy tables (templates/cookies.html) */
@@ -5545,6 +5643,9 @@ body.page-article .article-faq-answer a:hover { color: #8A1019; background-color
  .el-party-head { display: contents; }
  .el-party-name { grid-column: 1; grid-row: 1; white-space: nowrap; }
  .el-party-bloc { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 400px) {
+ html:not([lang="en"]) .el-party-name { white-space: normal; padding-left: 17px; text-indent: -17px; }
 }
 
 /* Explorer controls */
@@ -5711,6 +5812,15 @@ body.page-article .article-faq-answer a:hover { color: #8A1019; background-color
 }
 @media (min-width: 900px) {
  .el-board-row .el-board-cell:empty, .el-board-row .el-board-cell.is-empty { background: repeating-linear-gradient(135deg, transparent 0 6px, #EFE9DC 6px 7px); }
+}
+@media (min-width: 900px) and (max-width: 1140px) {
+ /* Longer words than in English: the topic goes above its row, the columns get its width. */
+ html:not([lang="en"]) .el-board-row { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 8px; }
+ html:not([lang="en"]) .el-board-row > :first-child { grid-column: 1 / -1; }
+ html:not([lang="en"]) .el-board-head > :first-child { display: none; }
+ html:not([lang="en"]) .el-board-col { gap: 5px; font-size: 13px; }
+ html:not([lang="en"]) .el-board-cell { grid-template-columns: minmax(0, 1fr); padding: 4px; }
+ html:not([lang="en"]) .article-body a.el-chip { padding: 7px; font-size: 13px; }
 }
 @media (max-width: 520px) { .el-cmp-tab { padding: 8px 13px; font-size: 14px; } .el-cmp-tabs { gap: 6px; } }
 

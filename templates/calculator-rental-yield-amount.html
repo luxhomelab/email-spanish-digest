@@ -1,7 +1,8 @@
 {% extends "base.html" %}
 {% block body_class %} class="page-calculator"{% endblock %}
-{# English and Spanish (page_lang="es"); p.* is formatted per language in rental_yield_page_context. #}
+{# Every language (page_lang); long copy: en/es here, others in calc-copy/<lang>/. p.* is formatted per language in rental_yield_page_context. #}
 {% set es = page_lang == "es" %}
+{% if page_lang|default("en") not in ("en", "es") %}{% import "calc-copy/" ~ page_lang ~ "/calculator-rental-yield-amount.html" as copy with context %}{% endif %}
 {% block title %}{{ p.title }}{% endblock %}
 {% block description %}<meta name="description" content="{{ p.description }}">
 <meta property="og:type" content="website">
@@ -28,7 +29,7 @@
   "dateModified": "{{ build_date }}",
   "isPartOf": {"@type": "WebPage", "name": {{ t("Spain Rental Yield Calculator")|tojson }}, "url": "{{ site_url }}{{ lang_url('/calculators/rental-yield') }}"},
   "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}},
- {"@type": "FAQPage",{% if es %} "inLanguage": "es",{% endif %} "mainEntity": [
+ {"@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %} "mainEntity": [
 {% for q, a in p.faqs %}  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}
 {% endfor %} ]}
 ]}
@@ -38,6 +39,7 @@
   <p class="subtitle">{{ p.answer }}</p>
 {% if es %}
   <p class="field-note ns-seo-assume">Supone un piso de segunda mano en Madrid comprado en {{ p.calc_year }} sin hipoteca, un IBI de {{ p.ibi }} al año, una comunidad de {{ p.community }} al mes, un 5 % de vacío, un 5 % de mantenimiento, un 2 % de gastos de compraventa y un residente en España que tributa al 30 % por el alquiler tras la reducción del 50 %. Puedes cambiar cualquiera de estos datos en la calculadora.</p>
+{% elif copy %}{{ copy.assumptions() }}
 {% else %}
   <p class="field-note ns-seo-assume">Assumes a {{ p.calc_year }} resale flat in Madrid bought without a mortgage, IBI of {{ p.ibi }} a year, a {{ p.community }} monthly community fee, 5% vacancy, 5% maintenance, 2% closing costs and a Spanish resident taxed at 30% on rent after the 50% reduction. Change any of it in the calculator.</p>
 {% endif %}

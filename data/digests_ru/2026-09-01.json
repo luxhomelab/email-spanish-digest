@@ -1,0 +1,160 @@
+{
+  "headline": "В Испании сегодня ничего не произошло. Кроме этого.",
+  "engagement": "Электричество, топливо и школьные расходы растут. Что сильнее всего ударило по бюджету вашей семьи в Испании в этом сентябре? 💬",
+  "date": "2026-09-01",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Цены на вторичное жильё выросли на 34 250 € за год",
+      "body": "Квартира на вторичном рынке площадью 80 кв. м в Испании теперь стоит в среднем 253 270 €, на 34 250 € дороже, чем год назад. В августе цены выросли на 15,6% в годовом выражении, средняя цена за квадратный метр составила 3 166 €. Рынок уже 70 месяцев подряд показывает рост цен. Лидирует Мурсия с ростом 28,8%, а в 13 регионах рост превышает 10%.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/09/01/6a9581b4e4d4d8753a8b456f.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Euribor достиг 2,95%, максимума за два года",
+      "body": "Euribor по итогам августа составил 2,95%, это максимум с августа 2024 года: +11 базисных пунктов к июлю и +84 к прошлому году. Ипотека с плавающей ставкой на 150 000 € станет дороже на 70,25 € в месяц, или на 843 € в год. Данные предварительные, их должен подтвердить Банк Испании.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/euribor-cierra-agosto-2-95-nivel-alto-anos-adelanta-subidas-hipotecarias_1_13476629.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Счета за электричество и расходы на школу бьют по семьям",
+      "body": "Средний регулируемый счёт за электричество в августе составил 88,81 €, на 19% больше, чем годом раньше, и это самый высокий августовский показатель с 2022 года. Расходы на школу теперь достигают 2 484 € на ребёнка: на 4% больше, чем в прошлом году, и на 514 € больше, чем в 2019-м. Топливо и электричество вывели инфляцию на трёхлетний максимум. Самые дорогие регионы по-прежнему Мадрид и Каталония.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-31/factura-electrica-luz-dispara-precio-agosto-1tps_4415100/"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-familias-afrontan-cuesta-septiembre-con-luz-las-gasolinas-disparadas-inflacion-maximos-tres-anos_7031112_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Заправка дизелем стоит на 22,70 € больше, чем год назад",
+      "body": "Заправить 50-литровый бак дизелем сейчас стоит 93,05 €, на 22,70 € больше, чем год назад; бензин стоит 86,15 €, на 12,30 € больше. Цены на дизель в июле выросли на 15,7%, поэтому с сентября действует автоматическая скидка 20 центов за литр; на бензин — скидка 5 центов. Цены растут уже восемь недель подряд.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/01/6a95aeb3e4d4d851658b4581.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Число мест для мигрантов в Сеуте удвоено, сообщают о нападениях",
+      "body": "За неделю правительство удвоило число временных мест для взрослых мигрантов в Сеуте: с 1 800 до более 3 300, а цель — 6 000. Педро Санчес исключил перевод мигрантов на материк. Власти выслали 200 мигрантов после задержаний за предполагаемые преступления. Прокуратура зафиксировала 23 сексуальных нападения в Сеуте за последний месяц, восемь подозреваемых установлены.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-duplica-plazas-migrantes-ceuta-semana-descarta-traslado-peninsula_1_13477642.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/fiscalia-eleva-23-las-agresiones-sexuales-registradas-ceuta-desde-entrada-masiva-inmigrantes_7031065_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Жара унесла рекордные 5 200 жизней",
+      "body": "Смертность, связанная с высокими температурами этим летом, достигла 5 232 человек — максимума с момента запуска системы мониторинга MoMo в 2015 году. До этого самыми смертоносными летами были 2022 год с 4 789 смертями и 2025 год с 3 832. Только в августе зарегистрировано 2 147 смертей, и эта цифра, вероятно, превысит 2 184 за август 2025 года.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/las-olas-calor-dejan-mas-5-200-muertos-este-verano-maximo-historico-espana-son-una-amenaza-creciente-para-salud_7030941_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Испания запускает крупнейшее в истории ЕС восстановление водно-болотных угодий",
+      "body": "Испания восстановит 26 100 гектаров водно-болотных угодий во всех 17 автономных сообществах в течение десяти лет, мобилизовав до 271 млн €. Это самый амбициозный проект в истории программы ЕС LIFE. Десять из 107 участков уже подтверждены. Испанские водно-болотные угодья самые разнообразные в Европе и третьи по количеству в мире.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/singularidad-humedales-espanoles-activa-proyecto-europeo-life-ambicioso-historia_1_13465877.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Сеута получит 168 млн € на ERTE и найм",
+      "body": "Правительство утвердит экстренный план на 168 млн € для Сеуты, что равно 8% ВВП территории. Усиленное ERTE (временное приостановление работы с выплатой пособия) даст право на пособие по безработице без предварительных взносов, а бонусы за найм вырастут с 50% до 75%. Компании смогут получить бонус в 100%. Меры распространятся и на Мелилью.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-reforzara-erte-ceuta-derecho-paro-cotizacion-previa-100-bonificados-empresas_1_13475989.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "INSS переводит заявления на инвалидность на электронные уведомления",
+      "body": "С 1 сентября Национальный институт социального обеспечения (INSS) заменит бумажные письма электронными уведомлениями по всем заявлениям на временную или постоянную инвалидность. Заявители могут получать SMS или письма на email, но юридические документы доступны в электронном офисе. Для людей с ограниченным доступом к цифровым сервисам сохраняются гарантии.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/manana-entra-vigor-nuevo-sistema-notificaciones-inss-para-las-incapacidades-temporales-permanentes_7030895_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Мадрид требует empadronamiento для молодёжного проездного",
+      "body": "С июня Сообщество Мадрид требует регистрации по месту жительства (empadronamiento) для получения персонального проездного. Изменение касается тысяч молодых людей, включая студентов, приехавших к началу учебного года. Студент без регистрации увидит, как годовые транспортные расходы вырастут с 90 € до 500 €.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/somos/jovenes-pagan-mueven-gobierno-ayuso-exige-padron-abono-si-elijo-uni_1_13476052.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Испания продлила пограничный контроль с Италией на 15 дней",
+      "body": "Испания продлила контроль пассажиров, прибывающих морем или по воздуху из Италии, ещё на 15 дней. Это ответ на решение Италии продлить приостановку Шенгенского соглашения с Испанией. Путешественникам между двумя странами могут грозить дополнительные проверки и задержки.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-espana-prorroga-15-dias-controles-pasajeros-italia-respuesta-decision-gobierno-meloni-20260831125959.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Работники Airbus в Испании проголосовали за продолжение забастовки",
+      "body": "Работники заводов Airbus в Хетафе, Сан-Пабло и Таблада проголосовали за продолжение бессрочной забастовки. Сотрудники в Ильескасе в пятницу проголосовали за приостановку протестов. Решения приняты на собраниях в этот понедельник. Влияние ограничено отдельными заводами.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-trabajadores-airbus-espana-deciden-mantener-huelga-indefinida-votacion-lunes-20260831143901.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

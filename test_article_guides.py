@@ -131,7 +131,7 @@ def test_twin_links_pair_by_source_and_translate_anchors():
     ]}
     es_articles = [{"title": "Guía de autónomos", "url": "/es/articles/autonomo-taxes-spain",
                     "path": "/articles/autonomo-taxes-spain"}]
-    attach_twin_links([es], [en], es_articles, AMOUNTS)
+    attach_twin_links("es", [es], [en], es_articles, AMOUNTS)
     luz, smi, other = es["stories"]
     assert luz["tool"] == {"url": "/calculators/electricity-bill",
                            "anchor": "comprueba cuánto debería costar tu factura de la luz"}

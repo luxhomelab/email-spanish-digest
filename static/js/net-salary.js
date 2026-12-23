@@ -7,7 +7,7 @@ import {
 import { createI18n, pageLang, loadDict } from './calc-i18n.js'
 
 const LANG = pageLang()
-const I = createI18n(LANG, await loadDict(LANG, () => import('./net-salary-es.js')))
+const I = createI18n(LANG, await loadDict(LANG, lang => import(`./net-salary-${lang}.js`)))
 const { t } = I
 
 const STORAGE_KEY = 'ns-calculator-state'
@@ -28,12 +28,12 @@ function fmtEur(n, digits = 0) {
   const num = Number(n)
   if (!Number.isFinite(num)) return '—'
   const abs = I.num(Math.abs(num), digits)
-  return `${num < -0.004 ? '−' : ''}${abs}${I.es ? I.NBSP : ' '}€`
+  return `${num < -0.004 ? '−' : ''}${abs}${I.gap}€`
 }
 const fmtEur2 = n => fmtEur(n, 2)
 const fmtPct = (n, digits = 1) => I.pct(n, digits)
 // A percentage typed by the user (e.g. the AT/EP rate), shown as entered.
-const rawPct = v => (I.es ? `${I.num(Number(v), 0, 2)}${I.NBSP}%` : `${v}%`)
+const rawPct = I.rawPct
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
 
 function regionName(id) {
@@ -233,13 +233,13 @@ function renderPayslip(r, s) {
   ]
   if (r.flex.total > 0) earn.push(row(t('Benefits in kind'), fmtEur2(flexMonthly), 'ns-ps-kind', es('Retribución en especie')))
   const ded = [
-    `<tr class="ns-ps-sec"><th colspan="2" scope="rowgroup">${I.es ? 'Deducciones' : 'Deductions <span lang="es">deducciones</span>'}</th></tr>`,
+    `<tr class="ns-ps-sec"><th colspan="2" scope="rowgroup">${t('Deductions')}${es(' <span lang="es">deducciones</span>')}</th></tr>`,
     row(t('Social Security'), `−${fmtEur2(r.ss.total / n)}`, 'ns-ps-ss', t('{pct} of {base} base', { pct: fmtPct((r.ss.total - ssLines.solidarity) / (r.ss.monthlyBase * 12 || 1), 2), base: fmtEur2(r.ss.monthlyBase) })),
     row(t('IRPF withholding {rate}', { rate: I.pctOf(r.withholding.rate, 2) }), `−${fmtEur2(p.grossRegular - r.ss.total / n - r.pensionEmployee / n - p.regular)}`, 'ns-ps-irpf', es('Retención IRPF')),
   ]
   if (r.flex.total > 0) ded.push(row(t('Benefits already received'), `−${fmtEur2(flexMonthly)}`, 'ns-ps-kind', t('Paid as the benefit, not in cash')))
   if (r.pensionEmployee > 0) ded.push(row(t('Your pension plan'), `−${fmtEur2(r.pensionEmployee / n)}`, '', es('Aportación a plan de pensiones')))
-  $('r-ps-earn').innerHTML = `<tr class="ns-ps-sec"><th colspan="2" scope="rowgroup">${I.es ? 'Devengos' : 'Earnings <span lang="es">devengos</span>'}</th></tr>` + earn.join('')
+  $('r-ps-earn').innerHTML = `<tr class="ns-ps-sec"><th colspan="2" scope="rowgroup">${t('Earnings')}${es(' <span lang="es">devengos</span>')}</th></tr>` + earn.join('')
   $('r-ps-ded').innerHTML = ded.join('')
   $('r-ps-net').textContent = fmtEur2(p.regular)
   $('r-ps-extra').textContent = p.extra != null
@@ -250,7 +250,7 @@ function renderPayslip(r, s) {
 function renderKpis(r, s) {
   $('r-net-year').textContent = fmtEur(r.netAnnual)
   $('r-net-year-sub').textContent = r.hourly != null
-    ? t('{amount} an hour at {hours} h a week', { amount: fmtEur2(r.hourly), hours: I.es ? I.num(Number(s.hoursPerWeek), 0, 2) : s.hoursPerWeek })
+    ? t('{amount} an hour at {hours} h a week', { amount: fmtEur2(r.hourly), hours: I.raw(s.hoursPerWeek) })
     : t('Enter your hours a week to see hourly pay')
   const warn = []
   if (r.warnings.includes('pensionAboveCash')) warn.push(t('Your pension plan is more than the salary left after tax; counted as {amount}.', { amount: fmtEur(r.pensionEmployee) }))
@@ -467,7 +467,7 @@ function renderRegions(s, r) {
 }
 
 // ── tax brackets by region tab ──────────────────────────────────────────────
-const pct = r => (I.es ? `${I.num(r * 100, 0, 2)}${I.NBSP}%` : `${(r * 100).toFixed(2).replace(/\.?0+$/, '')}%`)
+const pct = r => rawPct((r * 100).toFixed(2).replace(/\.?0+$/, ''))
 const rateAtBase = (slices, x) => slices.find(sl => sl.to == null || x < sl.to).rate
 
 function renderScale(region) {
@@ -476,7 +476,7 @@ function renderScale(region) {
   $('r-scale-note').textContent = foral
     ? t('{name} runs its own (foral) IRPF: one scale, no state half.', { name })
     : share < 1
-      ? t('{name} applies the state scale to both halves, then a 60% deduction: you pay {share} of the combined rate shown.', { name, share: I.pctOf(share * 100, 0) })
+      ? t('{name} applies the state scale to both halves, then a 60% deduction. The Total column already includes it: it is the {share} you pay.', { name, share: I.pctOf(share * 100, 0) })
       : t('The state scale is the same everywhere; the regional half is set by {name}. Applied to the taxable base after your personal minimum.', { name })
   const top = slices.at(-1).rate
   $('r-scale').innerHTML = slices.map(sl => {
@@ -542,9 +542,9 @@ function renderSummaries(s) {
   if (s.mobility) you.push(t('moved'))
   const kids = s.kids + s.kidsU3
   const fam = []
-  if (kids) fam.push(`${kids} ${kids === 1 ? t('child') : t('children')}`)
+  if (kids) fam.push(kids === 1 ? t('{n} child', { n: kids }) : t('{n} children', { n: kids }))
   const asc = s.asc65 + s.asc75
-  if (asc) fam.push(`${asc} ${asc === 1 ? t('parent') : t('parents')}`)
+  if (asc) fam.push(asc === 1 ? t('{n} parent', { n: asc }) : t('{n} parents', { n: asc }))
   const flexTotal = s.health + s.meals + s.transport + s.nursery
   const more = []
   if (s.pensionEmployee + s.pensionEmployer > 0) more.push(t('pension'))

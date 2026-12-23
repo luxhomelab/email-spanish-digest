@@ -1,0 +1,112 @@
+{
+  "headline": "Испания по порядку",
+  "engagement": "Инфляция в этом году может подскочить до 3,8%. Как вы корректируете бюджет и траты? 🤔",
+  "date": "2026-06-11",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Война в Иране толкает инфляцию к 3,8%, ЕЦБ готовится поднять ставки",
+      "body": "Революционная гвардия Ирана нанесла беспилотные удары по базам США в Бахрейне после атак США, и конфликт на Ближнем Востоке обостряется. BBVA Research теперь прогнозирует инфляцию в Испании на уровне 3,8% в 2026 году из-за «интенсивного и устойчивого» влияния войны. ЕЦБ, по ожиданиям, впервые за три года поднимет процентные ставки. Euribor уже на уровне 2,8%, поэтому ипотека станет дороже.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-guerra-estados-unidos-israel-contra-iran-directo-ultima-hora-estado-negociaciones-paz-20260610074451.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bbva-dispara-3-8-prevision-inflacion-2026-golpe-intenso-persistente-guerra-iran_1_13289856.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/mercados-y-bolsa/bce-prepara-primera-subida-tipos-interes_6981657_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Испания теряет инвестиции в зелёный водород на 1 млрд € в пользу Португалии",
+      "body": "Шведская компания Stegra выбрала Португалию для завода по производству зелёного водорода за 1 млрд €, где появятся 500 рабочих мест. Причина в том, что Red Eléctrica не смогла гарантировать подключение к сети в Испании. Это показывает, что электросеть Испании перегружена и страна теряет крупные промышленные инвестиции.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-pierde-ante-portugal-una-inversion-mil-millones-500-empleos-para-generar-hidrogeno-verde-por-falta-capacidad-red_6981578_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Легализованные мигранты дают треть новых регистраций работников",
+      "body": "В мае 25 000 из более чем 60 000 новых застрахованных в системе социального страхования Испании были мигрантами, прошедшими экстраординарную легализацию, по словам министра экономики Карлоса Куэрпо. Это показывает прямое влияние легализации на рынок труда.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/06/11/un-tercio-los-nuevos-afiliados-son-inmigrantes-acogidos-regularizacion-extraordinaria-2028025.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Врачи бастуют в понедельник: правительство не смогло решить спор",
+      "body": "Министерство здравоохранения и власти регионов не смогли договориться с врачами, поэтому в понедельник пройдёт пятая забастовка в этом году. Министр Моника Гарсия возложила вину на регионы, которые блокируют решения.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanidad-comunidades-fracasan-conflicto-medicos-antes-huelga-proximo-lunes_6981594_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Ужесточаются проверки для водителей старшего возраста, родившихся в 1956–1961 годах",
+      "body": "С 65 лет сроки действия водительских прав сокращаются, и медосмотры нужно проходить чаще. DGT (Главное управление дорожного движения) усилила контроль именно за водителями, родившимися в 1956–1961 годах, чтобы повысить безопасность на дорогах.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/motor/2026/06/10/cambios-permiso-conducir-norma-afecta-conductores-nacieron-entre-1956-1961-2026-2019250.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Юрист назвал лазейку: уволиться и сохранить пособие по безработице",
+      "body": "Трудовой юрист Виктор Саласар объясняет, что частное транзакционное соглашение между работником и работодателем позволяет уйти из компании так, чтобы это не считалось добровольным уходом. Тогда право на пособие по безработице сохраняется. Обе стороны должны идти на уступки по условиям.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-11/victor-salazar-abogado-laborista-irte-empresa_4370270/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Прокуратура скрыла встречи с подозреваемыми в коррупции из PSOE",
+      "body": "Диего Вильяфанье, бывший заместитель Генеральной прокуратуры, провёл как минимум две встречи с Лейре Диес и Хакобо Тейхело. Их расследуют по делу «клоаки Феррас». Документальных следов этих встреч не осталось.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/10/6a29ab2ae9cf4a4c1a8b4597.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Налог на богатство через 15 лет: поступления минимальны",
+      "body": "Через 15 лет после возвращения налог на богатство (Impuesto sobre el Patrimonio) по-прежнему приносит лишь около 0,15% ВВП. Это показывает его небольшое экономическое значение, несмотря на споры вокруг налога.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/triste-aniversario-impuesto-patrimonio_129_13292017.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    }
+  ]
+}

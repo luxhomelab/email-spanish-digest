@@ -1,0 +1,157 @@
+{
+  "subject": "Всеобщая забастовка, декрет об аренде и инфляция 4,9%",
+  "headline": "В Испании обычный день. Почти.",
+  "engagement": "Какая энергия вас беспокоит больше всего? A) Топливо B) Электричество C) Газ",
+  "date": "2026-11-11",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Испания: всеобщая забастовка 11 ноября",
+      "body": "Профсоюзы CC OO и UGT проводят первую всеобщую забастовку за 14 лет. Требования: стоимость жилья, зарплаты и цены. Профсоюзы также призывают к дневным демонстрациям за 18 дней до выборов 29 ноября. Опрос 40dB показал, что 23% работающих респондентов будут бастовать, а 36,3% — нет.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-10/los-sindicatos-llaman-a-espana-a-una-huelga-general-por-primera-vez-en-14-anos.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Декрет об аренде потребует выплат при отказе от продления",
+      "body": "Опубликованный королевский декрет-закон 28/2026 ждёт одобрения в парламенте, чтобы вступить в силу. Он обяжет собственников, которые прекращают договор аренды, платить не меньше 12 месяцев аренды за похожее жильё и предупреждать за шесть месяцев вместо четырёх. У правительства нет большинства для одобрения, и вряд ли голосование пройдёт.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/10/oficial-nuevo-decreto-incluye-indemnizaciones-inquilinos-casero-no-renueva-alquiler-2057837.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "PP предлагает квоты на иммиграцию и налоговые льготы молодым работникам",
+      "body": "Программа PP к выборам 29 ноября предлагает ежегодные квоты на въезд для работы, которые будут определяться рабочими местами, жильём и услугами. Работники от 18 до 35 лет не будут платить подоходный налог (IRPF) в первый год, а в следующие три года налог будет снижаться на 75%, 50% и 25%. Базовые продукты будут облагаться НДС (IVA) по ставке 0%, пока длится инфляционный кризис.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/10/6af36a00fc6c833b5f8b4575.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pp-promete-que-los-jovenes-no-pagaran-irpf-su-primer-ano-cuota-cero-para-autonomos-primerizos-atajar-absentismo_7059395_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Освобождение от налога на минимальную зарплату потребует большего вычета",
+      "body": "Правительство изучает освобождение от подоходного налога (IRPF) для минимальной зарплаты (SMI) 2027 года, которая предлагается в размере 1 286 € брутто в месяц, выплачиваемых 14 раз в год. Профсоюз техников Минфина Gestha говорит, что вычет нужно поднять с 591 € до 1 033,66 €, что обойдётся примерно в 1,1 млрд €.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gestha-cifra-1-034-euros-deduccion-necesaria-salario-minimo-no-pague-irpf_1_13652577.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Налоговый трибунал признал выплаты при добровольном уходе налогооблагаемыми",
+      "body": "Центральный налоговый трибунал постановил, что выплаты при добровольном уходе и досрочном выходе на пенсию облагаются подоходным налогом (IRPF), если на момент подписания не запущена формальная процедура коллективного увольнения. Освобождение ограничено 180 000 €. Решение обязательно для налоговой (Agencia Tributaria), но работники могут обратиться в суд.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-11/hacienda-obliga-a-tributar-las-prejubilaciones-voluntarias-si-no-se-enmarcan-en-un-despido-colectivo.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Инфляция держится на уровне 4,9% из-за роста цен на энергию",
+      "body": "Годовая инфляция в Испании в октябре осталась на уровне 4,9% по предварительным данным INE (национальный статистический институт). Война в Иране подняла цены на топливо, электричество и газ, а высокие годовые темпы сохранятся как минимум до марта 2027 года. Рынки ожидают, что ЕЦБ снова повысит ставки в декабре.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sabias-que-inflacion-va-seguir-alta-durante-varios-meses_7059483_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Защитник сборной Испании Пау Кубарси получил Golden Boy",
+      "body": "Центральный защитник «Барселоны» и сборной Испании Пау Кубарси, 19 лет, стал обладателем Golden Boy 2026 как лучший игрок Европы до 21 года. Он набрал 475 из 500 возможных баллов у 50 журналистов и стал шестым испанцем, получившим эту награду. Приз он получит в Турине 14 декабря.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/futbol/2026-11-11/pau-cubarsi-de-la-frustracion-de-la-gala-del-balon-de-oro-a-la-alegria-por-el-reconocimiento-como-golden-boy.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Кабмин расширил льготы для семей с одним родителем",
+      "body": "Кабинет министров 10 ноября одобрил королевский декрет-закон, по которому семьи с одним родителем и двумя детьми получат те же льготы, что и многодетные семьи. Постоянная комиссия Конгресса должна его ещё валидировать. Новый семейный статус будет доступен с 1 января 2027 года; по оценке министерства, выиграют более 760 000 семей.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-11-10/el-gobierno-creara-un-titulo-de-familia-monoparental-las-que-tengan-dos-hijos-tendran-los-mismos-beneficios-de-las-numerosas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Кабмин дал машинистам право экстренной остановки поезда",
+      "body": "Кабинет министров 10 ноября одобрил королевский декрет-закон, который позволит машинистам остановить поезд или отказаться его запускать, если они видят серьёзную и неминуемую опасность. Мера направлена на укрепление безопасности на железной дороге и социальную защиту железнодорожников.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-gobierno-aprueba-decreto-faculta-maquinistas-parar-no-reiniciar-tren-riesgo-grave-20261110114044.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Доходность трёхмесячных казначейских векселей достигла двухлетнего максимума",
+      "body": "Трёхмесячные казначейские векселя Испании на аукционе 10 ноября принесли 2,665% — максимум за два года, на фоне ожиданий повышения ставок ЕЦБ в декабре. Девятимесячные векселя дали 2,946%, немного меньше, чем на предыдущем аукционе. Обе доходности остаются ниже октябрьской инфляции в 4,9%.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-10/las-letras-del-tesoro-a-tres-meses-pagan-el-tipo-mas-alto-en-dos-anos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Защита бизнеса от убытков за пандемию истекает 31 декабря",
+      "body": "Правило, позволяющее компаниям не учитывать убытки 2020 и 2021 годов при оценке необходимости ликвидации, истекает 31 декабря 2026 года. Экономисты оценивают, что оно защищает около 80 000 компаний и от 600 000 до 800 000 рабочих мест. Без продления компаниям придётся снова учитывать эти убытки, хотя эксперты не ждут массового закрытия бизнеса.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-11-11/el-fin-del-escudo-antiquiebras-coloca-a-80000-empresas-al-borde-de-la-causa-de-disolucion.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Binance закроет испанские счета 31 декабря",
+      "body": "Binance попросил пользователей в Испании вывести активы до того, как 31 декабря 2026 года закроет их счета: у компании нет лицензии MiCA, необходимой в Европе. За счета с активами в ноябре и декабре будет взиматься ежемесячная комиссия 0,025% от баланса или 10 USDC, что больше. Оставшиеся активы могут позже быть конвертированы или переведены.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/criptoactivos/2026-11-10/binance-fija-para-el-31-de-diciembre-el-cierre-de-las-cuentas-de-sus-usuarios-en-espana.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

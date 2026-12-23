@@ -1,0 +1,120 @@
+{
+  "headline": "🇪🇸 Испания — 08.05.2026",
+  "engagement": "Должна ли Испания вмешиваться в цены на жильё или пусть рынок сам всё выровняет? А как у вас с арендой или покупкой?",
+  "date": "2026-05-08",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Цены на жильё за десять лет в Испании растут вдвое быстрее зарплат",
+      "body": "По данным Pisos.com, цены на жильё с 2016 года выросли на 68,4%, а средние зарплаты — только на 34%. Средняя цена квадратного метра сейчас составляет 2 164 €, а в Мадриде — 5 157 €/м². Эксперты предупреждают, что многие покупатели, особенно молодые, уже не могут себе позволить жильё.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/precio-vivienda-ha-subido-doble-que-los-salarios-los-ultimos-diez-anos-duda-es-si-comprador-aguantara-estos-ritmos_6967559_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Испанские АЗС за два месяца войны получили 800 млн € дополнительной выручки",
+      "body": "С начала конфликта в Иране дневная выручка испанских заправок выросла с 52,2 млн € в феврале до 68 млн € в марте. Если в апреле показатели останутся на том же уровне, за счёт войны отрасль заработает более 800 млн € дополнительного дохода.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/08/las-gasolineras-espanolas-hacen-caja-con-guerra-recaudan-800-millones-extra-dos-meses-2018445.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Налоговая отправит 130 000 «писем страха» плательщикам с ошибками",
+      "body": "Налоговая служба Испании (Agencia Tributaria, AEAT) в ходе текущей кампании по подоходному налогу (IRPF) разошлёт около 130 000 предупреждений. Так плательщики смогут добровольно исправить ошибки до штрафов. Штрафы могут составлять от 50% до 150% неуплаченной суммы.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/08/hacienda-enviara-unas-130-000-cartas-preventivas-los-contribuyentes-que-hayan-hecho-esto-declaracion-renta-2018548.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Более 4 600 мигрантов подали заявки на легализацию за 10 дней в Сарагосе",
+      "body": "После наплыва мигрантов, которые просят справки о регистрации в муниципальном реестре (padrón), основной задачей стало получение записи в одном из 12 государственных офисов. Экстраординарная процедура легализации перегрузила систему, а оформление онлайн оказалось сложным.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/05/08/mas-4-675-demandas-regularizacion-se-han-presentado-desde-zaragoza-10-dias-2018348.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "ЕС смягчает авиационные правила, чтобы не допустить отмен рейсов из-за нехватки керосина",
+      "body": "Еврокомиссия утвердила исключительные рекомендации, которые смягчают обязанности по дозаправке и правила распределения слотов из-за нехватки керосина после блокады Ормузского пролива. Тем временем IAG (Iberia, British Airways) сообщила о росте прибыли на 71% — до 301 млн € в первом квартале, но предупредила, что более дорогое топливо снизит годовую прибыль.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-08/bruselas-flexibiliza-las-normas-del-sector-aereo-vuelos_4352137/"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/iag-gana-301-millones-hasta-marzo-pero-rebaja-previsiones-crisis-queroseno_6967869_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Масштабная международная операция по сдерживанию хантавируса с круизного лайнера, прибывающего на Канары",
+      "body": "23 страны, ЕС и ВОЗ координируют план для круизного судна MV Hondius, на борту которого 3 человека погибли и 5 имеют симптомы хантавируса. Пассажиров обследуют и сразу эвакуируют домой, без контакта с местным населением.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/23-paises-coordinados-ue-oms-dispositivo-precedentes-evitar-propagacion-hantavirus_1_13203608.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "ВОЗ предупреждает о потенциально смертельных дефектных инъекционных препаратах по всему миру",
+      "body": "ВОЗ объявила глобальное предупреждение о трёх йодсодержащих контрастных средствах (Accupaque, Omnipaque, Visipaque), которые могут содержать металлические частицы. При введении они способны вызвать осложнения: инсульт, эмболию или смерть. Затронуты только пластиковые ёмкости по 100 мл.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/05/08/oms-lanza-alerta-global-ts-inyectables-defectuosos-potencialmente-letales-2018589.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Stellantis выпустит новый электрический Opel в Сарагосе и может передать завод в Мадриде компании Leapmotor",
+      "body": "С 2028 года Stellantis будет выпускать на заводе в Фигеруэласе новый электрический C-SUV Opel, а свой завод в Вильяверде (Мадрид) планирует передать китайскому бренду Leapmotor. Это часть расширения производства электромобилей в Испании.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/stellantis-fabricara-nuevo-electrico-zaragoza-planea-traspasar-leapmotor-planta-madrid_1_13205390.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renfe подала в суд на регулятора из-за требования делиться мастерскими с частными конкурентами",
+      "body": "Renfe оспорила требование CNMC (Национальная комиссия по рынкам и конкуренции) дать Ouigo и Iryo доступ к её мастерским тяжёлого ремонта. По словам Renfe, это угрожает государственной услуге, а регулятор настаивает на недискриминационном доступе.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/renfe-choca-competencia-obligar-empresa-publica-ceder-talleres-ouigo-e-iryo_1_13203826.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

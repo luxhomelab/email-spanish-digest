@@ -18,7 +18,7 @@ import { trackEvent } from './analytics.js'
 
 const $ = id => document.getElementById(id)
 const TOTAL = 10
-// Runtime UI strings in the page language (<html lang="es"> on /es/quiz/).
+// Runtime UI strings in the page language (<html lang>).
 const S = quizStrings(document.documentElement.lang)
 
 // Event name/params unchanged; the guard chain (window.SPANIFIED_ANALYTICS

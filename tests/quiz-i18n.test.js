@@ -12,8 +12,23 @@ import {
 const esQuiz = slug => JSON.parse(readFileSync(new URL(`../data/quizzes/es/${slug}.json`, import.meta.url), 'utf8'))
 
 describe('quizStrings', () => {
-  it('has a Spanish string for every English key', () => {
-    assert.deepEqual(Object.keys(QUIZ_STRINGS.es).sort(), Object.keys(QUIZ_STRINGS.en).sort())
+  it('has every English key in every language', () => {
+    for (const [lang, strings] of Object.entries(QUIZ_STRINGS)) {
+      assert.deepEqual(Object.keys(strings).sort(), Object.keys(QUIZ_STRINGS.en).sort(), lang)
+    }
+  })
+
+  it('uses English for a Russian string that is still empty', () => {
+    for (const key of Object.keys(QUIZ_STRINGS.en)) {
+      assert.equal(quizStrings('ru')[key], QUIZ_STRINGS.ru[key] || QUIZ_STRINGS.en[key], key)
+    }
+  })
+
+  it('Russian strings carry the same placeholders', () => {
+    const vars = s => (s.match(/\{\w+\}/g) || []).sort()
+    for (const [key, text] of Object.entries(QUIZ_STRINGS.ru)) {
+      if (text) assert.deepEqual(vars(text), vars(QUIZ_STRINGS.en[key]), key)
+    }
   })
 
   it('picks Spanish for es and region variants', () => {

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {# Per-persona share landing for quiz results.
-   Rendered for each persona in data/quizzes/<slug>.json, in English and
-   (page_lang "es") Spanish. quiz_base = /quiz/<slug> or /es/quiz/<slug>.
+   Rendered for each persona in data/quizzes/<slug>.json, in every
+   language (page_lang). quiz_base = /quiz/<slug> or /<lang>/quiz/<slug>.
    URL shape: <quiz_base>-result-<persona-slug>.html
    Friend context: ?score=<n> query param from shared link. #}
 {% block title %}{{ t("{result} — {quiz} — Spanified", result=result.title, quiz=quiz.title) }}{% endblock %}

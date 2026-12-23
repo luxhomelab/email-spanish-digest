@@ -1,0 +1,156 @@
+{
+  "headline": "Тихий день в Испании. И вот это.",
+  "engagement": "Ставка ЕЦБ — 2,5%. Какая у вас ипотека? A) С фиксированной ставкой B) С плавающей C) Ипотеки нет 🤔",
+  "date": "2026-10-09",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "⚠️ Декрет о жилье вступил в силу на фоне падения предложения аренды",
+      "body": "Главный жилищный декрет Испании вступил в силу 8 октября после публикации в BOE. Он всё ещё требует одобрения Постоянной депутацией, а Кортесы распущены перед выборами 29 ноября. По данным EsadeEcPol, за шесть дней объявления о долгосрочной аренде на Idealista сократились на 9,2% в Мадриде, на 7,5% в Валенсии и на 12,5% в Мурсии.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-decreto-vivienda-vigor-afecta-alquiler-hoy-cambia-inquilinos-propietarios-20261008121036.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-08/oferta-pisos-alquiler-redujo-grandes-ciudades-anuncio-decretos_4441006/"
+        }
+      ],
+      "category": "property",
+      "important": true
+    },
+    {
+      "title": "Новый налоговый вычет за аренду до 1 163 € с 2027 года",
+      "body": "Правительство одобрило государственный вычет по аренде: арендаторы смогут возвращать до 1 163 € в год через IRPF начиная с 2027 года. Он применяется к арендной плате, уплаченной в 2027 году, а не к декларации 2027 года о доходах 2026 года; вычет уменьшается для налоговых баз выше 23 007,20 € и полностью исчезает при 33 007,20 €.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nueva-deduccion-hasta-1-163-euros-por-alquiler-quien-puede-aplicarla-cuales-son-los-limites-renta_7046425_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "ЕЦБ воздерживается от сигналов о будущих ставках после повышения",
+      "body": "ЕЦБ повысил ставку по депозитам на 25 базисных пунктов, до 2,5%, на заседании 9–10 сентября, но не дал указаний о будущих ставках. Он сослался на конфликт на Ближнем Востоке и энергетический шок, который ещё не проявился в полной мере; годовая инфляция в августе составила 3,2%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/actas-bce-evitan-adelantar-movimientos_7046614_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ольянда Диас добивается повышения минимальной зарплаты выше инфляции",
+      "body": "Ольянда Диас открыла экспертную комиссию по SMI и попросила её рекомендовать повышение, которое как минимум компенсирует инфляцию, — годовой IPC сейчас составляет 4,9%. Доклад запрашивают раньше обычного, чтобы минимальная зарплата могла вырасти до выборов 29 ноября.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/yolanda-diaz-defiende-salario-minimo-suba-inflacion-empresas-repartan-riqueza_1_13572547.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "76% испанцев поддерживают государственное вмешательство в жилищный рынок",
+      "body": "Опрос CIS на 6 000 интервью показал, что 76% выступают за государственное вмешательство, чтобы гарантировать доступ к жильё, а 70% поддерживают двухлетнюю заморозку арендной платы. Также 86% опрошенных беспокоятся из-за жилищной ситуации.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espanoles-apoyan-masivamente-decretos-vivienda-76-cree-hay-intervenir-mercado_1_13572002.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Машинисты Semaf объявили шесть дней забастовки в Ouigo",
+      "body": "Профсоюз машинистов Semaf объявил шесть дней забастовки в Ouigo вокруг ноябрьских и декабрьских праздников, включая 24-часовые остановки 30 октября и 2 ноября. Акция затронет пассажиров скоростных поездов в 15 провинциях.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/maquinistas-semaf-convocan-seis-dias-huelga-ouigo-durante-puentes-noviembre-diciembre_1_13571932.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Тальяфико поддержал Месси в оценке игры Испании в финале чемпионата мира",
+      "body": "Защитник сборной Аргентины Николас Тальяфико сказал, что Испания переиграла Аргентину в финале чемпионата мира 2026 года и была явно сильнее. Он указал на физическую и моральную усталость аргентинцев, повторив слова Лионеля Месси, который отверг теории заговора.",
+      "sources": [
+        {
+          "name": "Marca",
+          "url": "https://www.marca.com/futbol/argentina/2026/10/08/tagliafico-une-messi-espana-paso-encima-jugaron-mejor-nosotros.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Изменения в бесплатных базовых банковских счетах в Испании",
+      "body": "Новый королевский декрет меняет порядок, по которому клиенты подтверждают право на бесплатный базовый платёжный счёт, если они находятся в уязвимом экономическом положении или под угрозой финансовой изоляции. Пороги дохода по-прежнему привязаны к IPREM, а ни один член семьи не может владеть недвижимостью, кроме основного жилья.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cambios-cuentas-basicas-gratuitas-que-son-quienes-pueden-pedirlas_7046626_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Испания упрощает компаниям выход на Уолл-стрит",
+      "body": "Королевский декрет, опубликованный в BOE, позволяет испанским компаниям проводить двойное листинг на биржах за пределами ЕС, например в Нью-Йорке или Лондоне, не переводя штаб-квартиру за границу. Благодаря ему Ferrovial могла бы сохранить юридический адрес в Испании.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-facilita-empresas-espanolas-coticen-wall-street_7046678_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bizum отмечает 10 лет: переведено 310 000 млн €",
+      "body": "Bizum исполняется 10 лет: у сервиса 32,5 млн пользователей, в Испании проходит 40 платежей в секунду. Около 70% взрослых пользуются им, а средний перевод между частными лицами составляет 55 €.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bizum-cumple-10-anos-40-pagos-segundo-espana-han-transferido-310-000-millones-euros_1_13571317.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Десятки тысяч человек протестовали по всей Испании из-за выселения Маричармен",
+      "body": "Десятки тысяч человек прошли маршем в Мадриде и других городах Испании в память о Маричармен — 87-летней женщине, которую выселили 23 сентября и которая умерла во вторник. В Мадриде, по данным Делегации правительства, собрались 20 000 человек.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/fotos-espana-sale-calle-maricarmen-imagenes_3_13573853.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Респираторные инфекции на эпидемическом уровне вторую неделю подряд",
+      "body": "Респираторные инфекции второй неделю подряд остаются выше эпидемического порога: показатель составляет 493,8 случая на 100 000 жителей. Бронхиолит растёт среди детей до пяти лет, но госпитализаций немного — 0,2 на 100 000, благодаря вакцинации.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/las-infecciones-respiratorias-encadenan-su-segunda-semana-niveles-epidemicos-sube-bronquiolitis-entre-los-menores-5-anos_7046523_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

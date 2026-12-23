@@ -19,7 +19,7 @@
 {% if articles %}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "ItemList",
- "name": "{{ t("Spanified articles") }}{% if pagination.current > 1 %}{{ t(" — page {n}", n=pagination.current) }}{% endif %}",{% if page_lang == "es" %} "inLanguage": "es",{% endif %}
+ "name": "{{ t("Spanified articles") }}{% if pagination.current > 1 %}{{ t(" — page {n}", n=pagination.current) }}{% endif %}",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %}
  "itemListElement": [{% for article in articles %}
   {"@type": "ListItem", "position": {{ loop.index }}, "item": {"@type": "Article", "headline": {{ article.title|tojson }}, "url": "{{ site_url }}{{ article.url }}", "datePublished": "{{ pub_date(article.date) }}"}}{% if not loop.last %},{% endif %}{% endfor %}
  ]}

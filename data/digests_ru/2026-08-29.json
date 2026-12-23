@@ -1,0 +1,100 @@
+{
+  "headline": "О чём сегодня говорит вся Испания",
+  "engagement": "Как последний всплеск инфляции изменил ваш месячный бюджет в Испании? 🤔",
+  "date": "2026-08-29",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Топливо подталкивает инфляцию в Испании к 4,3% в августе",
+      "body": "Индекс потребительских цен (IPC) в Испании вырос до 4,3% в августе, на 0,7 пункта больше, чем в июле, — это максимум с начала 2023 года. Базовая инфляция снизилась до 2,9%. Главной причиной стал рост цен на топливо из-за конфликта в Иране и отпускного спроса, а цены на продукты упали меньше, чем годом раньше. Затянувшийся конфликт также поднял Euribor до максимума с сентября 2024 года, что усилит давление на бюджеты в сентябре.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/subida-precio-carburantes-acelera-inflacion-4-3-agosto-alta-2023_1_13471795.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/enquistamiento-conflicto-iran-inflama-precios-energeticos-propicia-peor-cuesta-septiembre-anos_1_13472069.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Правительство перечислило первые 800 млн € жилищного плана",
+      "body": "Правительство передало автономным сообществам первые 800 млн € из Государственного жилищного плана на 2026–2030 годы. Общий объём плана — 7 млрд €, из них 60% даёт государство и 40% — регионы. Построенное на эти средства государственное жильё должно оставаться защищённым навсегда. Министерство открыло общественное обсуждение механизмов контроля.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-transfiere-primeros-800-millones-plan-vivienda-autonomias_1_13472188.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "⚠️ Гибкая пенсия теперь доступна и автономо",
+      "body": "Новый режим гибкой пенсии вступил в силу 28 августа, через три месяца после одобрения, и позволяет автономо совмещать пенсию с работой. Для тех, кто выбрал его, предусмотрены новые надбавки. UPTA считает, что реформа исключает автономо, которые платили в RETA в последние три года до выхода на пенсию, и создаёт «карантин». Ассоциация утверждает, что бывшие наёмные работники, ставшие автономо после выхода на пенсию, получают более лёгкий доступ.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/entra-vigor-jubilacion-flexible-autonomos-volver-trabajar-cobrar-pension-viernes_1_13471856.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/upta-denuncia-que-nueva-jubilacion-flexible-impide-acceso-los-autonomos-que-se-retiran_7030312_0.html"
+        }
+      ],
+      "category": "work",
+      "important": true
+    },
+    {
+      "title": "Марласка: в Сеуте остаются 5 000 мигрантов, план охраны границы — 35 млн €",
+      "body": "Министр внутренних дел Марласка сообщил, что в Сеуте остаются 5 000 мигрантов, из них 1 500 несовершеннолетних; 72 000 человек вошли 30–31 июля, а 70 000 вернулись. PP и Vox утверждают, что реальная цифра около 20 000. Правительство объявило 35 млн € на усиление границы и запросило поддержку Frontex, Europol и EUAA. Гуманитарная помощь Сеуте выросла с 6,4 млн € до 44,51 млн €, а мощность центра CETI увеличилась на 116% — до 1 105 мест.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/marlaska-rebaja-5-000-los-migrantes-que-siguen-ceuta-anuncia-35-millones-para-reforzar-permanentemente-frontera_7030326_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-espana-solicita-comision-europea-apoyo-frontex-europol-triaje-inmigrantes-irregulares-ceuta-20260828191953.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/directo-crisis-migratoria-ceuta-ultima-hora-comparecencias-marlaska-albares-elma-saiz_7029801_6.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Более 100 мигрантов задержаны в Сеуте за преступления",
+      "body": "Более 100 мигрантов задержаны в Сеуте за преступления, и запрошена их высылка. Зарегистрировано 17 сексуальных нападений, в том числе семь изнасилований и 10 других нападений; пострадавшие в основном уязвимые женщины. Гуманитарные организации сообщают о росте запугивания и насилия, из-за чего некоторые волонтёры уходят. В четверг несколько десятков человек на два часа блокировали грузовик Красного Креста на пляже Трамполин, крича: «Красный Крест — это мафия».",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/mas-un-centenar-inmigrantes-han-sido-expulsados-por-delitos-ceuta-donde-se-han-registrado-menos-17-agresiones-sexuales_7030363_0.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/ataques-trabajadores-humanitarios-ceuta-obligan-retirarse-seguridad_1_13473262.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ибекс 35 вернулся к 20 000 пунктов после намёков на ставки",
+      "body": "Ибекс 35 вырос на 0,81% и закрылся на отметке 20 041,9 пункта. Рост вернул индекс к 20 000 пунктов. Выступление председателя ФРС Кевина Уорша в Джексон-Хоул повысило ожидания возможного повышения ставок.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retoma-20000-puntos-subir-casi-warsh-adelantando-nuevas-subidas-tipos-20260828181750.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

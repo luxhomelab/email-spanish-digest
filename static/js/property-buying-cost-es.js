@@ -10,7 +10,7 @@ export default {
   'Spain Property Buying Cost Calculator — ITP, IVA/IGIC & AJD by region — Spanified':
     'Calculadora de gastos de compra de vivienda: ITP, IVA/IGIC y AJD por comunidad | Spanified',
   'Copied!': '¡Copiado!',
-  'Copy link': 'Copiar enlace',
+  'Copy': 'Copiar',
   'Please enter a valid property price (minimum {amount}).': 'Introduce un precio de vivienda válido (mínimo {amount}).',
   'Unable to calculate. Please check your inputs.': 'No se ha podido calcular. Revisa los datos.',
   '{pct} of property price': '{pct} del precio de la vivienda',

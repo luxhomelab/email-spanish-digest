@@ -1,6 +1,12 @@
-{# hreflang pair for a page that has a Spanish twin under /es/. Expects
-   `alt_path` (the English path, e.g. "/subscribe"); the Spanish URL is
-   /es<alt_path>. Include the same tags on both pages. #}
-<link rel="alternate" hreflang="en" href="{{ site_url }}{{ alt_path }}">
-<link rel="alternate" hreflang="es" href="{{ site_url }}/es{{ alt_path }}">
+{# hreflang links of a page: one per indexable language version, plus x-default
+   (English). Expects `alt_path` (the English path, e.g. "/subscribe").
+   alternates() (build.py) gives nothing for a page that is noindex or has no
+   indexable twin; the same tags appear on every version. #}
+{%- for language, href in alternates(alt_path) %}
+
+<link rel="alternate" hreflang="{{ language.code }}" href="{{ href }}">
+{%- if loop.last %}
+
 <link rel="alternate" hreflang="x-default" href="{{ site_url }}{{ alt_path }}">
+{%- endif %}
+{%- endfor %}

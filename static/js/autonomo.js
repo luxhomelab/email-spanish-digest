@@ -3,7 +3,7 @@ import { sanitizeState, parseStateFromParams, personalMinimumText, DEFAULTS, QUE
 import { createI18n, pageLang, loadDict } from './calc-i18n.js'
 
 const LANG = pageLang()
-const I = createI18n(LANG, await loadDict(LANG, () => import('./autonomo-es.js')))
+const I = createI18n(LANG, await loadDict(LANG, lang => import(`./autonomo-${lang}.js`)))
 const { t } = I
 
 const STORAGE_KEY = 'aut-calculator-state'
@@ -12,7 +12,7 @@ const $ = id => document.getElementById(id)
 function fmtEur(n) {
   const num = Number(n)
   if (Number.isNaN(num)) return '—'
-  return `${I.num(num, 0)}${I.es ? I.NBSP : ' '}€`
+  return `${I.num(num, 0)}${I.gap}€`
 }
 
 function fmtPct(n) {
@@ -171,7 +171,7 @@ function wireShareCopy() {
       if (label) label.textContent = t('Copied!')
       btn.classList.add('is-copied')
       setTimeout(() => {
-        if (label) label.textContent = t('Copy link')
+        if (label) label.textContent = t('Copy')
         btn.classList.remove('is-copied')
       }, 1500)
     }

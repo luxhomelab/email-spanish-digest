@@ -1,0 +1,92 @@
+{
+  "headline": "Испания за 30 секунд",
+  "engagement": "Кризис аренды заставил вас сменить место жительства в Испании? Расскажите свою историю.",
+  "date": "2026-06-10",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Кризис аренды заставил больше половины испанцев переехать или делить жильё",
+      "body": "В мае цены аренды достигли рекорда: 15,1 € за м². Из-за этого 53,7% граждан вынуждены действовать: переезжать в более дешёвое жильё, снимать квартиру вместе с другими или переселяться в пригороды. При этом 66% домохозяйств тратят на аренду больше 30% дохода.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-alquiler-condiciona-cada-vez-mas-vida-los-espanoles-mas-mitad-se-ve-obligado-mudarse-compartir-piso_6981032_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "ЕЦБ, по ожиданиям, впервые за три года поднимет ставки",
+      "body": "На этой неделе ЕЦБ, по ожиданиям, поднимет базовую ставку до 2,25%, это первое повышение с 2023 года. Pimco и Vanguard прогнозируют ещё два повышения до конца года и ещё одно в начале 2027 года, ведь инфляция в мае достигла 3,2%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuenta-atras-para-bce-las-grandes-gestoras-preven-dos-subidas-tipos-hasta-final-ano-otra-principios-2027_6981249_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Профсоюз требует минимальную зарплату на руки 1500 € для всех госслужащих",
+      "body": "Профсоюз CCOO требует, чтобы ни один госслужащий не получал меньше 1500 € на руки в месяц. Сейчас около 15% работников госсектора зарабатывают около минимальной зарплаты SMI в 1221 € (14 выплат в год). Профсоюз говорит, что из-за роста расходов в дорогих городах люди отказываются от предложений о работе.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-09/comisiones-obreras-1500-euros-administracion-1qrt_4369759/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Бывший глава Sepi и чиновник PSOE оказались в скандале с госкомпаниями",
+      "body": "С 2019 по 2022 год Висенте Мартинес и Лейре Дием, по данным El Mundo, якобы давили на руководителей госкомпаний, добиваясь деловых возможностей под политическим прикрытием экс-вице-премьера Марии Хесус Монтеро. Часть сделок состоялась, другие сорвались.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/09/6a26e6a721efa023568b45ad.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "США нанесли удары по Ирану в ответ на сбитый вертолёт Apache",
+      "body": "США начали авиаудары по Ирану в ответ на сбитый вертолёт Apache. Иран, в свою очередь, атаковал американские базы в Кувейте и Иордании, а также радарные установки в Бахрейне.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/06/09/6a2886e7e9cf4a07318b458a.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Сотрудники налоговой бастуют во время кампании по декларациям из-за условий труда",
+      "body": "Сотрудники налоговой службы (AEAT) провели 24-часовую забастовку во время кампании по подоходному налогу (Renta), сославшись на нарушения трудовых соглашений. По словам ведомства, обслуживание граждан не пострадало, сообщает Heraldo.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/09/huelga-funcionarios-agencia-tributaria-zaragoza-renta-2027642.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Испания отказывается от бумажных талонов на лекарства в аптеках",
+      "body": "Министерство здравоохранения утвердило декрет о замене бумажного талона cupón precinto (отрывного талона) цифровой системой проверки. Министр Мониката Гарсиа заявила, что это покончит с «ножницами, наклейками и бюрократией» в аптеках.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/adios-cuter-las-farmacias-sanidad-avanza-hacia-un-modelo-digital-para-eliminar-cupon-precinto-los-medicamentos_6981144_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

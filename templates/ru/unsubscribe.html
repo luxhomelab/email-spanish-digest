@@ -1,0 +1,24 @@
+{% extends "ru/base.html" %}
+{% block body_class %} class="page-unsubscribe"{% endblock %}
+{% block title %}Как отписаться | Испания за день{% endblock %}
+{% block description %}<meta name="description" content="Как отписаться от «Испании за день»: нажмите на ссылку внизу любого письма.">
+<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+ <div class="subscribe-intro">
+  <p class="subscribe-kicker">Жаль, что вы уходите</p>
+  <h1>Как <span class="accent">отписаться</span></h1>
+  <p>В конце каждого письма «Испании за день» есть ссылка для отписки: входить никуда не нужно, и мы не обидимся. Вернуться можно в любой момент.</p>
+ </div>
+ {# No form, same as the English page: Listmonk's public API is subscribe-only. #}
+ <div class="unsub-keep">
+  <p class="confirm-kicker">Как это работает</p>
+  <h2>Три шага</h2>
+  <ol class="confirm-steps">
+   <li><div><strong>Откройте любое письмо «Испании за день»</strong>: проще всего найти самое свежее.</div></li>
+   <li><div><strong>Нажмите на ссылку для отписки</strong> внизу письма.</div></li>
+   <li><div><strong>Подтвердите на открывшейся странице</strong> — и всё.</div></li>
+  </ol>
+  <p class="confirm-trouble">Потеряли письмо или не получили ни одного? <a href="{{ lang_url('/contact') }}">Напишите нам</a>, и мы отпишем вас вручную.</p>
+ </div>
+{% endblock %}

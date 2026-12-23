@@ -1,0 +1,133 @@
+{
+  "subject": "Прибыль от туристических квартир, планы PP по миграции и иностранные покупатели",
+  "headline": "Спокойный день в Испании. На бумаге.",
+  "engagement": "Туристические квартиры по-прежнему выгоднее долгосрочной аренды. Не слишком ли их много на вашей улице? A) Да B) Нет C) Не уверен 👇",
+  "date": "2026-12-13",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "PP изучает законный путь для миграционных идей Vox",
+      "body": "PP изучает, как вписать идеи Vox о «реэмиграции» в новый регламент ЕС о возвращении мигрантов. Варианты, пока ни один не одобрен: больше высылок иностранцев, совершивших преступления, более жёсткие правила проживания и центры приёма за границей. Регламент запрещает огульные депортации. Лидер PP Альберто Нуньес Фейхоо рассчитывает сформировать правительство в ближайшие недели.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-avanza-gobierno-centroderecha-reformista-defienda-politica-europea-comun-fronteras-seguras-20261212125001.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Туристические квартиры по-прежнему приносят больше долгосрочной аренды",
+      "body": "Краткосрочная аренда всё ещё приносит больше, чем долгосрочная, во всех изученных городах, кроме Мадрида, хотя число объявлений сократилось на 9,1% до 78 100 за год. Туристическая квартира в среднем приносит 28 560 € в год до налогов, против 19 116 € у 100-метрового жилья в долгосрочной аренде. Краткосрочная аренда облагается НДС (IVA) 10% с 1 декабря.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Покупки жилья нерезидентами упали на 18%",
+      "body": "Покупки жилья нерезидентами упали на 18% в первом полугодии, — более чем вдвое сильнее, чем общее число покупок, сократившееся на 7,7%. Зарегистрировано всего 22 940 покупок нерезидентов, это минимум с начала пандемии. Heraldo винит в этом беспрецедентный рост цен и всё более дорогие кредиты.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/vivienda-extranjeros-tambien-pisan-freno-compra-vivienda-espana-boom-precios-2076690.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Испания отказалась от 62 млрд € займов ЕС",
+      "body": "Фонды Next Generation EU сворачиваются, а Испания отказалась от 62 млрд € займов ЕС на восстановление. Средства подстегнули инвестиции и рост, а расходы достигли рекорда. Но они принесли и задержки, изменения планов, невыполненные цели и трудности с освоением денег.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/economia-mana-europeo-llega-fin-espana-renuncia-62-000-millones-prestamos-pierde-825-millones-por-incumplimientos-2076681.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Экономика Испании замедлится после пяти сильных лет",
+      "body": "Экономика Испании продолжит расти в ближайшие годы, но медленнее, чем сейчас. Пять лет подряд она растёт быстрее среднего по ЕС, тогда как крупные экономики, например Германия, показывают худшие результаты. Неясно, объясняется это преимущество устойчивыми улучшениями или временными факторами, которые могут сойти на нет.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/economia-pierde-impulso-hasta-cuando-podra-seguir-creciendo-por-encima-europa-2076692.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Исследование: здоровье позволяет работать дольше, но не всем",
+      "body": "30-летний исследовательский проект, опубликованный Fedea, показывает, что в среднем люди в Испании достаточно здоровы, чтобы работать дольше. У более бедных и занятых на тяжёлой работе дела обстоят хуже, и исследователи предупреждают: политика не должна расширять этот разрыв. Ещё одно исследование связывает более поздний выход на пенсию с более высоким риском смерти в возрасте от 60 до 69 лет.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/trabajar-anos-estudio-concluye-hay-salud-diferencias-renta-oficios_1_13729419.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Испания третий год подряд лидирует в рейтинге для цифровых кочевников",
+      "body": "Испания третий год подряд занимает первое место в Global Digital Nomad Report 2026 с 85,36 балла, опережая Новую Зеландию и Уругвай. Разрешения по закону о предпринимателях в 2026 году превысили 200 000, в том числе выданные примерно 36 800 цифровым кочевникам и 31 270 — членам их семей. Слабое место Испании — налогообложение, где она на 22-м месте.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/dinero/20261213/11706280/nomadas-digitales-eligen-espana.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Корпоративные пенсии — задача следующего правительства",
+      "body": "Корпоративных пенсионных планов в Испании по-прежнему мало. Отраслевые группы Inverco и BME хотят автоматического подключения работников с правом выйти. Inverco также хочет вернуть налоговый вычет по индивидуальным планам, который снизили до 1 500 € в год с 8 000 €. Пока ничего не одобрено. Программа PP обещает равное налогообложение всех форм сбережений.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/impulsar-ahorro-colectivo-para-jubilacion-uno-los-retos-pendientes-nuevo-gobierno_7072588_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Иммиграционный офис в Сарагосе открывается по субботам",
+      "body": "Иммиграционный офис Национальной полиции в Сарагосе теперь работает шесть дней в неделю, с дополнительным персоналом. Он занимается заявлениями в рамках чрезвычайной легализации, особой процедуры получения легального статуса. Приём заявок завершился 30 июня, но десятки мигрантов с октября каждый день стоят в очереди у двери.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/12/13/filas-migrantes-las-puertas-extranjeria-zaragoza-para-completar-su-regularizacion-2076730.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Данные пациентов HM Hospitales утекли в интернет",
+      "body": "Сеть больниц HM Hospitales сообщает, что имена, номера документов, сведения о лечении, телефоны, электронные адреса и адреса пациентов утекли и были опубликованы в интернете. Компания узнала об этом 4 декабря и сообщила агентству по защите данных и полиции. Пациентам не стоит никому сообщать пароли, коды и банковские реквизиты, а также платить, если им угрожают.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/hm-hospitales-comunica-sus-pacientes-una-filtracion-sus-datos-personales-salud-pide-extremar-precauciones_7072657_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

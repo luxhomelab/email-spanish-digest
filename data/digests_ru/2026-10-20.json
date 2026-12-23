@@ -1,0 +1,168 @@
+{
+  "headline": "Обзор Испании, который вам действительно нужен",
+  "engagement": "Что Испании нужно строить больше? A) Аренду B) Первое жильё C) Всё вместе",
+  "date": "2026-10-20",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Шторм Adam принёс смертельные наводнения и приказы сидеть по домам",
+      "body": "Шторм Adam унёс жизни четырёх человек и вызвал сотни спасательных операций. 19 октября власти приказали жителям 145 муниципалитетов провинций Валенсия и Аликанте оставаться в помещениях. Военные спасатели (UME) присоединились к спасению, когда наводнения перегрузили местные службы; дороги и электроснабжение также нарушились на Балеарских островах.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-adam-ceba-valenciana-muertos-deja-cortes-luz-carreteras-cortadas-baleares-20261019153410.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "План пенсий для переживших партнёров охватит больше незарегистрированных пар",
+      "body": "Правительство планирует вынести на заседание кабинета 20 октября королевский декрет-закон о пенсиях для пережившего партнёра. Он распространится на незарегистрированные пары с детьми после двух лет подтверждённого совместного проживания. Затем его должна утвердить постоянная комиссия парламента.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-19/las-parejas-con-hijos-tendran-derecho-a-la-pension-de-viudedad-si-acreditan-dos-anos-de-convivencia.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Внедрение Verifactu перенесено на октябрь 2028 года",
+      "body": "Объявлена вторая отсрочка системы Verifactu: старт переносится с января 2027 года на октябрь 2028 года. Система обязала бы компании немедленно отправлять счета в налоговую (Agencia Tributaria). Отсрочка даёт фирмам больше времени на покупку оборудования и программ, но разозлила тех, кто уже вложился.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/20/entre-alivio-enfado-segunda-prorroga-facturas-verifactu-se-esta-premiando-defraudador-2060760.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Лидер PP обещает жильё, пенсии и снижение налогов",
+      "body": "Лидер PP и кандидат в премьер-министры Альберто Нуньес Фейхоо подписал 12-пунктное предвыборное обещание перед выборами 29 ноября. В его обещаниях миллион новых домов, повышение пенсий, снижение налогов и изменения миграционной политики. Это предвыборные обязательства, а не действующие меры.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-da-palabra-cumplir-docena-promesas-vivienda-pensiones-inmigracion-no-voy-fallar-20261019125258.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Санчес обещает ежегодно повышать минимальную зарплату при переизбрании",
+      "body": "Премьер-министр Педро Санчес пообещал ежегодно повышать минимальную зарплату (SMI), пока будет у власти после выборов 29 ноября. Он также обещал ещё четыре года повышения пенсий. По его словам, более высокие зарплаты помогут государственной пенсионной системе оставаться платёжеспособной.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-se-compromete-subir-salario-minimo-cada-ano-si-gobierna-pide-una-mayoria-mas-amplia-que-2023_7050735_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Судья подтвердил снятие ордеров на арест каталонских лидеров",
+      "body": "Судья Верховного суда Пабло Льярена подтвердил отмену ордеров на арест бывшего президента Каталонии Карлеса Пучдемона и двух бывших региональных министров. Он заявил, что доктрину Конституционного суда нужно применять, несмотря на его несогласие. Судебная палата Верховного суда должна решить вопрос об амнистии Пучдемона. Постановление ещё можно обжаловать.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261020/11663030/llarena-comparte-criterio-tc-asume-definitivamente-amnistia.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Очередь на пособия по уходу достигла рекордного минимума",
+      "body": "Правительство сообщает, что очередь на пособия по уходу за зависимыми людьми за год сократилась на 22,7% и на 30 сентября составила 134 734 человека. Подсчёт включает только тех, кто ждёт больше шести месяцев. Среднее время обработки на 48 дней короче, чем год назад.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/lista-espera-dependencia-se-ha-reducido-casi-un-23-ultimo-ano-segun-gobierno_7050634_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Работодатели готовят судебное оспаривание жилищной забастовки",
+      "body": "Ассоциация работодателей CEOE намерена оспорить в суде всеобщую забастовку 11 ноября, утверждая, что у неё нет трудового повода. Совет организации обсудит этот шаг 21 октября. Профсоюзы зарегистрировали жилищную забастовку 19 октября.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-19/los-sindicatos-registran-el-paro-por-la-vivienda-del-11-n-esta-huelga-general-es-de-la-calle.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-19/ceoe-impugnara-la-huelga-general-del-11n_4448113/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Расходы на жильё толкают 770 000 работников в бедность",
+      "body": "Расходы на жильё толкают 770 000 работников в бедность, по данным Oxfam Intermón. После вычета аренды или ипотечных платежей из дохода уровень бедности работающих достигает 15,49%, или около трёх миллионов работников.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-10-20/el-coste-de-la-vivienda-empuja-a-770000-trabajadores-a-la-pobreza-segun-oxfam-intermon.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Опрос: правые не набирают квалифицированного большинства в Сенате",
+      "body": "Опрос Sigma Dos для El Mundo прогнозирует большинство в Сенате для PP, Vox и UPN после выборов 29 ноября, но минимум на шесть мест меньше 161, нужных для назначения членов Конституционного суда. Если они будут выступать раздельно, PP получит 125–130 мест, а Vox — 15–22. Абсолютное большинство требует 134 мест.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2026/10/19/6ad65700fc6c837b168b4590.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Гражданин по закону Ley de Nietos хочет голосовать на выборах",
+      "body": "Мужчина, получивший испанское гражданство по закону Ley de Nietos, обратился в Конституционный суд с просьбой разрешить ему голосовать 29 ноября. Он хочет присоединиться к жалобе омбудсмена и отменить приостановку голосования, назначенную Верховным судом. Дело на рассмотрении, приостановка остаётся в силе.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-10-20/un-nacionalizado-por-la-ley-de-nietos-acude-al-constitucional-para-poder-votar-el-29-n.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Автопроизводители предупреждают о пробеле в субсидиях на электромобили",
+      "body": "Автопроизводители предупреждают, что выборы могут отложить помощь на покупку электромобилей в начале 2027 года. Программа Auto+ действует до 31 декабря 2026 года и уже израсходовала 71% средств. Отрасль опасается разрыва в стимулах в первой половине 2027 года.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-20/las-marcas-de-coches-temen-un-nuevo-paron-en-las-ayudas-al-electrico-por-las-elecciones-ya-se-consumio-el-71-de-los-fondos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Банковские бонусы за перевод зарплаты требуют долгих обязательств",
+      "body": "Банки предлагают клиентам до 750 € за перевод зарплаты. Срок обязательств составляет от 12 до 48 месяцев, а при досрочном уходе нужно вернуть пропорциональную часть бонуса. Многие предложения также требуют использования Bizum, оплаты счетов или пользования картой.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/empresas/banca/2026/10/20/6ad5f04b468aebea578b4595.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

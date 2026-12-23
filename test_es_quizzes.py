@@ -2,8 +2,6 @@
 pages a full build writes from them."""
 import json
 import re
-import subprocess
-import sys
 from pathlib import Path
 
 import pytest
@@ -15,8 +13,8 @@ SITE = "https://spanified.com"
 SLUGS = ("ai-or-real", "spanish-law-or-myth")
 
 
-def es_overlay(slug):
-    return json.loads((ROOT / "data" / "quizzes" / "es" / f"{slug}.json").read_text(encoding="utf-8"))
+def es_overlay(slug, lang="es"):
+    return json.loads((ROOT / "data" / "quizzes" / lang / f"{slug}.json").read_text(encoding="utf-8"))
 
 
 def overlay_strings(node):
@@ -27,10 +25,11 @@ def overlay_strings(node):
             yield from overlay_strings(v)
 
 
+@pytest.mark.parametrize("lang", build.TWIN_LANGS)
 @pytest.mark.parametrize("slug", SLUGS)
-def test_overlay_matches_english_and_has_no_em_dashes(slug):
+def test_overlay_matches_english_and_has_no_em_dashes(slug, lang):
     en = next(q for q in build.load_quizzes() if q["slug"] == slug)
-    es = next(q for q in build.load_quizzes("es") if q["slug"] == slug)
+    es = next(q for q in build.load_quizzes(lang) if q["slug"] == slug)
     # Structure, answers, sources and score bands stay the English ones.
     for qe, qs in zip(en["questions"], es["questions"]):
         assert {k: qe.get(k) for k in ("id", "isReal", "source", "source_url")} == \
@@ -39,6 +38,8 @@ def test_overlay_matches_english_and_has_no_em_dashes(slug):
     assert [(r["slug"], r["min"], r["max"]) for r in en["results"]] == \
            [(r["slug"], r["min"], r["max"]) for r in es["results"]]
     assert es["title"] != en["title"] and es["meta_description"]
+    if lang == "ru":
+        return  # Russian punctuation needs the dash
     for text in overlay_strings(es_overlay(slug)):
         assert "—" not in text, text
 
@@ -48,15 +49,7 @@ def test_overlay_out_of_sync_fails_the_build():
     es = es_overlay("ai-or-real")
     del es["questions"]["r1"]
     with pytest.raises(ValueError, match="r1"):
-        build._quiz_es_overlay(en, es)
-
-
-@pytest.fixture(scope="module")
-def dist(tmp_path_factory):
-    out = tmp_path_factory.mktemp("dist")
-    subprocess.run([sys.executable, str(ROOT / "build.py"), "--out", str(out)], cwd=ROOT, check=True,
-                   capture_output=True)
-    return out
+        build._quiz_overlay(en, es, "es")
 
 
 def read(dist, rel):

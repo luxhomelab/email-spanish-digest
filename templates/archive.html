@@ -19,7 +19,7 @@
 {% if digests %}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "ItemList",
- "name": {{ (t("Spain Daily archive") ~ (t(" — page {n}", n=pagination.current) if pagination.current > 1 else ""))|tojson }},{% if page_lang == "es" %} "inLanguage": "es",{% endif %}
+ "name": {{ (t("Spain Daily archive") ~ (t(" — page {n}", n=pagination.current) if pagination.current > 1 else ""))|tojson }},{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %}
  "itemListElement": [{% for digest in digests %}
   {"@type": "ListItem", "position": {{ loop.index }}, "item": {"@type": "Article", "headline": {{ digest.headline|tojson }}, "url": "{{ site_url }}{{ digest.url }}", "datePublished": "{{ pub_date(digest.date) }}"}}{% if not loop.last %},{% endif %}{% endfor %}
  ]}

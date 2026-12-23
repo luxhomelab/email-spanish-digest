@@ -4,6 +4,7 @@ import jinja2
 import pytest
 
 import build
+import lang_es
 
 SITE = build.SITE_URL
 EN_ONLY = "2026-10-15"  # English edition with no Spanish translation
@@ -23,15 +24,15 @@ def site(tmp_path, monkeypatch):
     """Build EN + ES digests, archive and categories into tmp_path; return a reader."""
     monkeypatch.setattr(build, "OUT_DIR", str(tmp_path))
     monkeypatch.setattr(build, "ARCHIVE_DIR", str(tmp_path / "archive"))
-    monkeypatch.setattr(build, "ES_PATHS", set(build.ES_PATHS))
+    monkeypatch.setattr(build, "TWIN_PATHS", {k: set(v) for k, v in build.TWIN_PATHS.items()})
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(build.TEMPLATES_DIR), autoescape=True)
     build.register_i18n(env)
     env.globals.update(current_year=2026, asset_version="t", js_version="t", js_importmap="{}", site_url=SITE,
                        analytics_enabled=False, site_socials=[], turnstile_enabled=False, pub_date=build.pub_date,
-                       listmonk_form_action="/x", listmonk_list_uuid="u-en", listmonk_es_list_uuid="u-es")
+                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u-en", "es": "u-es", "ru": "u-ru"})
     en = [build.digest_context(_raw(d, "en")) for d in ("2026-10-17", "2026-10-16", EN_ONLY)]
     es = [build.digest_context(_raw(d, "es"), "es") for d in ("2026-10-17", "2026-10-16")]
-    build.register_es_paths(es, build.collect_categories(en))
+    build.register_twins("es", es, build.collect_categories(en))
     for digests, lang in ((en, "en"), (es, "es")):
         build.attach_digest_hubs(digests, (), lang=lang)
         build.attach_related(digests)
@@ -101,7 +102,7 @@ def test_es_category(site):
     assert '<html lang="es"' in html
     assert f'<link rel="canonical" href="{SITE}/es/category/housing">' in html
     assert _pair(html, "/category/housing")
-    assert build.CATEGORY_META_ES["housing"][0] in html
+    assert lang_es.CATEGORY_META["housing"][0] in html
     assert "<h1>Vivienda</h1>" in html
     assert 'href="/es/archive/2026-10-17"' in html and 'href="/archive/2026-10-17"' not in html
     assert 'href="/es/subscribe"' in html
@@ -110,7 +111,8 @@ def test_es_category(site):
 
 
 def test_sitemap_hreflang_for_registered_twins(monkeypatch):
-    monkeypatch.setattr(build, "ES_PATHS", set(build.ES_PATHS) | {"/archive/2026-10-17", "/category/work"})
+    monkeypatch.setattr(build, "TWIN_PATHS", {k: set(v) for k, v in build.TWIN_PATHS.items()})
+    build.TWIN_PATHS["es"].update(["/archive/2026-10-17", "/category/work"])
     for path in ("/archive/2026-10-17", "/es/archive/2026-10-17", "/es/category/work"):
         base = path.removeprefix("/es")
         assert f'hreflang="es" href="{SITE}/es{base}"' in build.sitemap_hreflang(SITE + path)
@@ -118,7 +120,7 @@ def test_sitemap_hreflang_for_registered_twins(monkeypatch):
 
 
 def test_tr_and_localize(monkeypatch):
-    monkeypatch.setattr(build, "ES_PATHS", {"/archive/"})
+    monkeypatch.setattr(build, "TWIN_PATHS", {"es": {"/archive/"}, "ru": set()})
     assert build.tr("en", "{n} news", n=3) == "3 news"
     assert build.tr("es", "{n} news", n=3) == "3 noticias"
     assert build.localize("es", "/archive/") == "/es/archive/"

@@ -1,9 +1,11 @@
 {% extends "base.html" %}
 {% block body_class %} class="page-calculator"{% endblock %}
 {# Shared by /calculators/electricity-bill and /es/calculators/electricity-bill (page_lang).
-   Short UI strings go through t() (ES_STRINGS, "ES: calculators" block in build.py);
-   the long copy (meta, FAQ, explainer) is written per language below. #}
+   Short UI strings go through t() (STRINGS in lang_<code>.py);
+   the long copy (meta, FAQ, explainer) is written below for en/es and in
+   calc-copy/<lang>/ for every other language. #}
 {% set es = page_lang == "es" %}
+{% if page_lang|default("en") not in ("en", "es") %}{% import "calc-copy/" ~ page_lang ~ "/calculator-electricity.html" as copy with context %}{% endif %}
 {% if es %}
 {% set page_title = "Calculadora de la factura de la luz en España (" ~ calc_year ~ ") | Spanified" %}
 {% set page_desc = "Calcula tu factura de la luz en España: potencia, kWh, impuesto eléctrico e IVA. Compara Naturgy, Octopus e Iberdrola, PVPC o mercado libre." %}
@@ -15,6 +17,10 @@
  ("¿Qué impuestos lleva la factura de la luz en España?", "Dos: el impuesto especial sobre la electricidad, del 5,112696 %, que se aplica a la suma de potencia, energía y bono social, y el IVA del 21 %, que va al final, sobre el total con ese impuesto incluido. Algunas comercializadoras cobran además el alquiler del contador (servicio de medida), de unos céntimos al día."),
  ("¿Cuánta potencia (kW) necesito contratar?", "La mayoría de los pisos en España contratan entre 3,45 y 5,75 kW. Las casas familiares con horno, aire acondicionado y cargador de coche eléctrico suelen necesitar entre 7,3 y 10 kW. La potencia contratada marca el término de potencia, que pagas todos los días la uses o no, así que conviene ajustarla a tu consumo máximo real. Si te quedas corto, salta el diferencial. Si te pasas, solo pagas de más."),
 ] %}
+{% elif copy %}
+{% set page_title = copy.page_title %}
+{% set page_desc = copy.page_desc %}
+{% set faqs = copy.faqs %}
 {% else %}
 {% set page_title = "Spain Electricity Bill Calculator — Compare Tariffs — Spanified" %}
 {% set page_desc = "Estimate your monthly electricity bill in Spain: potencia, kWh, taxes and IVA. Compare Naturgy, Octopus and Iberdrola — PVPC vs free market." %}
@@ -50,7 +56,7 @@
   "description": {{ page_desc|tojson }},
   "inLanguage": "{{ page_lang|default('en') }}",
   "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}},
- {"@type": "FAQPage",{% if es %} "inLanguage": "es",{% endif %} "mainEntity": [
+ {"@type": "FAQPage",{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %} "mainEntity": [
 {% for q, a in faqs %}  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}
 {% endfor %} ]}
 ]}
@@ -69,7 +75,7 @@
       <input id="f-days" type="number" min="1" max="366" step="1" value="30">
      </div>
      <div class="field">
-      <label for="f-kw">{{ t("Contracted power") }} <span class="tip-unit"><span class="tip" title="{{ t('Your contracted capacity in kW (potencia contratada). You pay the capacity charge for it every day — see the supplier cards for the €/kW/day rate. Typical flats: 3.45–5.75 kW.') }}">?</span> <span class="sub">kW ·</span></span></label>
+      <label for="f-kw">{{ t("Contracted power") }} <span class="tip-unit"><span class="tip" title="{{ t('Your contracted capacity in kW (potencia contratada). You pay the capacity charge for it every day — see the supplier cards for the €/kW/day rate. Typical flats: 3.45–5.75 kW.') }}">?</span> <span class="sub">{{ t("kW ·") }}</span></span></label>
       <input id="f-kw" type="number" min="0" max="100" step="0.1" value="5.7">
      </div>
     </div>
@@ -82,19 +88,19 @@
     <div id="wrap-plv" hidden>
      <div class="field-row">
       <div class="field">
-       <label for="f-punta">{{ t("Punta (peak)") }} <span class="tip-unit"><span class="tip" title="{{ t('kWh consumed during peak hours (typically weekdays 10:00–14:00 and 18:00–22:00). The most expensive period on time-of-use tariffs.') }}">?</span> <span class="sub">kWh ·</span></span></label>
+       <label for="f-punta">{{ t("Punta (peak)") }} <span class="tip-unit"><span class="tip" title="{{ t('kWh consumed during peak hours (typically weekdays 10:00–14:00 and 18:00–22:00). The most expensive period on time-of-use tariffs.') }}">?</span> <span class="sub">{{ t("kWh ·") }}</span></span></label>
        <input id="f-punta" type="number" min="0" max="1000000" step="1" value="75">
       </div>
       <div class="field">
-       <label for="f-llano">{{ t("Llano (shoulder)") }} <span class="tip-unit"><span class="tip" title="{{ t('kWh consumed during shoulder hours — usually early morning and midday, priced between punta and valle.') }}">?</span> <span class="sub">kWh ·</span></span></label>
+       <label for="f-llano">{{ t("Llano (shoulder)") }} <span class="tip-unit"><span class="tip" title="{{ t('kWh consumed during shoulder hours — usually early morning and midday, priced between punta and valle.') }}">?</span> <span class="sub">{{ t("kWh ·") }}</span></span></label>
        <input id="f-llano" type="number" min="0" max="1000000" step="1" value="150">
       </div>
      </div>
      <div class="field">
-      <label for="f-valle">{{ t("Valle (off-peak)") }} <span class="tip-unit"><span class="tip" title="{{ t('kWh consumed during off-peak hours — nights and weekends. The cheapest period; shift laundry, dishwasher and EV charging here.') }}">?</span> <span class="sub">kWh ·</span></span></label>
+      <label for="f-valle">{{ t("Valle (off-peak)") }} <span class="tip-unit"><span class="tip" title="{{ t('kWh consumed during off-peak hours — nights and weekends. The cheapest period; shift laundry, dishwasher and EV charging here.') }}">?</span> <span class="sub">{{ t("kWh ·") }}</span></span></label>
       <input id="f-valle" type="number" min="0" max="1000000" step="1" value="75">
      </div>
-     <p class="field-note">{{ t("Total consumption:") }} <strong><span id="plv-total">300</span> kWh</strong></p>
+     <p class="field-note">{{ t("Total consumption:") }} <strong><span id="plv-total">300</span> {{ t("kWh") }}</strong></p>
     </div>
    </div>
 
@@ -124,10 +130,10 @@
       <th>{{ t("Supplier") }}</th>
       <th class="num">{{ t("Power") }}</th>
       <th class="num">{{ t("Energy") }}</th>
-      <th class="num">Subtotal</th>
+      <th class="num">{{ t("Subtotal") }}</th>
       <th class="num">{{ t("Tax (5.11%)") }}</th>
       <th class="num">{{ t("VAT") }}</th>
-      <th class="num">Total</th>
+      <th class="num">{{ t("Total") }}</th>
       <th class="num">{{ t("Saving") }}</th>
      </tr></thead>
      <tbody id="r-compare"></tbody>
@@ -149,9 +155,10 @@
    <h2>Cómo funcionan la factura y las tarifas de la luz en España</h2>
    <p>Toda factura de la luz en España tiene dos partes que dependen de ti: el término de potencia (la potencia contratada, en €/kW/día para P1, horas punta, y P2, horas valle) y el término de energía (kWh consumidos × €/kWh). Si te corresponde, se resta el bono social. Encima, el Estado cobra el impuesto especial sobre la electricidad del 5,112696 % y el IVA del 21 %, y algunas comercializadoras añaden un pequeño alquiler diario del contador. Con 10 kW o menos de potencia contratada (y una tensión de hasta 1 kV) puedes acogerte al PVPC, la tarifa regulada, cuyo precio cambia cada hora con el mercado mayorista. El resto elige en el mercado libre entre ofertas fijas o por franjas horarias. Con esta calculadora puedes comparar tarifas fijas y de punta, llano y valle (2.0TD) lado a lado. <a href="{{ lang_url('/subscribe') }}">Recibe cada mañana las noticias de España</a>. ¿Te mudas a España? Calcula los impuestos de un autónomo con la <a href="{{ lang_url('/calculators/autonomo-tax') }}">calculadora de impuestos para autónomos</a> o lo que cuesta comprar casa con la <a href="{{ lang_url('/calculators/property-buying-cost') }}">calculadora de gastos de compra de vivienda</a>.</p>
    <p class="src">Impuestos: impuesto especial sobre la electricidad del 5,112696 % e IVA del 21 % (2026). Los precios por defecto de las comercializadoras son cifras orientativas del mercado: compáralos con la hoja de información de tu tarifa actual.</p>
+{% elif copy %}{{ copy.explainer() }}
 {% else %}
    <h2>How electricity bills and tariffs work in Spain</h2>
-   <p>Every Spanish electricity bill has two usage charges — the capacity charge (potencia contratada, billed in €/kW/day for P1 peak and P2 off-peak hours) and the energy charge (kWh consumed × €/kWh) — plus the Bono Social discount if you qualify. On top of that the state levies the electricity special tax of 5.112696% and VAT (IVA) of 21%, and some suppliers bill a small daily meter rental. Consumers with 10 kW or less of contracted power (and a supply voltage up to 1 kV) can use the regulated PVPC tariff, where prices move every hour with the wholesale market; everyone else shops the libre mercado (free market) for fixed or time-of-use offers. Use this calculator to model flat and punta/llano/valle (2.0TD) tariffs side by side. <a href="/subscribe">Get Spain news in English every morning</a> / Moving to Spain? Estimate self-employed taxes with our <a href="/calculators/autonomo-tax">Autónomo Tax Calculator</a> or buying a place with the <a href="/calculators/property-buying-cost">Property Buying Cost Calculator</a>.</p>
+   <p>Every Spanish electricity bill has two usage charges — the capacity charge (potencia contratada, billed in €/kW/day for P1 peak and P2 off-peak hours) and the energy charge (kWh consumed × €/kWh) — plus the Bono Social discount if you qualify. On top of that the state levies the electricity special tax of 5.112696% and VAT (IVA) of 21%, and some suppliers bill a small daily meter rental. Consumers with 10 kW or less of contracted power (and a supply voltage up to 1 kV) can use the regulated PVPC tariff, where prices move every hour with the wholesale market; everyone else shops the libre mercado (free market) for fixed or time-of-use offers. Use this calculator to model flat and punta/llano/valle (2.0TD) tariffs side by side. <a href="/subscribe">Get Spain news in English every morning</a>. Moving to Spain? Estimate self-employed taxes with our <a href="/calculators/autonomo-tax">Autónomo Tax Calculator</a> or buying a place with the <a href="/calculators/property-buying-cost">Property Buying Cost Calculator</a>.</p>
    <p class="src">Tax rates: electricity special tax 5.112696% and IVA 21% (2026). Default supplier rates are illustrative market figures — verify against your retailer's current tariff sheet.</p>
 {% endif %}
   </div>

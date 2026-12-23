@@ -1,0 +1,188 @@
+{
+  "headline": "В Испании сегодня ничего не произошло. Кроме этого.",
+  "engagement": "С декабря туристические квартиры будут облагаться НДС 10%. Будете ли вы всё равно бронировать такие? A) Да B) Нет C) Реже",
+  "date": "2026-10-01",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "Договоры аренды в Испании становятся бессрочными, собственников ждёт штраф в 12 месяцев",
+      "body": "Второй королевский декрет-закон правительства фактически делает договоры аренды бессрочными. Собственники, которые не продлят договор, должны будут компенсировать арендаторам до 12 месяцев аренды. Текст направлен парламентским группам, но в среду не был опубликован в BOE, а поддержка Junts остаётся неопределённой.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/sera-prorroga-automatica-alquileres-propietario-tendra-indemnizar-inquilino-ano-renta-si-incumple_1_13548989.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Туристические квартиры облагаются НДС 10%, муниципалитеты могут удвоить IBI",
+      "body": "Аренда на срок до 30 дней с 1 декабря будет облагаться НДС (IVA) 10%, так как впервые это будет рассматриваться как предпринимательская деятельность. Муниципалитеты также могут удвоить налог на недвижимость IBI для туристических квартир. Пониженная ставка НДС применяется только тогда, когда собственник не предоставляет услуги гостеприимства, такие как обслуживание в ресторане или уборка.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-impone-10-iva-pisos-turisticos-permitira-ayuntamientos-dupliquen-ibi_1_13549266.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Правительство предлагает вычеты 100% за аренду и беспроцентные ипотеки на 50 000 €",
+      "body": "Жилищный декрет повышает вычеты до 100% для собственников, которые снижают аренду, и добавляет налоговый вычет IRPF в размере 10% для определённых арендаторов. Также запускается механизм «Tu Casa» — кредиты до 50 000 € под 0% для первого жилья.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-gobierno-eleva-100-deducciones-bajar-alquiler-ofrece-50000-euros-primera-vivienda-20260930115456.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Арендные цены в Испании выросли на 43% с 2015 года",
+      "body": "Средняя аренда в Испании выросла на 43% в 2015–2024 годах, почти вдвое быстрее зарплат за тот же период. Квартира, которую девять лет назад сдавали за 800 €, сейчас стоит не меньше 1 144 €. Арендаторы платят на 5% больше, чем год назад, на 10% больше, чем в 2022 году, и на 15% больше, чем в 2021-м.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/mapa-han-disparado-precios-alquiler-espana-calle-calle_1_13549815.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Euribor за сентябрь закрылся на уровне 3,24%, растут расходы по ипотеке с плавающей ставкой",
+      "body": "Euribor в среднем составил 3,24% в сентябре, это самый высокий уровень с июля 2024 года. Семьи со средней ипотекой 180 785 €, которая пересматривается ежегодно, будут платить на 105 € в месяц больше, или на 1 260 € в год. По ипотеке на 300 000 € рост достигнет почти 172 € в месяц и около 2 074 € в год.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-cierra-septiembre-maximos-dos-anos_7043191_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Фондам-стервятникам запретили покупать жильё дешевле 70% от стоимости",
+      "body": "До 31 декабря 2028 года компании, в уставные цели которых входит приобретение недвижимости, не смогут покупать жильё дешевле 70% от рыночной оценки. Ограничение направлено против спекулятивных массовых покупок жилой недвижимости.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-gobierno-prohibe-fondos-buitre-comprar-viviendas-debajo-70-valor-2028-20260930105558.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Китайские производители батарей вкладывают в Испанию 8 365 млн €",
+      "body": "Проекты китайских производителей батарей для электромобилей в Испании составляют 8 365 млн € и 7 490 рабочих мест. Gotion High-Tech заплатит 1 100 млн € за 49% гигафабрики в Сагунто, которой владеет PowerCo из Volkswagen. Завод, как ожидается, начнёт работать в начале 2027 года с 1 500 сотрудниками на старте.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/millones-empleos-chinos-baterias-coches-espana-hub-electrico_7043181_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Счёт за электричество в сентябре вырос на 28% — самый дорогой сентябрь с 2022 года",
+      "body": "Средний пользователь тарифа PVPC заплатил в сентябре 104,31 €, на 28% больше в годовом выражении, и это самый высокий показатель для этого месяца с 2022 года. Facua подсчитала, что недавно утверждённое налоговое снижение уменьшило бы счёт на 13,65 € — до 90,66 €. Профиль потребления включает 4,4 кВт подключённой мощности и 366 кВт·ч в месяц.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/recibo-luz-dispara-28-septiembre-caro-2022-supera-104-euros_1_13549865.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Бензин остаётся на годовых максимумах перед скидкой 20 центов",
+      "body": "Бензин во вторник в среднем стоил 1,934 € за литр, на 11,6% больше, чем 31 августа. С октября до конца года действует скидка на топливо: 20 центов за литр в октябре, 13 центов в ноябре и 6 центов в декабре. Дизель стабилизировался около 1,93 € за литр.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/30/gasolina-sigue-maximos-ano-antes-que-entre-vigor-rebaja-20-centimos-2055822.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Мадрид станет штаб-квартирой европейского Bizum с 2027 года",
+      "body": "Испанская платёжная платформа Bizum и другие европейские сети мгновенных переводов выбрали Мадрид штаб-квартирой новой компании European Network for Payments. Альянс включает Bancomat, SIBS-MB Way, EPI и Vipps MobilePay. Общая инфраструктура должна заработать в следующем году.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bizum-europeos-eligen-madrid-sede-hub-gestionara-nueva-red-pagos-comun_1_13549618.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Италия продлевает пограничный контроль для пассажиров из Испании ещё на 15 дней",
+      "body": "Италия продлевает пограничный контроль для пассажиров, прибывающих из Испании морем или по воздуху, ещё на 15 дней, ссылаясь на сохраняющиеся условия после массового проникновения мигрантов в Сеуту в конце июля. Путешественники на маршрутах в Италию могут столкнуться с дополнительными проверками.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-italia-prorroga-otros-15-dias-controles-pasajeros-espana-20260930205734.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "С 1 октября пешеходы получают приоритет на улицах с одним уровнем движения",
+      "body": "С 1 октября водители должны уступать дорогу пешеходам на улицах с одним уровнем движения, даже там, где нет пешеходного перехода. Изменение по Королевскому декрету 518/2026 направлено на защиту пожилых людей и людей с инвалидностью. Также вводятся дополнительные гарантии для велосипедистов, мотоциклистов и пользователей электросамокатов.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/01/ya-es-oficial-gobierno-cambia-normas-desde-hoy-conductores-deberan-ceder-paso-peatones-aunque-no-paso-cebra-1octubre-2026-2054062.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Монклоа опровергает Вивас по поводу звонков Санчесу",
+      "body": "Правительство опровергает заявление президента Сеуты Хуана Хесуса Вивас о том, что он десять раз пытался связаться с офисом Санчеса до того, как в конце июля в Сеуту вошли большие группы мигрантов. Источники в правительстве говорят, что существуют записи телефонных звонков, и предупреждают, что он играет очень опасную игру.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/moncloa-contradice-vivas-sobre-las-llamadas-sanchez-le-avisa-que-hay-un-registro-esta-jugando-algo-muy-peligroso_7043280_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "AEMET предупреждает о очень сильных ливнях на востоке Испании",
+      "body": "AEMET выпустил предупреждение о очень сильных и продолжительных ливнях с четверга до как минимум понедельника на восточной трети полуострова. Фронт пройдёт по полуострову с запада на восток, за ним придут холодный воздух и средиземноморская влажность.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-aemet-avisa-chubascos-muy-fuertes-persistentes-manana-lunes-tercio-oriental-peninsular-20260930143456.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "«La bola negra» побила рекорд испанского вторничного проката",
+      "body": "Фильм «La bola negra» показал лучший вторничный результат проката в истории испанского кино благодаря акции «martes sénior», которая позволяет людям от 65 лет платить 2 €. Во вторник фильм собрал более 1 млн €, и ожидается, что в среду он превысит миллион зрителей.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cultura/cine/bola-negra-mejor-martes-historia-pelicula-espanola_1_13549864.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

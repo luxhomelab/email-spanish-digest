@@ -1,0 +1,169 @@
+{
+  "subject": "Долги по ипотеке, фонды ЕС и жилищные обещания PSOE",
+  "headline": "Испания сегодня, без бесконечной прокрутки",
+  "engagement": "Какую ставку по ипотеке вы бы выбрали? A) Фиксированную B) Плавающую C) Не уверен(а)",
+  "date": "2026-11-16",
+  "lang": "ru",
+  "items": [
+    {
+      "title": "490 586 человек оформились в социальное страхование после легализации мигрантов",
+      "body": "Процесс легализации иностранцев привёл к тому, что 490 586 человек оформились в социальное страхование. Подача заявлений закрылась 30 июня 2026 года, но решения пока не приняты. Принятое заявление позволяет нанимать на работу, пока чиновники его рассматривают; окончательный отказ аннулирует разрешение на работу.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/negocios/2026-11-16/de-trabajar-sin-contrato-a-cotizar-te-cambia-la-vida-puedes-sonar-con-el-futuro.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Долг по ипотеке в Испании достиг десятилетнего максимума",
+      "body": "Непогашенные кредиты на покупку жилья достигли 530,218 млрд € в сентябре — максимум за десятилетие. Рост объясняется ростом цен на жильё, сокращением покупок за наличные и медленным погашением. Средняя новая ипотека составляет 181 285 €, что на 7,7% больше, чем год назад, по данным INE (национальный статистический институт).",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261116/11684863/deuda-hipotecaria-llega-nivel-mas-alto-decada.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Вердикт ЕС по восстановительному платежу будет после выборов",
+      "body": "Европейская комиссия 30 ноября объявит свою оценку итогового платежа Испании по программе восстановления, который составляет до 25,861 млрд €, то есть уже после выборов 29 ноября. Невыполненные условия нельзя будет исправить задним числом. Не менее 260 млн € должны быть вычтены, поскольку закон о лоббизме не был принят в Конгрессе.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-16/bruselas-se-reserva-la-aprobacion-del-ultimo-pago-del-plan-de-recuperacion-hasta-el-dia-despues-de-las-elecciones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PSOE обещает сокращённую рабочую неделю и более длинную аренду",
+      "body": "Предвыборная программа PSOE предлагает 37,5-часовую рабочую неделю и переговоры о 35 часах. Также партия предлагает более долгие договоры аренды, налог на крупные «стервятнические фонды» и 1% ВВП на доступное жильё. Это предвыборные обещания, а не закон; их судьба зависит от голосования 29 ноября.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/programa-psoe-propone-aumentar-ley-duracion-alquileres-gravar-grandes-buitres-1-pib-casas-asequibles_1_13665879.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-psoe-incluye-programa-electoral-semana-laboral-37-horas-media-empezar-negociar-bajarla-35-20261115180445.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Проект повышения зарплаты расширит право на пособие по безработице",
+      "body": "Проект повышения минимальной зарплаты (SMI) поднимет предельный доход для пособия по безработице с 915,75 € до 964,50 € брутто в месяц в 2027 году. Консультации завершаются 16 ноября; правительство должно утвердить королевский декрет до его вступления в силу. Выплаты по пособию не изменятся.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/16/sepe-subira-964-euros-limite-rentas-cobrar-subsidio-desempleo-si-sube-smi-2027-2067868.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Покупки жилья в Барселоне нерезидентами упали на 35%",
+      "body": "Иностранцы без вида на жительство купили 804 жилых объекта в Барселоне в 2025 году, на 35% меньше; спад продолжился в начале 2026 года. По всей Каталонии иностранные резиденты купили рекордные 18 064 дома, на 7% больше. Отрасль связывает слабый спрос нерезидентов с нехваткой предложения, ростом цен и правилами рынка Каталонии.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261116/11684866/compra-vivienda-extranjeros-residentes-hunde-35-barcelona.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Испанские производители виски получили международные награды",
+      "body": "Ржаной виски Siderit PX Cask признан лучшим в мире, а односолодовый Toma 1492 от Liber стал лучшим испанским на World Whiskies Awards 2026. Ovalle получил серебро и бронзу на International Spirits Challenge. В Испании больше 25 винокурен.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/gastronomia/2026-11-16/el-whisky-espanol-vive-su-edad-de-oro-pequenas-destilerias-que-conquistan-el-mundo.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Свежие ягоды дорожают быстрее всего",
+      "body": "Свежие ягоды в октябре подорожали на 54,2% за год, а плодовые овощи вроде помидоров — на 20,8%, показывают данные INE по инфляции. Яйца подорожали на 7,1%. Кофе подешевел на 4,5%, шоколад и какао — на 4,4%, сахар — на 4,3%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-fresas-los-tomates-las-legumbres-verdes-las-frutas-tropicales-entre-los-alimentos-que-mas-se-encarecen-ultimo-ano_7061315_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Объявлена забастовка грузового транспорта на Рождество из-за задержки пенсий",
+      "body": "Работодательская ассоциация грузоперевозчиков CETM подтверждает, что получила уведомление о забастовке CC OO 23 и 24 декабря из-за задержки правил досрочного выхода на пенсию для водителей грузовиков и автобусов. CC OO пока официально не подтвердил детали, а UGT не объявил о поддержке. Доставка и автобусное сообщение могут пострадать.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-15/cc-oo-convoca-huelga-en-navidad-en-el-transporte-de-mercancias-por-el-retraso-del-gobierno-en-el-anticipo-de-la-jubilacion.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Исследование о Nolotil вызывает вопросы о безопасности в Аликанте",
+      "body": "Неопубликованное исследование 2019 года связало девять смертей в провинции Аликанте в 2016–2017 годах с агранулоцитозом, вызванным метамизолом, который продавался как Nolotil; семеро погибших были британцами. Испанское агентство по лекарствам AEMPS говорит, что в отчёте нельзя рассчитать относительные риски, а данные не могут подтвердить или опровергнуть повышенный риск для некоторых групп. Агентство считает, что польза всё ещё перевешивает риски.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/salud-y-bienestar/2026-11-16/un-estudio-destapa-nueve-muertes-por-el-uso-de-nolotil-en-dos-anos-en-alicante-siete-de-ellas-de-pacientes-britanicos.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Англия прервала беспроигрышную серию Испании из 44 матчей",
+      "body": "Испания проиграла Англии 3:2 в Лиге наций на стадионе «Метрополитано» 15 ноября, прервав серию из 44 матчей без поражений. Испания отыгралась с 0:3, но сравнять счёт не смогла. Команда пойдёт в жеребьёвку четвертьфиналов как вторая посеянная и сыграет ответный матч на выезде.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/futbol/uefa-nations-league/2026/11/15/6afa04c8e85ece6b048b458b.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Вклады в цифровых банках в Испании почти выросли в четыре раза",
+      "body": "Вклады в цифровых банках выросли с 20,349 млрд € в 2008 году до 80,329 млрд € в 2024 году, показывает исследование Funcas. Рост ускорился в 2022–2024 годах, когда некоторые цифровые банки предлагали более выгодные ставки по сбережениям, чем традиционные. Их доля в общих вкладах банков выросла с 3,8% до 9,4%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-neobancos-multiplicaron-casi-por-cuatro-sus-depositos-entre-2008-2024-hasta-superar-los-80-000-millones_7061255_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Население Испании приближается к рекордным 50 миллионам",
+      "body": "Население Испании составляет около рекордных 50 млн человек; рост обеспечивает иммиграция, тогда как рождаемость падает. Подкаст El Mundo спрашивает, как Испания справится со старением населения и выходом на пенсию поколения бэби-бума.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/podcasts/el-mundo-al-dia/2026/11/16/6af75d4ae9cf4a10348b458e.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

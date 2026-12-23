@@ -1,9 +1,6 @@
 {% extends "base.html" %}
-{# Home page, English (/) and Spanish (/es/, page_lang="es"). UI copy goes
-   through t() (see the i18n note in build.py); links to pages with a Spanish
-   twin go through lang_url(). Calculators, quizzes, about and editor pages
-   exist only in English, so they keep their English links. #}
-{% set es = page_lang == "es" %}
+{# Home page of every language (/, /es/, /ru/ by page_lang). UI copy goes
+   through t() (see the i18n note in build.py), links through lang_url(). #}
 {% set home = site_url ~ lang_url("/") %}
 {% set meta_title = t("Spain Daily: Spanish News in English | Spanified") %}
 {% set meta_desc = t("Spanish news in English, every morning: Spain Daily sums up Spain's top stories on rents, taxes, visas and jobs. Read online or by email. Free.") %}
@@ -27,8 +24,8 @@
  {"@type": "Organization", "@id": "{{ site_url }}{{ lang_url('/') }}#org", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}",
   "logo": {"@type": "ImageObject", "url": "{{ site_url }}/logo.jpg"},
   "contactPoint": {"@type": "ContactPoint", "email": "support@spanified.com",
-   "contactType": "customer support", "availableLanguage": "English"},
-  "sameAs": {{ site_socials|tojson }}},
+   "contactType": "customer support", "availableLanguage": {{ ("English" if site_lang().code == "en" else [site_lang().english_name, "English"])|tojson }}}{% if socials() %},
+  "sameAs": {{ site_socials|tojson }}{% endif %}},
  {"@type": "WebSite", "@id": "{{ home }}#website", "name": "Spanified", "alternateName": [{{ t("Spain Daily")|tojson }}, {{ t("Spanified Spain Daily")|tojson }}],
   "url": "{{ home }}", "inLanguage": "{{ page_lang|default('en') }}", "publisher": {"@id": "{{ site_url }}{{ lang_url('/') }}#org"},
   "description": {{ t("Spanified: Spain Daily, a free morning newsletter with Spain's top news in plain English, plus calculators, quizzes and guides for life in Spain.")|tojson }}},
@@ -36,8 +33,8 @@
   "url": "{{ home }}",
   "description": {{ t("Free daily newsletter with Spain's top news in plain English, a 5-minute read.")|tojson }},
   "inLanguage": "{{ page_lang|default('en') }}", "isAccessibleForFree": true, "isPartOf": {"@id": "{{ home }}#website"},
-  "publisher": {"@id": "{{ site_url }}{{ lang_url('/') }}#org"}{% if not es %}, "sameAs": {{ site_socials|tojson }}{% endif %}},
- {"@type": "FAQPage", {% if es %}"inLanguage": "es", {% endif %}"mainEntity": [{% for q, a in faq %}
+  "publisher": {"@id": "{{ site_url }}{{ lang_url('/') }}#org"}{% if page_lang|default("en") == "en" %}, "sameAs": {{ site_socials|tojson }}{% endif %}},
+ {"@type": "FAQPage", {% if page_lang|default("en") != "en" %}"inLanguage": "{{ page_lang }}", {% endif %}"mainEntity": [{% for q, a in faq %}
   {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}{% endfor %}
  ]}
 ]}
@@ -120,9 +117,9 @@
     <p>{{ t("Dmytro shapes each edition himself: he checks every AI-written summary against the original reporting and cuts anything that falls short.") }} <a class="hm-link-inline" href="{{ lang_url('/editor') }}">{{ t("Meet the editor") }}</a></p>
     {% if proof and proof.total_issues %}
     <ul class="hm-editor-stats">
-     <li><strong>{{ proof.total_issues_display }}</strong> {{ t("editions") }}{% if proof.first_issue %} {{ t("since {date}", date=proof.first_issue) }}{% endif %}</li>
-     <li><strong>{{ proof.followers_display }}</strong> {{ t("followers on Threads and Reddit, all languages combined") }}</li>
-    </ul>
+     <li><strong>{{ proof.total_issues_display }}</strong> {{ t("editions", n=proof.total_issues) }}{% if proof.first_issue %} {{ t("since {date}", date=proof.first_issue) }}{% endif %}</li>
+{% if socials() %}     <li><strong>{{ proof.followers_display }}</strong> {{ t("followers on Threads and Reddit, all languages combined") }}</li>
+{% endif %}    </ul>
     {% endif %}
    </div>
   </section>
