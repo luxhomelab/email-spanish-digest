@@ -15,7 +15,7 @@ related: /calculators/autonomo-tax, /calculators/net-salary, /articles/spain-pro
 
 You've gone freelance in Spain, maybe on the digital nomad visa. You're an *autónomo* now. So how much of every euro do you actually keep?
 
-Here's the short answer. A freelance designer in Madrid who invoices **€40,000** in 2026 and spends **€8,000** on the business keeps about **€22,400**. Around **€5,100** goes to Social Security and **€4,450** to income tax. This guide shows where every one of those euros goes and why, with the 2026 figures: the Social Security brackets, how income tax (IRPF) is worked out, IVA, what you can deduct, the forms and the dates. You can run your own numbers in our free [autónomo tax calculator](/calculators/autonomo-tax) as you read.
+Here's the short answer. A freelance designer in Madrid who invoices **€40,000** in 2026 and spends **€8,000** on the business keeps about **€22,800**. Around **€5,100** goes to Social Security and **€4,080** to income tax. This guide shows where every one of those euros goes and why, with the 2026 figures: the Social Security brackets, how income tax (IRPF) is worked out, IVA, what you can deduct, the forms and the dates. You can run your own numbers in our free [autónomo tax calculator](/calculators/autonomo-tax) as you read.
 
 ::: video fvvdUkobE9I
 
@@ -192,7 +192,7 @@ The same freelancer at other levels, in Madrid, 2026. The share that goes to Soc
 
 ::: graphic levels
 
-In the first year, the tarifa plana changes the picture for small incomes: on €15,000 of profit, Social Security drops from €3,212 to €1,064 and the freelancer keeps €12,567 instead of €10,806.
+In the first year, the tarifa plana changes the picture for small incomes: on €15,000 of profit, Social Security drops from €3,212 to €1,064 and the freelancer keeps €12,710 instead of €10,912.
 
 Your own figure, for your region, family and first year: [autónomo tax calculator](/calculators/autonomo-tax). There are also ready-made pages for common amounts, such as [€30,000](/calculators/autonomo-tax-30000-euros), [€50,000](/calculators/autonomo-tax-50000-euros) or [€3,000 a month take-home](/calculators/autonomo-take-home-3000-euros-per-month).
 
@@ -246,7 +246,7 @@ One of the best tax breaks an autónomo has: a private pension plan. You can put
 - **€1,500** In any personal pension plan (*plan de pensiones individual*).
 - **€4,250 more** In a plan made for the self-employed, the *plan de pensiones de empleo simplificado* (PPES), offered by banks and fund managers since 2023.
 
-There's one cap: the reduction can't be more than **30% of your net income from work and business**. On a €15,000 profit that limits you to about €3,400.
+There's one cap: the reduction can't be more than **30% of your net income from work and business**. On a €15,000 profit that limits you to about €3,180.
 
 You save at your top tax rate. For our designer in Madrid, with €24,186 of taxable income, putting in the full €5,750 cuts IRPF by about **€1,530**. At €60,000 of profit, where the marginal rate is about 36%, it saves about **€2,060** a year.
 
