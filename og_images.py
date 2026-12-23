@@ -130,7 +130,7 @@ def _wrap_to_width(draw, text, font, max_width):
     return lines
 
 
-def render_digest_card(date_display, headline, stories, topics=None, t=_english):
+def render_digest_card(date_display, headline, stories, topics=None, t=_english, summary=None):
     """Render a 1200x630 OG card built for Reddit-cropped link previews.
 
     Same visual language as render_subscribe_card(): kicker, compact date
@@ -138,6 +138,7 @@ def render_digest_card(date_display, headline, stories, topics=None, t=_english)
     crop-safe column; one summary line (story count + topics) instead of
     tiny bullets; centred domain footer. stories: list of titles (only the
     count is shown). topics: up to 3 category names for the summary line.
+    summary: replaces that line on a card that is not about one digest.
     """
     headline = _strip_emoji(headline)
     date_display = _strip_emoji(date_display)
@@ -204,7 +205,9 @@ def render_digest_card(date_display, headline, stories, topics=None, t=_english)
     # (Replaces the 26pt 3-bullet list, unreadable in feed crops.)
     count = len(stories)
     counted = t("{n} story" if count == 1 else "{n} stories", n=count)
-    if topics:
+    if summary:
+        pass
+    elif topics:
         summary = f"{counted}  •  " + ", ".join(topic.lower() for topic in topics[:3])
         if draw.textlength(summary, font=_font(False, 32)) > max_w:
             summary = f"{counted}  •  " + ", ".join(topic.lower() for topic in topics[:2])
@@ -439,9 +442,8 @@ def render_subscribe_card():
 
 def render_default_card(t=_english):
     """Fallback OG card for homepage / static pages."""
-    # The card only shows how many stories there are, not these two titles.
-    return render_digest_card(t("Every morning"), t("Spain's top news, in English."),
-                              ["Curated and summarized", "Free forever"], t=t)
+    return render_digest_card(t("Every morning"), t("Spain's top news, in English."), [],
+                              t=t, summary=t("5-minute read"))
 
 
 def save_calculator_card(out_dir, lang_dir, slug, title, summary, t=_english):
