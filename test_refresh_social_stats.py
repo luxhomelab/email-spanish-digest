@@ -1,101 +1,85 @@
-#!/usr/bin/env python3
-"""Tests for refresh_social_stats.py — social proof auto-update.
-
-- Threads followers: fetched from the official Insights API.
-- Reddit subscribers: STATIC since 2026-09-22 (owner decision) — the
-  datacenter IP is 403-blocked on every Reddit endpoint, so live fetch was
-  removed; the value is maintained manually in data/social_stats.json.
-"""
-
+"""refresh_social_stats.py (follower counts per language) and the blocks that show them."""
 import json
-import os
 import sys
-import tempfile
-import unittest
-from unittest import mock
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, SCRIPT_DIR)
+import pytest
 
-import refresh_social_stats as rss  # noqa: E402
+import build
+import lang_es
+import refresh_social_stats as rss
+from test_es_pages import _env
 
-
-class LoadStatsTests(unittest.TestCase):
-    def test_missing_file_defaults(self):
-        with tempfile.TemporaryDirectory() as d:
-            path = os.path.join(d, "social_stats.json")
-            stats = rss.load_stats(path)
-            self.assertEqual(stats["reddit_members"], 0)
-            self.assertEqual(stats["threads_followers"], 0)
-
-    def test_existing_file_loaded(self):
-        with tempfile.TemporaryDirectory() as d:
-            path = os.path.join(d, "social_stats.json")
-            with open(path, "w", encoding="utf-8") as f:
-                json.dump({"reddit_members": 955, "threads_followers": 4100}, f)
-            stats = rss.load_stats(path)
-            self.assertEqual(stats["reddit_members"], 955)
-            self.assertEqual(stats["threads_followers"], 4100)
+STATS = {"en": {"threads": 4212, "reddit": 1100}, "es": {"threads": 382, "reddit": 100},
+         "ru": {"threads": 4100, "telegram": 334}}
 
 
-class MergeStatsTests(unittest.TestCase):
-    def test_reddit_omitted_keeps_stored_value(self):
-        old = {"reddit_members": 1100, "threads_followers": 4212}
-        merged = rss.merge_stats(old, reddit=None, threads=4220)
-        self.assertEqual(merged["reddit_members"], 1100)  # static, kept as-is
-        self.assertEqual(merged["threads_followers"], 4220)
-
-    def test_reddit_explicit_value_updates(self):
-        # Manual maintenance path: operator edits the JSON directly; merge
-        # still honours an explicit value (rounded down to nearest 5).
-        old = {"reddit_members": 1000, "threads_followers": 4212}
-        merged = rss.merge_stats(old, reddit=1105, threads=4212)
-        self.assertEqual(merged["reddit_members"], 1105)
-
-    def test_threads_fallback_keeps_last_value(self):
-        old = {"reddit_members": 1100, "threads_followers": 4212}
-        merged = rss.merge_stats(old, reddit=None, threads=None)
-        self.assertEqual(merged["threads_followers"], 4212)
-
-    def test_rounds_down_reddit(self):
-        # "1k+" display semantics: show floor to nearest 5 (like before)
-        old = {"reddit_members": 955, "threads_followers": 0}
-        self.assertEqual(rss.merge_stats(old, reddit=1002, threads=0)["reddit_members"], 1000)
+def test_merge_updates_fetched_and_keeps_the_rest():
+    merged = rss.merge_stats(STATS, {"en": {"threads": 4220}, "es": {"threads": None},
+                                     "ru": {"threads": None, "telegram": 340}})
+    assert merged == {"en": {"threads": 4220, "reddit": 1100}, "es": {"threads": 382, "reddit": 100},
+                      "ru": {"threads": 4100, "telegram": 340}}
 
 
-class RedditFetchRemovedTests(unittest.TestCase):
-    def test_reddit_fetch_is_removed(self):
-        # 2026-09-22: no point polling Reddit from a 403-blocked datacenter IP.
-        self.assertFalse(hasattr(rss, "fetch_reddit_members"),
-                         "fetch_reddit_members should have been removed")
-        self.assertFalse(hasattr(rss, "REDDIT_SOURCES"),
-                         "REDDIT_SOURCES should have been removed")
+def test_reddit_is_never_fetched(monkeypatch):
+    # 2026-09-22: no point polling Reddit from a 403-blocked datacenter IP.
+    urls = []
+    monkeypatch.setattr(rss, "_get", lambda url: urls.append(url) or "{}")
+    for name in ("THREADS_EN", "THREADS_ES"):
+        monkeypatch.setenv(f"{name}_USER_ID", name)
+        monkeypatch.setenv(f"{name}_ACCESS_TOKEN", "t")
+    fetched = rss.fetch_all()
+    assert len(urls) == 4 and not any("reddit" in u for u in urls)
+    assert all("reddit" not in counts for counts in fetched.values())
 
 
-class ParseThreadsTests(unittest.TestCase):
-    def test_parses_insights_response(self):
-        payload = {
-            "data": [{
-                "name": "followers_count",
-                "total_value": {"value": 4194},
-            }]
-        }
-        self.assertEqual(rss.parse_threads_insights(payload), 4194)
-
-    def test_missing_metric_returns_none(self):
-        payload = {"data": [{"name": "likes", "total_value": {"value": 3}}]}
-        self.assertIsNone(rss.parse_threads_insights(payload))
-
-    def test_empty_data_returns_none(self):
-        self.assertIsNone(rss.parse_threads_insights({"data": []}))
+def test_main_survives_failing_sources(tmp_path, monkeypatch):
+    def fail(url):
+        raise OSError("blocked")
+    monkeypatch.setattr(rss, "_get", fail)
+    monkeypatch.setattr(sys, "argv", ["x", "--site", str(tmp_path)])
+    path = tmp_path / "data" / "social_stats.json"
+    path.parent.mkdir()
+    path.write_text(json.dumps(STATS), encoding="utf-8")
+    assert rss.main() == 0
+    assert json.loads(path.read_text(encoding="utf-8")) == STATS
 
 
-class RoundDownTests(unittest.TestCase):
-    def test_round_down_to_nearest_5(self):
-        for raw, expected in [(1000, 1000), (1001, 1000), (1004, 1000),
-                              (1005, 1005), (1014, 1010), (4194, 4190)]:
-            self.assertEqual(rss.round_down_5(raw), expected, f"raw={raw}")
+@pytest.mark.parametrize("payload, count", [
+    ({"data": [{"name": "followers_count", "total_value": {"value": 4194}}]}, 4194),
+    ({"data": [{"name": "likes", "total_value": {"value": 3}}]}, None),
+    ({"data": []}, None),
+])
+def test_parse_threads_insights(payload, count):
+    assert rss.parse_threads_insights(payload) == count
 
 
-if __name__ == "__main__":
-    unittest.main()
+@pytest.mark.parametrize("text, count", [
+    ("382 Followers", 382), ("4.1K Followers", 4100), ("12K Followers", 12000), ("1,234 Followers", 1234),
+    ("Log in to see", None),
+])
+def test_parse_threads_profile(text, count):
+    html = f'<meta property="og:description" content="{text} &#x2022; 213 Threads">'
+    assert rss.parse_threads_profile(html) == count
+
+
+@pytest.mark.parametrize("text, count", [
+    ("334 subscribers", 334), ("1 234 subscribers", 1234), ("1\u00a0234 subscribers", 1234),
+    ("1 subscriber", 1), ("@Glavnoe_ES", None),
+])
+def test_parse_telegram_channel(text, count):
+    assert rss.parse_telegram_channel(f'<div class="tgme_page_extra">{text}</div>') == count
+
+
+@pytest.mark.parametrize("lang, expected", [
+    ("en", ["5,312 people follow", ">4,212<", ">1,100<", build.SOCIALS["en"]["reddit"]]),
+    ("es", ["Más de 480 personas siguen", ">382<", ">100+<", build.SOCIALS["es"]["reddit"]]),
+    ("ru", ["Около 4\u00a0400 человек", ">4,1 тыс.<", ">334<", build.SOCIALS["ru"]["telegram"]]),
+])
+def test_subscribe_page_shows_its_own_accounts(lang, expected, monkeypatch):
+    monkeypatch.setattr(build, "load_social_stats", lambda: STATS)
+    name = "subscribe.html" if lang == "en" else f"{lang}/subscribe.html"
+    html = _env().get_template(name).render(page_lang=lang, proof={"testimonials": []}, faq=lang_es.SUBSCRIBE_FAQ_ITEMS)
+    section = html.split('<section class="sub-social"')[1].split("</section>")[0]
+    for text in [*expected, build.SOCIALS[lang]["threads"]]:
+        assert text in section
+    assert section.count("<path ") == 2

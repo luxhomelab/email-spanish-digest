@@ -1,8 +1,8 @@
 {% extends "es/base.html" %}
 {% set alt_path = "/subscribe" %}
 {# Spanish /subscribe: hero + form with the latest Spanish edition, how it
-   is made, editor, FAQ. Skips the English page's social counters and Reddit
-   testimonials, which would show English text. #}
+   is made, editor, FAQ. Skips the English page's Reddit testimonials and
+   reader avatars, which belong to r/SpainDaily. #}
 {% block title %}Newsletter gratis de noticias de España | España al Día{% endblock %}
 {% block description %}<meta name="description" content="Suscríbete gratis a España al Día: las noticias más importantes de España en un email al día, 5 minutos de lectura. Sin spam y te das de baja cuando quieras.">
 <meta property="og:type" content="website">
@@ -47,7 +47,7 @@
   {% include "partials/subscribe-form.html" %}
   <div class="reader-proof">
    <div class="reader-proof-text">
-    <strong>Únete a los más de 1.000 suscriptores de España al Día</strong>
+    <strong>Únete a los más de 100 suscriptores de España al Día</strong>
     <span>Se envía cada día desde el {{ proof.first_issue_es }}: {{ proof.total_issues_es }} ediciones hasta hoy</span>
    </div>
   </div>
@@ -59,6 +59,16 @@
  </div>
  {% if latest %}{% include "partials/latest-edition-preview.html" %}{% endif %}
 </section>
+
+{# The Reddit count is a rounded-down, hand-kept figure: hence "100+" and "Más de". #}
+{% set f = followers() %}
+{% set social_title = "Más de " ~ num((f.threads + f.reddit) // 10 * 10) ~ " personas siguen España al Día en redes" %}
+{% set social_lede = "Las noticias de España al Día también se publican en Threads y se comentan en r/EspanaAlDia." %}
+{% set social_cards = [
+ ("threads", num(f.threads), "seguidores en Threads", "Ver las publicaciones en Threads"),
+ ("reddit", num(f.reddit) ~ "+", "miembros de r/EspanaAlDia", "Leer los debates en Reddit"),
+] %}
+{% include "partials/social-following.html" %}
 
 <section class="sub-steps" aria-labelledby="sub-steps-title">
  <h2 id="sub-steps-title">Cómo se hace cada edición</h2>

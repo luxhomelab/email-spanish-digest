@@ -438,6 +438,8 @@ def register_i18n(env):
         t=pass_context(lambda ctx, text, lang=None, **kw: tr(lang or page(ctx), text, **kw)),
         lang_url=pass_context(lambda ctx, path, lang=None: localize(lang or page(ctx), path)),
         socials=pass_context(lambda ctx: SOCIALS.get(page(ctx), {})),
+        followers=pass_context(lambda ctx: load_social_stats()[page(ctx)]),
+        num=pass_context(lambda ctx, x, digits=0: number(x, digits, page(ctx))),
         site_lang=pass_context(lambda ctx: LANGS[page(ctx)]),
         alternates=pass_context(lambda ctx, path: alternates(page(ctx), path)),
         language_links=pass_context(lambda ctx, path=None: language_links(page(ctx), path)),
@@ -1359,13 +1361,10 @@ def _article_words(md):
 
 
 def load_social_stats():
-    """Load social stats from data/social_stats.json with safe defaults."""
-    try:
-        path = os.path.join(SCRIPT_DIR, "data", "social_stats.json")
-        with open(path, encoding="utf-8") as fh:
-            return json.load(fh)
-    except (OSError, json.JSONDecodeError):
-        return {"threads_followers": 4100, "reddit_members": 1000}
+    """Follower counts per language and network ({"en": {"threads": 4867, ...}}),
+    kept fresh by refresh_social_stats.py before each digest deploy."""
+    with open(os.path.join(SCRIPT_DIR, "data", "social_stats.json"), encoding="utf-8") as fh:
+        return json.load(fh)
 
 
 AVATAR_DIR_URL = "/static/img/avatars/"
@@ -1662,26 +1661,22 @@ def render_static(env, digests, twins=None):
     ]
 
     # --- social proof -------------------------------------------------------
-    social = load_social_stats()
+    social = load_social_stats()["en"]
     testimonials = load_testimonials()
     total_issues = len(digests)
     first_date = digests[-1]["date"] if digests else ""
-    threads_n = social.get("threads_followers", 4100)
-    reddit_n = social.get("reddit_members", 1000)
     proof = {
         "total_issues": total_issues,
         "first_issue": display_date(first_date),
         # Same facts formatted for templates/<lang>/subscribe.html.
         **{f"first_issue_{lang}": display_date(first_date, lang) for lang in TWIN_LANGS},
         **{f"total_issues_{lang}": number(total_issues, lang=lang) for lang in TWIN_LANGS},
-        "threads": threads_n,
-        "reddit": reddit_n,
-        "threads_display": f"{threads_n:,}",
-        "reddit_display": f"{reddit_n:,}",
+        "threads": social["threads"],
+        "reddit": social["reddit"],
         "testimonials": testimonials,
         # Home page editor stats (index.html).
         "total_issues_display": total_issues,
-        "followers_display": f"{threads_n + reddit_n:,}",
+        "followers_display": number(social["threads"] + social["reddit"]),
     }
 
     contexts = {

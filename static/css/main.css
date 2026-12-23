@@ -1719,6 +1719,7 @@ body.page-subscribe .sub-social-card {
 }
 body.page-subscribe .sub-social-card:hover { border-color: #AA151B; box-shadow: 0 6px 22px rgba(120,60,10,0.12); }
 body.page-subscribe .sub-social-icon { grid-row: span 3; align-self: start; width: 36px; height: 36px; fill: #AA151B; }
+body.page-subscribe .sub-social-icon-telegram { fill: #26A5E4; }
 body.page-subscribe .sub-social-num { font-size: 40px; font-weight: 800; line-height: 1; color: #1A1A2E; letter-spacing: -1px; }
 body.page-subscribe .sub-social-label { font-size: 15px; color: #3C4858; margin-top: 6px; }
 body.page-subscribe .sub-social-link { font-size: 14px; font-weight: 600; color: #AA151B; margin-top: 12px; }
