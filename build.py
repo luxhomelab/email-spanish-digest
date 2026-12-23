@@ -128,6 +128,7 @@ STATIC_COPY = [
     "robots.txt",
     "t.html",
     "es/t.html",  # Spanish twin of /t: Threads -> /es/subscribe
+    "ru/t.html",  # Russian twin of /t: Threads -> /ru/subscribe
     "yt.html",
     "wa.html",
     "mail.html",

@@ -139,7 +139,8 @@ def test_no_english_media_or_social_links_where_the_language_opts_out(pages):
             assert not found, (url, html[max(0, found.start() - 80):found.end() + 80])
             assert "on video" not in html, url
             assert not [a for a in accounts if a in html], url
-            assert all(f'href="{a}"' in html for a in own), url
+            if english_path(url) != "/t":  # bare redirect without the shared footer
+                assert all(f'href="{a}"' in html for a in own), url
 
 
 @by_lang
