@@ -1,0 +1,16 @@
+{# Follower counts of this edition's social accounts (/subscribe, every language).
+   Takes social_title, social_lede and social_cards: (network, count, label, link text). #}
+<section class="sub-social" aria-labelledby="sub-social-title">
+ <h2 id="sub-social-title">{{ social_title }}</h2>
+ <p class="sub-social-lede">{{ social_lede }}</p>
+ <div class="sub-social-grid">
+{% for network, count, label, link in social_cards %}
+  <a class="sub-social-card" href="{{ socials()[network] }}" target="_blank" rel="noopener">
+   <svg class="sub-social-icon sub-social-icon-{{ network }}" viewBox="0 0 24 24" aria-hidden="true">{% include "partials/social-icon.html" %}</svg>
+   <span class="sub-social-num">{{ count }}</span>
+   <span class="sub-social-label">{{ label }}</span>
+   <span class="sub-social-link">{{ link }}</span>
+  </a>
+{% endfor %}
+ </div>
+</section>

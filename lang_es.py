@@ -71,7 +71,7 @@ STRINGS = {
     "Spain's top news, in English, every morning": "Las noticias más importantes de España, cada mañana",
     "One short email a day — what happened in Spain and why it matters. Free, no spam, unsubscribe anytime.":
         "Un email breve al día: qué ha pasado en España y por qué importa. Gratis, sin spam y te das de baja cuando quieras.",
-    "Join 1,000+ email subscribers · cancel anytime": "Únete a más de 1.000 suscriptores · date de baja cuando quieras",
+    "Join 1,000+ email subscribers · cancel anytime": "Únete a más de 100 suscriptores · date de baja cuando quieras",
     "Subscribe free": "Suscribirme gratis",
     # Hub cards (hub_card, partials/hub-cards.html)
     "Calculator": "Calculadora",
@@ -160,7 +160,7 @@ STRINGS = {
     "Get Spain Daily by email": "Recibir España al Día por email",
     "Read today's edition": "Leer la edición de hoy",
     "Free. One email around 08:00 Madrid time, seven days a week. Join 1,000+ email subscribers, cancel anytime.":
-        "Gratis. Un email sobre las 08:00, hora de Madrid, los siete días de la semana. Únete a más de 1.000 suscriptores y date de baja cuando quieras.",
+        "Gratis. Un email sobre las 08:00, hora de Madrid, los siete días de la semana. Únete a más de 100 suscriptores y date de baja cuando quieras.",
     "Read the full edition: {date}": "Leer la edición completa del {date}",
     "Browse past editions": "Ver ediciones anteriores",
     "How Spain Daily works": "Cómo funciona España al Día",
@@ -240,7 +240,7 @@ STRINGS = {
     "Subscribe": "Suscribirse",
     "Start tomorrow morning with Spain Daily": "Empieza mañana el día con España al Día",
     "Join 1,000+ email subscribers. Free, one email a day, cancel anytime.":
-        "Únete a más de 1.000 suscriptores. Gratis, un email al día y te das de baja cuando quieras.",
+        "Únete a más de 100 suscriptores. Gratis, un email al día y te das de baja cuando quieras.",
 }
 
 # --- ES: static pages -------------------------------------------------------

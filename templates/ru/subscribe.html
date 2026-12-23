@@ -1,9 +1,8 @@
 {% extends "ru/base.html" %}
 {% set alt_path = "/subscribe" %}
 {# Russian /subscribe: hero + form with the latest Russian edition, how it
-   is made, editor, FAQ. Skips the English page's social counters and Reddit
-   testimonials, which would show English text. Built only once a Russian
-   mailing list exists. #}
+   is made, editor, FAQ. Skips the English page's Reddit testimonials, which
+   would show English text. Built only once a Russian mailing list exists. #}
 {% block title %}Рассылка новостей Испании на русском | Spanified{% endblock %}
 {% block description %}<meta name="description" content="Бесплатная рассылка «Испания за день»: главные новости на русском, одно письмо в день, 5 минут на чтение. Отписаться можно в любой момент.">
 <meta property="og:type" content="website">
@@ -55,6 +54,16 @@
  </div>
  {% if latest %}{% include "partials/latest-edition-preview.html" %}{% endif %}
 </section>
+
+{# Threads gives this account's count rounded to hundreds ("4.1K"): hence "тыс." and "Около". #}
+{% set f = followers() %}
+{% set social_title = "Около " ~ num((f.threads + f.telegram) | round(-2)) ~ " человек читают нас в соцсетях" %}
+{% set social_lede = "Главные новости Испании мы публикуем ещё и в Telegram и Threads." %}
+{% set social_cards = [
+ ("telegram", num(f.telegram), "подписаны на канал в Telegram", "Открыть канал в Telegram"),
+ ("threads", num(f.threads / 1000, 1) ~ " тыс.", "подписаны на нас в Threads", "Смотреть посты в Threads"),
+] %}
+{% include "partials/social-following.html" %}
 
 <section class="sub-steps" aria-labelledby="sub-steps-title">
  <h2 id="sub-steps-title">Как делается каждый выпуск</h2>

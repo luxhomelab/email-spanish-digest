@@ -1,4 +1,14 @@
 {
-  "threads_followers": 4867,
-  "reddit_members": 3900
+  "en": {
+    "threads": 4867,
+    "reddit": 4200
+  },
+  "es": {
+    "threads": 382,
+    "reddit": 100
+  },
+  "ru": {
+    "threads": 4100,
+    "telegram": 334
+  }
 }
