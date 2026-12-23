@@ -398,10 +398,9 @@ def language_links(lang, path=None):
     return links
 
 
-# Social accounts per language. The Spanish edition has its own Threads
-# account and subreddit and no Facebook page; templates read the current
-# page's set via socials() (partials/social.html, the success pages). A
-# language without an entry shows no social links at all.
+# Social accounts per language: each edition has its own. Templates read the
+# current page's set via socials() (partials/social.html, the success pages).
+# A language without an entry shows no social links at all.
 SOCIALS = {
     "en": {
         "threads": "https://www.threads.com/@spaindaily",
@@ -412,7 +411,21 @@ SOCIALS = {
         "threads": "https://www.threads.com/@spaindailyes",
         "reddit": "https://www.reddit.com/r/EspanaAlDia/",
     },
+    "ru": {
+        "threads": "https://www.threads.com/@glavnoe_es",
+        "telegram": "https://t.me/Glavnoe_ES",
+        "facebook": "https://www.facebook.com/glavnoees",
+    },
 }
+
+
+def alphabetical(options_html):
+    """Sort a block of <option> lines by their (translated) labels: word by
+    word, ignoring case and accents. Templates list regions in English order."""
+    def key(option):
+        label = unicodedata.normalize("NFD", re.sub(r"<[^>]+>", "", option).casefold())
+        return re.findall(r"\w+", "".join(ch for ch in label if not unicodedata.combining(ch)))
+    return Markup("\n".join(sorted((line for line in options_html.splitlines() if line.strip()), key=key)))
 
 
 def register_i18n(env):
@@ -430,6 +443,7 @@ def register_i18n(env):
         language_links=pass_context(lambda ctx, path=None: language_links(page(ctx), path)),
         noindex=pass_context(lambda ctx, path: bool(path) and path.startswith(LANGS[page(ctx)].noindex)),
     )
+    env.filters["alphabetical"] = alphabetical
 
 
 def display_date(date_str, lang="en"):

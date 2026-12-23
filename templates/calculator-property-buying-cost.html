@@ -78,6 +78,7 @@
     <div class="field">
      <label for="f-region">{{ t("Region") }} <span class="tip" title="{{ t('Your autonomous community sets the ITP transfer-tax rate (3–13%) and the AJD stamp-duty rate (0–1.5%). Madrid and Navarre are among the cheapest at 6% ITP; Catalunya tops out at 13% on high-value resales.') }}">?</span></label>
      <select id="f-region">
+{% filter alphabetical %}
       <option value="andalucia">{{ t("Andalusia") }}</option>
       <option value="aragon">{{ t("Aragon") }}</option>
       <option value="asturias">{{ t("Asturias") }}</option>
@@ -97,6 +98,7 @@
       <option value="murcia">{{ t("Murcia") }}</option>
       <option value="navarra">{{ t("Navarre") }}</option>
       <option value="comunidad_valenciana">{{ t("Valencian Community") }}</option>
+{% endfilter %}
      </select>
      <p class="field-note">{{ t("ITP rates shown are general rates — reduced rates may apply for first homes, under-35s, families and rural areas.") }}</p>
     </div>

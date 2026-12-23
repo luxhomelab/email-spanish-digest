@@ -94,6 +94,7 @@
       <div class="field">
        <label for="f-regionId">{{ lbl(t('Region'), t('Your autonomous community sets the ITP transfer-tax rate (3–13%) and the AJD stamp-duty rate (0–1.5%) used for the purchase.')) }}</label>
        <select id="f-regionId">
+{% filter alphabetical %}
         <option value="andalucia">{{ t("Andalusia") }}</option>
         <option value="aragon">{{ t("Aragon") }}</option>
         <option value="asturias">{{ t("Asturias") }}</option>
@@ -113,6 +114,7 @@
         <option value="murcia">{{ t("Murcia") }}</option>
         <option value="navarra">{{ t("Navarre") }}</option>
         <option value="comunidad_valenciana">{{ t("Valencian Community") }}</option>
+{% endfilter %}
        </select>
       </div>
       <div class="field">

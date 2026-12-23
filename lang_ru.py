@@ -135,7 +135,7 @@ STRINGS = {
     "Guide": "Гайд",
     "Net Salary Calculator": "Калькулятор зарплаты",
     "Your payslip after IRPF and Social Security, and the Renta refund.": "Сколько останется после IRPF и взносов и сколько вернут по Renta.",
-    "Autónomo Tax Calculator": "Калькулятор налогов автономо",
+    "Autónomo Tax Calculator": "Калькулятор налогов autónomo",
     "Social security quota and IRPF for the self-employed.": "Взнос в Seguridad Social и IRPF для самозанятых.",
     "Property Buying Cost Calculator": "Расходы при покупке жилья",
     "ITP, IVA/IGIC, AJD, notary and registry fees by region.": "ITP, IVA/IGIC, AJD, нотариус и реестр по регионам.",
@@ -174,6 +174,7 @@ STRINGS = {
     "No articles yet. Check back soon.": "Статей пока нет. Загляните позже.",
     "{n} min read": {"one": "{n} мин чтения", "few": "{n} мин чтения", "many": "{n} мин чтения"},
     "By": "Автор:",
+    "Dmytro Shvechikov": "Дмитрий Швечиков",
     "Founder and Editor": "Основатель и редактор",
     "In this guide": "Содержание",
     "Frequently asked questions": "Частые вопросы",
@@ -235,7 +236,7 @@ STRINGS = {
     "In your inbox around 08:00 Madrid time, seven days a week.": "Письмо приходит около 08:00 по Мадриду, семь дней в неделю.",
     "Who makes the digest": "Кто делает выпуски",
     "Founder and editor, based in Spain": "Основатель и редактор, живёт в Испании",
-    "Dmytro shapes each edition himself: he checks every AI-written summary against the original reporting and cuts anything that falls short.": "Dmytro сам собирает каждый выпуск: сверяет пересказы ИИ с оригинальными публикациями и убирает всё, что не дотягивает. На русский выпуск переводит ИИ.",
+    "Dmytro shapes each edition himself: he checks every AI-written summary against the original reporting and cuts anything that falls short.": "Дмитрий сам собирает каждый выпуск: сверяет пересказы ИИ с оригинальными публикациями и убирает всё, что не дотягивает. На русский выпуск переводит ИИ.",
     "Meet the editor": "О редакторе",
     "editions": {"one": "выпуск", "few": "выпуска", "many": "выпусков"},
     "since {date}": "с {date}",
@@ -383,12 +384,12 @@ STRINGS = {
     "{gross} gross  •  {net} net yield": "{gross} до расходов  •  {net} чистыми",
     # Breadcrumbs and share texts (render_calculators)
     "Net Salary": "Зарплата на руки",
-    "Autónomo Tax": "Налоги автономо",
+    "Autónomo Tax": "Налоги autónomo",
     "Property Buying Cost": "Расходы на покупку жилья",
     "Rental Yield": "Доходность аренды",
     "Electricity Bill": "Счёт за электричество",
     "Spain Net Salary Calculator — payslip, IRPF and Renta refund by region — Spanified": "Калькулятор зарплаты в Испании: брутто и на руки | Spanified",
-    "Autónomo Tax Calculator — Spain self-employed taxes — Spanified": "Калькулятор налогов автономо в Испании | Spanified",
+    "Autónomo Tax Calculator — Spain self-employed taxes — Spanified": "Калькулятор налогов autónomo в Испании | Spanified",
     "Spain Property Buying Cost Calculator — ITP, IVA/IGIC & AJD by region — Spanified": "Расходы при покупке жилья в Испании: калькулятор | Spanified",
     "Spain Rental Yield Calculator — net yield after tax — Spanified": "Доходность аренды в Испании: калькулятор | Spanified",
     "Spain Electricity Bill Calculator — PVPC & Tariff Comparison — Spanified": "Электричество в Испании: калькулятор счёта и тарифы | Spanified",
@@ -442,7 +443,7 @@ STRINGS = {
     " — ITP, IVA, AJD, notary and registry fees by region.": " — ITP, IVA, AJD, нотариус и реестр по регионам.",
     " — ITP, IVA/IGIC, AJD, notary and registry fees by region.": " — ITP, IVA/IGIC, AJD, нотариус и реестр по регионам.",
     " — compare with a payslip: IRPF, Social Security and the Renta refund.": " — сравните с зарплатой по найму: IRPF, взносы и возврат по Renta.",
-    " — compare your salary with working as self-employed: quota and IRPF.": " — сравните зарплату с работой на себя: взнос автономо и IRPF.",
+    " — compare your salary with working as self-employed: quota and IRPF.": " — сравните зарплату с работой на себя: взнос autónomo и IRPF.",
     " — estimate the monthly bill and compare tariffs, useful for the running costs of a rental.": " — оцените месячный счёт и сравните тарифы: пригодится, чтобы посчитать расходы на сдаваемую квартиру.",
     " — estimate the monthly bill and compare tariffs.": " — оцените месячный счёт и сравните тарифы.",
     " — estimate your monthly bill and compare tariffs.": " — оцените свой месячный счёт и сравните тарифы.",
@@ -450,11 +451,11 @@ STRINGS = {
     " — quota and IRPF if you are self-employed.": " — взнос и IRPF для самозанятых.",
     " — social security quota and IRPF if you are self-employed, or run your lets as a business.": " — взнос в Seguridad Social и IRPF, если вы работаете на себя или сдаёте жильё как бизнес.",
     " — what changes if you go freelance: Social Security brackets, form 130, IVA and deductions.": " — что изменится, если уйти на фриланс: ступени взносов, форма 130, IVA и вычеты.",
-    " — your own region, age, family and months as autónomo.": " — ваш регион, возраст, семья и стаж автономо.",
+    " — your own region, age, family and months as autónomo.": " — ваш регион, возраст, семья и стаж autónomo.",
     " — your own region, family, flexible pay and the Beckham law.": " — ваш регион, семья, гибкий соцпакет и закон Бекхэма.",
     " — your own rent, mortgage, tax status, cash-on-cash and IRR.": " — ваши аренда, ипотека и налоговый статус, доходность вложенных денег и IRR.",
     " — your payslip after IRPF and Social Security, every region compared.": " — зарплата на руки после IRPF и взносов, все регионы в сравнении.",
-    "Autónomo taxes in Spain: the complete guide": "Налоги автономо в Испании: полное руководство",
+    "Autónomo taxes in Spain: the complete guide": "Налоги autónomo в Испании: полное руководство",
     # Region names (the <option> labels; build.py parses the English ones)
     "Andalusia": "Андалусия",
     "Aragon": "Арагон",
@@ -513,10 +514,10 @@ STRINGS = {
     "Net salary by monthly wage": "Зарплата на руки по сумме брутто в месяц",
     "{amount} gross to net in Spain": "{amount} брутто в Испании: сколько на руки",
     "{amount} gross per month to net in Spain": "{amount} брутто в месяц в Испании: сколько на руки",
-    "Autónomo net pay by annual net revenue": "Сколько остаётся автономо при разной прибыли за год",
-    "What an autónomo must earn to take home...": "Сколько зарабатывать автономо, чтобы получать на руки…",
-    "Autónomo net pay on {amount} a year in Spain": "Автономо в Испании, {amount} в год: сколько на руки",
-    "What an autónomo must earn to take home {amount} a month": "Сколько зарабатывать автономо, чтобы получать {amount} в месяц",
+    "Autónomo net pay by annual net revenue": "Сколько остаётся autónomo при разной прибыли за год",
+    "What an autónomo must earn to take home...": "Сколько зарабатывать autónomo, чтобы получать на руки…",
+    "Autónomo net pay on {amount} a year in Spain": "Autónomo в Испании, {amount} в год: сколько на руки",
+    "What an autónomo must earn to take home {amount} a month": "Сколько зарабатывать autónomo, чтобы получать {amount} в месяц",
     "Rental yield by purchase price": "Доходность аренды по цене жилья",
     "Rental yield on a {amount} property in Spain": "Доходность аренды квартиры за {amount} в Испании",
     # calculator-net-salary.html
@@ -656,19 +657,19 @@ STRINGS = {
     "Neighbouring wages": "Соседние суммы зарплаты",
     "Estimate based on the {year} Social Security rates and AEAT IRPF scales; regional deductions are not included. Not tax advice.": "Оценка по ставкам Seguridad Social и шкалам IRPF налоговой (AEAT) за {year} год, без региональных вычетов. Это не налоговая консультация.",
     # calculator-autonomo.html
-    "Autónomo Tax Calculator Spain": "Калькулятор налогов автономо",
-    "Taxes for autónomos in Spain, whether you freelance or are self-employed: Social Security quota + IRPF by region, income and family situation.": "Сколько платит автономо (autónomo) в Испании, фрилансер или другой самозанятый: взнос в Seguridad Social и IRPF с учётом региона, дохода и семьи.",
+    "Autónomo Tax Calculator Spain": "Калькулятор налогов autónomo",
+    "Taxes for autónomos in Spain, whether you freelance or are self-employed: Social Security quota + IRPF by region, income and family situation.": "Сколько платит autónomo в Испании, фрилансер или другой самозанятый: взнос в Seguridad Social и IRPF с учётом региона, дохода и семьи.",
     "Annual net revenues": "Прибыль за год",
     "Your total annual net revenue before any deductions. This is the starting point for all calculations — SS bracket, expenses deduction, and IRPF base are all derived from this figure.": "Ваша прибыль за год, то есть доход после расходов на работу, до любых вычетов. От неё считается всё остальное: ступень взносов, вычет расходов и база IRPF.",
     "Tax region": "Налоговый регион",
     "Your autonomous community determines the regional half of your IRPF. Each region sets its own tax brackets and rates independently. Madrid is the lowest (top rate ~20.5%), Valencia among the highest (top rate ~29.5%).": "От автономного сообщества зависит региональная половина IRPF: каждое само устанавливает ступени и ставки. Самые низкие — в Мадриде (максимум около 20,5%), одни из самых высоких — в Валенсийском сообществе (максимум около 29,5%).",
     "Navarre and the Basque Country use a separate foral tax system and aren't supported yet.": "Наварры и Страны Басков в калькуляторе пока нет: у них своя (foral) налоговая система.",
-    "Autónomo type": "Какой вы автономо",
-    "Affects the SS bracket deduction: Individual = 7% of revenue (no cap). Director of your own SL = 3% (no cap). IRPF always uses a flat 10% deduction for everyone, on net profit after Social Security (max €3,000 in 2026).": "Влияет на вычет при расчёте ступени взносов: обычный автономо вычитает 7% прибыли, директор своей компании (SL) — 3%, оба без предела. Для IRPF вычет у всех одинаковый: 10% от прибыли после взносов (в 2026 году не больше 3\u00a0000\u00a0€).",
-    "Individual freelancer": "Обычный автономо",
+    "Autónomo type": "Какой вы autónomo",
+    "Affects the SS bracket deduction: Individual = 7% of revenue (no cap). Director of your own SL = 3% (no cap). IRPF always uses a flat 10% deduction for everyone, on net profit after Social Security (max €3,000 in 2026).": "Влияет на вычет при расчёте ступени взносов: обычный autónomo вычитает 7% прибыли, директор своей компании (SL) — 3%, оба без предела. Для IRPF вычет у всех одинаковый: 10% от прибыли после взносов (в 2026 году не больше 3\u00a0000\u00a0€).",
+    "Individual freelancer": "Обычный autónomo",
     "Company director / shareholder": "Директор или совладелец компании",
-    "Time as autónomo": "Стаж автономо",
-    "New autonomos (first 12 months) pay a flat Tarifa Plana of €80/month plus the MEI levy, about €88.65/month in 2026. After month 12, the standard bracket-based quota applies.": "Новые автономо первые 12 месяцев платят льготный взнос (tarifa plana): 80\u00a0€ в месяц плюс сбор MEI, в 2026 году всего около 88,65\u00a0€. После 12-го месяца взнос обычный, по ступени дохода.",
+    "Time as autónomo": "Стаж autónomo",
+    "New autonomos (first 12 months) pay a flat Tarifa Plana of €80/month plus the MEI levy, about €88.65/month in 2026. After month 12, the standard bracket-based quota applies.": "Новые autónomos первые 12 месяцев платят льготный взнос (tarifa plana): 80\u00a0€ в месяц плюс сбор MEI, в 2026 году всего около 88,65\u00a0€. После 12-го месяца взнос обычный, по ступени дохода.",
     "< 1 year (tarifa plana ≈ €89/mo)": "Меньше года (tarifa plana ≈ 89\u00a0€/мес.)",
     "1–2 years": "1–2 года",
     "> 2 years": "Больше 2 лет",
@@ -711,9 +712,9 @@ STRINGS = {
     "Effective IRPF rate:": "Эффективная ставка IRPF:",
     "Total tax burden:": "Взносы и налог вместе:",
     "Results are approximate and for educational purposes only. Tax rules change frequently. Consult a gestor or tax advisor for professional advice.": "Расчёт примерный и нужен только для ознакомления. Налоговые правила часто меняются, поэтому за консультацией обратитесь к хестору (gestor) или налоговому консультанту.",
-    "Know a fellow autónomo? Share this calculator.": "Знаете других автономо? Поделитесь калькулятором.",
+    "Know a fellow autónomo? Share this calculator.": "Знаете других autónomos? Поделитесь калькулятором.",
     # calculator-autonomo-amount.html
-    "Assumes {year} rules, an established autónomo (2+ years), individual, living in Madrid, age 35, no dependants. Net revenue means income after business expenses, before Social Security and IRPF.": "Расчёт по правилам {year} года: обычный автономо (не директор компании) со стажем от 2 лет, живёт в Мадриде, 35 лет, без иждивенцев. Прибыль — это доход после расходов на работу, до взносов и IRPF.",
+    "Assumes {year} rules, an established autónomo (2+ years), individual, living in Madrid, age 35, no dependants. Net revenue means income after business expenses, before Social Security and IRPF.": "Расчёт по правилам {year} года: обычный autónomo (не директор компании) со стажем от 2 лет, живёт в Мадриде, 35 лет, без иждивенцев. Прибыль — это доход после расходов на работу, до взносов и IRPF.",
     "Net revenue needed a year": "Нужная прибыль за год",
     "First year, tarifa plana": "Первый год, льготный взнос",
     "You take home": "Вам остаётся",
@@ -894,8 +895,8 @@ STRINGS = {
 
     # --- Calculator links in digests ---
     # STORY_TOOLS anchors ("Calculator:" lines in digests)
-    "Autónomo tax calculator: your quota and IRPF": "Калькулятор налогов автономо: ваш взнос и IRPF",
-    "work out what you'd pay as an autónomo": "посчитайте, сколько вы платили бы как автономо",
+    "Autónomo tax calculator: your quota and IRPF": "Калькулятор налогов autónomo: ваш взнос и IRPF",
+    "work out what you'd pay as an autónomo": "посчитайте, сколько вы платили бы как autónomo",
     "self-employed in Spain: estimate your net income": "работаете на себя в Испании? Посчитайте, сколько останется на руки",
     "Electricity bill calculator: PVPC vs fixed tariffs": "Калькулятор счёта за электричество: PVPC и фиксированные тарифы",
     "check what your electricity bill should be": "проверьте, каким должен быть ваш счёт за свет",
@@ -912,11 +913,11 @@ STRINGS = {
     # story_amount_pages anchors
     "take-home pay on {amount} gross a month": "сколько на руки из {amount} брутто в месяц",
     "net pay on a {amount} gross salary in Spain": "сколько на руки из зарплаты {amount} брутто в Испании",
-    "what an autónomo must bill to take home {amount} a month": "сколько зарабатывать автономо, чтобы получать {amount} в месяц на руки",
-    "autónomo net pay on {amount} a year": "сколько остаётся автономо при {amount} в год",
+    "what an autónomo must bill to take home {amount} a month": "сколько зарабатывать autónomo, чтобы получать {amount} в месяц на руки",
+    "autónomo net pay on {amount} a year": "сколько остаётся autónomo при {amount} в год",
     "rental yield on a {amount} property in Spain": "доходность аренды жилья за {amount} в Испании",
     # Amount pages: heading of the article links where the page has no video
-    "How autónomo tax works": "Как устроены налоги автономо",
+    "How autónomo tax works": "Как устроены налоги autónomo",
 }
 
 # (meta title, meta description) per category, from the keyword map.
@@ -1112,18 +1113,18 @@ def rental_yield_faqs(c):
 def autonomo_copy(c):
     r, year = c["revenue"], c["calc_year"]
     if c["kind"] == "monthly":
-        h1 = f"Автономо: сколько заработать ради {c['target']} в месяц"
-        answer = (f"Чтобы получать {c['target']} в месяц на руки, автономо со стажем от двух лет в Мадриде в {year} году "
+        h1 = f"Autónomo: сколько заработать ради {c['target']} в месяц"
+        answer = (f"Чтобы получать {c['target']} в месяц на руки, autónomo со стажем от двух лет в Мадриде в {year} году "
                   f"нужно около {r} прибыли в год ({c['revenue_month']} в месяц). Из неё вы платите взносы в Seguridad Social "
                   f"({c['quota']} в месяц) и IRPF ({c['irpf']} в год).")
-        description = (f"Чтобы получать {c['target']} в месяц на руки, автономо в Испании нужно около {r} в год после расходов. "
+        description = (f"Чтобы получать {c['target']} в месяц на руки, autónomo в Испании нужно около {r} в год после расходов. "
                        f"Взносы и IRPF за {year} год.")
     else:
-        h1 = f"Автономо, {r} в год: {c['net_month']} в месяц на руки"
-        answer = (f"С прибыли {r} в год у автономо со стажем от двух лет в Мадриде в {year} году остаётся на руки около "
+        h1 = f"Autónomo, {r} в год: {c['net_month']} в месяц на руки"
+        answer = (f"С прибыли {r} в год у autónomo со стажем от двух лет в Мадриде в {year} году остаётся на руки около "
                   f"{c['net_month']} в месяц ({c['net_year']} в год). Взносы в "
                   f"Seguridad Social ({c['quota_year']}) и IRPF ({c['irpf']}) уже вычтены.")
-        description = (f"Доход {r} в год после расходов: автономо в Испании остаётся {c['net_month']} в месяц после взносов и IRPF. "
+        description = (f"Доход {r} в год после расходов: autónomo в Испании остаётся {c['net_month']} в месяц после взносов и IRPF. "
                        f"Расчёт за {year} год.")
     return {"h1": h1, "title": h1, "description": description, "answer": answer,
             "faqs": autonomo_faqs(c)}
@@ -1131,18 +1132,18 @@ def autonomo_copy(c):
 
 def autonomo_faqs(c):
     r, y = c["revenue"], c["calc_year"]
-    region_q = f"В каком регионе автономо с прибылью {r} платит меньше всего?"
+    region_q = f"В каком регионе autónomo с прибылью {r} платит меньше всего?"
     region_a = (f"Самые низкие налоги в Сеуте и Мелилье: с дохода, заработанного там, местные жители платят только 40% IRPF "
                 f"({c['ceuta_net']} на руки в год при прибыли {r}). Среди остальных регионов больше всего остаётся "
                 f"{region_in(c, 'best')} ({c['best_net']}), меньше всего — {region_in(c, 'worst')} ({c['worst_net']}). "
                 f"Разница — {c['spread']} в год. Взносы в Seguridad Social везде одинаковые.")
-    tp_a = (f"Первые 12 месяцев новый автономо платит льготный взнос (tarifa plana) 80 € плюс сбор MEI, всего около 88,65 € "
+    tp_a = (f"Первые 12 месяцев новый autónomo платит льготный взнос (tarifa plana) 80 € плюс сбор MEI, всего около 88,65 € "
             f"в месяц. За год это {c['tp_ss_year']} вместо {c['quota_year']}. С прибыли {r} на руки остаётся около "
             f"{c['tp_net_month']} в месяц вместо {c['net_month']}, то есть на {c['tp_gain_month']} больше. "
             f"После первого года взнос зависит от ступени дохода.")
     if c["kind"] == "monthly":
         return [
-            (f"Сколько должен зарабатывать автономо, чтобы получать {c['target']} в месяц в Испании?",
+            (f"Сколько должен зарабатывать autónomo, чтобы получать {c['target']} в месяц в Испании?",
              f"Около {r} прибыли в год ({c['revenue_month']} в месяц), то есть дохода после расходов на работу, но до "
              f"взносов и IRPF. Из этой суммы вы платите взнос {c['quota']} в месяц (ступень {c['bracket']}) и IRPF "
              f"{c['irpf']} в год. Расчёт по правилам {y} года для Мадрида: стаж от двух лет, без иждивенцев."),
@@ -1158,11 +1159,11 @@ def autonomo_faqs(c):
              "Да. " + region_a),
         ]
     return [
-        (f"Сколько налогов платит автономо в Испании с {r} в год?",
-         f"С прибыли {r} в год автономо со стажем от двух лет в Мадриде платит {c['quota_year']} взносов в "
+        (f"Сколько налогов платит autónomo в Испании с {r} в год?",
+         f"С прибыли {r} в год autónomo со стажем от двух лет в Мадриде платит {c['quota_year']} взносов в "
          f"Seguridad Social ({c['quota']} в месяц, ступень {c['bracket']}) и {c['irpf']} IRPF. Всего {c['burden']}, "
          f"или {c['burden_rate']} прибыли (по правилам {y} года, без иждивенцев, возраст 35 лет)."),
-        (f"Сколько остаётся автономо из {r} в год?",
+        (f"Сколько остаётся autónomo из {r} в год?",
          f"Около {c['net_year']} в год, или {c['net_month']} в месяц, после взносов и IRPF. Здесь {r} — это прибыль, то есть доход "
          f"после расходов на работу, до взносов и IRPF. IRPF считают с {c['irpf_base']}: это прибыль минус "
          f"взносы и минус вычет {c['irpf_deduction']}. Ещё учитывают личный необлагаемый минимум {c['personal_minimum']}."),

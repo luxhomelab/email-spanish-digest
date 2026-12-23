@@ -79,6 +79,7 @@
     <div class="field">
       <label for="f-region">{{ t("Tax region") }} <span class="tip" title="{{ t('Your autonomous community determines the regional half of your IRPF. Each region sets its own tax brackets and rates independently. Madrid is the lowest (top rate ~20.5%), Valencia among the highest (top rate ~29.5%).') }}">?</span></label>
       <select id="f-region">
+{% filter alphabetical %}
        <option value="andalucia">{{ t("Andalusia") }}</option>
        <option value="aragon">{{ t("Aragon") }}</option>
        <option value="asturias">{{ t("Asturias") }}</option>
@@ -96,6 +97,7 @@
        <option value="melilla">{{ t("Melilla") }}</option>
        <option value="murcia">{{ t("Murcia") }}</option>
        <option value="comunidad_valenciana">{{ t("Valencian Community") }}</option>
+{% endfilter %}
       </select>
       <p class="field-note">{{ t("Navarre and the Basque Country use a separate foral tax system and aren't supported yet.") }}</p>
     </div>

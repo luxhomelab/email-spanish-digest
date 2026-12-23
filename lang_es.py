@@ -121,6 +121,7 @@ STRINGS = {
     "No articles yet. Check back soon.": "Todavía no hay artículos. Vuelve pronto.",
     "{n} min read": "{n} min de lectura",
     "By": "Por",
+    "Dmytro Shvechikov": "Dmytro Shvechikov",
     "Founder and Editor": "Fundador y editor",
     "In this guide": "En esta guía",
     "Frequently asked questions": "Preguntas frecuentes",

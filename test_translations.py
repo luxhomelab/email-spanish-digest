@@ -128,17 +128,18 @@ MEDIA_RE = re.compile(r"""podcast\.xml|podcast-player|class="pp-|og:audio|AudioO
 
 def test_no_english_media_or_social_links_where_the_language_opts_out(pages):
     langs = [lang for lang in build.TWIN_LANGS if not build.LANGS[lang].english_media]
-    assert "ru" in langs and "ru" not in build.SOCIALS
-    accounts = [url for by_name in build.SOCIALS.values() for url in by_name.values()]
+    assert "ru" in langs
     for lang in langs:
+        own = build.SOCIALS.get(lang, {}).values()
+        accounts = [url for by_name in build.SOCIALS.values() for url in by_name.values() if url not in own]
         for url, html in pages[lang].items():
             html = re.sub(r'<script type="importmap">.*?</script>', "", html)  # lists every JS module
             # The cookie policy explains YouTube cookies and links its privacy policy.
             found = MEDIA_RE.search(html) if english_path(url) != "/cookies" else None
             assert not found, (url, html[max(0, found.start() - 80):found.end() + 80])
-            assert "on video" not in html and 'class="soc' not in html, url
-            body = re.sub(r"<script\b.*?</script>", "", html, flags=re.S)
-            assert not [a for a in accounts if a in body], url
+            assert "on video" not in html, url
+            assert not [a for a in accounts if a in html], url
+            assert all(f'href="{a}"' in html for a in own), url
 
 
 @by_lang
@@ -226,3 +227,17 @@ def test_new_russian_list_claims_no_audience(pages):
         text = re.sub(r"<[^>]+>", " ", html).replace("\u00a0", " ")
         found = re.search(r"\d[\d ]*\+? (?:подписчик|читател)|получили (?:наши )?читатели|нас читают", text)
         assert not found, (url, found.group(0))
+
+
+@pytest.mark.parametrize("lang", list(build.LANGS))
+def test_region_selects_are_alphabetical_in_the_page_language(pages, lang):
+    for calc, select in (("net-salary", "f-region"), ("autonomo-tax", "f-region"),
+                         ("property-buying-cost", "f-region"), ("rental-yield", "f-regionId")):
+        html = pages[lang][f"{SITE}/{build.LANGS[lang].dir}calculators/{calc}"]
+        options = re.search(rf'<select id="{select}">(.*?)</select>', html, re.S).group(1)
+        labels = re.findall(r"<option[^>]*>([^<]+)", options)
+        assert len(labels) >= 17 and options.count(" selected") == 1
+        assert labels == [re.sub(r"<[^>]+>", "", x).strip() for x in build.alphabetical(options).splitlines()], calc
+    if lang == "ru":
+        assert labels == sorted(labels, key=lambda x: x.casefold().replace("-", " "))
+        assert labels.index("Валенсийское сообщество") < labels.index("Галисия") < labels.index("Сеута") < labels.index("Эстремадура")

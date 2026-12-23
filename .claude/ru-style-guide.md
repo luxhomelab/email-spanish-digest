@@ -9,6 +9,8 @@ Spanish terms.
 - Reader: a Russian-speaking adult who lives in Spain or plans to move. From
   any country: never assume a Russian passport, rubles or "у нас в России".
 - Address: «вы» in lower case. Friendly, plain, concrete. Short sentences.
+- The author's name in Russian: **Дмитрий Швечиков**. Where he speaks himself, write the way
+  people talk: short sentences, everyday words, no office Russian.
 - The site author writes in the first person, masculine ("я покупал"). His own
   Russian is the tone sample: see the property guide in `data/articles_ru/`.
 - Translate meaning, not words. If a Russian speaker would not say it, rewrite
@@ -64,8 +66,8 @@ PVPC, IPC, BOE, AEAT.
 
 | Spanish / English | Russian |
 |---|---|
-| autónomo, self-employed | автономо (не склоняется), самозанятый in explanations |
-| cuota de autónomos | взнос автономо (cuota) |
+| autónomo, self-employed | autónomo / autónomos (in Latin letters) or самозанятый; never «автономо» |
+| cuota de autónomos | взнос autónomo (cuota) |
 | tarifa plana | льготный взнос (tarifa plana) |
 | Seguridad Social, Social Security | социальное страхование (Seguridad Social); взносы в Seguridad Social |
 | IRPF, income tax | подоходный налог (IRPF), then IRPF |
@@ -133,7 +135,7 @@ form is for labels, table heads and buttons.
 | payslip (document) / payslips a year | расчётный листок (nómina) / выплаты: 12 или 14 выплат | |
 | extra payslips, pagas extra | дополнительные выплаты | доп. выплаты |
 | Social Security (what you pay) | взносы в Seguridad Social | Взносы |
-| autónomo quota | взнос автономо (cuota); обычный / льготный взнос (tarifa plana) | Взнос |
+| autónomo quota | взнос autónomo (cuota); обычный / льготный взнос (tarifa plana) | Взнос |
 | MEI levy | сбор MEI | |
 | bracket (SS and IRPF) | ступень | |
 | state / regional part, half | государственная / региональная часть, половина | Гос. / Рег.; not «общая» |
@@ -156,7 +158,7 @@ form is for labels, table heads and buttons.
 | flat / time-of-use tariff | единый тариф / тариф по часам | |
 | punta / llano / valle | пик / полупик / вне пика | valle is not «ночь»: it includes weekends |
 | electricity tax | налог на электричество | not «спецналог» |
-| individual autónomo / company director | обычный автономо / директор своей компании | |
+| individual autónomo / company director | обычный autónomo / директор своей компании | |
 
 ## Files
 

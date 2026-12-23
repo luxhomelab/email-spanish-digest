@@ -140,6 +140,7 @@
       <div class="field">
        <label for="f-region">{{ lbl(t('Where you live'), t('Your tax residence is the region where you spent the most days of the year; it sets the regional half of IRPF. Ceuta and Melilla residents pay 40% of the IRPF.')) }}</label>
        <select id="f-region">
+{% filter alphabetical %}
         <option value="andalucia">{{ t("Andalusia") }}</option>
         <option value="aragon">{{ t("Aragon") }}</option>
         <option value="asturias">{{ t("Asturias") }}</option>
@@ -159,6 +160,7 @@
         <option value="navarra">{{ t("Navarre") }}</option>
         <option value="pais_vasco">{{ t("Basque Country") }}</option>
         <option value="comunidad_valenciana">{{ t("Valencian Community") }}</option>
+{% endfilter %}
        </select>
        <p class="field-note">{{ t("Payslip withholding uses one national table, so it is the same in every region; the regional difference shows up at the Renta. The Basque Country and Navarre are different: they run their own (foral) IRPF and withholding tables, and the Beckham law does not apply there.") }}</p>
       </div>
