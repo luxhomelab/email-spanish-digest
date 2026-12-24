@@ -414,6 +414,7 @@ SOCIALS = {
     },
     "ru": {
         "threads": "https://www.threads.com/@glavnoe_es",
+        "reddit": "https://www.reddit.com/r/SpainDailyRu/",
         "telegram": "https://t.me/Glavnoe_ES",
         "facebook": "https://www.facebook.com/glavnoees",
     },
