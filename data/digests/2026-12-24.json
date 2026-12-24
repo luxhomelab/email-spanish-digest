@@ -1,0 +1,230 @@
+{
+  "items": [
+    {
+      "title": "Income tax revenue heads for record €160 billion",
+      "body": "The Tax Agency collected €150.27 billion in IRPF (personal income tax) from January to November 2026, up 12.7% on a year earlier. More jobs and higher wages drove the rise, but so did tax brackets not generally adjusted for inflation. Total tax revenue reached €332.032 billion, already above all of 2025, despite energy tax cuts.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Catalonia issues first rent cap fines, totalling €720,000",
+      "body": "In its first rent cap penalty on a large landlord, the Catalan government fined the owner and its leasing company €720,000. Rooms in two flats on Barcelona's Santa Madrona street were let at combined prices up to 64% over the legal limit. Tenants were also given seasonal contracts for homes that were their main residence.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/catalunya-impone-primera-multa-720-000-euros-gran-tenedor-incumplido-tope-alquileres_1_13755884.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Next government inherits Sareb's €27.8 billion debt",
+      "body": "Sareb, the \"bad bank\" set up in 2012 to take on toxic assets, is due to enter liquidation in 2027 with about €27.8 billion in state-backed debt. Pedro Sánchez's outgoing government decided to move 40,000 homes to Casa 47, the state housing company. The PP, which hopes to lead the next government, said in 2025 it would close Casa 47.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spain's economy grew 0.7% in third quarter, beating estimate",
+      "body": "GDP rose 0.7% in the third quarter of 2026, one tenth of a point above the earlier estimate, INE (national statistics institute) said on December 23. Household spending grew 0.8%, helped by a strong job market, and exports beat expectations. Annual growth reached 2.7%, up from 2.6% in the second quarter.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bank of Spain to set rate caps on consumer loans",
+      "body": "The Standing Committee of Congress validated a Royal Decree-law on consumer credit on December 22. It leaves maximum interest rates to the Bank of Spain, which will also supervise lenders that were outside its control. Households should get clearer information. The rules come as banks expand consumer lending over Christmas.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/banca-sube-apuesta-credito-consumo-plenas-compras-navidenas-ley-limita-intereses_1_13756887.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP still unsure if Vox will join next government",
+      "body": "The PP still does not know whether Vox will join a government under PP leader Alberto Núñez Feijóo. A programme deal is now expected after January 6. Vox backs Feijóo for prime minister, with a vote likely in the week of January 11 or later. First, King Felipe VI will meet party representatives on December 28 and 29.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Flu cases climb, with peak expected by January 6",
+      "body": "Flu-like illness passed the epidemic threshold for the first time this season in the week of December 14-20. Regions expect a fairly mild wave that peaks between New Year and January 6. Vaccination is recommended for over-60s, children aged 6 to 59 months, pregnant women, people with chronic illness, and health workers, among others.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-12-24/la-gripe-crece-a-las-puertas-de-las-navidades-y-las-comunidades-esperan-alcanzar-el-pico-de-casos-entre-ano-nuevo-y-reyes.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spain records highest monthly births in five years",
+      "body": "Spain registered 29,175 births in October 2026, the highest monthly figure since October 2021, INE estimates show. From January to October there were 270,940 births, 3,896 more than a year earlier but 21.3% below the same period of 2016. Deaths still outnumber births, but the gap narrowed to 93,346 from 98,211.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261223/11715467/espana-registra-octubre-cifra-mensual-nacimientos-mas-alta-cinco-anos.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Donate by December 31 to cut your 2026 tax bill",
+      "body": "Gifts to eligible non-profits made this year count in your 2026 IRPF return. The first €250 carries an 80% deduction. Above that it is 40%, or 45% for recurring gifts to the same organisation that meet the legal rules. A €500 donation gives a €300 deduction. You need a certificate from the organisation.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/donar-antes-diciembre-salirte-mas-barato-puedes-ahorrar-declaracion-renta_7076843_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Companies must meet customer service law by December 28",
+      "body": "The period for companies to adapt to Spain's customer service law ends on December 28. It covers large companies and providers of basic services. They must offer shorter response times, accessible channels, and personal attention. Financial, energy, and telecoms firms were generally better prepared than those with fewer resources.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/legal/2026-12-23/ley-de-atencion-a-la-clientela-estan-las-empresas-realmente-preparadas.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Striking Madrid teachers stage Handmaid's Tale protest in mall",
+      "body": "Dozens of striking teachers dressed as characters from The Handmaid's Tale paraded through a Madrid-region mall on December 22. Their strike, which began on October 14, is the longest in the region's education sector. They want smaller classes and higher pay. The regional government still does not plan to negotiate with the strike committee.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-12-23/profesores-en-huelga-se-manifiestan-en-un-centro-comercial-de-madrid.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "engagement": "It's Nochebuena! What's the star of your Christmas Eve dinner? A) Seafood B) Roast meat C) Just dessert 👇",
+  "subject": "Income tax surge, first rent cap fines and flu peak dates",
+  "threads_hook": "Got a pay rise this year? The Tax Agency noticed. Income tax revenue is heading for a record €160 billion. One reason: tax brackets weren't generally adjusted for inflation, so you can pay more without being any better off.",
+  "variant": "Nothing happened in Spain today. Except this.",
+  "headline": "Nothing happened in Spain today. Except this.",
+  "date": "2026-12-24",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-24T07:02:20.201147+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 563,
+    "items_selected_pass1": 13,
+    "fact_sheets_extracted": 13,
+    "items_after_importance_filter": 13,
+    "items_in_digest": 11
+  },
+  "selection_reasons": {
+    "142": "National politics: the PP admits it doesn't know if Vox will join the government and pushes any pact to after Reyes. Coalition uncertainty shapes the next government's economic and immigration policy.",
+    "27": "The King's investiture consultations on 28-29 December set the timetable for Feijóo's investiture, a key national political milestone.",
+    "92": "Economy: INE revised Q3 GDP up to 0.7%, with household consumption and exports driving growth. Gives context for the economic outlook.",
+    "254": "Taxes: Hacienda expects about €160,000 million from IRPF, a new record, driven by wages and inflation. Directly affects every resident's tax bill.",
+    "327": "Taxes: Tax Agency collections through November already exceed all of 2025, despite the €4,000 million cost of fuel, gas and electricity tax relief.",
+    "56": "Consumer finance: a new law gives the Banco de España control over maximum rates on consumer loans, which affects anyone borrowing for everyday purchases.",
+    "90": "Property: Catalonia imposed its first fine (€720,000) on a large landlord for breaking the rent cap. It sets a precedent for enforcement across rented housing.",
+    "299": "Economy: the PP must take on €27,800 million of Sareb debt and decide the future of state housing company Casa 47, which bears on housing policy.",
+    "291": "Regional news: Madrid's public-school teachers have been on indefinite strike for 71 days, the longest in the sector in the region, disrupting tens of thousands of families.",
+    "266": "Healthcare: flu is rising before Christmas, with a peak expected between New Year and Reyes, and vaccination among over-60s has dropped three points.",
+    "556": "Consumer rights: the new customer service law's adaptation deadline ends on 28 December, so firms must comply and consumers gain new protections.",
+    "412": "Positive news: October had the highest monthly birth count in five years, a good demographic signal for Spain.",
+    "489": "Taxes: Hacienda allows donors to deduct up to 80% of the first €250 given to NGOs. A deadline for the 2026 return that residents can act on before 31 December."
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html",
+      "reason": "National politics: the PP admits it doesn't know if Vox will join the government and pushes any pact to after Reyes. Coalition uncertainty shapes the next government's economic and immigration policy."
+    },
+    {
+      "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+      "reason": "The King's investiture consultations on 28-29 December set the timetable for Feijóo's investiture, a key national political milestone."
+    },
+    {
+      "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
+      "reason": "Economy: INE revised Q3 GDP up to 0.7%, with household consumption and exports driving growth. Gives context for the economic outlook."
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
+      "reason": "Taxes: Hacienda expects about €160,000 million from IRPF, a new record, driven by wages and inflation. Directly affects every resident's tax bill."
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
+      "reason": "Taxes: Tax Agency collections through November already exceed all of 2025, despite the €4,000 million cost of fuel, gas and electricity tax relief."
+    },
+    {
+      "url": "https://www.eldiario.es/economia/banca-sube-apuesta-credito-consumo-plenas-compras-navidenas-ley-limita-intereses_1_13756887.html",
+      "reason": "Consumer finance: a new law gives the Banco de España control over maximum rates on consumer loans, which affects anyone borrowing for everyday purchases."
+    },
+    {
+      "url": "https://www.eldiario.es/catalunya/catalunya-impone-primera-multa-720-000-euros-gran-tenedor-incumplido-tope-alquileres_1_13755884.html",
+      "reason": "Property: Catalonia imposed its first fine (€720,000) on a large landlord for breaking the rent cap. It sets a precedent for enforcement across rented housing."
+    },
+    {
+      "url": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html",
+      "reason": "Economy: the PP must take on €27,800 million of Sareb debt and decide the future of state housing company Casa 47, which bears on housing policy."
+    },
+    {
+      "url": "https://elpais.com/espana/madrid/2026-12-23/profesores-en-huelga-se-manifiestan-en-un-centro-comercial-de-madrid.html",
+      "reason": "Regional news: Madrid's public-school teachers have been on indefinite strike for 71 days, the longest in the sector in the region, disrupting tens of thousands of families."
+    },
+    {
+      "url": "https://elpais.com/sociedad/2026-12-24/la-gripe-crece-a-las-puertas-de-las-navidades-y-las-comunidades-esperan-alcanzar-el-pico-de-casos-entre-ano-nuevo-y-reyes.html",
+      "reason": "Healthcare: flu is rising before Christmas, with a peak expected between New Year and Reyes, and vaccination among over-60s has dropped three points."
+    },
+    {
+      "url": "https://cincodias.elpais.com/legal/2026-12-23/ley-de-atencion-a-la-clientela-estan-las-empresas-realmente-preparadas.html",
+      "reason": "Consumer rights: the new customer service law's adaptation deadline ends on 28 December, so firms must comply and consumers gain new protections."
+    },
+    {
+      "url": "https://www.lavanguardia.com/vida/20261223/11715467/espana-registra-octubre-cifra-mensual-nacimientos-mas-alta-cinco-anos.html",
+      "reason": "Positive news: October had the highest monthly birth count in five years, a good demographic signal for Spain."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/donar-antes-diciembre-salirte-mas-barato-puedes-ahorrar-declaracion-renta_7076843_0.html",
+      "reason": "Taxes: Hacienda allows donors to deduct up to 80% of the first €250 given to NGOs. A deadline for the 2026 return that residents can act on before 31 December."
+    }
+  ]
+}
