@@ -33,7 +33,7 @@ def site(tmp_path, monkeypatch):
     build.register_i18n(env)
     env.globals.update(current_year=2026, asset_version="t", js_version="t", js_importmap="{}", site_url=SITE,
                        analytics_enabled=False, site_socials=[], turnstile_enabled=False, pub_date=build.pub_date,
-                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u-en", "es": "u-es", "ru": "u-ru"})
+                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u-en", "es": "u-es", "ru": "u-ru", "de": "u-de"})
     en = [build.digest_context(_raw(d, "en")) for d in ("2026-10-17", "2026-10-16", "2026-10-15")]
     es = [build.digest_context(_raw(d, "es"), "es") for d in ("2026-10-17", "2026-10-16")]
     en_articles = build.load_articles()

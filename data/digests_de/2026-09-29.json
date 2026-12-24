@@ -1,0 +1,144 @@
+{
+  "date": "2026-09-29",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nichts passiert. Außer das hier.",
+  "engagement": "Wusstest du, dass jede spanische Stromrechnung einen Link und einen QR-Code zu einer Regierungsseite hat, auf der du mit anderen Anbietern vergleichen kannst? A) Wusste ich B) Wusste ich nicht C) Habe jahrelang zu viel gezahlt",
+  "items": [
+    {
+      "title": "Wohnungsdekret verbietet Räumungen bis 2028, Mietangebot sinkt um 20 Prozent",
+      "body": "Der Regierungsentwurf für ein Wohnungsdekret verbietet die Räumung schutzbedürftiger Menschen bis 2028, verschärft die Regeln für befristete Mietverträge und gewährt Steuererleichterungen für Vermieter und Mieter. Laut separaten Daten von Idealista ist das unbefristete Mietangebot seit 2023 um 20 Prozent gesunken, während die Preise um 5,8 Prozent auf über 1.200 Euro für 80 Quadratmeter gestiegen sind.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-decreto-vivienda-prohibe-desahucios-2028-endurece-alquiler-temporal-concede-ayudas-fiscales-20260928185025.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/oferta-pisos-alquiler-cae-un-20-tres-anos-tras-aprobacion-ley-vivienda_7042233_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Leerstehende Zweitwohnungen werden immer über fiktive Einkünfte besteuert",
+      "body": "Ein Beamter des Finanzamts (Hacienda) sagt, dass eine leerstehende Zweitwohnung über die „imputación de rentas inmobiliarias“ erklärt werden muss, auch wenn sie keine Mieteinnahmen bringt. Die Steuer wird auf den Katasterwert berechnet, mit 2 oder 1,1 Prozent. Auch eine Garage oder ein Abstellraum zählt als fiktives Einkommen. Der Hauptwohnsitz ist nicht betroffen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-09-28/roberto-gomez-funcionario-de-hacienda_4433456/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Hypothekenlast der Haushalte nähert sich der 36-Prozent-Grenze der Banco de España",
+      "body": "Spanische Haushalte haben Anfang 2026 knapp über 36 Prozent ihres Nettoeinkommens für Hypothekenraten ausgegeben, so viel wie seit September 2023 nicht mehr. Die Banco de España hält 35 bis 40 Prozent für das Höchstmaß der gesamten Verschuldung. Die durchschnittliche Wohnungshypothek erreichte mit 180.785 Euro einen Rekord.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/esfuerzo-financiero-hogares-limite-recomendado-bde_7042344_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Sprit, Strom und Gas auf höchstem Stand seit 2022 vor Anti-Krisen-Dekret",
+      "body": "Benzin, Strom und Gas kosten so viel wie seit 2022 nicht mehr. Super 95 kostete am Montag 1,952 Euro pro Liter, Diesel 1,942 Euro. 40 Prozent der Tankstellen verkaufen Benzin zu 2 Euro oder mehr. Die Regierung will am Dienstag ein neues Anti-Krisen-Paket beschließen, bevor das aktuelle am Mittwoch ausläuft.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-gasolinas-luz-gas-se-disparan-maximos-desde-2022-presionan-gobierno-para-que-apruebe-un-decreto-anticrisis-ambicioso-este-martes_7042290_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Santander und Caixabank erwarten Zinsen über 3 und 4 Prozent 2027",
+      "body": "Führende Bankmanager rechnen damit, dass die EZB-Zinsen 2027 über 3 und sogar 4 Prozent steigen. Der Santander-Chef sieht Zinsen „vielleicht über 3 Prozent“, bevor sie wieder fallen. Der Caixabank-Chef nennt 4 Prozent „eine hohe, aber vernünftige Spanne“. Das würde die Hypothekenkosten erhöhen und die Renditen auf Sparguthaben verbessern.",
+      "sources": [
+        {
+          "name": "elDiario",
+          "url": "https://www.eldiario.es/economia/banco-santander-ve-tipos-interes-3-2027-preve-comiencen-bajar_1_13542815.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "2027: Rentenerhöhung über 3 Prozent, Durchschnitt über 1.625 Euro",
+      "body": "Prognosen erwarten für 2027 eine Rentenanpassung von rund 3,2 Prozent. Dann läge die durchschnittliche Altersrente über 1.625 Euro im Monat. Das würde die Sozialversicherung um mindestens 7.400 Millionen Euro zusätzlich belasten.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/29/6aba7322e4d4d855368b4583.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "„La bola negra“ startet als zweitbester spanischer Kinostart seit 10 Jahren",
+      "body": "Der Film von Javier Calvo und Javier Ambrossi hat am ersten Wochenende knapp 4,7 Millionen Euro eingespielt, den zweitbesten Kinostart eines spanischen Films seit zehn Jahren. Seit Freitag haben ihn mehr als 610.000 Zuschauer gesehen. Damit liegt er vor Christopher Nolans „La Odisea“.",
+      "sources": [
+        {
+          "name": "elDiario",
+          "url": "https://www.eldiario.es/cultura/cine/bola-negra-logra-segundo-mejor-estreno-cine-espanol-diez-anos-supera-odisea_1_13542678.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "⚠️ Neue DGT-Regeln ab 1. Oktober: Was Autofahrer wissen müssen",
+      "body": "Eine Reform der allgemeinen Verkehrsordnung Spaniens tritt am 1. Oktober in Kraft und bringt neue Sicherheitsregeln für Autofahrende, Motorradfahrende, Radfahrende und E-Scooter-Nutzer. Autos müssen Radfahrende mit mindestens 20 km/h unter dem Tempolimit überholen. Auch Ausrüstung, Ampeln und Rettungsgassen sind neu geregelt.",
+      "sources": [
+        {
+          "name": "elDiario",
+          "url": "https://www.eldiario.es/motor/conductores-ciclistas-motoristas-normas-dgt-entran-vigor-1-octubre_1_13537909.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Regierungsdelegierter in Ceuta tritt nach Massenübertritt im Juli zurück",
+      "body": "Miguel Ángel Pérez Triano ist als Regierungsdelegierter in Ceuta zurückgetreten und hat die Politik verlassen. Er prangert eine Kampagne gegen sich an, nachdem es am 30. und 31. Juli zum Massenübertritt von Migranten kam. Sein Stabschef war bereits zurückgetreten und hatte ihm vorgeworfen, über frühere Warnungen gelogen zu haben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/ceuta/delegado-gobierno-ceuta-dimite-dos-meses-despues-entrada-masiva-deja-politica-he-sufrido-una-campana-acoso_7042153_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Gesundheitsministerium will Abtreibungspille in Primärversorgung bringen",
+      "body": "Gesundheitsministerin Mónica García hat angekündigt, dass die medikamentöse Abtreibung in die Primärversorgung aufgenommen wird, einschließlich Änderungen am technischen Merkblatt zu Mifepriston. Frauen könnten die Methode dann in ihrem örtlichen Gesundheitszentrum statt im Krankenhaus erhalten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ministerio-sanidad-impulsara-que-aborto-farmacologico-pueda-realizarse-atencion-primaria_7042314_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "CNIO findet Angriffspunkt, der Hirnmetastasen verhindern könnte",
+      "body": "CNIO-Forschende haben eine bisher unbekannte verwundbare Phase bei der Entwicklung von Hirnmetastasen entdeckt, die „pausa proliferativa“ genannt wird. Sie testeten drei Medikamente an Tiermodellen. Das eröffnet einen möglichen Weg, Metastasen oder Rückfälle zu verhindern. Die Arbeit ist in Cancer Cell erschienen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/09/28/cnio-identifica-diana-permitir-prevenir-metastasis-cerebral-evitar-recaidas-2055385.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

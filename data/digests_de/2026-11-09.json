@@ -1,0 +1,153 @@
+{
+  "date": "2026-11-09",
+  "lang": "de",
+  "headline": "Ruhiger Tag in Spanien. Dann das hier.",
+  "subject": "Wohnungsabstimmung, Generalstreik am 11. November und Krankengeld",
+  "engagement": "Was ist dir beim Mieten wichtiger? A) Preis B) Stabilität",
+  "items": [
+    {
+      "title": "Wohnungsdekrete müssen am 12. November eine Abstimmung überstehen",
+      "body": "Zwei seit 7. Oktober geltende Wohnungsdekrete stehen am 12. November vor einer Parlamentsabstimmung. Mit der Unterstützung der PNV bekommt das umfassendere Paket eine Mehrheit, wahrscheinlich 35 zu 34. Es enthält einen Räumungsschutz für verletzliche Personen bis 2030 und Mietverlängerungen bis 2028. Das separate Dekret, das Vermieter zu Entschädigungen an Mieter verpflichtet, hat keine Mehrheit.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/congreso-votara-los-decretos-vivienda-proximo-jueves-un-dia-despues-huelga-general_7058733_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Generalstreik am 11. November: Löhne und Rechte",
+      "body": "Die Gewerkschaften haben einen Generalstreik für den 11. November ausgerufen, wegen Löhnen, Wohnkosten und festgefahrener Verhandlungen mit den Arbeitgebern. Beschäftigte dürfen auch dann streiken, ohne Konsequenzen fürchten zu müssen, wenn sie remote arbeiten. Lohnabzüge betreffen den Streiktag sowie anteilige Ruhetags- und Zusatzzahlungen; der Urlaub bleibt unberührt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-dudas-sobre-huelga-general-resueltas-las-represalias-por-hacerla-son-nulas-empresa-tendria-que-indemnizarte_7058725_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Krankengeld im Dezember wird anders berechnet",
+      "body": "Das Königliche Gesetzesdekret 31/2026 vom 20. Oktober gilt für Krankmeldungen ab 1. Dezember. Bei allgemeiner Krankheit oder Unfällen außerhalb der Arbeit wird die Beitragsgrundlage von zwei Monaten vor der Krankmeldung genutzt, nicht die des Vormonats. Die Sätze bleiben gleich: nichts für die Tage 1–3, 60 Prozent für die Tage 4–20 und 75 Prozent ab Tag 21.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/09/seguridad-social-cambiara-calculo-bajas-retrocedera-dos-meses-desde-diciembre-2026-2063410.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "PP will breitere Hypothekenbürgschaften und Mehrwertsteuersenkungen",
+      "body": "Das Wahlprogramm der PP würde die öffentlichen Hypothekenbürgschaften von 35 auf unter 40 Jahre ausweiten, möglicherweise bis 50. Für Erstwohnungen sollen unter 40-Jährige eine Mehrwertsteuer von 4 statt 10 Prozent zahlen. Die Partei verspricht außerdem, die Mietbeschränkungen und Räumungsaussetzungen aufzuheben, falls sie die Wahl am 29. November gewinnt.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-09/el-pp-ampliara-hasta-los-50-anos-de-edad-el-aval-publico-para-pagar-la-entrada-de-una-casa.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Bahnstörungen kosten Einnahmen und Verbindungen nach Andalusien",
+      "body": "Die Hochgeschwindigkeitsbetreiber verloren im ersten Halbjahr 2026 Ticketeinnahmen von 100,67 Millionen Euro, weil Unfälle, Tempobeschränkungen und Zugausfälle den Verkehr störten. Die Regierung kündigte am 3. November an, nach der Wiedereröffnung der Strecke die Zahl der Züge nach Andalusien zu kürzen, bis ein Sicherheitsaudit und eine Modernisierung der Signaltechnik Anfang 2027 abgeschlossen sind.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/08/6aeda249fdddffd7708b4585.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zimmer und Saisonvermietungen dominieren Wohnungsanzeigen",
+      "body": "Eine Studie des Verbraucherschutzministeriums und des CSIC ergab, dass Zimmer und Saisonvermietungen vor dem Wohnungsdekret im Oktober 55,8 Prozent der Mietanzeigen in 53 spanischen Hauptstädten ausmachten. Forscher sagen, Saisonvermietungen hätten Eigentümern geholfen, die üblichen Mieterschutzregeln zu umgehen. Das Dekret verschärft diese Regeln und ist in Kraft, doch die Abstimmung zur Bestätigung findet am 12. November statt.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-09/mas-de-la-mitad-de-la-oferta-de-alquiler-de-vivienda-es-de-habitaciones-y-de-temporada.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Carlos Alcaraz gewinnt seinen ersten Titel bei den Paris Masters",
+      "body": "Die Weltranglistendritte Carlos Alcaraz schlug am 8. November Ben Shelton mit 7-6(5), 7-5 und gewann so seinen ersten Titel bei den Paris Masters. Im Finale wehrte er sechs Breakbälle ab. Es ist sein fünfter Titel in dieser Saison und der erste Paris-Titel für Spanien seit 2012.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/tenis/2026-11-08/alcaraz-un-campeon-sin-fronteras-shelton-a-la-lona-y-paris-ya-en-su-expediente.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Energetische Sanierungen sind weiter steuerlich absetzbar",
+      "body": "Die geltende Steuererleichterung (IRPF) bietet Abzüge von 20 Prozent, 40 Prozent oder bis zu 60 Prozent für qualifizierte energetische Sanierungen. Abzüge für den Hauptwohnsitz sind bis zu 3.000 Euro im Jahr möglich. Um für 2026 abzusetzen, muss der Energieausweis nach der Sanierung bis 31. Dezember registriert werden; ein Energieausweis vor der Sanierung und unbare Zahlungen sind ebenfalls erforderlich.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hasta-3-000-euros-devolucion-renta-aislar-casa-obras-calefaccion-desgravan_7054834_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Hypothekenzinsen steigen, weil Banken bei Krediten zurückhaltender werden",
+      "body": "Der durchschnittliche Hypothekenzins in Spanien erreichte im September 2,99 Prozent, weil die Banken die Preise anhoben und bei der Kreditvergabe wählerischer wurden. Ländliche Sparkassen gewannen Marktanteile, während CaixaBank, Sabadell und Bankinter verloren. Die Wettbewerbsbehörde CNMC prüft, ob sechs große Banken mit Angaben zu künftigen Geschäftsplänen gegen Wettbewerbsregeln verstoßen haben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/bankinter-sabadell-abanca-pierde-cuota-mercado-hipotecas_7058133_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Sánchez verspricht jährliche Mindestlohnerhöhungen und Schutz der Renten",
+      "body": "Ministerpräsident Pedro Sánchez hat bei einer Wahlkampfkundgebung am 8. November in Bilbao jährliche Erhöhungen des SMI (Mindestlohn) und verfassungsrechtlichen Schutz für Rentenerhöhungen versprochen. Außerdem kündigte er verfassungsrechtlichen Schutz für das Recht auf Abtreibung an. Das sind Wahlversprechen vor der Wahl am 29. November, keine umgesetzten Maßnahmen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/euskadi/noticia-sanchez-insiste-blindar-pensiones-subir-smi-pide-votar-masa-llegar-mucho-mas-lejos-20261108133745.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Private Krankenversicherung wächst, Sorgen über Wartezeiten nehmen zu",
+      "body": "Laut Gesundheitsumfrage haben inzwischen 24 Prozent der Spanier eine private Krankenversicherung, 36,4 Prozent mehr als 2023. Ein separater Barómetro Sanitario zeigt, dass 72,7 Prozent die Wartezeiten auf Fachärzte für schlechter halten, 67,6 Prozent sagen dasselbe über diagnostische Untersuchungen. Für manche Haushalte bleiben Alternativen unerschwinglich.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/deterioro-sanidad-publica-dispara-36-seguro-privado_129_13644560.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Überbelegte Wohnungen nehmen in einem Jahrzehnt um 73 Prozent zu",
+      "body": "Ein Bericht der CGT zeigt, dass 9,5 Prozent der Menschen in Spanien in überbelegten Wohnungen leben, ein Anstieg um 73 Prozent in einem Jahrzehnt. Er führt das auf höhere Immobilienpreise und Lebenshaltungskosten zurück. Junge Menschen und Armutsbetroffene sind besonders betroffen; in Katalonien liegt die Überbelegungsquote bei 13,1 Prozent.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/hacinamiento-espana-crece-73-decada-afecta-diez-personas_1_13645188.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ]
+}

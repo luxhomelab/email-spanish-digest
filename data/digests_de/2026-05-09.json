@@ -1,0 +1,68 @@
+{
+  "date": "2026-05-09",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien — 09.05.2026",
+  "engagement": "💬 Falls du dieses Jahr einen „Angstbrief“ (carta del miedo) von Hacienda bekommen hast: Würdest du freiwillig korrigieren oder abwarten?",
+  "items": [
+    {
+      "title": "Ökonom: 870.000 „Beschäftigte“ in Spanien sind eigentlich inaktiv",
+      "body": "Der Ökonom Marc Vidal kritisiert die Beschäftigungsdaten. Laut ihm sind 870.000 Menschen als fijos discontinuos (Saisonbeschäftigte mit unbefristetem Vertrag) gemeldet, die weder arbeiten noch bezahlt werden, aber auch nicht als arbeitslos zählen. Die saisonbereinigte Reihe zeige nur 41.753 Neuanmeldungen, weit weniger als die von der Regierung gefeierten 223.000. Außerdem seien nur 16,8 Prozent der neuen Verträge unbefristete Vollzeitstellen gewesen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/marc-vidal-personas-espana-llevan-meses-cobrar-trabajar-no-cuentan-parados_6968224_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Hacienda verschickt 130.000 „Angstbriefe“ an Steuerzahler",
+      "body": "Die spanische Steuerbehörde (AEAT) verschickt während der aktuellen Renta-Kampagne rund 130.000 Vorsorgebriefe, umgangssprachlich „cartas del miedo“ (Angstbriefe). Die Briefe kommen in zwei Wellen im Mai und Juni und sollen es ermöglichen, Fehler freiwillig zu korrigieren, bevor Strafen drohen. Diese reichen von 50 bis 150 Prozent der nicht gezahlten Steuer. Im vergangenen Jahr haben über 45.000 Menschen ihre Erklärung nach einem solchen Schreiben berichtigt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/08/hacienda-enviara-unas-130-000-cartas-preventivas-los-contribuyentes-que-hayan-hecho-esto-declaracion-renta-2018548.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "EU lockert Regeln für Airlines, um Massenstreichungen zu vermeiden",
+      "body": "Die Europäische Kommission hat Ausnahmeregeln beschlossen, die den Luftverkehr vorübergehend lockern, damit Flüge nicht gestrichen und Routen nicht geschlossen werden müssen. Grund ist ein möglicher Kerosinmangel durch die Krise im Nahen Osten. Die Leitlinien stellen klar, welche Entschädigungsansprüche Passagiere haben, und verbieten Airlines, bereits verkaufte Tickets wegen höherer Treibstoffkosten teurer zu machen. Die doppelte Blockade der Straße von Hormus betrifft 40 Prozent des weltweiten Kerosins. Die IEA warnt, dass die EU ab Ende Mai Versorgungsprobleme bekommen könnte, wenn der Konflikt andauert.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-08/bruselas-flexibiliza-las-normas-del-sector-aereo-vuelos_4352137/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Möglicher Hantavirus-Fall bei einer Frau aus Alicante",
+      "body": "Die spanischen Gesundheitsbehörden haben einen möglichen Hantavirus-Fall bei einer Frau aus Alicante festgestellt. Sie war im selben Flug wie ein Passagier, der später in Johannesburg starb. Die Frau ist zu Hause isoliert und wurde ins Krankenhaus gebracht, bis die PCR-Testergebnisse vorliegen. Das europäische Frühwarnsystem hat Spanien zwei weitere Personen aus dem Flug gemeldet, die ins Land reisen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/mujer-aislada-espana-sintomas-hantavirus-pasar-ahora_1_13206674.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Aznar gegen Vox: „Wer macht die Arbeit der Einwanderer, wenn wir sie ausweisen?“",
+      "body": "Der frühere Ministerpräsident José María Aznar kritisiert Forderungen nach massenhaften Abschiebungen. Spanien brauche Einwanderer als Arbeitskräfte, weil die einheimische Bevölkerung schrumpft. Er betont den Wert legaler Einwanderung, besonders aus Lateinamerika, wegen der gemeinsamen Sprache und Kultur. Vor Einwanderung aus anderen Regionen warnt er und verweist auf Integrationsprobleme in Katalonien.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/aznar-se-lanza-contra-vox-los-que-piden-expulsion-masiva-deberan-explicar-quien-hara-trabajo-los-inmigrantes_6968163_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    }
+  ]
+}

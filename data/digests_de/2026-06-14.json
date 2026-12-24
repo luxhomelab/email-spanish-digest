@@ -1,0 +1,84 @@
+{
+  "date": "2026-06-14",
+  "lang": "de",
+  "headline": "Die wichtigsten Nachrichten aus Spanien heute",
+  "engagement": "Madrid kostet jetzt 4.075 Euro pro Quadratmeter. Ist der Kauf einer Wohnung in Spanien für dich inzwischen völlig außer Reichweite? 🏠",
+  "items": [
+    {
+      "title": "Immobilienpreise auf Rekordhoch, während Coliving boomt",
+      "body": "Die Immobilienpreise in neun spanischen Regionen haben im 1. Quartal 2026 die Rekorde aus der Blasenzeit übertroffen. Madrid führt mit 4.075 Euro pro Quadratmeter und einem Plus von 16,4 Prozent, gefolgt von den Balearen und dem Baskenland. Investmentfonds wollen das Coliving und flexible Wohnen auf 38.000 Einheiten verdoppeln. Damit umgehen sie die Mietpreisbremse des Wohnungsgesetzes. Diese unregulierten saisonalen Mieten richten sich an Gutverdiener und digitale Nomaden, Zimmer kosten bis zu 900 Euro. Das verengt die bezahlbaren Wohnmöglichkeiten in den Stadtzentren weiter.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-sigue-subiendo-bate-record-burbuja-inmobiliaria-varias-provincias_6982910_0.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/boom-coliving-flex-living-anglicismos-fondos-esquivar-ley-vivienda-habitaciones-900-euros_1_13297214.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "EU-Migrationspakt verschärft Grenzkontrollen",
+      "body": "Der EU-Migrations- und Asylpakt ist am 12. Juni in Kraft getreten. Er bringt strengere Grenzkontrollen und schnellere Abschiebungen in der ganzen EU. Die Vereinbarung sieht vor, Rückführungszentren nach italienischem Vorbild einzurichten, um die Ausweisung irregulärer Migranten zu beschleunigen. EU-Kommissar Brunner kritisierte im Zuge der Neuausrichtung die massenhafte Regularisierung von Migranten in Spanien. Die EU-weite Verschärfung deutet auf ein strengeres Einwanderungsklima hin, das sich später auf Visa und Aufenthaltsvorschriften auswirken könnte.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/06/13/6a2c166ae85ece04078b456f.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Kündigung wegen schwacher Leistung führt zu Entschädigung",
+      "body": "Firmen in Spanien stoßen beim Versuch, Beschäftigte wegen angeblich schwacher Leistung zu entlassen, auf große rechtliche Hürden. Der Arbeitsrechtler Juanma Lorente erklärt, dass sich eine Kündigung wegen mangelnder Produktivität vor Gericht schwer beweisen lässt. Oft wird sie als unfair eingestuft. Erklärt ein Richter die Kündigung für unwirksam, haben Beschäftigte Anspruch auf eine erhebliche Entschädigung, besonders bei langer Betriebszugehörigkeit. Wer eine solche Kündigung erhält, sollte sich anwaltlich beraten lassen, statt sie einfach hinzunehmen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/juanma-lorente-abogado-laboralista-revela-despido-favorece-trabajadores-normal-consigas-indemnizacion_6981766_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanische Regierung lehnt valencianisches Wohnungsgesetz ab, das Einheimische bevorzugt",
+      "body": "Das spanische Wohnungsministerium hat formell Einwände gegen einen Gesetzentwurf der Region Valencia erhoben. Der Entwurf bevorzugt Einheimische bei bezahlbarem Wohnraum. Er führt das Kriterium einer „durchgehenden territorialen Verbindung“ für öffentlich-private Wohnprojekte ein. Das Ministerium hält dies für möglicherweise verfassungswidrig. Auslöser sind Vorfälle in Alicante bei der Vergabe geschützter Wohnungen. Der Entwurf braucht die Unterstützung von Vox, um beschlossen zu werden. Träte er in Kraft, könnte er ausländischen Einwohnern den Zugang zu subventionierten Wohnungen in der Region erschweren.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/gobierno-alega-ley-vivienda-protegida-perez-llorca-alentar-prioridad-nacional-encubierta_1_13298420.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Anwalt erinnert an Entschädigungsrechte bei Flugverspätungen",
+      "body": "Flugpassagiere übersehen oft ihr Recht auf Entschädigung bei Flugstörungen nach der EU-Verordnung 261/2004. Der Anwalt Xavi Abat betont, dass Reisende Entschädigung für Verspätungen über drei Stunden, Annullierungen oder verweigerte Beförderung wegen Überbuchung verlangen können. Trotz dieser klaren Rechte kennen viele Passagiere das Verfahren nicht. Ausländische Einwohner, die häufig fliegen, sollten nach jeder größeren Störung ihren Anspruch prüfen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-14/xavi-abat-abogado-vuelo-retrasado-cancelado-derecho-indemnizacion-1qrt_4372242/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Wirt von La Gilda del Norte legt Berufung gegen Verurteilung wegen Verletzung von Arbeitnehmerrechten ein",
+      "body": "Der Besitzer des Bilbaoer Restaurants La Gilda del Norte hat Berufung gegen seine strafrechtliche Verurteilung eingelegt. Er war wegen Verstößen gegen die Arbeitsrechte ausländischer Beschäftigter verurteilt worden, und zwar im April durch die Audiencia Provincial de Bizkaia. Sein Anwalt plädiert auf Freispruch, mit dem Argument der Doppelbestrafung. Der Besitzer habe bereits verwaltungsrechtliche Sanktionen akzeptiert und die Bußgelder der Arbeitsaufsicht bezahlt. Deshalb sei eine strafrechtliche Verurteilung ausgeschlossen. Der Fall zeigt, wie konsequent der Schutz schutzbedürftiger Beschäftigter durchgesetzt wird.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/euskadi/dueno-gilda-norte-recurre-sentencia-le-condeno-vulnerar-derechos-laborales-extranjeros_1_13298274.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

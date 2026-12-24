@@ -1,0 +1,164 @@
+{
+  "date": "2026-09-12",
+  "lang": "de",
+  "headline": "Spanien hatte einen gewöhnlichen Tag. Meistens.",
+  "engagement": "Hat deine Eigentümergemeinschaft in Spanien schon versucht, Kurzzeitvermietungen zu blockieren oder mit Aufschlägen zu belegen?",
+  "items": [
+    {
+      "title": "Ab 2027 neuer Abzug vom Lohn für alle Beschäftigten in Spanien",
+      "body": "Der MEI-Rentenmechanismus steigt ab dem 1. Januar 2027 auf 1 Prozent. Beschäftigte zahlen 0,17 Prozent ihres Bruttogehalts, nach 0,15 Prozent im Jahr 2026, Arbeitgeber 0,83 Prozent. Die Erhöhung trifft alle Beschäftigten ohne Ausnahmen nach Gehaltshöhe. Wer zum Beispiel 25.000 Euro brutto verdient, zahlt in diesem Jahr etwa 37,50 Euro.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/12/confirmado-boe-todas-las-nominas-espana-tendran-un-nuevo-recorte-desde-1-enero-2027-2046052.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Kurzzeitvermietung braucht jetzt Zustimmung der Eigentümergemeinschaft",
+      "body": "Das spanische Wohnungseigentumsgesetz, das seit April 2025 in Kraft ist, verlangt jetzt die Zustimmung der Eigentümergemeinschaft für Kurzzeit- oder gewerbliche Vermietungen. Die Zustimmung braucht eine Dreifünftel-Mehrheit sowohl bei den Eigentümern als auch bei den Anteilen, also sechs von zehn Eigentümern. Gemeinschaften können die Vermietung ablehnen, eine Sonderumlage verlangen oder die Hausgelder um bis zu 20 Prozent erhöhen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-09-11/ley-propiedad-horizontal-alquiler-temporal-no-residencial-1qrt_4421123/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "EZB-Zinserhöhung verschärft den Kampf um spanische Sparer",
+      "body": "Nach der zweiten Zinserhöhung der Europäischen Zentralbank in diesem Jahr werben Banken stärker um Einlagen. Neobanken wie ING, MyInvestor und Trade Republic bieten auf ihre Hauptprodukte 3 Prozent, während große Banken auf Investmentfonds, Renten und Gehaltskonten setzen. Variabel verzinste Hypotheken werden teurer.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/subida-tipos-acelera-pelea-bancos-captar-depositos-ahorro-cuentas-remuneradas_1_13503689.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ärzte rufen ab 28. Oktober zu unbefristetem landesweitem Streik auf",
+      "body": "Die Ärztegewerkschaften haben einen unbefristeten landesweiten Streik ab dem 28. Oktober ausgerufen. Sie wollen damit das Rahmengesetz (Estatuto Marco) ablehnen und ein eigenes Statut für Ärzte fordern. Die Gewerkschaften CESM, SMA, Metges de Catalunya, AMYTS, SME und O’MEGA kündigten die Aktion 10 Tage nach der Billigung des Gesetzes durch den Ministerrat an. Patienten müssen mit Verzögerungen bei Terminen und in der Krankenhausversorgung rechnen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.infosalus.com/actualidad/noticia-medicos-iran-huelga-indefinida-todo-pais-28-octubre-exigir-estatuto-marco-propio-20260911120453.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Minderjährige Migranten klagen über illegale Abschiebungen aus Ceuta",
+      "body": "Drei unbegleitete minderjährige Migranten sagen, Spanien habe sie zwangsweise nach Marokko zurückgeführt, ohne das im Ausländergesetz (Ley de Extranjería) vorgeschriebene Verfahren anzuwenden. Sie kamen beim Massenandrang Ende August nach Ceuta. Videos und Bilder, die elDiario.es vorliegen, zeigen nächtliche Einsätze an der Grenze Tarajal, an denen Beamte der Guardia Civil beteiligt waren.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/menores-migrantes-denuncian-expulsion-ilegal-ceuta-marruecos-dijimos-ninos-no-importo_1_13504224.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Tankstellen fordern dringend Rückkehr der Rabatte",
+      "body": "Tankstellen warnen, dass die Preise ab 1. Oktober stark steigen, wenn die Regierung die Steuerrabatte auf Kraftstoff nicht wieder einführt. Brent-Öl liegt bei rund 105 Dollar pro Barrel. Mit dem Ende des Rabatts von 20 Cent würde Benzin um 6,05 Cent pro Liter teurer, Diesel um 24,2 Cent. CEEES sagt, die Lage bedrohe kleine und mittlere Unternehmen sowie Selbstständige (Autónomos).",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/11/energia-gasolineras-exigen-gobierno-regreso-urgente-descuentos-carburantes-2051145.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien fördert 2.425 bezahlbare Mietwohnungen",
+      "body": "Die Regierung plant ein Dekret, mit dem bis zu 201,7 Millionen Euro an private Betreiber fließen sollen, um im Rahmen des Programms Casa 47 2.425 bezahlbare Mietwohnungen auf öffentlichem Land zu bauen. Der Staat stellt Land und Mittel bereit, damit Unternehmen die Mietwohnungen bauen und verwalten können. Der durchschnittliche Zuschuss liegt bei rund 83.000 Euro pro Wohnung, verteilt auf 29 Projekte.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-subvencionara-200-millones-sector-privado-construir-2-425-pisos-casa-47-suelo-publico_1_13503954.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Mehr als 30 Verfahren wegen sexueller Übergriffe in Ceuta eröffnet",
+      "body": "Die Staatsanwaltschaft meldet mehr als 30 Verfahren wegen sexueller Übergriffe auf migrantische Frauen in Ceuta seit dem Massenandrang am 30. Juli. In 40 Prozent der Fälle waren die Opfer unbegleitete Minderjährige. Die Regierung hat 500 Plätze auf dem Festland bereitgestellt, um die Verlegung minderjähriger Migranten zu beschleunigen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/migracion/noticia-fiscalia-cifra-mas-30-procedimientos-abiertos-agresion-sexual-mujeres-migrantes-ceuta-20260911175643.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ryanair warnt: Flüge werden teurer, weil der Ölpreis stark steigt",
+      "body": "Ryanair-Chef Michael O’Leary warnt, dass Ticketpreise steigen könnten, wenn die Ölpreise hoch bleiben, nachdem der Gewinn der Airline um 34 Prozent gesunken ist. Brent erreichte 108 Dollar und handelt nahe 105 Dollar, einige Experten warnen vor 119,40 Dollar. Ryanair hat Treibstoff für 2027 zu 67 Dollar pro Barrel abgesichert und 15 Prozent des Bedarfs für 2028 zu 85 Dollar gedeckt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ryanair-anticipa-vuelos-mas-caros-por-aumento-precio-petroleo-segun-michael-leary_7035601_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ayuso will Ausweitung des Wählerverzeichnisses für Enkelgesetz-Wähler anfechten",
+      "body": "Die Regierung der Region Madrid unter Isabel Díaz Ayuso will bei der Zentralen Wahlkommission (JEC) Einwände einreichen, um Wähler mit „stärkeren Bindungen“ aus dem CERA-Wählerverzeichnis auszuschließen. Sie will die Ausweitung nur auf Auslandswähler beschränken, deren letzter Wohnsitz in Madrid lag. Der Schritt folgt auf die Aussetzung des Verzeichnisses durch das Oberste Gericht für Personen, die nach dem Enkelgesetz die Staatsangehörigkeit erhalten haben.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-09-11/ayuso-jec-residencia-censo-electoral-1tps_4422200/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "45.000 bei Unabhängigkeitsmarsch zur Diada in Barcelona",
+      "body": "Laut der Stadtpolizei Guardia Urbana zogen an der Diada rund 45.000 Menschen durch Barcelona. Der Marsch wurde von der ANC und weiteren für die Unabhängigkeit eintretenden Gruppen organisiert. Die Veranstalter nennen eine Zahl über 100.000. Separate Märsche in Girona zogen 15.000 und in Amposta 13.000 Menschen an, mit Parolen wie „Independència“.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-45000-personas-manifestacion-independentista-barcelona-guardia-urbana-20260911185059.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Strom-Regel für Rechenzentren sorgt für Streit in der Industrie",
+      "body": "Ein Dekretentwurf, nach dem neue Erneuerbare-Anlagen 80 Prozent des Stroms der Rechenzentren liefern sollen, stößt auf Kritik aus Erneuerbaren- und Industriebranche. Verbände der Erneuerbaren nennen die gleichzeitige Liefervorgabe nicht umsetzbar. Industrievertreter sagen, sie könne die Projektkosten verdoppeln. Rechenzentren warnen, Projekte könnten in andere Länder abwandern.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/como-alimentar-electricidad-los-voraces-centros-datos-aagesen-ultima-una-norma-que-enfrenta-con-industria-renovables_7035628_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Neues Zink-Luft-Batteriedesign steigert die Leistung um 80 Prozent",
+      "body": "Forschende des ICMAB-CSIC haben eine neue Architektur für Zink-Luft-Batterien entwickelt, die die verfügbare Leistung um bis zu 80 Prozent erhöht. Der Schlüssel ist eine physische Neuordnung des inneren Zellraums, ohne Änderung der chemischen Zusammensetzung. Das Design verzichtet auf knappe Materialien und nutzt reichlich vorhandenes Zink und Sauerstoff aus der Luft.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/manera-disenar-baterias-futuro-potencia-materiales-abundantes-pm_1_13502217.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

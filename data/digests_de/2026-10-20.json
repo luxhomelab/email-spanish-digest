@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-20",
+  "lang": "de",
+  "headline": "Das Spanien-Update, das du wirklich brauchst",
+  "engagement": "Was sollte Spanien mehr bauen? A) Mietwohnungen B) Einstiegswohnungen C) Beides",
+  "items": [
+    {
+      "title": "Sturm Adam bringt tödliche Überschwemmungen und Ausgangssperren",
+      "body": "Sturm Adam hat vier Menschen das Leben gekostet und Hunderte Rettungseinsätze ausgelöst. Am 19. Oktober ordneten die Behörden in 145 Gemeinden der Provinzen Valencia und Alicante an, in den Häusern zu bleiben. Militärische Einsatzkräfte unterstützten die Rettungen, als die Überschwemmungen die lokalen Dienste überforderten; auch auf den Balearen wurden Straßen und Stromversorgung gestört.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-adam-ceba-valenciana-muertos-deja-cortes-luz-carreteras-cortadas-baleares-20261019153410.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Hinterbliebenenrente soll mehr unverheiratete Paare einschließen",
+      "body": "Die Regierung will ein Dekret zur Hinterbliebenenrente am 20. Oktober dem Kabinett vorlegen. Es würde unverheiratete Paare mit Kindern nach zwei Jahren nachgewiesenem Zusammenleben einschließen. Der ständige Ausschuss des Parlaments müsste es anschließend bestätigen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-19/las-parejas-con-hijos-tendran-derecho-a-la-pension-de-viudedad-si-acreditan-dos-anos-de-convivencia.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Verifactu-Einführung auf Oktober 2028 verschoben",
+      "body": "Eine zweite Verzögerung bei Verifactu wurde angekündigt: Der Start wird vom Januar 2027 auf Oktober 2028 verschoben. Das System würde Unternehmen verpflichten, Rechnungen sofort an die Steuerbehörde zu senden. Die Verschiebung gibt Firmen mehr Zeit, Hardware und Software zu kaufen, hat aber jene verärgert, die bereits investiert haben.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/20/entre-alivio-enfado-segunda-prorroga-facturas-verifactu-se-esta-premiando-defraudador-2060760.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "PP-Chef verspricht Wohnungen, Renten und Steuersenkungen",
+      "body": "Der PP-Vorsitzende und Spitzenkandidat für das Amt des Regierungschefs, Alberto Núñez Feijóo, hat vor der Wahl am 29. November ein Wahlprogramm mit 12 Punkten unterzeichnet. Seine Versprechen umfassen eine Million neue Wohnungen, Rentenerhöhungen, niedrigere Steuern und Änderungen bei der Einwanderungspolitik. Dabei handelt es sich um Wahlkampfzusagen, nicht um geltende Maßnahmen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-da-palabra-cumplir-docena-promesas-vivienda-pensiones-inmigracion-no-voy-fallar-20261019125258.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sánchez verspricht jährliche Mindestlohnerhöhungen bei Wiederwahl",
+      "body": "Ministerpräsident Pedro Sánchez hat zugesagt, den SMI (Mindestlohn) jedes Jahr anzuheben, in dem er nach der Wahl am 29. November regiert. Außerdem versprach er vier weitere Jahre Rentenerhöhungen. Höhere Löhne würden helfen, das öffentliche Rentensystem solvent zu halten, argumentierte er.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-se-compromete-subir-salario-minimo-cada-ano-si-gobierna-pide-una-mayoria-mas-amplia-que-2023_7050735_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Richter bestätigt Aufhebung der Haftbefehle gegen katalanische Führungsfiguren",
+      "body": "Der Richter am Obersten Gericht Pablo Llarena hat die Aufhebung der Haftbefehle gegen den früheren katalanischen Präsidenten Carles Puigdemont und zwei frühere Regionalminister bestätigt. Er sagte, die Rechtsprechung des Verfassungsgerichts müsse angewandt werden, auch wenn er anderer Meinung sei. Die Strafkammer des Obersten Gerichts muss über die Amnestie für Puigdemont entscheiden. Gegen die Anordnung kann noch Berufung eingelegt werden.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261020/11663030/llarena-comparte-criterio-tc-asume-definitivamente-amnistia.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Warteliste für Pflegeleistungen erreicht Rekordtief",
+      "body": "Die Regierung sagt, die Warteliste für Pflegeleistungen sei im Jahresvergleich um 22,7 Prozent auf 134.734 Personen am 30. September gesunken. Die Zählung umfasst nur Personen, die länger als sechs Monate warten. Die durchschnittliche Bearbeitungszeit ist 48 Tage kürzer als vor einem Jahr.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/lista-espera-dependencia-se-ha-reducido-casi-un-23-ultimo-ano-segun-gobierno_7050634_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Arbeitgeber planen rechtliche Anfechtung des Wohnungsstreiks",
+      "body": "Der Arbeitgeberverband CEOE plant, den Generalstreik am 11. November gerichtlich anzufechten, mit dem Argument, es fehle ein arbeitsbezogener Anlass. Der Vorstand soll am 21. Oktober darüber beraten. Die Gewerkschaften haben den Wohnungsstreik am 19. Oktober angemeldet.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-19/los-sindicatos-registran-el-paro-por-la-vivienda-del-11-n-esta-huelga-general-es-de-la-calle.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-19/ceoe-impugnara-la-huelga-general-del-11n_4448113/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Wohnkosten treiben 770.000 Beschäftigte in die Armut",
+      "body": "Wohnkosten treiben laut Oxfam Intermón 770.000 Beschäftigte in die Armut. Wenn Miete oder Hypothekenzahlungen vom Einkommen abgezogen werden, liegt die Armutsquote der Erwerbstätigen bei 15,49 Prozent, also rund drei Millionen Beschäftigte.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-10-20/el-coste-de-la-vivienda-empuja-a-770000-trabajadores-a-la-pobreza-segun-oxfam-intermon.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Umfrage: Rechte knapp unter der Senats-Supermehrheit",
+      "body": "Eine Umfrage von Sigma Dos für El Mundo prognostiziert nach der Wahl am 29. November eine Senatsmehrheit für PP, Vox und UPN, aber mindestens sechs Sitze unter den 161, die für Ernennungen zum Verfassungsgericht nötig sind. Würden sie getrennt antreten, käme die PP auf 125 bis 130 Sitze und Vox auf 15 bis 22. Eine absolute Mehrheit erfordert 134 Sitze.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2026/10/19/6ad65700fc6c837b168b4590.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Bürger nach dem Enkelgesetz will bei der Wahl abstimmen",
+      "body": "Ein Mann, der die spanische Staatsbürgerschaft nach dem Enkelgesetz erhalten hat, hat das Verfassungsgericht gebeten, ihm die Stimmabgabe am 29. November zu erlauben. Er will sich der Berufung des Ombudsmanns anschließen und die Aussetzung durch das Oberste Gericht aufheben lassen. Der Fall ist anhängig, die Aussetzung bleibt in Kraft.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-10-20/un-nacionalizado-por-la-ley-de-nietos-acude-al-constitucional-para-poder-votar-el-29-n.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Autohersteller warnen vor Lücke bei der E-Auto-Förderung",
+      "body": "Autohersteller warnen, dass die Wahl die Kaufförderung für Elektroautos Anfang 2027 verzögern könnte. Das Programm Auto+ läuft bis zum 31. Dezember 2026 und hat 71 Prozent seiner Mittel verbraucht. Die Branche befürchtet eine Lücke bei den Anreizen in der ersten Jahreshälfte 2027.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-20/las-marcas-de-coches-temen-un-nuevo-paron-en-las-ayudas-al-electrico-por-las-elecciones-ya-se-consumio-el-71-de-los-fondos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gehaltsboni der Banken sind an lange Bindungen geknüpft",
+      "body": "Banken bieten bis zu 750 Euro für Kunden, die ihr Gehalt dorthin verlegen. Die Bindungsfristen laufen von 12 bis 48 Monate, und wer früher geht, muss einen anteiligen Teil des Bonus zurückzahlen. Viele Angebote verlangen außerdem Bizum, Rechnungszahlungen oder Kartennutzung.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/empresas/banca/2026/10/20/6ad5f04b468aebea578b4595.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

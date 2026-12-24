@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-12",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nicht viel passiert. Nur das hier.",
+  "subject": "Termine für die Einkommensteuer, Gespräche von PP und Vox, Wohnen in Andalusien",
+  "engagement": "Die Einkommensteuererklärung läuft vom 6. April bis 30. Juni 2027. Wer macht deine Erklärung? A) Ich selbst B) Ein Gestor C) Nicht nötig 👇",
+  "items": [
+    {
+      "title": "Einkommensteuererklärung für 2026 ab dem 6. April 2027 möglich",
+      "body": "Das Finanzamt nimmt die IRPF-Erklärungen (Einkommensteuer) für 2026 vom 6. April bis 30. Juni 2027 online und über seine App entgegen. Telefonische Hilfe gibt es ab 5. Mai, persönliche Hilfe ab 1. Juni. Beschäftigte müssen eine Erklärung abgeben, wenn sie bei einem Arbeitgeber über 22.000 Euro brutto verdient haben, oder über 15.876 Euro bei zwei oder mehr Arbeitgebern, wenn die weiteren mehr als 1.500 Euro im Jahr gezahlt haben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-confirma-inicio-campana-renta-fecha-presentar-declaracion_7072352_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "PP-Vox-Koalitionsgespräche: Steuern, Ministerien und Renten",
+      "body": "PP-Chef Alberto Núñez Feijóo und Vox-Chef Santiago Abascal haben nach der Wahl vom 29. November am 3. Dezember Koalitionsgespräche aufgenommen. Feijóo will Vox im Kabinett und verspricht eine Null-Mehrwertsteuer auf Grundnahrungsmittel sowie Kürzungen der Einkommensteuer, wenn die öffentlichen Finanzen es erlauben. Die neuen Renteregeln nach geltendem Recht, darunter das Rentenalter 67 für viele, gelten ab 1. Januar 2027.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/12/propuestas-pp-vox-sobre-pensiones-cambiara-nuevo-gobierno-2075178.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-12/bajar-impuestos-o-controlar-el-deficit-y-otros-dilemas-de-la-coalicion-en-ciernes-de-pp-y-vox.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Parlament Andalusiens fordert Einschränkungen für ausländische Käufer",
+      "body": "Das Parlament Andalusiens hat 35 Wohnungsresolutionen mit Stimmen von PP und Vox verabschiedet. Sie fordern die Regionalregierung auf, abschreckende Steuern für ausländische Käufer und Spekulationsfonds zu prüfen. Für den Kauf geschützter Wohnungen sollen mindestens 10 Jahre Empadronamiento (Meldung im Gemeinderegister) nötig sein, für Sozialmieten fünf. Die Resolutionen sind Aufforderungen zum Handeln, kein Gesetz.",
+      "sources": [
+        {
+          "name": "Sur",
+          "url": "https://www.diariosur.es/andalucia/acuerdo-vivienda-pp-vox-quiere-poner-freno-20261211123733-nt.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "EZB wird am 17. Dezember wohl erneut die Zinsen erhöhen",
+      "body": "Eine Analyse von El País sagt, die Europäische Zentralbank wird am Donnerstag, 17. Dezember, sehr wahrscheinlich die Zinsen erneut anheben und danach wohl pausieren. Pablo Hernández de Cos, der Christine Lagarde nachfolgt, unterstützt gelegentliche Erhöhungen, weil die energiegetriebene Inflation nach dem Angriff auf den Iran die Löhne nicht gestiegen ist. Lagardes letzte Sitzung ist am 4. Februar.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Finanzamt kann volles Konto über dem Mindestlohn pfänden",
+      "body": "Das Finanzamt kann das gesamte Bankguthaben eines Schuldners pfänden, wenn das Geld nur aus Einkommen über dem SMI (Mindestlohn) stammt. Lohn und Renten bleiben bis zum SMI geschützt, der ab 1. Januar 2027 auf 1.286 Euro brutto im Monat steigt. Darüber können Stufen von 30 bis 90 Prozent gepfändet werden. Familienhilfen sind nicht geschützt, Arbeitslosengeld dagegen schon.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/11/hacienda-retirara-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Puigdemont kehrt nach Katalonien zurück, Prioritäten verschieben sich",
+      "body": "Der Junts-Chef Carles Puigdemont kehrt am 12. Dezember aus Brüssel nach Katalonien zurück, nachdem die Verfahren gegen Anführer der Unabhängigkeitsbewegung eingestellt wurden. Junts fiel am 29. November auf fünf Sitze, und die Unterstützung für die Unabhängigkeit sank von 48,7 auf 43 Prozent. Wohnen (30 Prozent) und Einwanderung (11 Prozent) sind inzwischen die größten Sorgen der Katalanen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Drei spanische Dörfer als UN-Tourismusdörfer ausgezeichnet",
+      "body": "UN Tourism hat Baños de Montemayor (Cáceres), Estella-Lizarra (Navarra) und Garachico (Teneriffa) in seine Liste der besten Tourismusdörfer 2026 aufgenommen. Die Liste umfasst 49 Dörfer in 26 Ländern, ausgewählt aus 268 Bewerbungen. Estella-Lizarra ist die Hauptstadt des Jakobswegs in Navarra und für schwarze Trüffel bekannt, während Garachico sich nach einem Ausbruch im Jahr 1706 wieder aufgebaut hat.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/elviajero/2026-12-12/tres-pueblos-espanoles-entre-los-mejores-destinos-rurales-sostenibles-elegidos-por-la-onu.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "EU einigt sich auf höhere Mindeststeuern für Tabak und Vapes",
+      "body": "Die EU-Staaten haben sich am 11. Dezember auf höhere Mindeststeuern für Tabak geeinigt, nachdem Malta sein Veto aufgegeben hat. Von 2028 bis 2032 steigt der Mindestbetrag für Zigaretten von 90 auf mindestens 200 Euro pro 1.000 Stück. Liquids für E-Zigaretten werden ab 2032 mit 36 Cent pro Milliliter besteuert, und Tabakerhitzer erhalten Mindestsätze. Spanien besteuert Vapes bereits.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "EU-Bargeldobergrenze von 10.000 Euro gilt ab dem 10. Juli 2027",
+      "body": "Eine EU-Regel, die Barzahlungen an Unternehmen auf 10.000 Euro begrenzt, gilt ab dem 10. Juli 2027. Spaniens strengere Grenze von 1.000 Euro für Zahlungen, an denen ein Unternehmen oder ein Autónomo beteiligt ist, dürfte bleiben, da Länder strengere Grenzen beibehalten können. Nicht ansässige Personen können weiterhin bis zu 10.000 Euro bar zahlen. Private Geschäfte zwischen Einzelpersonen sind ausgenommen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/12/union-europea-cambia-normativa-nuevo-limite-pagos-efectivo-entrara-vigor-2027-2061605.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bezieher beitragsunabhängiger Renten können 525 Euro Mietzuschuss beantragen",
+      "body": "Menschen mit einer beitragsunabhängigen Alters- oder Erwerbsunfähigkeitsrente, die zur Miete wohnen, können über Imserso einen jährlichen Zuschuss von 525 Euro erhalten, der auf einmal ausgezahlt wird. Sie müssen den Mietvertrag halten, keine eigene Immobilie besitzen und in der gemieteten Wohnung ihren Hauptwohnsitz haben. Die Rente muss sowohl bei der Antragstellung als auch bei der Entscheidung anerkannt sein.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-11/pension-no-contributiva-alquiler-ayuda-525-euros-pedir-antes-acabe-diciembre-1qrt_4481851/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Lieferfahrer rufen ersten landesweiten Streik an Feiertagen aus",
+      "body": "Die Gewerkschaft CCOO hat den ersten landesweiten Streik der Fahrradkuriere an Weihnachten und Neujahr ausgerufen. Er betrifft rund 30 Firmen, darunter Glovo, Uber Eats und Just Eat. Die Arbeitsniederlegungen laufen von Mitternacht am 25. Dezember bis 9:00 Uhr am 26. Dezember und von Mitternacht am 1. Januar bis 9:00 Uhr am 2. Januar. CCOO sagt, die Arbeit bleibe trotz Arbeitsverträgen unsicher.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Verschiebung von Verifactu auf 2028 könnte Softwarefirmen 127 Millionen Euro kosten",
+      "body": "Der Tech-Verband Conetic, der 1.500 kleine Firmen vertritt, sagt, die Verschiebung der Verifactu-Regeln gegen Steuerbetrug bei der Rechnungsstellung auf 2028 koste die Anbieter von Abrechnungssoftware 127 Millionen Euro. Viele hatten ihre Software bereits für 2026 angepasst und die Verschiebung aus einer Pressemitteilung erfahren. Kunden zahlen nun Lizenzen, die sie zwei Jahre lang nicht brauchen.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/extras/la-rioja/2026-12-12/el-retraso-de-verifactu-supone-un-coste-de-127-millones-para-las-pymes.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "INSS soll Krankmeldungen von MUFACE-Beamten prüfen",
+      "body": "Ab dem 31. Dezember kann das INSS (Sozialversicherungsbehörde für Leistungen) bei Beamten im MUFACE-System medizinische Kontrollen ihrer Krankschreibungen durchführen, wenn MUFACE darum bittet. Die Vereinbarung, im BOE (Staatsanzeiger) am 11. Dezember veröffentlicht, gilt zwei Jahre und erlaubt bis zu 26.000 Kontrollen pro Jahr. Sie gilt überall außer in Katalonien.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-acuerdo-muface-inss-sobre-las-bajas-medicas-plazos-reconocimientos-quien-afecta_7072294_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

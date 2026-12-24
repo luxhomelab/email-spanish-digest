@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-15",
+  "lang": "de",
+  "headline": "Unterdessen in Spanien …",
+  "subject": "Datenleck bei Redsys, Rentenerhöhung und Steuertermine 2027",
+  "engagement": "Bei dem Redsys-Angriff am Cyber Monday wurden Kartendaten gestohlen. Bekommst du für jede Kartenzahlung eine Benachrichtigung? A) Ja B) Nein C) Bei manchen Karten 👇",
+  "items": [
+    {
+      "title": "Beitragsrenten sollen ab Januar 2027 um 3,5 Prozent steigen",
+      "body": "Die geschäftsführende Regierung soll die Erhöhung für 2027 am 15. Dezember 2026 beschließen. Beitragsrenten würden um 3,5 Prozent steigen, im Einklang mit der durchschnittlichen Inflation. Mindestrenten würden um 8,8 Prozent steigen, beitragsunabhängige Renten um 14,2 Prozent, da sie an die Armutsgrenze gekoppelt sind. Eine durchschnittliche Rente von 1.580,60 Euro im Monat würde auf rund 1.636 Euro steigen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-14/el-gobierno-funciones-aprobara-subida-pensiones-2027_4483616/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Kampagne für die Einkommensteuer vom 6. April bis 30. Juni",
+      "body": "Das Finanzamt führt die IRPF-Kampagne (Einkommensteuer) vom 6. April bis 30. Juni 2027 durch. Die Online-Abgabe öffnet am 6. April, telefonische Hilfe gibt es ab 5. Mai, persönliche Hilfe ab 1. Juni. Beschäftigte müssen eine Erklärung abgeben, wenn sie bei einem Arbeitgeber über 22.000 Euro brutto im Jahr verdienen, oder bei mehreren Arbeitgebern über 15.876 Euro, wenn der zweite und weitere mehr als 1.500 Euro gezahlt haben.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/14/hacienda-confirma-calendario-renta-fechas-clave-quien-obligado-declarar-2076975.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Redsys gibt Diebstahl von Kartendaten am Cyber Monday zu",
+      "body": "Der Zahlungsdienstleister Redsys bestätigte, dass am 30. November, dem Cyber Monday, bei Online-Käufen mit manuell eingegebenen Daten Kartendaten gestohlen wurden, angeblich einschließlich der CVV-Codes. Betroffen sind laut Redsys rund 500.000 Karten; Bankquellen sprechen von zwei bis drei Millionen. Zahlungen im Laden, mit Bizum und mit gespeicherten Karten seien nicht betroffen. Aktiviere deshalb Zahlungsbenachrichtigungen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zwangsräumungen um fast 41 Prozent gesunken, machen aber zwei Drittel aus",
+      "body": "Zwangsräumungen sind im dritten Quartal 2026 im Jahresvergleich um 34,4 Prozent auf 3.172 gesunken. Mietzwangsräumungen fielen um fast 41 Prozent auf 2.121, machen mit 66,9 Prozent des Gesamtbestands aber immer noch den Großteil aus. In Madrid und in der Region Valencia stiegen sie. Ein Dekret, das der ständige Ausschuss des Kongresses gebilligt hat, setzt Zwangsräumungen von schutzbedürftigen Menschen ohne Wohnalternative bis Ende 2030 aus.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Feijóo akzeptiert „Remigration“ von Vox in enger Form",
+      "body": "PP-Chef Alberto Núñez Feijóo hat am 14. Dezember den Begriff „Remigration“ von Vox akzeptiert, eine Kernforderung in den Regierungsgesprächen. Er beschränkte ihn aber darauf, Einwanderer auszuweisen, die Straftaten begehen, und irregulären Einwanderern Rechte zu verweigern. Es ist noch nicht Teil einer Einigung. Eine Ausweisung setzt derzeit eine Haftstrafe von mindestens einem Jahr voraus; die Rechte will das ausweiten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-15/feijoo-se-abre-a-la-remigracion-de-vox-con-una-version-limitada-expulsar-a-los-inmigrantes-que-delincan-y-recortar-derechos-a-los-irregulares.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo bittet Sánchez um Informationen zu sechs Themen",
+      "body": "PP-Chef Alberto Núñez Feijóo traf am 14. Dezember den geschäftsführenden Ministerpräsidenten Pedro Sánchez, um die Übergabe vorzubereiten. Er bat um Informationen zu EU-Mitteln, dem Gibraltar-Abkommen, Marokko, Venezuela und dem Staatshaushalt und versprach, im Jahr 2027 einen Haushalt zu verabschieden. Außerdem bat er die scheidende Regierung, auf größere Entscheidungen zu verzichten, die die nächste Regierung binden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asuntos-feijoo-pedido-informacion-pedro-sanchez-reunion-traspaso-poderes_7073193_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Manuskript in Spanien könnte die Geschichte des Teleskops umschreiben",
+      "body": "Ein Manuskript aus dem 17. Jahrhundert in der Nationalbibliothek Spaniens beschreibt ein Teleskop mit vier Linsen, das Galileo zugeschrieben wird. Der Forscher José María Moreno Madrid von der Universität Limerick sagt, falls der Text stimmt, hat Galileo solche Teleskope spätestens 1630 getestet. Das ist mehr als ein Jahrzehnt früher als gedacht, bleibt aber eine Hypothese.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/manuscrito-siglo-xvii-revelar-invento-galileo-cambiaria-historia-telescopio-pm_1_13734678.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof verschärft Regeln für die sephardische Staatsbürgerschaft",
+      "body": "Der Oberste Gerichtshof hat etwa sechs Urteile erlassen, die die spanische Staatsangehörigkeit für Nachkommen sephardischer Juden erschweren, die 1492 vertrieben wurden. Ein Zertifikat allein beweist die Herkunft nicht, und übereinstimmende Nachnamen reichen nicht aus. Antragsteller müssen eine „besondere Verbindung“ zu Spanien nachweisen. Das Gesetz von 2015 hatte bis 2019 über 132.000 Anträge ausgelöst.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Einlagenzinsen erreichen 2,35 Prozent, Abstand zu Krediten wird kleiner",
+      "body": "Die durchschnittlichen Einlagenzinsen in Spanien stiegen im Oktober auf 2,35 Prozent, den höchsten Stand seit September 2024. Der durchschnittliche Kreditzins lag bei 3 Prozent, einer der niedrigsten in Europa. Der Abstand zwischen beiden schrumpfte auf 27,6 Prozent, nach 60 Prozent im April; im Juli 2022 erreichte er 1.135 Prozent. Die Angebote der Neobanken befeuern den Kampf um Sparer.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bde-recorta-depositos-coste-hipotecas_7073361_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "EZB unterstützt Spaniens Hernández de Cos als nächsten Präsidenten",
+      "body": "Der EZB-Rat hat Pablo Hernández de Cos, den früheren Gouverneur der Banco de España, unterstützt, um Christine Lagarde ab dem 8. Februar an der Spitze der EZB abzulösen. Die EU-Staats- und Regierungschefs sollen ihn am 16. Dezember ernennen. Die EZB tagt am 17. Dezember, dann dürfte sie den Einlagensatz auf 2,75 Prozent anheben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-respalda-nombramiento-cos-presidente-bce_7073308_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Finanzamt pfändet Konten: Was 2027 geschützt bleibt",
+      "body": "Löhne und Renten sind bis zum SMI (Mindestlohn) geschützt, der jetzt 1.221 Euro brutto im Monat beträgt, oder 1.286 Euro, falls die geplante Erhöhung für 2027 bestätigt wird. Ein Urteil eines zentralen Steuergerichts erlaubt dem Finanzamt, ein gesamtes Kontoguthaben zu pfänden, wenn es nur aus Einkommen oberhalb dieser Grenze stammt. Oberhalb des SMI können 30 bis 90 Prozent des Überschusses gestaffelt gepfändet werden.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/14/hacienda-podra-retirar-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "CCOO ruft zum Lkw-Streik am 23. und 24. Dezember auf",
+      "body": "Die Gewerkschaft CCOO hat einen Streik von Lkw-Fahrern für den 23. und 24. Dezember ausgerufen, wegen der Frühverrentung für Lkw- und Busfahrer. Sie trifft am 15. Dezember Vertreter der Sozialversicherung und würde den Streik absagen, falls eine seit Juli festhängende Kommission ihren Abschlussbericht vorlegt. Andere Gewerkschaften treffen sich am 16. Dezember und könnten sich anschließen; Arbeitgeber nennen den Streik ungerechtfertigt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Neue Verbraucherkreditregeln gelten ab 25. Januar",
+      "body": "Das Königliche Gesetzesdekret 44/2026, am 25. November im BOE (Staatsanzeiger) veröffentlicht, gilt ab dem 25. Januar 2027. Kreditgeber müssen prüfen, ob Kunden zurückzahlen können, und vor einer Klage eine Umschuldung anbieten. Eine vorübergehende Obergrenze von 22 Prozent für den effektiven Jahreszins beginnt drei Monate nach der Veröffentlichung. Verbraucherkredite erreichten im September mit 122,549 Milliarden Euro einen Rekord.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-15/la-nueva-norma-de-credito-al-consumo-llega-con-la-cartera-en-maximos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Europäisches Parlament lehnt frühe Abstimmung zu Gibraltar ab",
+      "body": "Das Europäische Parlament hat am 14. Dezember einen Antrag der Sozialisten abgelehnt, das Abkommen zwischen EU und Vereinigtem Königreich zu Gibraltar sofort abzustimmen, mit 217 zu 204 Stimmen bei 11 Enthaltungen. Die Fraktionen EVP, Patrioten und EKR hatten vereinbart, auf die nächste spanische Regierung zu warten. Eine Abstimmung ist im Februar 2027 wahrscheinlich; danach müssen die EU-Staaten einstimmig zustimmen, sodass Spanien sie blockieren könnte.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b201eabfdddff9e3d8b459d.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Renovierungszuschüsse bis 21.400 Euro nur für tiefgreifende Energiearbeiten",
+      "body": "Häuser in Gebieten für Quartierssanierung können bis zu 21.400 Euro erhalten, aber nur für Arbeiten, die den Verbrauch nicht erneuerbarer Energie um mindestens 60 Prozent senken. Einsparungen von 30 bis 45 Prozent bringen bis zu 6.300 Euro, 45 bis 60 Prozent bis zu 11.600 Euro, begrenzt auf 80 Prozent der Kosten. Küchen oder Bäder zählen nur im Rahmen größerer Arbeiten wie Dämmung oder Fenstern. Prüfe die Fristen deiner Region.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/15/ya-es-oficial-los-propietarios-vivienda-espana-podran-solicitar-hasta-21-400-euros-para-reformar-bano-cocina-2075179.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ]
+}

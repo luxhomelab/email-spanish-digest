@@ -1,0 +1,148 @@
+{
+  "date": "2026-07-29",
+  "lang": "de",
+  "headline": "Worüber heute in Spanien alle reden",
+  "engagement": "Spaniens Arbeitslosigkeit ist auf einem 18-Jahres-Tief. Siehst du bei dir vor Ort mehr Jobangebote?",
+  "items": [
+    {
+      "title": "Katalonien verlängert Mietpreisbremse, während das Angebot in Barcelona sinkt",
+      "body": "Katalonien verlängert die Mietpreisbremse in 118 Gemeinden. Die Zahl der regulierten Orte steigt damit von 271 auf 302. Gleichzeitig sinkt die erfasste Bevölkerung von 7 auf 6,1 Millionen, weil die Bremse in Lleida, Reus und Granollers entfällt. Experten warnen, dass die Regel das Mietangebot stark verkleinert hat: in Barcelona um 17 Prozent, in Navarra um 38 Prozent und in A Coruña um 47 Prozent. Die durchschnittliche Miete in Katalonien ist um 1,28 Prozent auf 876,56 Euro pro Monat gesunken. Weniger verfügbare Wohnungen könnten diese Ersparnis aber wieder auffressen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/catalunya-renueva-tope-alquileres-retira-regulacion-ciudades-reus-lleida_1_13411170.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/07/28/6a68b8aee4d4d831668b459f.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Zugewanderte Arbeitskräfte drücken Spaniens Arbeitslosenquote unter 10 Prozent",
+      "body": "Die Arbeitslosenquote in Spanien ist im zweiten Quartal 2026 auf 9,87 Prozent gefallen. Damit liegt sie erstmals seit 2008 unter 10 Prozent. Die aktive Bevölkerung erreichte mit 25,27 Millionen einen Rekord, die Zahl der Beschäftigten stieg auf 22,4 Millionen. Von den 510.000 neuen Jobs des letzten Jahres entfielen 388.000 auf im Ausland geborene Beschäftigte. Deren Erwerbsquote liegt bei 70 Prozent, 13 Punkte über der spanischen Quote. Der Jobboom zeigt, wie wichtig ausländische Einwohner für den Arbeitsmarkt sind.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/07/29/6a6866c8e85ecead088b4576.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/tasa-paro-cae-debajo-10-primera-vez-2008_1_13411106.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ökonom: Spaniens Renten großzügiger als deutsche, aber nicht tragfähig",
+      "body": "Der Ökonom Gonzalo Bernardos weist darauf hin, dass Spaniens Rentenersatzquote über 82 Prozent des letzten Gehalts liegt und damit höher ist als in Deutschland. Er warnt, dass dieses großzügige System schwer zu halten sein wird, und erwartet für künftige Generationen ein höheres Renteneintrittsalter. Die Einschätzung ist für alle wichtig, die in Spanien in die Sozialversicherung einzahlen und ihre Rente planen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-07-28/gonzalo-bernardos-economista-jubilado-espanol-cobra-mas-uno-aleman-nosotros-tenemso-salarios-mas-bajos-1qrt_4396295/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Vox nimmt 238 minderjährige Migranten in Aragonien mit Alterstests ins Visier",
+      "body": "Vox, die in Aragonien mit der PP koaliert, nimmt 238 unbegleitete minderjährige Migranten ins Visier. Sie schlägt forensische Altersprüfungen vor und will die wöchentlichen Zahlungen streichen. Wegen dieser Maßnahmen wurden bei der Staatsanwaltschaft zwei Anzeigen eingereicht. Die Politik wirft Fragen zu Diskriminierung und zu den Rechten dieser Minderjährigen auf.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/aragon/politica/concesion-pp-vox-aragon-rango-vicepresidencia-asedio-total-238-ninos-adolescentes-tutela_1_13412870.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Elektroauto spart: 5 Euro Ladung gegen 90 Euro Tankfüllung",
+      "body": "Wegen der steigenden Spritpreise kostet eine Tankfüllung für ein Benzinauto etwa 90 Euro. Ein Elektroauto kostet zu Hause an der Steckdose 5 Euro oder weniger. Die Ersparnis pro Kilometer kann über 90 Prozent betragen. Für kostenbewusste Fahrer in ganz Spanien wird das Elektroauto damit attraktiver.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/ecomovilidad/90-euros-gasolina-frente-5-electricidad-calculo-disparando-venta-coches-electricos_1_13409080.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Regierung investiert bis 2030 zusätzlich 17,9 Milliarden Euro in Stromnetze",
+      "body": "Die spanische Regierung hat zusätzliche 17,9 Milliarden Euro für den Ausbau des Stromnetzes bis 2030 genehmigt. Damit sollen erneuerbare Energien und die steigende Nachfrage unterstützt werden. Eine separate Änderung der Netzplanung über 615 Millionen Euro soll jährlich 450 Millionen Euro einsparen. Die Ausbauten sollen Wohnungen, Industrie und Elektroverkehr anschließen und die Versorgungssicherheit für alle Bewohner verbessern.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-07-28/gobierno-invertira-17-900-millones-redes-electricas_4397230/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien weitet vorzeitige Rente bei Behinderung auf Parkinson aus",
+      "body": "Die Regierung hat die vorzeitige Rente für Beschäftigte mit 11 bestimmten Krankheiten genehmigt, darunter Parkinson, Spina bifida und Chorea Huntington. Berechtigt sind Menschen ab 56 Jahren mit einer Behinderung von mindestens 45 Prozent. Sie können ohne Rentenabschlag in Rente gehen. Die Maßnahme dürfte rund 50.000 Menschen zugutekommen und ihnen finanzielle Entlastung bringen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-amplia-jubilacion-anticipada-discapacidad-parkinson-10-enfermedades_1_13412646.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Europäisches Komitee kritisiert Polizeigewalt und Misshandlungen in Gefängnissen in Spanien",
+      "body": "Das Europäische Komitee zur Verhütung von Folter hat übermäßige Gewalt durch die spanische Polizei und körperliche Misshandlungen in Gefängnissen gerügt. Außerdem wurde ein Mangel an medizinischem Personal festgestellt, landesweit sind über 100 Stellen unbesetzt. Die Besuche umfassten Polizeistationen und Gefängnisse in Andalusien, Madrid und Badajoz. Diese strukturellen Probleme können jeden treffen, der festgenommen wird, auch ausländische Staatsangehörige.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/comite-prevencion-tortura-senala-espana-exceso-fuerza-policia-maltrato-prisiones_1_13410492.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "55.000 Hassnachrichten während der WM, meist gegen Nordafrikaner",
+      "body": "Die Behörde OBERAXE hat zwischen dem 11. Juni und dem 21. Juli fast 55.000 Hassnachrichten in sozialen Netzwerken erfasst. 52 Prozent davon standen direkt im Zusammenhang mit der WM. Hauptziele waren die französische Nationalmannschaft und der spanische Spieler Lamine Yamal. 66 Prozent der Nachrichten richteten sich gegen die nordafrikanische Bevölkerung. Die Welle spiegelt eine tieferliegende Diskriminierung wider, die Menschen nordafrikanischer Herkunft trifft.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/deportes/2026/07/28/mensajes-odio-redes-mundial-ceban-francia-lamine-yamal-2040580.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Waldbrände verbrennen 173.651 Hektar, sechsmal so viel wie 2025",
+      "body": "Vom 1. Januar bis zum 28. Juli 2026 sind in ganz Spanien 173.651 Hektar durch Waldbrände verbrannt. Im gleichen Zeitraum des Vorjahres waren es 29.817 Hektar. Die Zahl großer Brände stieg von 7 im Jahr 2025 auf 35. Aktuell brennt es in Ávila, Madrid, Toledo und Castellón. Das bedeutet Risiken für die Luftqualität und die Sicherheit der Menschen in diesen Regionen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/superficie-quemada-este-ano-espana-sube-173-651-hectareas-seis-veces-mas-que-2025-con_7019893_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "7 von 9 im Juni und Juli getöteten Frauen lebten mit dem Täter zusammen",
+      "body": "Im Juni und Juli 2026 wurden in Spanien neun Frauen bei geschlechtsspezifischer Gewalt getötet. Sieben der Opfer lebten zum Zeitpunkt der Tat mit dem Täter zusammen. Das Gleichstellungsministerium hat einen Krisenausschuss einberufen, um die Fälle zu untersuchen. Die hohe Gewaltrate betrifft alle Einwohner. Ausländische Frauen könnten zusätzliche Hürden haben, wenn sie Hilfe suchen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/siete-nueve-asesinadas-violencia-machista-junio-julio-convivian-agresor_1_13413071.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

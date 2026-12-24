@@ -112,6 +112,11 @@ def _fit_text(draw, text, font_sizes, max_width, bold=True, wrap_width=32):
 SAFE_LEFT, SAFE_RIGHT = 285, 915
 
 
+def _fits(draw, lines, font, max_width, max_lines):
+    """Few enough lines, and no single long word ("Brutto-Netto-Rechner") sticks out."""
+    return len(lines) <= max_lines and all(draw.textlength(ln, font=font) <= max_width for ln in lines)
+
+
 def _wrap_to_width(draw, text, font, max_width):
     """Greedy word-wrap returning lines that each fit max_width."""
     lines, current = [], ""
@@ -175,7 +180,7 @@ def render_digest_card(date_display, headline, stories, topics=None, t=_english,
     for size in (76, 68, 60, 52, 46, 40):
         font = _font(True, size)
         lines = _wrap_to_width(draw, headline, font, max_w)
-        if len(lines) <= 2:
+        if _fits(draw, lines, font, max_w, 2):
             best = (font, lines)
             break
     if best is None:
@@ -208,9 +213,9 @@ def render_digest_card(date_display, headline, stories, topics=None, t=_english,
     if summary:
         pass
     elif topics:
-        summary = f"{counted}  •  " + ", ".join(topic.lower() for topic in topics[:3])
+        summary = f"{counted}  •  " + ", ".join(topics[:3])
         if draw.textlength(summary, font=_font(False, 32)) > max_w:
-            summary = f"{counted}  •  " + ", ".join(topic.lower() for topic in topics[:2])
+            summary = f"{counted}  •  " + ", ".join(topics[:2])
     else:
         summary = f"{counted}  •  {t('5-minute read')}"
     sum_font = _font(False, 32)
@@ -300,7 +305,7 @@ def _render_titled_card(kicker, title, summary):
     for size in (64, 56, 48, 42, 36, 32, 28):
         font = _font(True, size)
         lines = _wrap_to_width(draw, title, font, max_w)
-        if len(lines) <= 3:
+        if _fits(draw, lines, font, max_w, 3):
             best = (font, lines)
             break
     if best is None:
@@ -457,7 +462,7 @@ def save_calculator_card(out_dir, lang_dir, slug, title, summary, t=_english):
     return "/" + rel
 
 
-def render_og_images(digests, articles, out_dir, lang_dir="", t=_english):
+def render_og_images(digests, articles, out_dir, lang_dir="", t=_english, mid_sentence=str.lower):
     """Render per-digest + per-article cards + default card into <out_dir>/og/
     (lang_dir "es/": <out_dir>/og/es/, same file names). Returns total count."""
     og_dir = os.path.join(out_dir, "og", *filter(None, lang_dir.split("/")))
@@ -471,7 +476,7 @@ def render_og_images(digests, articles, out_dir, lang_dir="", t=_english):
             continue
         stories = [s.get("title", "") for s in digest.get("stories", [])]
         img = render_digest_card(digest["date_display"], digest["headline"], stories,
-                                 topics=digest.get("tag_categories"), t=t)
+                                 topics=[mid_sentence(c) for c in digest.get("tag_categories") or []], t=t)
         img.save(os.path.join(og_dir, f"{digest['date']}.png"))
         count += 1
     for article in articles or []:

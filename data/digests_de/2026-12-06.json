@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-06",
+  "lang": "de",
+  "headline": "Was in Spanien passiert ist, während du beschäftigt warst",
+  "subject": "Rote Linien von PP und Vox, EZB-Zinsdilemma und Feijóos Wohnungsversprechen",
+  "engagement": "Die EZB dürfte die Zinsen am 17. Dezember anheben. Dein Hypothekenkredit? A) Festzins B) Variabel C) Gar keiner 👇",
+  "items": [
+    {
+      "title": "PP setzt rote Linien, während Vox Feijóo unterstützen will",
+      "body": "Die roten Linien der PP in den Gesprächen mit Vox sind Schutz für Opfer von geschlechtsspezifischer Gewalt, öffentliche Hilfen, die sich nach lokalen Bindungen richten statt nach der Staatsangehörigkeit, und legale Wege für Migranten. Vox-Chef Santiago Abascal wird die Investitur von PP-Chef Alberto Núñez Feijóo mit seinen 52 Abgeordneten unterstützen, ob es eine Einigung gibt oder nicht. Die Gespräche haben gerade erst begonnen, ein Termin für die Abstimmung steht nicht fest.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/los-limites-del-pp-ante-vox-violencia-machista-ayudas-por-arraigo-y-estabilidad-del-gobierno.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PSOE verärgert über Polizeibericht zu Sánchez",
+      "body": "Ein Bericht der UCO-Einheit der Guardia Civil deutet auf eine mögliche Ermittlung gegen den scheidenden Ministerpräsidenten Pedro Sánchez hin und hat die PSOE verärgert. Sánchez bestreitet, die Personen getroffen zu haben, mit denen die Beamten ihn in Verbindung bringen. Sein Umfeld sagt, er plane, dem Staatsrat beizutreten, was jeden Fall gegen ihn an den Obersten Gerichtshof verweisen würde.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-06/el-psoe-se-revuelve-contra-la-uco-quieren-destruirnos-pero-tenemos-150-anos.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Legal lebende Migranten fürchten eine PP-Vox-Regierung",
+      "body": "Migranten mit legalem Aufenthalt, darunter Menschen, die bei der außerordentlichen Regularisierung Papiere bekommen haben, fürchten eine Regierung aus PP und Vox. Laut Bericht könnten die Pläne der PP sowohl Migranten ohne Papiere als auch Menschen, die auf die Verlängerung befristeter Aufenthaltsgenehmigungen angewiesen sind, ungeschützt lassen. Ein Vater aus Ciempozuelos erzählt, seine 15-jährige Tochter habe ihn gefragt, ob sie ausgewiesen würden.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/papeles-no-basta-miedo-amenaza-extrema-derecha-cierne-migrantes_1_13718037.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Caife-Anlagekonto in Kraft, aber noch nicht verfügbar",
+      "body": "Das Caife-Spar- und Anlagekonto aus dem Königlichen Gesetzesdekret zum Wohnungsbau ist in Kraft. Eröffnen kann es aber noch niemand, bis eine Ministerverordnung veröffentlicht ist. Einzahlungen sind auf 150.000 Euro begrenzt. Gewinne werden erst bei der Auszahlung besteuert, Dividenden dagegen schon. Nach mehr als fünf Jahren sind die ersten 10.000 Euro Gewinn steuerfrei, ebenso 20 Prozent des Restes.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/dinero/20261206/11701138/cuenta-warren-buffett-andar-casa.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Experten uneins über Feijóos Versprechen von einer Million Wohnungen",
+      "body": "Die PP verspricht 1.000.000 Wohnungen in vier Jahren, das sind etwa 685 pro Tag. Spanien hat von Mitte 2018 bis Mitte 2026 knapp über 700.000 Wohnungen fertiggestellt. Bei unter 300.000 für 2027 und 2028 müssten in den letzten beiden Jahren 700.000 entstehen. Ein Bauverband hält das mit einem Bodengesetz für möglich, ein Dekan der Architekten und ein Ökonom halten es für nicht machbar.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261206/11701807/camino-construir-millon-viviendas-promete-feijoo.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "EZB erwägt Zinserhöhung angesichts französischer Schuldensorgen",
+      "body": "Die Märkte erwarten, dass die EZB die Zinsen am 17. Dezember von 2,5 auf 2,75 Prozent anhebt, um die Inflation in der Eurozone von 3,7 Prozent zu bekämpfen. EZB-Chefvolkswirt Philip Lane argumentiert, eine Erhöhung jetzt könnte verhindern, dass Frankreich noch mehr für seine Schulden zahlt. Frankreich plant 2027 Anleihen in Rekordhöhe von 340 Milliarden Euro. Der Euro fiel auf 1,08 Dollar, ein Tiefstand seit 20 Monaten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/subir-los-tipos-comprar-deuda-francesa-que-pasara-con-euro_7069938_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zwei spanische Schwimmrekorde bei der Weltmeisterschaft",
+      "body": "Bei der Weltmeisterschaft in Peking stellte Luca Hoek le Guenedal, 18, in den Vorläufen über 50 m Freistil mit 20,51 einen Juniorenweltrekord auf und löste damit den alten Rekord von 20,81 ab. Er erreichte das Finale. Irene Ciércoles, 16, stellte über dieselbe Strecke mit 24,11 einen spanischen Rekord auf, verpasste aber das Finale.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/mas-deporte/2026/12/05/6b141a3221efa0170f8b4576.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Ankünfte von Migranten auf den Kanaren um 73 Prozent gestiegen",
+      "body": "Das Innenministerium meldet 4.717 Ankünfte von Migranten auf den Kanaren in der zweiten Hälfte des Novembers. Damit steigt die Gesamtzahl für 2026 auf 29.081, 73 Prozent mehr als im gleichen Zeitraum 2025. Zwischen dem 14. September und dem 24. November kamen in einer Krise, die sich auf El Hierro konzentriert, rund 20.000 Menschen an. Rettungskräfte bargen 182 Menschen vor der Insel, 10 davon Minderjährige.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-12-06/interior-registra-casi-5-000-llegadas-de-inmigrantes-a-canarias-en-la-segunda-quincena-de-noviembre_4479493/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Übergangsausschuss der PSOE legt Termin für Sánchez' Nachfolge fest",
+      "body": "Die regionalen Verbände der PSOE stimmten am 5. Dezember zu, den Termin anzunehmen, den ein Übergangsausschuss für Vorwahlen und einen Parteitag zur Nachfolge von Pedro Sánchez festgelegt hat. Den Ausschuss leitet Francina Armengol, die scheidende Kongresspräsidentin. Er tagt am 9. Dezember und hat zwei bis drei Wochen Zeit, den Zeitplan festzulegen. Die Partei schloss aus, sich zu enthalten, um Feijóo ohne Vox ins Amt zu verhelfen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Überbelegte Wohnungen in einem Jahrzehnt fast verdoppelt",
+      "body": "Eurostat beziffert den Anteil überbelegter Haushalte in Spanien auf 9,5 Prozent, vor einem Jahrzehnt waren es 5,4 Prozent. Bei Mietern (20,5 Prozent), Ausländern (19,3 Prozent) und jungen Menschen (16 Prozent) liegt der Anteil höher. Ein Brand am 1. Dezember tötete vier Menschen in einer Wohnung in Sant Boi de Llobregat, in der 12 Personen lebten. Sozialarbeiter machen die hohen Wohnkosten und die Hürden verantwortlich, auf die Migranten bei der Miete stoßen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-12-06/el-hacinamiento-se-dispara-en-las-grandes-ciudades-a-nadie-le-gusta-vivir-con-13-personas.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Analysten sehen Bankensteuer 2028 auslaufen",
+      "body": "Analysten erwarten, dass Spaniens Bankensteuer 2027 bleibt und 2028 unter einer PP-Regierung ausläuft. Das scheidende Kabinett hatte entschieden, sie bis 2027 zu verlängern, um für Wohnungshilfen prognostizierte 1,4 Milliarden Euro einzunehmen. Der ständige Ausschuss des Kongresses muss die Verlängerung noch genehmigen. Die PP hat zur Steuer keine Position bezogen, hat aber branchenspezifische Steuern kritisiert.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/invertir-en-banca-espanola-ante-el-nuevo-ciclo-politico-fin-del-impuesto-al-sector-y-mas-credito.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gewerkschaften legen 150 Vorschläge für die nächste Regierung vor",
+      "body": "Die Gewerkschaften CC. OO. und UGT haben 150 Vorschläge für die nächste Regierung erarbeitet. Dazu gehören eine kürzere Arbeitswoche, höhere Löhne und teurere Kündigungen. Die Gewerkschaften wollen 100 Tage Reformen, keine 100 Tage Schonfrist. Eine dritte Gewerkschaft, CSIF, fordert einen neuen Staatshaushalt, um die öffentlichen Dienste zu stärken.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/12/06/sindicatos-piden-nuevo-gobierno-menos-jornada-mas-salario-despido-mas-caro-2075034.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Fluggesellschaften erhöhen Preise, Kerosinpreis hat sich verdoppelt",
+      "body": "Fluggesellschaften erhöhen ihre Preise. Der Kerosinpreis hat sich seit dem Angriff der USA auf den Iran am 28. Februar und der Schließung der Straße von Hormus verdoppelt. Auch Personal- und Wartungskosten sind gestiegen, und die Airlines zielen auf Reisende mit höheren Ausgaben. Die Absicherungen für Treibstoff decken weniger von 2027 ab, deshalb könnte die Wirkung noch zunehmen. Die Inflation in Spanien lag im November bei 4,1 Prozent.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/negocios/2026-12-05/volar-volvera-a-ser-solo-para-ricos-las-aerolineas-suben-los-precios-de-los-billetes-y-no-solo-por-el-encarecimiento-del-combustible.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

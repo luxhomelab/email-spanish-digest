@@ -1,0 +1,156 @@
+{
+  "date": "2026-09-22",
+  "lang": "de",
+  "headline": "Spanien heute. Kurz gefasst.",
+  "engagement": "Selbstständige in Spanien zahlen im Monat 148 Euro mehr für Energie. Was machst du? A) Preise erhöhen B) Kosten senken C) Es selbst tragen",
+  "items": [
+    {
+      "title": "Spanien hat den stärksten Rückgang der Rentenersatzquote in Europa",
+      "body": "Laut einer Studie der Fedea wird Spanien bis 2050 unter den großen europäischen Volkswirtschaften den stärksten Rückgang bei der Rentenersatzquote verzeichnen. Die Alterung und der Ruhestand der Babyboomer werden das Rentendefizit zwischen 2022 und 2050 um 2,5 Prozentpunkte des BIP erhöhen. Wer heute in die spanische Sozialversicherung einzahlt, bekommt von der staatlichen Rente einen kleineren Anteil seines letzten Gehalts.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/21/6ab113a5e85eceee388b458b.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Energiekosten belasten Selbstständige mit 148 Euro im Monat",
+      "body": "Selbstständige (autónomos) zahlen wegen höherer Strom- und Spritpreise laut UPTA 148 Euro im Monat zusätzlich. Am stärksten betroffen sind Transport, Landwirtschaft und Viehzucht. Die steigenden Energiepreise im Iran-Krieg treffen die monatlichen Budgets direkt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/22/autonomos-factura-autonomo-se-encarece-hasta-150-euros-mes-por-escalada-energia-2053591.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ceuta erfasst mehr Migranten-Vorprüfungen, Spanien und Marokko planen Gespräche",
+      "body": "In Ceuta werden inzwischen mehr als 105 Vorprüfungen (triage) für erwachsene Migranten pro Tag durchgeführt. Schätzungsweise 3.000 bis 3.500 Menschen leben noch auf der Straße. Außenminister José Manuel Albares trifft diese Woche in New York seinen marokkanischen Amtskollegen. Marokko kündigt „notwendige Maßnahmen“ an, um einen weiteren Massenübertritt zu verhindern.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/migracion/noticia-interior-eleva-105-triajes-diarios-adultos-migrantes-ceuta-cifra-3500-quedan-calle-20260921190459.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/albares-reunira-nueva-york-homologo-marroqui-llamamiento-entrar-ceuta-tomaran-medidas-necesarias_1_13527529.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien reformiert Wartelisten für Operationen, um das „Frisieren“ zu beenden",
+      "body": "Das Gesundheitsministerium bereitet ein Königliches Dekret vor, das die Eintragung auf Wartelisten neu regelt und das „Frisieren“ der Listen verhindern soll. Patientinnen und Patienten werden ab dem Moment der ärztlichen Indikation erfasst, die Daten werden nach klinischer Priorität aufgeschlüsselt. Parallele Listen werden verboten, die Wartezeiten in der Primärversorgung kommen hinzu, und die Auskunftsrechte werden gestärkt. Der Kongress muss die Regelung innerhalb von 30 Tagen bestätigen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/gobierno-reformara-registro-listas-espera-medicas-evitar-maquillaje_1_13527013.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Verifactu: Word und Excel für Rechnungen weiterhin erlaubt",
+      "body": "Verifactu gilt ab dem 1. Januar 2027 für Unternehmen und ab dem 1. Juli 2027 für Selbstständige (autónomos), laut dem Königlichen Gesetzesdekret 15/2025. Einfache Rechnungen mit Word oder Excel dürfen weiter geschrieben werden, sagt der Steuerberater José Ramón López. Automatisierte Tabellen, Makros oder Werkzeuge zur Wiederverwendung von Daten müssen die technischen Anforderungen erfüllen. Das Finanzamt (Agencia Tributaria) wird sich Betriebe vornehmen, die bis zu den Fristen nicht umgestellt haben.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-09-21/jose-rampon-lopez-asesor-fiscal-usar-word-excel-facturas-agencia-tributaria_4428278/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Immobilienmesse The District öffnet in Madrid mitten in der Krise",
+      "body": "Die größte Immobilienmesse, The District, öffnet am Dienstag in Madrid mit Unterstützung der Präsidentin der Region Madrid, Isabel Díaz-Ayuso. Rund 20.000 Fachleute und Investoren werden erwartet, die geschätzten wirtschaftlichen Auswirkungen liegen bei 40 Millionen Euro. Mietergruppen planen von Donnerstag bis Sonntag einen alternativen Gipfel namens „El Barrio“. Madrid wendet das Wohnungsgesetz nicht an und hat keine Mietpreisbremse.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/mayor-feria-inmobiliaria-aterriza-madrid-bendicion-ayuso-hostilidad-inquilinos_1_13525227.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ausländische Investitionen in Spanien steigen um 31 Prozent auf 12.446 Millionen Euro",
+      "body": "Ausländische Investitionen erreichten im ersten Halbjahr 2026 12.446 Millionen Euro, 31,2 Prozent mehr als ein Jahr zuvor. Die USA waren der wichtigste Investor mit 23 Prozent der Summe, die Bruttoinvestitionen stiegen um 84 Prozent. Investitionen in Neugründungen wuchsen um mehr als 52 Prozent. Steigende Investitionen zeigen Vertrauen und können Arbeitsplätze schaffen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inversion-extranjera-espana-crece-hasta-un-31-primer-semestre-roza-ya-los-12-450-millones_7039160_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Brüssel stellt Spaniens Antrag auf Ausnahme vom Defizitverfahren infrage",
+      "body": "Der Europäische Fiskalrat bezweifelt, dass Spanien die nationale Ausweichklausel nutzen darf, um ein Verfahren wegen übermäßigen Defizits zu vermeiden. Die Verteidigungsausgaben seien „sehr begrenzt“, und er hinterfragt die Flexibilität. Spanien gehört zur Gruppe mit sehr hoher Verschuldung, über 90 Prozent des BIP. Die Schulden erreichten 2025 100,7 Prozent, für 2026 werden 99,6 Prozent erwartet. Das Defizit lag 2025 bei 2,4 Prozent.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-advierte-espana-solicitar-clausula-salvaguarda-deficit-gasto-defensa-no-justifica_1_13525422.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Regierung ficht Gerichtsentscheidung zum Wahlrecht der „Enkel“ an",
+      "body": "Der Staatliche Rechtsdienst hat die vorläufige Entscheidung des Obersten Gerichts angefochten, die das Wahlrecht für Nachkommen der Exilierten aus der Franco-Zeit einschränkt. Die Entscheidung gehe über die Grenzen der vorläufigen Maßnahme hinaus und stütze sich auf eine Anweisung von 2022, die im Verfahren nicht angefochten wurde. Menschen, die über das Enkelgesetz die Staatsangehörigkeit erhalten haben, könnten in ihrem Wahlrecht betroffen sein.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-carga-excesos-supremo-ley-nietos-dice-nadie-predecir-votarian_1_13526571.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Grippefälle verdoppeln sich in Spanien, Covid bei Babys steigt",
+      "body": "Die Positivrate bei Grippe in der Primärversorgung hat sich auf 8,2 Prozent verdoppelt, vor einem Jahr waren es 4 Prozent. Sie liegt aber noch unter den Epidemieschwellen. Bei Säuglingen unter einem Jahr stieg die Covid-Inzidenz innerhalb von zwei Wochen von 47,4 auf 125,8 Fälle pro 100.000. Der Anstieg geht vor allem auf Influenza A H3N2, Subklade K, zurück, laut dem Atemwegsbericht des ISCIII.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/vuelven-los-virus-gripe-se-duplica-respecto-ano-pasado-los-contagios-covid-se-disparan-entre-bebes-menos-un-ano_7039361_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Justizpersonal wechselt zur 35-Stunden-Woche",
+      "body": "Das Personal der Justizverwaltung und die Gerichtsschreiber wechseln am 22. September zur 35-Stunden-Woche. Das ergibt jährlich 1.512 Stunden. Stunden zwischen 17:00 und 22:00 Uhr zählen doppelt, Nacht-, Wochenend- und Feiertagsstunden zählen 2,5-fach. Die Regelung umfasst auch die Intensivstunden im Sommer sowie flexible Arbeitsbeginn- und Feierabendzeiten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/estos-son-los-trabajadores-que-pasan-manana-jornada-35-horas-1-512-horas-ano-nuevas-compensaciones_7039187_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanische Ärzte erreichen Organtransplantationen ohne Abstoßung",
+      "body": "Ein Team des Krankenhauses La Paz hat eine experimentelle Methode entwickelt, bei der das Immunsystem der Empfänger die übertragenen Organe als eigene annimmt. Yassine, 21, und Nora, 55, sind sechs Jahre nach der Transplantation gesund. Die ONT (Nationale Transplantationsbehörde) sagt, die Methode könnte die lebenslange Immununterdrückung überflüssig machen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/medicos-espanoles-crean-trasplantes-futuro-yassine-nora-viven-organos-vida-rechazo_1_13486590.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-23",
+  "lang": "de",
+  "headline": "Spanien in 30 Sekunden",
+  "subject": "Sinkende Hausverkäufe, Lohnerhöhungen und rote Linien im Wahlkampf",
+  "engagement": "Was ist die größte Hürde beim Wohnungskauf? A) Eigenkapital B) Preise C) Hypothek",
+  "items": [
+    {
+      "title": "Hausverkäufe sinken, während die Preise weiter steigen",
+      "body": "Spaniens Wohnungsverkäufe sanken im September im Jahresvergleich um 13,4 Prozent, während die Preise im 3. Quartal um 14,7 Prozent stiegen. Laut María Matos, Forschungsleitung bei Fotocasa, verkleinern höhere Preise und Zinsen den Kreis der Käufer. Am stärksten fielen die Verkäufe im Baskenland, auf den Balearen und in Madrid.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/caida-compra-viviendas-se-agudiza-las-zonas-mas-caras-baja-mas-un-20-las-comunidades-que-pasan-2-800-m2_7062680_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Genehmigte Lohnerhöhungen stehen unter Inflationsdruck",
+      "body": "Die Regierung hat Königliche Dekrete gebilligt, nach denen der Mindestlohn (SMI) 2027 um 5,3 Prozent auf 1.286 Euro im Monat steigt und die Gehälter im öffentlichen Dienst um 4,5 Prozent. Außerdem wurden Regeln zur Lohntransparenz gebilligt. Die prognostizierten durchschnittlichen Lohnerhöhungen von 3,5 bis 4,2 Prozent liegen unter der Inflation von 4,9 Prozent im Oktober.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/negocios/2026-11-23/la-inflacion-se-come-las-subidas-salariales-y-harta-a-los-trabajadores.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Sánchez schließt Unabhängigkeitsreferendum in Katalonien nach der Wahl aus",
+      "body": "Ministerpräsident Pedro Sánchez hat am 22. November erklärt, dass er kein katalanisches Referendum über die Selbstbestimmung zulassen werde, selbst wenn er für eine Regierung Stimmen von Junts oder ERC braucht. Die Parlamentswahl findet am 29. November statt.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-dice-no-aceptara-referendum-cataluna-necesite-votos-junts-erc-gobernar-20261122231957.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo nennt Bedingungen für eine mögliche Koalition mit Vox",
+      "body": "PP-Chef Alberto Núñez Feijóo hat Bedingungen für eine mögliche Koalition mit Vox nach der Wahl am 29. November genannt. Dazu gehören erfahrene Minister und Respekt vor den autonomen Gemeinschaften Spaniens. Er hat akzeptiert, dass er für eine Regierung wahrscheinlich Vox braucht.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/feijoo-anticipa-condiciones-vox-si-negociar-29n-ministros-experiencia-respeto-autonomias_1_13679615.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Fitch sieht wenig Spielraum für Steuersenkungen",
+      "body": "Die Ratingagentur Fitch sagt, Spanien habe nur begrenzten Spielraum für Steuersenkungen, da das Staatsdefizit für 2026 auf 2,3 Prozent prognostiziert wird. Das Wachstum dürfte zwei Jahre lang mehr als doppelt so hoch bleiben wie in Europa. Geringe Produktivität und eine alternde Bevölkerung setzen die nächste Regierung längerfristig unter Druck.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-23/federico-barriga-fitch-la-flexibilidad-para-bajar-impuestos-en-espana-no-es-muy-significativa.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Lebendspender erhalten Krankengeld mit vollem Satz",
+      "body": "Nach einem Königlichen Gesetzesdekret vom Oktober 2026 erhalten lebende Organ- und Gewebespender Krankengeld in Höhe von 100 Prozent der Bemessungsgrundlage, gegenüber höchstens 75 Prozent bei gewöhnlicher Krankheit. Eine Mindestbeitragszeit ist nicht nötig. Der Schutz gilt von der Vorbereitung bis zur Erholung; Blutspenden sind ausgenommen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/23/es-oficial-baja-laboral-cobrando-100-sueldo-se-concedera-este-tipo-concreto-trabajadores-2067867.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Marc Márquez gewinnt achten MotoGP-Weltmeistertitel",
+      "body": "Ducati-Fahrer Marc Márquez sicherte sich seinen achten MotoGP-Titel, indem er den Großen Preis von Portugal am 22. November als Neunter beendete. Es ist sein 10. Weltmeistertitel insgesamt und gleicht die acht Titel der Königsklasse von Giacomo Agostini aus. Márquez hatte nach einer Operation und zwei verpassten Rennen ein Defizit von 102 Punkten aufgeholt.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/deportes/motociclismo-00311/noticia-marc-marquez-campeon-mundo-motogp-octava-vez-20261122144853.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Airlines warnen vor höheren Ticketpreisen im Sommer 2027",
+      "body": "Fluggesellschaften warnen vor höheren Preisen und weniger Sitzen im Sommer 2027, weil die Kerosinkosten hoch bleiben und Raffinerieprobleme in Europa zusätzlich drücken. Ryanair sagt, die Preise könnten um bis zu 20 Prozent steigen. Die meisten Airlines haben nur etwa 25 Prozent des Treibstoffs für nächsten Sommer festgeschrieben.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-23/las-aerolineas-anticipan-una-subida-de-precios-y-un-recorte-de-plazas-para-el-proximo-verano.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Protest in Madrid: Selbstständige fordern Mehrwertsteuerbefreiung",
+      "body": "Rund 600 Selbstständige (Autónomos) marschierten am 22. November in Madrid und forderten eine Mehrwertsteuerbefreiung bei einem Jahresumsatz unter 85.000 Euro sowie Beiträge auf Basis des tatsächlichen Einkommens. Die EU-Befreiungsrichtlinie ist in Spanien noch nicht in Kraft. Die Europäische Kommission hat Spanien im März wegen der Verzögerung vor den Europäischen Gerichtshof gebracht.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cientos-autonomos-reclaman-gobierno-exencion-iva-si-ingresan-menos-85-000-euros-ano-como-dicta-bruselas_7064292_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos erhält Rückendeckung für die EZB",
+      "body": "Pablo Hernández de Cos, Chef der Bank für Internationalen Zahlungsausgleich, erhält Unterstützung aus Deutschland, Frankreich, Italien und Spanien für die EZB-Führung. Die Bestätigung könnte in der Woche ab 23. November kommen. Andere Partner in der Eurozone ärgern sich über den deutsch-französischen Vorstoß, und der niederländische Rivale Klaas Knot hat seine Kandidatur nicht zurückgezogen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/23/6b032cffe9cf4ac8208b4576.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Plan Vive: Zusatzkosten heben Bewerber über die Grenze",
+      "body": "Ein Arbeitnehmer mit 2.300 Euro Monatseinkommen wurde für eine Plan-Vive-Mietwohnung in Arganda del Rey abgelehnt. Zusatzkosten erhöhten die angegebene Miete von 736 Euro auf 850 Euro, also 37 Prozent seines Einkommens. Das Modell begrenzt die Wohnkosten auf 35 Prozent. Das zeigt, wie Zusatzgebühren Mieten unerschwinglich machen können.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/plan-vive-ayuso-rechaza-trabajador-gana-2-300-euros-mes-insuficientes-alquiler-asequible_1_13667373.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "date": "2026-05-21",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: Was ist los? 🤔 21.05.2026",
+  "engagement": "Die Wohnungspreise in Spanien werden bis 2027 nicht sinken. Wie beeinflusst das deine Pläne, zu kaufen oder zu mieten? 👇",
+  "items": [
+    {
+      "title": "Spanische Hauspreise steigen laut Oxford Economics bis 2027 weiter",
+      "body": "Die Hauspreise in Spanien steigen weiter um über 10 Prozent im Jahr und werden laut Oxford Economics erst ab 2027 nicht mehr so stark wachsen. Trotz schwächerer Nachfrage und geringerer Hypothekenaktivität hält eine Angebotslücke von 800.000 Wohnungen seit 2021 die Preise hoch. Analysten sagen aber, eine Blase drohe nicht, weil die Verschuldung der Haushalte nicht übermäßig ist.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/precios-vivienda-seguiran-subiendo-doble-digito-no-frenaran-2027-oxford_1_13236558.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Ayusos falsche Behauptungen zur Blockade der Migranten-Legalisierung landen vor dem Obersten Gerichtshof",
+      "body": "Die Regionalregierung Madrid bittet den Obersten Gerichtshof, die außerordentliche Legalisierung von Migranten auszusetzen, weil sie das Gesundheits- und Sozialsystem angeblich zum Einsturz bringe. Kritiker halten dagegen, Migranten hätten schon jetzt Anspruch auf Gesundheitsversorgung. Madrids Behauptung, sie hätten sofort Zugang zu Leistungen, sei falsch: Das Mindesteinkommen (Renta Mínima de Inserción) setzt ein Jahr legalen Aufenthalt voraus.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/bulos-ayuso-pide-supremo-frenar-regularizacion-colapso-sanitario-ayudas-inmediatas_1_13237545.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Ärzte im Streik werfen der Gesundheitsministerin vor, sie ignoriere sie wegen des Wahlkampfs",
+      "body": "Der Ärztestreik in Madrid geht in die vierte Woche. Die Gewerkschaft Amyts wirft Ministerin Mónica García vor, sich seit ihrer Kandidatur für das Amt der Regionalpräsidentin nicht mehr gemeldet zu haben. Die Gewerkschaft fordert ihren Rücktritt und sagt, sie stelle Más Madrid über ihre Pflichten als Ministerin.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/madrid/2026-05-21/medicos-huelga-monica-garcia-mas-madrid_4358554/"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof: Madrid darf Behandlung eines irregulären Migranten in Rechnung stellen",
+      "body": "Der Oberste Gerichtshof hat entschieden, dass die Region Madrid Zahlung für eine medizinische Behandlung verlangen darf, die einem mexikanischen Staatsbürger 2021 ohne legalen Aufenthalt gewährt wurde. Das Gericht wendete das Gesetz von 2003 an, nicht das neue Dekret, das die kostenlose öffentliche Gesundheitsversorgung für irreguläre Migranten erweitert. Die Schuld bleibt daher bestehen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/supremo-avala-comunidad-madrid-exigiera-ciudadano-mexicano-gastos-asistencia-sanitaria_1_13237524.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Euroraum-Inflation steigt auf 3 Prozent, Spanien erreicht 3,5 Prozent und liegt damit vorn unter den großen Euro-Ländern",
+      "body": "Eurostat bestätigt, dass die Inflation im Euroraum im April auf 3 Prozent gestiegen ist, den höchsten Stand seit 2023. Treiber sind die Energiekosten, die wegen des Iran-Konflikts um 10,8 Prozent zulegten. Spaniens harmonisierte Inflation stieg auf 3,5 Prozent, über Deutschland (2,9 Prozent), Italien (2,8 Prozent) und Frankreich (2,5 Prozent).",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-20/inflacion-de-la-eurozona-escala-hasta-el-3_4358202/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Schlupflöcher bei der Vermögensteuer lassen 80 Prozent des möglichen Steueraufkommens verloren gehen",
+      "body": "Eine Studie von Oxfam Intermón zeigt: Ausnahmen für Familienunternehmen und die Obergrenze führen zusammen mit der Einkommensteuer (IRPF) dazu, dass Spaniens Vermögensteuer im Schnitt nur 0,17 Prozent der deklarierten Vermögen einbringt. Die reichsten 0,1 Prozent zahlen nur 0,1 Prozent. In der EU ist die Steuer selten, nur Norwegen und die Schweiz haben ähnliche Modelle. Bei einer Reform könnte sie viermal so viel einbringen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/agujeros-impuesto-patrimonio-provocan-pierda-80-recaudar_1_13237048.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Firmen müssen auf Samstag fallende Feiertage ausgleichen, urteilt das Gericht",
+      "body": "Die Audiencia Nacional hat entschieden: Fällt ein gesetzlicher Feiertag auf den wöchentlichen Ruhetag eines Beschäftigten am Samstag, steht ihm ein zusätzlicher freier Tag zu. Die Entscheidung betrifft direkt die Callcenter-Branche. Gewerkschaften sagen, sie setze einen Präzedenzfall für alle Branchen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/audiencia-nacional-fija-festivos-caigan-sabado-deben-recuperados_1_13237818.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanien weitet Brustkrebs-Vorsorge auf Frauen von 45 bis 74 Jahren aus",
+      "body": "Die Öffentliche Gesundheitskommission hat beschlossen, die Mammografie-Vorsorge von derzeit 50 bis 69 Jahren auf 45 bis 74 Jahre auszuweiten. Die Regionen haben bis zu sechs Jahre Zeit, um eine Abdeckung von nahezu 100 Prozent zu erreichen. Das folgt EU- und klinischen Empfehlungen, Tumore früher zu erkennen und die Sterblichkeit zu senken.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sanidad-amplia-cribados-cancer-mama-mujeres-45-74-anos_1_13235316.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Parlament verschiebt Debatte über den Übergang für Mutualisten auf 26. Mai",
+      "body": "Der Ausschuss des Kongresses, der den „pasarela“ (Übergang) für Mutualisten prüft, also Freiberufler wie Anwälte oder Architekten, die außerhalb der Sozialversicherung waren, hat die Sitzung um eine Woche verschoben. Sumar drängte auf den frühestmöglichen Termin. Jetzt wartet die Debatte auf wirtschaftliche Berichte der Regierung.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/debate-pasarela-miles-mutualistas-seguridad-social-atrasa-26-mayo_1_13236952.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gasbranche drängt die Regierung zu einem höheren regulierten Tarif und verweist auf reale Kosten",
+      "body": "Sedigas (spanischer Gasverband) fordert das Ministerium für ökologischen Wandel auf, den TUR (regulierten Gastarif) nach oben zu korrigieren. Der Verband argumentiert, er beruhe auf veralteten Maßstäben und decke die Beschaffungskosten nicht. Der aktuelle TUR liegt bei 21 Euro/MWh, auf dem freien Markt bei rund 50 Euro/MWh. Das, so der Verband, „zerstört den Markt“.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sector-gasista-apremia-aagesen-revisar-alza-tarifa-regulada-no-refleja-los-costes-reales-gas_6972994_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

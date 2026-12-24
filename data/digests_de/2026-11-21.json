@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-21",
+  "lang": "de",
+  "headline": "Ruhiger Nachrichtentag in Spanien. Wir haben nachgeschaut.",
+  "subject": "Bahnreparaturen Madrid–Andalusien und Wohnungsdefizit",
+  "engagement": "Welches Zuhause würdest du wählen? A) Neubau B) Älter C) Egal",
+  "items": [
+    {
+      "title": "Reparaturen auf der Strecke Madrid–Andalusien könnten zwei Wochen dauern",
+      "body": "Das Verkehrsministerium hofft, die Hochgeschwindigkeitsstrecke in etwa zwei Wochen zu reparieren. Sie war nach dem Zugunglück bei Urda am 28. Oktober gesperrt worden, bei dem 69 Menschen starben. Ein Wiedereröffnungsdatum nennt das Ministerium nicht. Ein Signalausfall und fehlerhafte Anweisungen der Leitstelle haben das Unglück verursacht. Die Betreiber verkaufen Fahrkarten erst ab 13. Dezember.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-20/transportes-confia-en-que-la-linea-madrid-sevilla-en-urda-se-repare-en-unas-dos-semanas.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gericht verschärft Wahlbeschränkungen nach dem Ley de Nietos",
+      "body": "Der Oberste Gerichtshof hat die Wahlbehörden angewiesen, 163.355 nach dem Ley de Nietos eingebürgerte Personen von den Wählerverzeichnissen für die Wahl am 29. November zu streichen, sofern sie keine Abstammung von Exilierten nachweisen. Die vorläufige Aussetzung betrifft Wohnende in Spanien und im Ausland. Ausgenommen sind 901 bereits bestätigte Personen und alle, die vor dem Wahltag eine Bescheinigung vorlegen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-exige-jec-garantizar-163355-nacionalizados-ley-nietos-no-voten-elecciones-20261120145732.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Fertigstellungen von Wohnungen auf dem höchsten Stand seit 14 Jahren",
+      "body": "Spanien hat bis Juli über 60.000 Wohnungen fertiggestellt, 50 Prozent mehr als 2025 und der höchste Wert für diesen Zeitraum seit 14 Jahren. Das Angebot reicht trotzdem nicht: Um die Lücke zu schließen, braucht es rund 250.000 Wohnungen pro Jahr. Eine Studie der Banco de España beziffert das angesammelte Wohndefizit auf 750.000 Wohnungen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/construccion-vivienda-alcanza-punto-algido-2012-apunta-ano-100-000-viviendas_1_13679966.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ministerrat billigt umstrittene Stromregeln für Rechenzentren",
+      "body": "Der Ministerrat hat am 20. November ein Königliches Dekret zur Regulierung von Rechenzentren gebilligt. Betreiber müssen Bedingungen für die Stromversorgung erfüllen oder vorrangige Abschaltungen hinnehmen. Der Branchenverband SpainDC kündigt eine Klage an, mit der er eine Aussetzung erreichen will. Die Regierung sagt, die Regeln verhinderten 5 Milliarden Euro zusätzliche Stromkosten, eine Zahl, die SpainDC bestreitet.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-20/el-gobierno-aprueba-este-viernes-el-decreto-de-centros-de-datos-y-la-planificacion-electrica.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ministerrat billigt Ausweitung des Emissionshandels, Abstimmung steht aus",
+      "body": "Der Ministerrat hat ein Königliches Gesetzesdekret gebilligt, das den EU-Emissionshandel auf Straßenverkehr und Gebäude ausweitet; die parlamentarische Bestätigung steht noch aus. Lieferanten würden die Emissionskosten an Verbraucher weitergeben, Zertifikatszahlungen sind frühestens ab 1. Januar 2028 geplant. EU-Mittel plus ein Staatsbeitrag von 25 Prozent würden 9 Milliarden Euro bereitstellen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-incorpora-transporte-por-carretera-edificacion-mercado-europeo-que-tendran-que-pagar-por-emitir-co2_7063725_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Banco de España sieht begrenzte Risiken am Wohnungsmarkt",
+      "body": "Die stellvertretende Gouverneurin der Banco de España, Soledad Núñez, sagt, der Wohnungsmarkt stelle kein systemisches Finanzrisiko dar, da die Neukreditvergabe für Immobilien weit unter historischen Höchstständen liegt. Die Preise stiegen im zweiten Quartal um 12,2 Prozent, was die Erschwinglichkeit verschlechtert. Sie warnt, dass geopolitische Spannungen und geringere KI-Erwartungen die Finanzmärkte treffen könnten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-alerta-amenazas-crecientes-los-mercados-por-geopolitica-ia-pero-descarta-un-riesgo-sistemico-vivienda_7063811_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien plant Start der Rakete Miura 5 innerhalb eines Jahres",
+      "body": "Der Direktor der spanischen Raumfahrtagentur, Juan Carlos Cortés, sagt, die Rakete Miura 5 soll innerhalb eines Jahres von Französisch-Guayana aus starten. Damit hätte Spanien eigene Mittel, um Nutzlasten in die Umlaufbahn zu bringen, und würde zu den rund 10 Ländern mit dieser Fähigkeit gehören.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/20/aee-destaca-que-espana-ha-hecho-extremadamente-bien-espacio-lanzara-miura-5-un-ano-2070401.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Debatten-Umfrage: 7,5 Prozent überdenken ihre Wahl",
+      "body": "Eine Umfrage von Sigma Dos für El Mundo ergibt, dass 7,5 Prozent der Debattenzuschauer vor der Wahl am 29. November ihre Stimme geändert haben oder an ihrer Wahl zweifeln. 50,5 Prozent nannten PP-Kandidat Alberto Núñez Feijóo als Sieger, gegenüber 29 Prozent für den sozialistischen Kandidaten Pedro Sánchez. Das Thema Wohnen fand das größte Interesse.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/20/6b0081aee9cf4af82d8b45b4.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Bericht: Wohnungsausgrenzung bei Nicht-EU-Bürgern deutlich höher",
+      "body": "Ein bald erscheinender Bericht der Fundación Cepaim beziffert die Wohnungsausgrenzung bei Ausländern aus Nicht-EU-Staaten auf 49,2 Prozent, bei Spaniern auf 23,6 Prozent. Überbelegung betrifft 27,6 bzw. 10,1 Prozent. Die Forschenden verweisen auf hohe Preise, wenig öffentlichen Wohnraum, Diskriminierung und Hürden bei den Dokumenten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-21/la-crisis-de-la-vivienda-golpea-mas-fuerte-a-los-inmigrantes-sonamos-con-lo-minimo.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Wahlmodell zeigt: Taktisches Wählen unterscheidet sich je nach Provinz",
+      "body": "El País hat sein Modell für die Wahl am 29. November mit Umfragen bis 20. November aktualisiert. Demnach könnte taktisches Wählen rechts in 34 Provinzen eine Rolle spielen und links in 35 von 52 den Sozialisten nützen. In großen Provinzen wie Madrid und Barcelona fällt es deutlich weniger ins Gewicht.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Renfe bittet nach größerem Datenleck um Passwortänderung",
+      "body": "Renfe hat betroffene Kunden am 20. November aufgefordert, ihre Passwörter nach dem Cyberangriff im September zu ändern. Betroffen sein können Passwörter, DNI- oder NIE-Angaben (Ausweisnummer für Ausländer) und Reiseverläufe. Renfe hatte zunächst gesagt, nur begrenzt persönliche Daten seien betroffen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/tecnologia/renfe-urge-clientes-cambiar-contrasenas-ciberataque-pudo-robar-dnis-e-historial-viajes_1_13680581.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Lehrkräfte in Madrid protestieren gegen Neutralitätsanweisungen im Unterricht",
+      "body": "Tausende Lehrkräfte und Unterstützer sind am 20. November durch Madrid marschiert und haben die Gran Vía blockiert. Sie wenden sich gegen Anweisungen der Regionalregierung unter Isabel Díaz Ayuso, im Unterricht bei der Diskussion über den Bildungsstreik „Neutralität“ zu wahren. Der Streit zwischen den Lehrkräften und dem regionalen Bildungsministerium geht weiter.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/marea-verde-profesores-inunda-madrid-orden-ayuso-centros-mantener-neutralidad_1_13681667.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof bestätigt Sprachmodell an einer Balearen-Schule",
+      "body": "Der Oberste Gerichtshof hat den Antrag eines Vaters abgelehnt, an einer öffentlichen Schule auf Mallorca mindestens 25 Prozent des Unterrichts auf Spanisch zu verlangen. Damit ist der Rechtsweg geschlossen. Das Gericht fand keinen Beleg dafür, dass Spanisch benachteiligt wird. Das balearische Modell schreibt mindestens 50 Prozent der Unterrichtsstunden auf Katalanisch vor und lässt Schulen eigene Sprachpläne entwerfen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/sociedad/supremo-rechaza-peticion-padre-hija-reciba-25-clases-castellano-mallorca_1_13680884.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Calatayud feiert Jota, während die Unesco-Anerkennung näher rückt",
+      "body": "Bei einem Galaabend am 20. November in Calatayud wurde traditionelle aragonesische Jota-Musik mit elektronischen Klängen verbunden. Der Kulturdirektor Aragoniens, Pedro Olloqui, sagte, die Anerkennung als immaterielles Kulturerbe durch die Unesco werde innerhalb von Tagen oder allenfalls Wochen erwartet.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/las-raices-mestizaje-hacen-resplandecer-jota-desde-calatayud-2070537.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Cyberangriff auf Pelayo legt Kunden- und Bankdaten offen",
+      "body": "Der Versicherer Pelayo teilt mit, dass ein unbefugter Zugriff Ausweisdaten, Kontaktdaten, Vertragsinformationen und hinterlegte IBAN-Nummern von Kunden offengelegt hat. Betroffene Kunden und Behörden wurden benachrichtigt; die Dienste seien nicht beeinträchtigt. Kunden sollten auf verdächtige Anrufe oder Nachrichten achten und keine Daten an unbekannte Kontakte weitergeben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aseguradora-pelayo-sufre-un-ciberataque-que-afecta-los-datos-personales-sus-clientes-incluyendo-informacion-sobre-sus-polizas-iban-registrado_7063791_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

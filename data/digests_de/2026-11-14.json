@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-14",
+  "lang": "de",
+  "headline": "Ein normaler Tag in Spanien. Was heißt normal?",
+  "subject": "4,9 Prozent Inflation, Rentenpläne und Steuerversprechen zur Wahl",
+  "engagement": "Wie hältst du deine Lebensmittelausgaben niedrig? A) Mit Angeboten B) Mit Eigenmarken C) Gar nicht",
+  "items": [
+    {
+      "title": "Kabinett beschleunigt die jährliche Rentenerhöhung",
+      "body": "Das Kabinett hat am 13. November eine beschleunigte Bearbeitung der jährlichen Rentenerhöhung beschlossen. Die Erhöhung dürfte bei rund 3,6 Prozent liegen, wenn die Schnellschätzung der Inflation im November, die am 27. November veröffentlicht wird, den jüngsten Daten entspricht. Das Königliche Gesetzesdekret zur Rentenerhöhung ist noch nicht beschlossen und muss später im Kongress abgestimmt werden.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-13/el-gobierno-aprueba-el-tramite-de-urgencia-para-la-revalorizacion-de-las-pensiones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Inflation bleibt bei 4,9 Prozent, Rabatte auf Kraftstoff laufen weiter",
+      "body": "Die Oktoberinflation blieb bei 4,9 Prozent, getrieben durch Kraftstoff- und Gaskosten im Zusammenhang mit dem Konflikt im Nahen Osten und Engpässen bei raffinierten Kraftstoffen. Diesel stieg im Jahresvergleich um 36,2 Prozent, Benzin um 20,7 Prozent, beides über der Schwelle von 15 Prozent. Der Rabatt von 20 Cent pro Liter auf beide Kraftstoffe gilt bis 31. Dezember 2026.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-13/la-inflacion-se-mantiene-en-octubre-en-el-4-9-por-los-combustibles-y-el-gas_4464135/"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/descuento-20-centimos-gasolina-diesel-mantendra-vigor-final-ano_1_13660815.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Steuergericht: Abfindungen für freiwillige Frühverrentung sind steuerpflichtig",
+      "body": "Das zentrale Steuergericht hat entschieden, dass Zahlungen für freiwillige Frühverrentung im gegenseitigen Einvernehmen der Einkommensteuer (IRPF) unterliegen. Es bestätigte die Ablehnung einer Befreiung für einen Bankangestellten durch das Finanzamt. Die Befreiung gilt nur innerhalb eines Verfahrens zur kollektiven Entlassung.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/hacienda-dictamina-indemnizacion-prejubilacion-voluntaria-tributa-irpf_1_13660666.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Parteien bieten vor der Wahl konkurrierende Wohnungspläne an",
+      "body": "Für die Wahl am 29. November plant die PP den Bau von 1.000.000 Wohnungen. PSOE und Frente Amplio unterstützen Verlängerungen von Mietverträgen und die steuerlichen Maßnahmen der jüngsten Wohnungsdekrete. Vox nennt „Remigration“ und eine Verringerung der durch Zuwanderung bedingten Wohnungsnachfrage unter ihren Prioritäten.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-psoe-frente-amplio-defienden-prorrogas-alquiler-pp-apuesta-construir-vox-reinmigracion-20261113225830.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Frankreich und Deutschland stehen kurz vor einer Einigung zur EZB-Führung",
+      "body": "Französische und deutsche Medien berichten, dass Paris und Berlin eine Einigung vorbereiten, Spaniens Pablo Hernández de Cos als EZB-Präsidenten gegenüber dem niederländischen Kandidaten Klaas Knot zu unterstützen. Die Gespräche sind nicht abgeschlossen. Die Regierungen haben bis 18. November Zeit, Kandidaten einzureichen. Die EU-Staats- und Regierungschefs wollen am 26. und 27. November entscheiden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alemania-francia-reparto-poder-cupula-bce-favorito-espana_7060934_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien übertrifft große Vergleichsländer, während das Wachstum der Eurozone schwächelt",
+      "body": "Spaniens Wirtschaft wuchs im dritten Quartal um 0,6 Prozent, vor Deutschland mit 0,2 Prozent, einer stagnierenden Wirtschaftsleistung in Italien und einem Rückgang von 0,1 Prozent in Frankreich. Das Wachstum der Eurozone verlangsamte sich auf 0,4 Prozent, weil höhere Energie- und Lebenshaltungskosten sowie eine EZB-Zinserhöhung die Aktivität bremsten. Die Beschäftigung in der Eurozone stagnierte.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pib-eurozona-freno-tercer-trimestre-empleo-se-estanco-plena-escalada-los-precios_7060682_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP und Vox versprechen Steuersenkungen im Wahlkampf",
+      "body": "PP und Vox haben in einer Wirtschaftsdebatte vor der Wahl am 29. November Steuersenkungen versprochen. PSOE und Frente Amplio fragten, wie sie Kürzungen bei öffentlichen Leistungen vermeiden wollen. Vox sagte, sie würde die unteren Stufen der Einkommensteuer (IRPF) senken, ohne Leistungen zu kürzen; dies bleiben Wahlvorschläge.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/fiscal-00347/noticia-pp-vox-prometen-bajar-impuestos-psoe-frente-amplio-cuestionan-haran-recortar-servicios-20261113234025.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sánchez und Feijóo debattieren am 19. November",
+      "body": "Die Spitzenkandidaten Pedro Sánchez für die PSOE und Alberto Núñez Feijóo für die PP treten am Donnerstag, 19. November, in einer Debatte gegeneinander an. Die Präsidentin der Fernsehakademie, María Casado, moderiert. Die Parlamentswahl folgt am 29. November.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-cara-cara-pedro-sanchez-alberto-nunez-feijoo-sera-proximo-jueves-moderado-maria-casado-20261113155313.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Frente Amplio schlägt dreijährigen Ausstieg aus Ferienwohnungen vor",
+      "body": "Der Wahlvorschlag von Frente Amplio würde Lizenzen für Touristenwohnungen in Wohnblöcken und angespannten Wohngebieten über drei Jahre abschaffen. Toni Valero, IU-Kandidat in Frente Amplio, sagte, die Wohnungen würden danach endgültig verschwinden. Der Plan zielt auch auf betrügerische Kurzzeitvermietungen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/frente-amplio-quiere-extinguir-los-pisos-turisticos-bloques-residenciales-zonas-tensionadas_7060881_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Gran Recapte in Katalonien endet am 14. November",
+      "body": "Die Lebensmittelsammlung Gran Recapte in Katalonien endet am 14. November, mit rund 15.000 Freiwilligen, die in mehr als 2.000 Lebensmittelgeschäften Spenden sammeln. Sie richtet sich an Menschen mit Arbeit, die kaum über die Runden kommen, an Familien, die von der Miete erdrückt werden, und an alleinlebende Rentner. Man kann Lebensmittel oder Geld spenden, auch per Bizum an 33596.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/barcelona/20261114/11683790/gran-recapte-lanza-15-000-voluntarios-pobreza-proximidad.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

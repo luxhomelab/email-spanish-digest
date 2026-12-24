@@ -1,0 +1,172 @@
+{
+  "date": "2026-10-24",
+  "lang": "de",
+  "headline": "Ruhiger Nachrichtentag in Spanien. Fast.",
+  "engagement": "Wenn du eine Hypothek bräuchtest, welchen Zinssatz würdest du wählen? A) Fest B) Variabel C) Unsicher",
+  "items": [
+    {
+      "title": "Gericht setzt Frist bis 28. Oktober für Liste der Enkelgesetz-Wähler",
+      "body": "Bis zum 21. Oktober hatten nur 91 von 31.390 geprüften Akten Wahlbescheinigungen ergeben. Das Oberste Gericht ordnet an, dass die Regierung bis 15:00 Uhr am 28. Oktober die 163.020 vom Wahlrechtsausschluss des Enkelgesetzes Betroffenen benennt. Die Wahlunterlagen für Auslandswähler werden ab dem 24. Oktober versandt; Betroffene brauchen einen Nachweis der Abstammung von Exilierten, um am 29. November wählen zu dürfen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-ts-da-dias-gobierno-darle-lista-afectados-voto-suspender-ley-nietos-avisa-multa-20261023124830.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/10/23/6adba990fc6c8325318b4587.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/este-sabado-comienza-envio-voto-los-espanoles-extranjero-con-163-000-electores-pendientes-poder-votar_7052858_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Banken erhöhen Hypothekenzinsen, Kreditvergabe verlangsamt sich",
+      "body": "Banken erhöhen die Hypothekenpreise und verschärfen die Kreditvergabe, da höhere Immobilienpreise den Verkauf bremsen. Der durchschnittliche Zinssatz für neue Hypotheken erreichte im Juli 3,01 Prozent, nach 2,96 Prozent im Juni. Der 12-Monats-Euribor liegt auf dem höchsten Stand seit August 2024, was Kreditnehmern zusätzlich zu schaffen macht.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/empresas/banca/2026/10/24/6adbb92ce5fdead5478b4591.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ministerium fordert Entfernung irreführender Anzeigen für Ferienwohnungen",
+      "body": "Das Verbraucherschutzministerium hat zwei Portale aufgefordert, bis zu 8.300 Anzeigen für Ferienwohnungen zu entfernen, die als saisonale Mieten dargestellt werden. Die Regeln, die bereits nach dem Wohnungsdekret vom 6. Oktober gelten, setzen eine Höchstdauer von 30 Tagen für Ferienvermietung und eine Mindestdauer von 31 Tagen für saisonale Vermietung fest. Die meisten der 8.318 festgestellten illegalen Anzeigen stammen aus der Region Madrid.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/consumo-exige-retirada-8-000-anuncios-pisos-turisticos-ofertan-alquileres-temporada_1_13607460.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Kabinett beschließt neue Steuerermäßigung für Mieteinkünfte",
+      "body": "Das Kabinett hat die Königlichen Gesetzesdekrete 28/2026 und 29/2026 gebilligt. Sie würden IRPF-Ermäßigungen auf Nettomieteinkünfte von 15 bis 100 Prozent festlegen, für Verträge, die ab dem 1. Dezember 2026 abgeschlossen werden. Der Satz hänge von der verlangten Miete, dem Mieter und der Gegend ab. Die Entscheidungen der Vermieter bei Vertragsabschluss bestimmen ihre steuerliche Behandlung.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-10-24/alquiler-rebaja-fiscal-irpf-declaracion-de-la-renta_4449091/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Selbstständige warten noch auf die Beitragssätze 2027",
+      "body": "Die Sozialversicherung hat die Beitragstabellen für 2027 noch nicht genehmigt und keine Gespräche mit Selbstständigenverbänden einberufen. Die Wahlankündigung droht, die laut Vereinbarung von 2022 vorgeschriebene Überprüfung in der Schwebe zu lassen. Berater erwarten, dass die aktuellen Stufen bleiben, warnen aber, eine mögliche rückwirkende Erhöhung einzuplanen.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/legal/2026-10-23/autonomos-a-ciegas-aun-no-saben-cuanto-tendran-que-pagar-de-cuota-en-2027.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Wohnungspreise steigen über 13 Jahre weit schneller als Löhne",
+      "body": "Die Wohnungspreise sind zwischen 2013 und 2026 um 108 Prozent gestiegen, die durchschnittlichen Löhne um 30 Prozent, laut einem Bericht der Gewerkschaft CC OO. In Madrid betrug der Preisanstieg 142 Prozent gegenüber 34 Prozent Lohnwachstum. Die Gewerkschaften wollen Wohnen in die Lohnverhandlungen einbeziehen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-10-23/el-precio-de-la-vivienda-en-propiedad-ha-crecido-casi-cuatro-veces-mas-que-los-salarios-en-los-ultimos-13-anos.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Einige ausgesetzte Renten können jetzt wieder gezahlt werden",
+      "body": "Das Königliche Gesetzesdekret 31/2026, seit dem 21. Oktober in Kraft, erlaubt einigen Personen, die Wiedereinsetzung einer Witwen- oder anderen Beitragsrente zu beantragen, die nach alten Regeln ausgesetzt wurde, welche den gleichzeitigen Bezug beider Leistungen verhinderten. Antragsteller müssen weiterhin die übrigen Voraussetzungen erfüllen und bis zum 21. Oktober 2027 einen Antrag stellen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/seguridad-social-permite-recuperar-pensiones-suspendidas-quien-puede-pedirlo_7052462_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gericht wendet Amnestie auf 12 CDR-Aktivisten an",
+      "body": "Die Audiencia Nacional hat das Amnestiegesetz auf 12 katalanische CDR-Aktivisten angewandt, denen Terrorismus vorgeworfen wurde, und ihr Verfahren eingestellt. Die Richter sagten, die Handlungen fielen unter das Gesetz und stellten keine schweren Menschenrechtsverletzungen dar. Die Entscheidung folgt dem Urteil des EU-Gerichtshofs, der das Gesetz drei Monate zuvor bestätigt hatte.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/audiencia-nacional-amnistia-cdr-acusados-terrorismo-tres-meses-despues-sentencia-tjue_1_13501359.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Staatsanwälte werfen Zapatero mögliche Veruntreuung bei saudischen Geschenken vor",
+      "body": "Korruptionsermittler sagen, der frühere Ministerpräsident José Luis Rodríguez Zapatero könnte öffentliche Gelder veruntreut haben. Er habe wertvolle Schmuckstücke aus Saudi-Arabien angenommen und sie nicht an die staatliche Kulturgüterbehörde übergeben. Ihre Einschätzung betrifft eine mögliche Straftat, kein Gerichtsurteil.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-apunta-presunta-malversacion-zapatero-no-entregar-joyas-despacho-patrimonio-20261023145410.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Änderung der Renteneinkommensprüfung ab 23. Oktober",
+      "body": "Das Gesetz 4/2026 ist am 23. Oktober in Kraft getreten und schließt bestimmte Entschädigungen für Personenschäden von der Einkommensprüfung für beitragsfreie Renten aus. Die Ausnahme gilt für Beträge, die gesetzlich anerkannt oder durch ein Gericht festgesetzt wurden, nicht aber für Beträge nach einem Urteil oder einer Vereinbarung. Sie kann Empfängern helfen, eine Rente zu erhalten oder zu behalten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-pensiones-no-contributivas-cambian-partir-hoy-asi-funciona-nuevo-calculo-para-acceder-conservar-estas-prestaciones_7052438_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Entwurf würde Brustkrebs-Screening auf größere Altersspanne ausweiten",
+      "body": "Der Interterritoriale Rat des Nationalen Gesundheitssystems hat am 23. Oktober einen Verordnungsentwurf gebilligt, der das Brustkrebs-Screening von 50 bis 69 Jahren auf 45 bis 74 Jahre ausweitet. Die Regionen würden die Änderung schrittweise einführen, innerhalb von drei Jahren nach Inkrafttreten. Die Abdeckung in den neuen Altersgruppen soll innerhalb von sechs Jahren nahe 100 Prozent erreichen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanidad-aprueba-ampliar-cribado-cancer-mama-mujeres-45-74-anos_7052754_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Debatte um Steuer auf den Mindestlohn dreht sich um den Abzug",
+      "body": "PP-Chef Alberto Núñez Feijóo hat versprochen, den Mindestlohn von der IRPF (Einkommensteuer) zu befreien. In der Praxis zahlen Menschen, die den SMI 2026 von 17.094 Euro brutto im Jahr verdienen, nichts, dank eines Abzugs von 590,89 Euro. Arbeitgeber behalten die Steuer zuerst ein, und die Steuerbehörde erstattet sie. Der Abzug schrumpft bei Gehältern bis 20.048 Euro.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-23/las-palabras-de-feijoo-sobre-el-salario-minimo-agitan-la-campana-electoral.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "König mahnt demokratisches Engagement über die Wahlurne hinaus an",
+      "body": "König Felipe VI. mahnte bei den Preisen der Prinzessin von Asturien in Oviedo am 23. Oktober zu täglicher Pflege der Demokratie und ihrer Institutionen. Demokratisches Engagement endet nicht mit Wahlen, sagte er, und er verteidigte den integrativen Geist der Verfassung von 1978. Sein Appell kommt vor der Parlamentswahl am 29. November.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/cultura/20261023/11666741/rey-advierte-elecciones-29-n-democracia-agota-urnas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

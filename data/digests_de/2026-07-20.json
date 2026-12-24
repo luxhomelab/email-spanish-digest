@@ -1,0 +1,152 @@
+{
+  "date": "2026-07-20",
+  "lang": "de",
+  "headline": "Hier ist Spanien heute, in unter einer Minute",
+  "engagement": "39 Prozent der Spanier brauchen Hilfe der Familie, um eine Wohnung zu bekommen. Wie schaffen es ausländische Bewohner überhaupt, ein Zuhause zu finden?",
+  "items": [
+    {
+      "title": "Spanien gewinnt zweite Weltmeisterschaft mit 1:0",
+      "body": "Spanien hat Argentinien im WM-Finale 2026 in New York mit 1:0 besiegt. Der Sieg ist der zweite WM-Titel Spaniens und löst landesweite Feiern aus. Die festliche Stimmung wird den Alltag mit öffentlichen Zusammenkünften und Medienberichterstattung im ganzen Land prägen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/futbol/mundial-de-futbol/2026/07/20/6a5d146bfdddff0b428b45ae.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "39 Prozent der Spanier brauchen Familienhilfe, um sich Wohnen leisten zu können",
+      "body": "Eine neue Umfrage der OCU zeigt, dass 39 Prozent der Spanier in den vergangenen fünf Jahren finanzielle Hilfe der Familie beim Kauf oder der Miete einer Wohnung bekamen, im Schnitt 26.000 Euro. Unter den 25- bis 44-Jährigen brauchte die Hälfte Unterstützung. Spanien hat ein Defizit von 750.000 öffentlichen Wohnungen, 2025 wurden nur 12.858 offiziell geschützte Wohnungen genehmigt. Die starke Knappheit macht eigenständiges Wohnen zunehmend schwierig.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/07/20/ocu-alerta-necesito-ayuda-familiar-acceder-vivienda-espana-2037438.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Italiens Vizepremier nennt Spaniens Regularisierung von Migranten demagogisch",
+      "body": "Der italienische Vizepremier Antonio Tajani hat die Regularisierung irregulärer Einwanderer in Spanien bei einem Besuch in Madrid als demagogische Maßnahme bezeichnet. Tajani warnte, regularisierte Migranten könnten nach EU-Regeln frei nach Italien weiterziehen. Die Kritik unterstreicht die Spannungen in der EU über die Migrationspolitik, was künftige Regularisierungen beeinflussen könnte.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/07/20/6a5bb5cf21efa0247d8b45a8.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "AEMET warnt ab Dienstag vor 44 °C Hitzewelle",
+      "body": "Die AEMET hat eine Sonderwarnung für die dritte Hitzewelle des Sommers ausgegeben. Vom 21. bis 23. Juli werden im Guadalquivir-Tal und im Becken des Segura bis zu 44 °C erreicht. Auch nachts bleiben die Temperaturen ungewöhnlich hoch. Die heiße, trockene Luft bringt extreme Waldbrandgefahr und mögliche trockene Gewitter.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/aemet-aviso-especial-ola-calor-temperaturas-extremas_7016395_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Spanien hat die fünftniedrigste Krankenhausbettenquote in der EU",
+      "body": "Spanien verzeichnete 2024 283,48 Krankenhausbetten pro 100.000 Einwohner, das fünftniedrigste Niveau in der EU und deutlich unter dem Durchschnitt des Blocks von 507,35. Das Land gehört seit 2009 zu den niedrigsten. Die geringe Quote kann längere Wartezeiten und einen erschwerten Zugang zu Kliniken bedeuten, besonders in Krisenzeiten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-es-quinto-pais-ue-con-menos-ratio-camas-hospital_7016388_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Ausländische Investitionen in luxuriöse Wohnimmobilien steigen um 45 Prozent",
+      "body": "Ausländisches Geld, das in hochwertige spanische Immobilien fließt, stieg im vergangenen Jahr um 45 Prozent. In der Valencianischen Gemeinschaft sind ausländische Käufer inzwischen an 2 von 10 Immobiliengeschäften beteiligt, auch Madrid ist in den internationalen Luxusmarkt eingestiegen. Der Anstieg kann die Preise treiben und den Wohnraum verknappen, der den Bewohnern zur Verfügung steht.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/07/20/6a58c53e21efa0dc6e8b4583.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spanien plant strengere Bauvorschriften in Überschwemmungsgebieten",
+      "body": "Die Regierung befragt zu einem königlichen Dekret, das Bauten in überschwemmungsgefährdeten Gebieten einschränken soll. Anlass ist die Flutkatastrophe in Valencia 2024, bei der 230 Menschen starben. Eine Flut von 1957 führte zu einer 12 Kilometer langen Umleitung des Turia. Der Klimawandel dürfte Überschwemmungen häufiger machen, weshalb die neuen Regeln für die Sicherheit künftiger Immobilien entscheidend sind.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/aprender-huella-dejada-dana-valencia_129_13388864.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Sánchez strebt 10 Prozent mehr Gas aus Algerien an, um Preise zu stabilisieren",
+      "body": "Ministerpräsident Pedro Sánchez reiste nach Algerien, um die diplomatischen Beziehungen zu normalisieren und eine Erhöhung der Gaslieferungen um 10 Prozent zu verhandeln. Algerien lieferte 2025 bereits 35 Prozent der spanischen Gasimporte, die USA 30 Prozent. Ein Abkommen könnte die Energiekosten für Haushalte stabilisieren.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-viaja-argelia-para-cerrar-crisis-diplomatica-negociar-un-aumento-10-suministro-gas-espana_7016013_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zwei große Waldbrände verbrennen 30.000 Hektar und erzwingen Evakuierungen",
+      "body": "Der Brand in Orés bei Saragossa und der Brand in La Mierla bei Guadalajara haben dieses Jahr zusammen über 30.000 Hektar verbrannt. Während Orés sich stabilisiert, ist La Mierla weiter aktiv und hat die Evakuierung von 25 Gemeinden erzwungen. Die Behörden warnen vor gesundheitlichen Risiken durch Rauch und möglichen Auswirkungen auf die Luftqualität in weiteren Gebieten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-dos-peores-incendios-ano-suman-mas-30-000-hectareas-frena-ores-pero-mierla-se-agrava-evacuan-25-municipios_7016423_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Olivenölpreise steigen erstmals seit 19 Monaten",
+      "body": "Die Olivenölpreise stiegen im Juni im Vergleich zum Vorjahr um 2,2 Prozent und beendeten damit eine 19-monatige Serie von Rückgängen. Der Höchststand lag im Oktober 2023 mit einem Anstieg von 73,5 Prozent. Asaja warnt, dass 70 Prozent der traditionellen Olivenhaine unrentabel sind, und die US-Handelsspannungen belasten die Exporte.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-aceite-oliva-vuelve-subir-por-primera-vez-desde-octubre-2024_7016368_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Regierung setzt auf EU-Defizitziele, obwohl Ablehnung erwartet wird",
+      "body": "Die Regierung wird ihren Stabilitätspfad erneut dem Kongress vorlegen und erwartet ein weiteres Veto. Nach einer zweiten Ablehnung wird sie die mit der EU-Kommission vereinbarten Defizitziele anwenden. Der Schritt soll die fiskalische Glaubwürdigkeit im politischen Stillstand erhalten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-tirara-los-objetivos-deficit-pactados-con-bruselas-ante-nuevo-rechazo-previsto-congreso-su-senda_7015998_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanische Banken richten Fokus auf Vermögende aus",
+      "body": "Große Banken wie Santander, BBVA und CaixaBank gründen Tochtergesellschaften für Familienvermögen über 30 bis 50 Millionen Euro. Die Zahl der vermögenden Steuerpflichtigen in Spanien stieg um fast 30 Prozent auf einen Rekord von 18.829. Die Banken passen auch ihre Sparangebote an, was durchschnittliche Sparer womöglich schlechter stellt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bancos-personalizan-ahorro-abrazan-grandes-patrimonios-plena-inestabilidad-politica-boom-bursatil_1_13354913.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

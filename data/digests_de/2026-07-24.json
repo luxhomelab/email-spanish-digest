@@ -1,0 +1,136 @@
+{
+  "date": "2026-07-24",
+  "lang": "de",
+  "headline": "Das hast du heute in Spanien verpasst",
+  "engagement": "Ein Drittel der Gewinner öffentlicher Stellen in Spanien lehnt Angebote ab, weil die Miete mehr kostet als ihr Gehalt. Hast du schon einmal ein ähnliches Dilemma erlebt? 💬",
+  "items": [
+    {
+      "title": "Über 800.000 Migranten erhalten Arbeitserlaubnisse, da die Regierung Gültigkeitsregeln klärt",
+      "body": "Mehr als 822.000 Migranten besitzen inzwischen vorläufige Arbeits- und Aufenthaltsgenehmigungen, nachdem die Regierung 70 Prozent der 1,17 Millionen Anträge der außerordentlichen Regularisierung bearbeitet hat. Behörden bestätigten, dass vorläufige Genehmigungen bis zur endgültigen Entscheidung gültig bleiben und nicht nur drei Monate, nachdem Fehlinterpretationen zu Jobverlusten und Entlassungen geführt hatten. Bis Ende Juni waren bereits 160.000 Menschen in der Sozialversicherung. Die Maßnahme schafft Rechtssicherheit für Hunderttausende Antragsteller, die auf ihren endgültigen Status warten.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/07/24/mas-800-000-inmigrantes-regularizados-tienen-ya-permiso-para-trabajar-2039577.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/interpretacion-erronea-ley-regularizacion-provoca-despidos-migrantes-obliga-gobierno-enviar-directrices-oficiales_1_13401149.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Hohe Mieten zwingen ein Drittel der Gewinner öffentlicher Stellen zum Verzicht",
+      "body": "Rund einer von drei Bewerbern, die Auswahlverfahren für öffentliche Stellen bestehen, lehnt die Stelle ab, weil sie sich die örtlichen Mieten nicht leisten können. Eine Person in der Facharztausbildung lehnte eine Stelle auf Ibiza ab, bei der das Gehalt von 1.300 Euro weit unter der Miete von 1.900 Euro lag. Eine Studie von Supera Oposiciones warnt vor einem wachsenden Verlust an Fachkräften, da andere die Stellen annehmen, aber fast untragbare Lebensbedingungen vorfinden. Die Wohnungskrise stört den spanischen Arbeitsmarkt, besonders für alle, die sich in teuren Städten niederlassen wollen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/07/23/6a626160e4d4d8cf468b4573.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "EZB hält Leitzins bei 2,25 Prozent, Ölpreis steigt auf 100 Dollar wegen Iran-Konflikt",
+      "body": "Die Europäische Zentralbank hat die Zinsen unverändert bei 2,25 Prozent belassen. EZB-Präsidentin Christine Lagarde verwies auf einen einstimmigen Beschluss, trotz des Drucks, sie wegen des Iran-Konflikts und der Sperrung der Straße von Hormus zu erhöhen. Der Brent-Rohölpreis stieg um 6,22 Prozent auf 100 Dollar pro Barrel, nachdem Huthi-Milizen zwei saudische Tanker im Roten Meer angegriffen hatten und die USA ihre Offensive gegen den Iran fortsetzten. Die Ölpreissteigerung bedeutet höhere Kraftstoff- und Energiekosten für Haushalte in ganz Spanien.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bce-mantiene-tipos-interes-2-25-incertidumbre-guerra-iran_1_13399223.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/escalda-conflicto-oriente-proximo-dispara-nuevo-precio-petroleo-100-dolares_1_13402422.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Regierung verlängert Kraftstoffsteuersenkung bis Oktober, Mietpreisbremse bis 2028",
+      "body": "Die spanische Regierung hat im Parlament Unterstützung für ein Anti-Krisen-Dekret erhalten, das die Steuersenkung auf Kraftstoffe bis Oktober verlängert und die Mietpreisbremse bis Juli 2028 fortsetzt. Das Paket enthält auch Hilfen für Landwirte und Transportunternehmen, mit einer Klausel, die Maßnahmen wieder aktivieren kann, falls sich der Nahost-Konflikt verschärft. Die Entlastung kommt, während der Ölpreis um 100 Dollar schwankt und Haushaltsbudgets bedroht. Bewohner profitieren direkt von niedrigeren Kraftstoffpreisen und fortgesetzten Begrenzungen von Mieterhöhungen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-salva-escudo-anticrisis-guerra-iran-rebajas-fiscales-carburantes-octubre_1_13401170.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Trump verhängt neue Zölle auf 80 Länder, darunter Spanien",
+      "body": "Die Vereinigten Staaten haben neue Zölle von 10 bis 12,5 Prozent für 60 Handelspartner angekündigt – 59 Staaten plus die Europäische Union – mit der Begründung eines unwirksamen Einfuhrverbots für Waren aus Zwangsarbeit. Die Abgaben stützen sich auf Abschnitt 301 des Handelsgesetzes von 1974 und ersetzen einen vorübergehenden Zoll, der am Freitag ausläuft. Spanische Exporte in die USA könnten darunter leiden, was das Wachstum bremsen und Arbeitsplätze gefährden könnte.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/trump-anuncia-nuevos-aranceles-80-paises_1_13403341.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gesundheitsministerium verweigert Finanzierung für zwei Alzheimer-Medikamente",
+      "body": "Die interministerielle Kommission hat die öffentliche Finanzierung von Lecanemab und Donanemab zum zweiten Mal abgelehnt, mit der Begründung eines begrenzten klinischen Nutzens und hoher Kosten. Schätzungsweise 50.000 Patienten hätten behandelt werden können. Neurologen und Patientenverbände verweisen auf Real-World-Daten aus anderen Ländern, die eine größere Wirksamkeit zeigen. Wer ältere Angehörige hat, hat womöglich weniger Möglichkeiten, das Fortschreiten der Krankheit zu bremsen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/salud/2026/07/24/6a62407afc6c83037c8b45a7.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "55 Prozent der Spanier halten Regularisierung für zu weitreichend",
+      "body": "Eine neue Umfrage zeigt, dass 55,7 Prozent der Befragten die Zahl der Begünstigten der außerordentlichen Regularisierung für überhöht halten, nur 30 Prozent halten sie für angemessen und 6,4 Prozent für zu gering. Die Meinungen spalten sich stark entlang politischer Linien: Wähler von Sumar und PSOE sind eher zustimmend, während Wähler der PP und von Vox überwiegend kritisch sind. Die öffentliche Stimmung könnte künftige Einwanderungs- und Aufenthaltsregeln prägen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/mas-mitad-poblacion-ve-excesivo-numero-inmigrantes-que-conseguiran-papeles-con-regularizacion-gobierno_7017362_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Grundsicherung IMV erreicht weniger Arme als EU-Schnitt, trotz höherer Zahlung",
+      "body": "Spaniens Mindesteinkommen (IMV) erreicht nur 31 Prozent der armutsgefährdeten Bevölkerung und liegt damit unter dem EU-Durchschnitt von 36 Prozent, so die Finanzbehörde AIReF. Der monatliche Betrag von 733,6 Euro pro Person im Jahr 2026 liegt über dem europäischen Durchschnitt, doch Konstruktionsfehler bei der Einkommensberechnung, der Haushaltsdefinition und den Arbeitsanreizen mindern die Wirkung. Die Armutsschwelle lag in Spanien 2025 bei einem Medianeinkommen von 1.790 Euro im Monat. Wer in Armut gerät, findet die IMV womöglich schwerer zugänglich als vergleichbare Leistungen in anderen EU-Ländern.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/airef-certifica-que-cobertura-ingreso-minimo-contra-pobreza-es-inferior-media-europea-pese-su-mayor-cuantia-no-esta-siendo-eficaz_7018145_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Waldbrände zwingen 10.000 Menschen in Madrid und Ávila zur Flucht",
+      "body": "Drei aktive Waldbrände in Villa del Prado, San Martín de Valdeiglesias und Almorox (Toledo) haben die Evakuierung von über 10.000 Bewohnern erzwungen. Die gesamte Gemeinde Aldea del Fresno wurde geräumt. Die Regierung hat einen Notstand von nationalem Interesse für die Region Madrid und die Provinz Ávila ausgerufen, nachdem Regionalpräsidentin Isabel Díaz Ayuso die Notfallstufe 3 beantragt hatte. Bewohner betroffener Gebiete müssen mit Evakuierungsanordnungen, Straßensperrungen und schlechter Luftqualität rechnen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/madrid/2026/07/23/6a624211e9cf4a71238b458f.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Kongress blockiert Haushaltspfad der Regierung, Haushalt 2027 unmöglich",
+      "body": "Der spanische Kongress hat den Haushaltspfad zum zweiten Mal abgelehnt: 176 Stimmen dagegen (PP, Vox, Junts, UPN) und 166 dafür (PSOE, Sumar, PNV, EH Bildu, ERC, BNG, CC), während Podemos und Compromís sich enthielten. Damit ist ein Haushalt für 2027 unmöglich, und die Haushaltssperre wird ein viertes Jahr in Folge verlängert. Sowohl Kongress als auch Senat haben Pedro Sánchez zum Rücktritt, zu einer Vertrauensabstimmung oder zu vorgezogenen Neuwahlen aufgefordert. Die politische Instabilität könnte Entscheidungen verzögern und das wirtschaftliche Vertrauen belasten.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/07/23/6a625ae8fdddff4a578b45b7.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

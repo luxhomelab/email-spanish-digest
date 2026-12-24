@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-07",
+  "lang": "de",
+  "headline": "Was in Spanien passiert ist, während du beschäftigt warst",
+  "engagement": "Der regulierte Stromtarif dämpft den Anstieg der Energiepreise. Welchen Tarif hast du? A) Regulierter B) Freier Markt C) Ich bin unsicher",
+  "items": [
+    {
+      "title": "Spanien genehmigt Wohnungsdekrete erneut: Darlehen bis 50.000 Euro für Erstwohnungen",
+      "body": "Der Ministerrat hat zwei Königliche Gesetzesdekrete zum Wohnen erneut genehmigt, die der Kongress am vergangenen Freitag abgelehnt hatte. Das Paket braucht noch die parlamentarische Zustimmung. Es würde einen Fonds „Tu Casa“ mit 10.000 Millionen Euro für Erstwohnungsdarlehen von bis zu 50.000 Euro ausstatten. Außerdem würde das Verbot für Geierfonds, Wohnungen unter 70 Prozent des Marktwerts zu kaufen, bis 2030 verlängert.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-sanchez-anuncia-nuevo-decreto-incorpora-10000-millones-prestamos-primera-vivienda-20261006131225.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-amplia-anos-veto-buitre-2030-amplia-definicion-excepciones_1_13567151.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Mietangebote seit 2018 um rund 400.000 gesunken",
+      "body": "Das Mietangebot in Spanien ist von mehr als 902.660 Inseraten im Jahr 2018 auf knapp über 510.000 im Jahr 2025 gesunken, laut einer Studie von Idealista. Katalonien verlor am meisten, minus 71,2 Prozent, Barcelona verlor 82,7 Prozent seines Mietbestands. Idealista macht Preisobergrenzen dafür verantwortlich, dass Wohnungen in saisonale Vermietungen außerhalb des Wohnungsgesetzes gedrängt werden. Der Bericht nennt den Markt „kaputt und verrenkt“.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/10/06/6ac5064ffdddff93768b45ab.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Zeitplan für verpflichtende B2B-E-Rechnung für Selbstständige und kleine Firmen steht",
+      "body": "Spanien hat die Verordnung zur verpflichtenden elektronischen Rechnungsstellung zwischen Unternehmen veröffentlicht, sie ist am Dienstag in Kraft getreten. Unternehmen und Freiberufler mit mehr als 8 Millionen Euro Jahresumsatz müssen ab dem 6. Oktober 2027 umstellen, Selbstständige (autónomos) und kleinere Firmen ab dem 6. Oktober 2028. Unternehmen können ihre bisherige Software behalten und zwischen privaten Plattformen, der öffentlichen Lösung der Hacienda oder beidem wählen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/factura-electronica-obligatoria-autonomos-empresas_7044954_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Regulierter Strompreis dämpft den Preisanstieg durch den Iran-Krieg",
+      "body": "Der regulierte Stromtarif (PVPC) hat einen Teil des Preisanstiegs abgefedert, der durch stark steigende Gaskosten wegen des Konflikts im Iran entstanden ist. Ohne den Ausgleichsmechanismus „Mercados a Plazo“, der seit Januar gilt, wäre der PVPC-Strom laut El Diario 29 Prozent teurer. Seit September wirkt der Mechanismus wie ein Rabatt, weil Terminpreise stärker ins Gewicht fallen. So sind rund 8 Millionen Anschlüsse geschützt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/reforma-tarifa-regulada-luz-mitiga-parte-precios-disparados-guerra-iran_1_13563688.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Jeder vierte Spanier gibt über 30 Prozent für Essen aus",
+      "body": "Jeder vierte Spanier verwendet inzwischen mehr als 30 Prozent seines Einkommens für Lebensmittel, laut dem Barometer Food 2026. Am stärksten trifft es einkommensschwache Haushalte: Lebensmittel machen bei ihnen 19,6 Prozent der Ausgaben aus, mit Wohnen und Kraftstoffen zusammen sind es 61,5 Prozent. Die durchschnittlichen Lebensmittelausgaben der Haushalte stiegen um 4,4 Prozent auf 5.626 Euro, bei Gesamtausgaben von durchschnittlich 35.101 Euro.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/uno-cada-cuatro-espanoles-destina-mas-30-ingresos-alimentacion_7045478_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "CCOO und UGT rufen ersten Generalstreik der Ära Sánchez aus",
+      "body": "CCOO und UGT haben den ersten Generalstreik seit Pedro Sánchez' Amtsantritt ausgerufen, wegen des Wohnens und kurz vor der Parlamentswahl. Die Gewerkschaften verschärften den Protest mit der Sindicato de Inquilinas, nachdem der Kongress die Wohnungsdekrete abgelehnt hatte. Sie verknüpfen den Streik mit zu niedrigen Löhnen und argumentieren, anständige Löhne seien nötig, um Wohnen zu bezahlen, weil rein politische Streiks in Spanien illegal sind.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/10/06/6ac525ecfdddfff6378b45ca.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Oberstes Gericht verschiebt Entscheidung über 400.000 Wähler des Enkelgesetzes",
+      "body": "Das Oberste Gericht hat seine Entscheidung verschoben, ob rund 400.000 nach dem Enkelgesetz eingebürgerte Personen bei der Parlamentswahl am 29. November wählen dürfen. Die Parteien haben bis Donnerstag um 15:00 Uhr Zeit, Stellung zur Beschwerde des Rechtsdienstes des Staates gegen die Aussetzung der CERA-Eintragungen zu nehmen. Die Aussetzung folgte auf Beschwerden von Vox und Iustitia Europa, die von einem „gigantischen und massiven Betrug“ sprachen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/supremo-aplaza-su-decision-sobre-voto-los-400-000-nacionalizados-con-ley-nietos-las-elecciones-29-n_7045576_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Verfassungsgericht bestätigt Amnestie für Veruntreuung im procés",
+      "body": "Das Verfassungsgericht hat die Amnestie für den Veruntreuungsvorwurf bestätigt, der die Führungsfiguren des procés wie Carles Puigdemont betrifft, und das Oberste Gericht angewiesen, sie anzuwenden. Die progressive Mehrheit unterstützte einen Entwurf des Gerichtspräsidenten Cándido Conde-Pumpido, der die frühere ERC-Stadträtin Dolors Bassa amnestiert und frühere Beschlüsse aufhebt, die das abgelehnt hatten. Konservative Richter gaben ein abweichendes Votum ab und warfen Kollegen vor, sich als Oberstes Gericht auszugeben.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-tc-preve-avalar-martes-amnistia-malversacion-proces-criticas-ts-no-respetar-norma-20261006121117.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Apotheken gehen Lenzetto und andere Hormonpräparate aus",
+      "body": "In Apotheken in ganz Spanien gehen Lenzetto und andere Hormonpräparate aus, die von Frauen in den Wechseljahren und von trans Frauen genutzt werden. Patientinnen bleiben ohne Medikament. Lenzetto, ein als Spray aufgetragenes Östrogengel, war laut AEEM die häufigste Behandlung für rund 300.000 Frauen in den Wechseljahren oder der Perimenopause. Betroffene berichten, dass sie das Medikament nicht bestellen können und Apotheken nach Restbeständen absuchen müssen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/las-farmacias-se-vacian-lenzetto-otros-tratamientos-hormonales-para-menopausicas-mujeres-trans-me-volvieron-los-sofocos_7045523_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Madrider Staatsanwaltschaft: 346 angebliche Minderjährige waren 2025 Erwachsene",
+      "body": "Die Staatsanwaltschaft Madrid hat 2025 bestätigt, dass 346 Personen, die sich als unbegleitete ausländische Minderjährige ausgegeben hatten, tatsächlich über 18 Jahre alt waren, laut El Confidencial. Insgesamt wurden 611 Altersfeststellungsverfahren eröffnet, 33 Prozent weniger als die 911 im Vorjahr. 240 Minderjährige wurden bestätigt. Die Staatsanwaltschaft mahnte zur Reflexion über „Versagen bei den Filtern des Systems“ und warnte vor Risiken, wenn Erwachsene in Erstaufnahmezentren mit Kindern zusammenleben.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/madrid/2026-10-07/la-fiscalia-de-madrid-constato-en-2025-que-346-menores-inmigrantes-eran-en-realidad-mayores-de-edad_4439576/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Oberstes Gericht stützt Subunternehmen bei Just Eat",
+      "body": "Das Oberste Gericht hat die Nutzung von Subunternehmern bei Just Eat für Essenslieferungen bestätigt und einen Befund der Arbeitsaufsicht aufgehoben, der eine illegale Arbeitnehmerüberlassung festgestellt hatte. Das Gericht bestätigte, dass Fleet Delivery Solutions eine eigene Betriebsorganisation, Verkehrsleiter und digitale Werkzeuge hat, und fand keinen Beleg dafür, dass Just Eat Einstellungen, Schichten oder Verträge kontrollierte. Das Urteil bestätigt das Modell der Subunternehmer für Lieferungen in Teilen Kataloniens.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/06/just-eat-logra-respaldo-supremo-subcontratar-reparto-comida-domicilio-organizan-controlan-imparten-instrucciones-repartidores-2057534.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Hoteliers fordern strengere Kontrolle von Ferienwohnungen",
+      "body": "Der Tourismusverband Exceltur drängt die künftige Regierung, Ferienwohnungen als wirtschaftliche Tätigkeit mit Mehrwertsteuerpflicht zu regulieren. Er fordert Regeln zur städtischen Nutzung, eine Trennung von saisonalen Vermietungen und Plattformen, die Inserate sperren, die die gesetzlichen Anforderungen nicht erfüllen. Exceltur verweist auf steigende Fehlzeiten: von 2 Prozent während der Pandemie auf heute 7,7 Prozent, nach einem starken Sommer für die Branche.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-hoteleros-exigen-proximo-gobierno-mas-control-sobre-los-pisos-turisticos-un-plan-contra-absentismo_7045347_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Statine mit geringerem Risiko für Glaukom-Operationen verbunden",
+      "body": "Eine große US-Studie legt nahe, dass Menschen, die Statine gegen Cholesterin nehmen, seltener eine verstärkte Glaukombehandlung benötigen. In einer Datenbank mit 165 Millionen Menschen war die Einnahme von Statinen mit einem 15 Prozent niedrigeren Risiko für ein Offenwinkelglaukom verbunden. Bei bereits Diagnostizierten hatten Statin-Nutzer seltener eine Eskalation der Therapie nötig, einschließlich Operationen, berichten die Forschenden im British Journal of Ophthalmology.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/salud/2026/10/07/6ac4e48ffdddfff93e8b45af.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

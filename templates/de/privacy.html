@@ -1,0 +1,68 @@
+{% extends "de/base.html" %}
+{% set alt_path = "/privacy" %}
+{# German translation of templates/privacy.html. Keep the two in sync. #}
+{% block body_class %} class="page-legal"{% endblock %}
+{% block title %}Datenschutzerklärung | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Datenschutzerklärung von Spanified: welche Daten wir erheben (Newsletter-E-Mail, Statistik mit Einwilligung), warum, und deine Rechte nach DSGVO.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Datenschutzerklärung | Spanified">
+<meta property="og:description" content="Welche Daten Spanified erhebt, warum, und deine Rechte nach DSGVO.">
+<meta property="og:url" content="{{ site_url }}/de/privacy">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Datenschutzerklärung | Spanified">
+<meta name="twitter:description" content="Welche Daten Spanified erhebt, warum, und deine Rechte nach DSGVO.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/de/privacy">
+{% include "partials/hreflang.html" %}{% endblock %}
+{% block content %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage",
+ "name": "Datenschutzerklärung | Spanified",
+ "url": "{{ site_url }}/de/privacy",
+ "description": "Datenschutzerklärung von Spanified: welche Daten wir erheben, warum, und deine Rechte nach DSGVO.",
+ "inLanguage": "de",
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/de/"}}
+</script>
+ <div class="legal">
+  <h1>Datenschutz&shy;erklärung</h1>
+  <p class="subtitle">Gültig ab 6. November 2026. Kurz gesagt: Wir erheben fast nichts und verkaufen nie etwas.</p>
+
+  <div class="card">
+   <h2>Wer wir sind</h2>
+   <p>Spanified gibt den Newsletter „Spanien am Morgen“ heraus und betreibt diese Website. Bei Fragen zum Datenschutz schreib an <a href="mailto:support@spanified.com">support@spanified.com</a>. Meist antworten wir innerhalb von ein paar Tagen.</p>
+  </div>
+
+  <div class="card">
+   <h2>Was wir erheben</h2>
+   <p><strong>E-Mail-Adresse für den Newsletter.</strong> Wenn du dich anmeldest, speichern wir deine E-Mail-Adresse, um dir „Spanien am Morgen“ zu schicken. Die Abos verwalten wir in Listmonk, einer Newsletter-Software, die wir selbst betreiben. Verschickt werden die E-Mails über einen Versanddienst, der deine Adresse in unserem Auftrag verarbeitet. Das Anmeldeformular ist durch Cloudflare geschützt (Bot-Prüfung Turnstile). Deine Anmeldung wird dabei über Cloudflare übertragen.</p>
+   <p><strong>Statistik und Werbemessung – nur mit deiner Einwilligung.</strong> Wenn du es im Cookie-Banner erlaubst, nutzen wir Google Analytics 4, um zu sehen, welche Seiten gelesen werden, und das Meta-Pixel, um Anmeldungen über unsere Anzeigen auf Facebook und Instagram zu messen. Beide setzen Cookies und senden deine IP-Adresse, Gerätedaten und Daten zu deinen Seitenaufrufen an Google und Meta. Wenn du Nein sagst, wird keines von beiden geladen. Details stehen in unserer <a href="{{ lang_url('/cookies') }}">Cookie-Richtlinie</a>.</p>
+   <p>Darüber hinaus gibt es bei uns keine Benutzerkonten, keine Kommentare und keine Tracker. Du kannst die Website kostenlos und ohne Anmeldung lesen.</p>
+  </div>
+
+  <div class="card">
+   <h2>Wofür wir die Daten nutzen (Rechtsgrundlage nach DSGVO)</h2>
+   <p>Deine E-Mail-Adresse nutzen wir ausschließlich, um dir den Newsletter zu schicken, den du bestellt hast. Rechtsgrundlage ist deine Einwilligung, die du bei der Anmeldung gibst. Auch die Cookies für Statistik und Werbemessung beruhen auf deiner Einwilligung (Art. 6 Abs. 1 Buchst. a DSGVO und Artikel 22.2 des spanischen Gesetzes LSSI). Du kannst deine Einwilligung jederzeit widerrufen: für den Newsletter über den <a href="{{ lang_url('/unsubscribe') }}">Abmeldelink</a> in jeder E-Mail, für Cookies in den <a href="{{ lang_url('/cookies#settings') }}" data-cookie-settings>Cookie-Einstellungen</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>Wie lange wir Daten speichern</h2>
+   <p>Deine E-Mail-Adresse bleibt auf der Verteilerliste, bis du dich abmeldest. Abgemeldete Adressen werden entfernt. Statistikdaten bleiben so lange gespeichert, wie es in Google Analytics eingestellt ist (2 oder 14 Monate). Deine Cookie-Auswahl merken wir uns 12 Monate lang.</p>
+  </div>
+
+  <div class="card">
+   <h2>Deine Rechte</h2>
+   <p>Nach der DSGVO kannst du von uns verlangen, dass wir dir deine Daten zeigen, sie berichtigen oder löschen. Du kannst ihre Verarbeitung einschränken lassen, ihr widersprechen und deine Daten mitnehmen (Datenübertragbarkeit). Schreib einfach an <a href="mailto:support@spanified.com">support@spanified.com</a>. Du hast außerdem das Recht, dich bei deiner örtlichen Datenschutzbehörde zu beschweren – in Spanien ist das die AEPD.</p>
+  </div>
+
+  <div class="card">
+   <h2>Weitergabe von Daten</h2>
+   <p>Deine E-Mail-Adresse geben wir nur an die Dienste weiter, die den Newsletter für uns betreiben: unseren E-Mail-Versanddienst und Cloudflare (verarbeitet das Anmeldeformular). Wenn du in Statistik- oder Marketing-Cookies einwilligst, erhalten Google und Meta die oben beschriebenen Nutzungsdaten. Beide dürfen sie in den USA verarbeiten, im Rahmen des EU–US Data Privacy Framework. Wir verkaufen niemals personenbezogene Daten und geben deine E-Mail-Adresse nie an Werbekunden weiter. Wenn das Gesetz eine Offenlegung verlangt, kommen wir dem nach – und sagen dir Bescheid, sofern uns das nicht verboten ist.</p>
+  </div>
+
+  <div class="card">
+   <h2>Änderungen</h2>
+   <p>Wenn sich diese Erklärung wesentlich ändert, weisen wir hier darauf hin, Abonnenten außerdem im Newsletter. Wenn du die Website nach Änderungen weiter nutzt, akzeptierst du die aktualisierte Erklärung.</p>
+  </div>
+ </div>
+{% endblock %}

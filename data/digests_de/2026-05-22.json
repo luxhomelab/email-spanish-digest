@@ -1,0 +1,128 @@
+{
+  "date": "2026-05-22",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: Tagesüberblick 📋 22.05.2026",
+  "engagement": "Die Miete frisst inzwischen 98,7 Prozent des Gehalts junger Menschen. Würdest du in eine kleinere Stadt ziehen oder eine Wohnung teilen, um klarzukommen?",
+  "items": [
+    {
+      "title": "Miete verschlingt 98,7 Prozent des Jugendgehalts, Auszug aus dem Elternhaus auf Rekordtief",
+      "body": "2025 gaben junge Spanier 98,7 Prozent ihres Gehalts allein für Miete aus, in einer geteilten Wohnung 33,6 Prozent. Dadurch sank die Auszugsquote der 16- bis 34-Jährigen auf 14,5 Prozent, den niedrigsten Stand seit 2006. Das durchschnittliche Alter für den Auszug stieg auf 30,2 Jahre, deutlich über dem EU-Durchschnitt von 26,2.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/22/6a0f2f81fc6c83b91e8b4587.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Zapatero stellte 490.000 Euro für Reisen in Rechnung, Gericht friert Konten ein",
+      "body": "Der frühere Ministerpräsident José Luis Rodríguez Zapatero hat dem Beratungsunternehmen Análisis Relevante 490.780 Euro in 36 Rechnungen für Reisen nach China, Kolumbien und Marokko berechnet, die als „Kundenakquise“ beschrieben wurden. Ein Gericht hat seine Bankkonten gesperrt und den Zugriff auf diesen Betrag begrenzt.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/21/6a0f663cfdddff6b308b45ad.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof prüft Stopp der Legalisierung von rund 500.000 Migranten",
+      "body": "Der Oberste Gerichtshof prüft fünf Berufungen, die das außerordentliche Legalisierungsverfahren der Regierung vorübergehend stoppen sollen. Es soll rund 500.000 undokumentierten Migranten Aufenthalts- und Arbeitserlaubnis verschaffen. Das Verfahren begann am 16. April und hat 200.000 Anträge erhalten. Die Frist endet am 30. Juni.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/supremo-estudia-hoy-si-paraliza-cautelarmente-regularizacion-extraordinaria-migrantes_6973636_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Unternehmen müssen für auf Samstag fallende Feiertage ausgleichen",
+      "body": "Die Audiencia Nacional hat entschieden, dass Arbeitgeber einen zusätzlichen freien Tag gewähren müssen, wenn ein Feiertag auf einen Samstag fällt, den Beschäftigte ohnehin frei haben. So sollen alle 14 gesetzlichen Feiertage genutzt werden können. Die Entscheidung folgt Beschwerden der Gewerkschaften und gilt zunächst für Callcenter und Autovermietungen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-21/1qrt-confirmado-audiencia-nacional-empresas-devolver-dias-festivos-sabado_4358978/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Steuerbehörde verschickt 130.000 Vorsorgebriefe wegen Fehlern bei der Renta",
+      "body": "Die spanische Steuerbehörde verschickt während der laufenden Renta-Kampagne (Einkommensteuererklärung) rund 130.000 Warnschreiben. Sie sollen Steuerzahler auf mögliche Unstimmigkeiten in ihren Erklärungen hinweisen. Es sind keine Bußgelder, sondern eine Einladung, Fehler zu korrigieren, bevor eine formelle Prüfung beginnt.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-21/hacienda-enviara-130000-cartas-preventivas_4358781/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "UGT ruft historischen Textilstreik am Samstag gegen Inditex, Mango und Primark aus",
+      "body": "Die UGT hat für Samstag, den 23. Mai, einen landesweiten Streik in der Textil- und Schuhbranche ausgerufen. Sie protestiert gegen eine Vorvereinbarung der Arbeitgeber (ARTE, darunter Inditex, Mango und Primark) mit CCOO und Fetico. Die UGT wirft ihr vor, Rechte zu beschneiden und regionale Ungleichheit zu schaffen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ugt-convoca-huelga-sabado-23-textil-calzado-convenio-patronal-inditex-mango-primark_1_13239279.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof kippt staatliches Register für Ferienvermietungen",
+      "body": "Der Oberste Gerichtshof hat das zentrale Register für kurz- und saisonale Vermietungen aufgehoben. Begründung: Der Staat sei für diese Regelung nicht zuständig. Die digitale Meldestelle und die Pflicht zur Datenübermittlung bleiben jedoch bestehen. Die Regierung sagt, das System habe bereits 11.000 illegale Anzeigen aufgedeckt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/supremo-anula-registro-unico-alquiler-turistico-temporada-gobierno-falta-competencias_1_13239352.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Schwere Arbeit in anderen EU-Ländern zählt für die spanische Rente",
+      "body": "In einem Fall eines slowakischen Bergarbeiters, der in Tschechien arbeitete, hat der Europäische Gerichtshof entschieden: Zeiten in schwerer Arbeit (trabajos penosos) in anderen EU-Mitgliedstaaten müssen in Spanien für die vorzeitige Rente anerkannt werden.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/22/los-trabajos-penosos-realizados-otros-paises-ue-computaran-para-jubilacion-2022447.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanien als einziges EU-Land mit höherer Wachstumsprognose: 2,4 Prozent für 2026",
+      "body": "Die Europäische Kommission hat die Wachstumsprognose für Spanien 2026 auf 2,4 Prozent angehoben, ein Zehntel mehr als im Herbst. Damit ist Spanien das einzige Mitgliedsland mit einer Anhebung, trotz der Energiekrise durch den Iran-Konflikt. Die Arbeitslosenquote soll dieses Jahr erstmals seit 2008 unter 10 Prozent fallen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espana-unico-pais-europeo-bruselas-eleva-previsiones-crecimiento-2-4-2026_1_13238176.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Iran-Krieg nähert sich dem dritten Monat, Stagflationsgefahr für Europa",
+      "body": "Der Konflikt im Iran nähert sich dem dritten Monat, die Straße von Hormus ist weiter gesperrt, und der Ölpreis liegt über 100 Dollar pro Barrel. Die Internationale Energieagentur warnt, dass die kommerziellen Reserven in wenigen Wochen aufgebraucht sein werden. Für Europa wächst daher die Furcht vor Stagflation.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/guerra-iran-se-acerca-su-tercer-mes-riesgo-una-estanflacion-asoma-horizonte_6972493_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

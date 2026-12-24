@@ -1,0 +1,128 @@
+{
+  "date": "2026-05-15",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien — 15.05.2026",
+  "engagement": "Das Wohnungsangebot in den Großstädten wächst, die Preise bleiben aber „unmöglich“. Glaubst du, wir nähern uns einem Wendepunkt? 💬",
+  "items": [
+    {
+      "title": "Spanien schließt den „Schnellweg“ für venezolanische Aufenthaltsgenehmigungen am 12. Juni",
+      "body": "Die Regierung beendet zum 12. Juni den humanitären Aufenthaltsmechanismus, der an Asylanträge gekoppelt ist. Er hatte rund 240.000 Venezolanern geholfen, eine Aufenthaltserlaubnis zu bekommen, indem abgelehnte Asylanträge automatisch umgewandelt wurden. Ab Juni müssen Betroffene strengere Anforderungen erfüllen, darunter mindestens zwei Jahre Aufenthalt in Spanien und ein Arbeitsvertrag, um über den arraigo (soziale, berufliche oder familiäre Bindung) eine reguläre Aufenthaltserlaubnis zu bekommen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-cerrara-12-junio-camino-expres-que-ayudo-regularizar-residencia-240-000-venezolanos-por-razon-humanitaria_6970655_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": true
+    },
+    {
+      "title": "Repsol warnt vor „Komplexität“ bei der Ölversorgung in Europa nach der Hormus-Krise",
+      "body": "Repsol-Chef Josu Jon Imaz warnt vor „Phasen schwieriger Versorgung“ mit Erdölprodukten in Europa in den kommenden Wochen und Monaten. Grund ist die Sperrung der Straße von Hormus, die 11 bis 12 Millionen Barrel pro Tag blockiert, rund 11 Prozent der weltweiten Versorgung. Spanien sei dank seiner Raffinerien und Repsols Investition von 1,5 Milliarden Euro zur Sicherung der Kerosinlieferungen seit dem 1. März relativ gut vorbereitet.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/repsol-preve-complejidad-suministro-productos-petroliferos-europa-proximas-semanas-ormuz_1_13221187.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hohe Preise bringen mehr Wohnungsangebot auf den Markt in Spaniens Großstädten",
+      "body": "Das Wohnungsangebot in den großen spanischen Städten ist im ersten Quartal 2026 gestiegen: Madrid um 17 Prozent, Valencia um 13 Prozent laut Idealista. Die hohen Preise haben viele Käufer verdrängt. Landesweit ist das Angebot dagegen zurückgegangen. Das deutet auf eine Abkühlung des Marktes hin, die durch die Bezahlbarkeit ausgelöst wird.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-precios-inalcanzables-aumentan-oferta-viviendas-venta-las-grandes-ciudades-por-retirada-compradores_6970458_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Mehrwertsteuer auf Strom und Gas steigt im Juni wieder auf 21 Prozent, weil die Inflation nachlässt",
+      "body": "Die Inflation in Spanien ist im April auf 3,2 Prozent gesunken. Damit greift die vorgesehene Regel: Die ermäßigte Mehrwertsteuer (IVA) auf Strom und Erdgas endet, und der Satz steigt am 1. Juni wieder auf 21 Prozent. Die Entlastung war an eine Inflation unter einer bestimmten Schwelle geknüpft. Die Energierechnungen der Haushalte werden dadurch teurer.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ine-confirma-que-inflacion-se-modero-3-2-abril-adelanta-un-mes-fin-rebaja-fiscal-luz_6970307_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Spanien räumt Risiko durch russische „Geisterflotte“ ein: 50 Tanker pro Woche nahe den Kanaren",
+      "body": "Der Nationale Sicherheitsbericht Spaniens nennt die Bedrohung durch die russische Schattenflotte. Pro Woche werden rund 50 Tanker nahe den Kanaren entdeckt. Das birgt Risiken für Unfälle, Verschmutzung oder Schäden an der Unterwasserinfrastruktur. Die Regierung verstärkt die Marineüberwachung und die Hafenkontrollen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-admite-riesgo-flota-fantasma-rusa-con-50-barcos-detectados-junto-canarias-cada-semana_6970530_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "UGT ruft unbefristeten Streik der Lkw- und Busfahrer ab 8. Juni wegen Frührente aus",
+      "body": "Die UGT hat einen unbefristeten Streik für Lkw- und Busfahrer ab dem 8. Juni ausgerufen, falls das Sozialversicherungsministerium keine klaren Angaben zu den Koeffizienten für die Frührente macht. Die Gewerkschaft sagt, sie warte seit 20 Jahren auf diese Maßnahme, und wirft der Regierung behördliches Schweigen vor.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ugt-llama-huelga-indefinida-camioneros-conductores-bus-desde-8-junio-si-no-hay-avances-jubilacion-anticipada_6970475_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Steuerexperte: Wer den Verkaufserlös in eine neue Wohnung steckt, kann die Kapitalertragsteuer vermeiden",
+      "body": "Der Ökonom José María Páez erklärt, dass Eigentümer, die ihre Hauptwohnung verkaufen und den gesamten Erlös in eine neue Hauptwohnung investieren, die Steuer auf den Gewinn vermeiden können. Die Befreiung setzt die genaue Einhaltung der Regeln voraus, Verkäufer sollten also sorgfältig planen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-05-15/economista-vendes-casa-reinviertes-obtienes-vivienda_4354637/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Kreuzfahrtschiff mit Norovirus streicht Ferrol, könnte aber noch in Spanien anlegen",
+      "body": "Das Kreuzfahrtschiff Ambition, auf dem vor Bordeaux ein Norovirus-Ausbruch auftrat, bei dem ein 90-jähriger britischer Passagier starb, hat den Halt in Ferrol gestrichen. Es könnte aber noch Gijón und Bilbao anlaufen. Die spanischen Gesundheitsbehörden bleiben in Alarmbereitschaft.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/crucero-con-brote-norovirus-puede-llegar-espana-cancelan-escala-ferrol-pero-hay-dos-mas-aire_6970542_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "DGT-Führerscheinprüfung bekommt Videofragen zur Gefahrenerkennung",
+      "body": "Die spanische Verkehrsbehörde DGT reformiert die Führerscheinprüfung. Neben dem klassischen Multiple-Choice-Format kommen Videofragen zur Gefahrenerkennung hinzu. Die Änderung soll von reinem Auswendiglernen zu einer Prüfung realer Risiken führen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/dgt-cambia-carnet-conducir-sera-nuevo-examen-teorico-videos-pm_1_13219852.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "König Felipe und Vizepräsident Cuerpo reisen nach Kanada, um die Handelsbeziehungen zu stärken",
+      "body": "König Felipe VI. und Wirtschaftsvizepräsident Carlos Cuerpo reisen nächste Woche nach Kanada, um die Handelsbeziehungen zu vertiefen und strategische Investitionen anzuziehen. Ziel ist, die Abhängigkeit Spaniens von den USA zu verringern. Der Handel beläuft sich bereits auf 7 Milliarden Euro.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-aprovecha-acercamiento-ue-canada-envia-cuerpo-rey-reforzar-relaciones-comerciales_1_13219031.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

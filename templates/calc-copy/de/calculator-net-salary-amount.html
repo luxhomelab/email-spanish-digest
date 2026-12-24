@@ -1,0 +1,7 @@
+{# Long copy of calculator-net-salary-amount.html for /de/ (short UI strings live in lang_de.py).
+   Same variables and macros in every templates/calc-copy/<lang>/; context: calc_year, p (formatted figures), t(), lang_url(). #}
+{% macro assumptions() %}  <p class="field-note ns-seo-assume">Gerechnet nach den Regeln für {{ p.calc_year }}: Wohnort Madrid, ohne Kinder oder andere Angehörige, die du versorgst, unbefristeter Vertrag, unter 65. Netto ist hier, was dir nach der Steuererklärung (Renta) bleibt. {% if p.refund_value|abs < 1 %}Auf deiner Gehaltsabrechnung steht praktisch dasselbe.{% else %}Bis dahin steht auf deiner Gehaltsabrechnung etwas {% if p.refund_value > 0 %}weniger{% else %}mehr{% endif %}.{% endif %}</p>
+{% endmacro %}
+{% macro explainer() %}   <h2>{{ p.amount_eur }} brutto im Monat bei 14 Gehältern</h2>
+   <p>14 Gehälter von {{ p.amount_eur }} sind {{ p.alt.gross }} brutto im Jahr. Auf den 12 normalen Gehaltsabrechnungen stehen dann je {{ p.alt.payslip }} netto, dazu kommen zwei Extragehälter von {{ p.alt.extra }}. Nach der Renta bleiben dir {{ p.alt.net_year }} netto im Jahr, im Schnitt {{ p.alt.net_month }} im Monat.</p>
+{% endmacro %}

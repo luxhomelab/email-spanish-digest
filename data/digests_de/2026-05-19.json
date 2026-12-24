@@ -1,0 +1,120 @@
+{
+  "date": "2026-05-19",
+  "lang": "de",
+  "headline": "🇪🇸 19.05.2026 — Spanien: dein 5-Minuten-Überblick ☕",
+  "engagement": "🤔 Verändert das Shakira-Urteil über 55 Millionen Euro die Lage für Ausgewanderte, die mit den Aufenthaltsregeln kämpfen? Teile unten deine Meinung.",
+  "items": [
+    {
+      "title": "Ölreserven könnten in wenigen Wochen zur Neige gehen, EU bittet China um Vermittlung",
+      "body": "Die IEA warnt, dass die globalen kommerziellen Ölbestände in wenigen Wochen aufgebraucht sein könnten, weil die Straße von Hormus weiter gesperrt ist. Dadurch fehlen 14 Millionen Barrel pro Tag. Die EU hat eingeräumt, dass ihr eigener Einfluss nicht ausreicht, und China gebeten, zwischen den USA und dem Iran zu vermitteln. Der IWF bewertet die Lage als sehr kritisch.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aie-preve-que-colchon-reservas-petroleo-se-agote-semanas-fmi-cree-que-situacion-es-muy-critica_6971916_0.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/05/19/union-europea-se-desespera-pide-ayuda-china-para-reabrir-ormuz-mientras-trump-repasa-los-planes-guerra-2021464.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanische Patienten warten im Schnitt 537 Tage auf neue Medikamente, fast dreimal so lang wie erlaubt",
+      "body": "Laut dem Bericht WAIT 2025 warten spanische Patienten im Schnitt 537 Tage auf neue Medikamente, fast das Dreifache der gesetzlichen EU-Frist. Spanien finanziert nur 69 Prozent der zwischen 2021 und 2024 in Europa zugelassenen Medikamente und belegt damit Platz 5. Die Gesamtverfügbarkeit ist dagegen leicht gesunken, von 71 Prozent.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/05/19/6a0c034dfc6c831a0d8b458c.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Gericht verpflichtet Hacienda, Shakira 55 Millionen Euro zurückzuzahlen",
+      "body": "Die Audiencia Nacional hat entschieden, dass Shakira 2011 nicht steuerlich in Spanien ansässig war. Die Forderung der Steuerbehörde wurde aufgehoben und die Rückzahlung von 55 Millionen Euro angeordnet. Das Urteil ist anfechtbar. Es stützt sich auf ihre „sporadischen Abwesenheiten“ und darauf, dass sie weniger als 183 Tage in Spanien war. Das setzt einen wichtigen Präzedenzfall für Streitigkeiten um den Wohnsitz.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/shakira-vencio-hacienda-residencia-fiscal-ausencias-esporadicas-relacion-gerard-pique_1_13230331.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "EU-Regel zur Gehaltstransparenz gilt ab 7. Juni: Arbeitgeber müssen das Gehalt vor dem ersten Gespräch nennen",
+      "body": "Ab dem 7. Juni 2026 müssen alle spanischen Unternehmen Gehaltsspannen in Stellenanzeigen und vor Vorstellungsgesprächen angeben. Die EU-Richtlinie soll die verbreitete Praxis beenden, Gehälter zu verschweigen, und so Ungleichheit und verschwendete Zeit bei Einstellungen verringern.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/buscar-trabajo-sin-saber-sueldo-nunca-debio-ser-normal_6971881_3.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ex-Ministerpräsident Zapatero im Verfahren um organisierte Kriminalität und Einflussnahme bei der Rettung von Plus Ultra",
+      "body": "Richter José Luis Calama hat den früheren Ministerpräsidenten José Luis Rodríguez Zapatero im Fall Plus Ultra als Verdächtigen vorgeladen. Ihm werden organisierte Kriminalität, falsche Dokumente und Einflussnahme vorgeworfen. Am Dienstag durchsuchte die Polizei sein Büro und verbundene Unternehmen. Untersucht wird der mutmaßliche Missbrauch von Geldern aus der staatlichen Pandemie-Rettung der Airline Plus Ultra.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/zapatero-imputado-blanqueo-capitales-caso-plus-ultra_1_13231540.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ärztestreik geht in die vierte Woche ohne Aussicht auf Gespräche, Gewerkschaften werfen der Ministerin Lügen vor",
+      "body": "Das Verhältnis zwischen den Ärztegewerkschaften und dem Gesundheitsministerium ist vollständig zerrüttet, beim jüngsten fünftägigen Streik gab es keinen Kontakt. Die Gewerkschaften fordern den Rücktritt der Ministerin wegen „wiederholter Lügen“. Diese wirft ihnen Illoyalität vor. Der Streit über ein neues Ärztestatut bleibt ungelöst.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/conflicto-sanidad-medicos-negociaciones-rotas-plena-huelga-solucion-vista_1_13230261.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Immobilienverkäufe weiter rückläufig: dritter Monatsrückgang in Folge, Neubau minus 10,2 Prozent",
+      "body": "Die Verkäufe von Immobilien sind im März gegenüber dem Vorjahr um 2,2 Prozent gesunken, der dritte Rückgang in Folge. Neubauverkäufe brachen um 10,2 Prozent ein. Die Abkühlung folgt auf ein Rekordjahr 2025 und wird auf hohe Preise und wirtschaftliche Unsicherheit durch den Iran-Konflikt zurückgeführt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/compraventa-viviendas-cae-tercer-mes-consecutivo-arrastrado-freno-vivienda-nueva_1_13228814.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Neue Rentenberechnung 2026: gesetzliches Rentenalter steigt auf 66 Jahre und 10 Monate",
+      "body": "Ab 2026 gilt eine neue doppelte Berechnungsmethode für Altersrenten, das gesetzliche Rentenalter erreicht 66 Jahre und 10 Monate. Die Reform, die der Beamte der Sozialversicherung Alfonso Muñoz erklärte, stützt die Renten schrittweise auf das gesamte Erwerbsleben. Ausnahmen gibt es für Menschen mit langer Beitragszeit.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-19/alfonso-munoz-funcionario-seguridad-social-2026-cambia-calcular-pension-jubilacion-seguridad-social-doble-calculo-1qrt_4356008/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "US-Zölle: spanische Lebensmittelexporte in die USA fallen 2025 um 9,6 Prozent",
+      "body": "Die Exporte spanischer Lebensmittel und Getränke in die USA sind 2025 um 9,6 Prozent auf 3,04 Milliarden Euro gesunken, belastet durch Trumps Zollpolitik. Dennoch erzielte die Branche insgesamt Rekordexporte von 52,565 Milliarden Euro, ein Plus von 2,9 Prozent. Wachstum in anderen Ländern glich den Rückgang in den USA teilweise aus.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aranceles-trump-golpean-campo-espanol-hunden-9-6-exportaciones-alimentarias-ano_6972158_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

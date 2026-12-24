@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-14",
+  "lang": "de",
+  "headline": "Ein normaler Tag in Spanien. Was heißt schon normal?",
+  "subject": "Erwartete EZB-Zinserhöhung, Übergabegespräche und Eigenkapital für Immobilien",
+  "engagement": "Junge Käufer brauchen mindestens drei Jahresgehälter für die Anzahlung. Könntest du so viel sparen? A) Ja B) Nein C) Habe schon Eigentum 👇",
+  "items": [
+    {
+      "title": "Sánchez und Feijóo starten Übergabe unter tiefem Misstrauen",
+      "body": "Der kommissarische Ministerpräsident Pedro Sánchez und PP-Chef Alberto Núñez Feijóo treffen sich am 14. Dezember, um die Übergabe nach der Wahl vom 29. November einzuleiten, die PP und Vox gewonnen haben. Feijóo will Dokumente und Antworten zu den 93 Forderungen. Die Regierung sagt, sie könne vertrauliche Daten vor seiner Investitur nicht weitergeben. Die Investitur wird für Mitte Januar erwartet.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "EZB dürfte am 17. Dezember den Zins auf 2,75 Prozent anheben",
+      "body": "Analysten erwarten, dass die EZB ihren Einlagensatz am 17. Dezember um 25 Basispunkte auf 2,75 Prozent anhebt, obwohl die Inflation in der Eurozone im November auf 3,7 Prozent zurückging. Die Energiepreise liegen weiterhin 18,1 Prozent über dem Vorjahr. Deutsche Asset Management sagt, die Geldpolitik dämpfe bereits die Nachfrage nach Hypotheken. Bei weiteren Erhöhungen 2027 sind sich die Analysten uneins.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-subira-los-tipos-interes-hasta-2-75-su-reunion-este-jueves-segun-los-analistas_7072762_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Brüssel will jede Rücknahme von EU-finanzierten Reformen beobachten",
+      "body": "Die Europäische Kommission wird jede Rücknahme von Reformen überwachen, die an EU-Aufbaumittel gebunden sind: die Arbeitsmarktreform, das Ley de Vivienda (Wohnungsgesetz) und das Gesetz, das Renten an den IPC koppelt. Die Rechte hat versprochen, das Wohnungsgesetz aufzuheben. Der Plan endet am 31. Dezember, doch Brüssel sagt, fiskalische Pläne und andere EU-Regeln erlaubten weiterhin eine Überwachung.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-vigilara-reversion-reformas-vinculadas-fondos-europeos-parte-pp-vox_1_13727218.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Junge Käufer brauchen mindestens drei Jahresgehälter für die Anzahlung",
+      "body": "Menschen zwischen 25 und 34 Jahren brauchen mindestens drei Jahresbruttogehälter für die Anzahlung auf die meisten Immobilien zum Verkauf in Spanien. Sechs von zehn Angeboten kosten über 250.000 Euro, das erfordert mindestens 75.000 Euro Ersparnisse. Junge Menschen verdienten 2025 rund 26.052 Euro im Jahr. Von 2022 bis 2025 stiegen die Hauspreise um 27 Prozent und die Löhne junger Menschen um 18,2 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Frühverrentung für Lkw- und Busfahrer geht an eine Kommission",
+      "body": "Eine Kommission der Sozialversicherung tagt am 15. Dezember, um zu entscheiden, ob Jobs im Straßentransport so belastend oder gefährlich sind, dass eine vorzeitige Rente ohne Kürzungen möglich ist. Der Fall betrifft rund 450.000 Beschäftigte im Güterverkehr und 90.000 im Personenverkehr, und eine Entscheidung noch in diesem Monat ist nicht sicher. Die Gewerkschaft CCOO hat für den 23. und 24. Dezember zum Streik aufgerufen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/jubilacion-anticipada-transportistas-afronta-recta-final-in-extremis-huelga-navidad_1_13730208.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Tarifabschlüsse 2026 im Schnitt bei 3,60 Prozent, unter der Inflation",
+      "body": "Tarifverträge, die 2026 abgeschlossen wurden, erhöhen die Löhne im Schnitt um 3,60 Prozent, unter der vorläufigen Inflation von 4,1 Prozent im November. Über alle 3.273 Abkommen beträgt der Durchschnitt 3,08 Prozent. Nur 39,6 Prozent der Beschäftigten haben eine Klausel, die den Lohn an die Inflation koppelt. Die Gewerkschaften wollen drei Jahre lang 4 Prozent pro Jahr, doch Gespräche mit den Arbeitgebern haben noch nicht begonnen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-convenios-firmados-este-ano-contemplan-una-subida-salarial-media-3-60-por-debajo-ipc_7072779_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Martín Landaluce gewinnt die Next Gen ATP Finals",
+      "body": "Der spanische Tennisspieler Martín Landaluce, 20, gewann am 13. Dezember die Next Gen ATP Finals in Reggio Calabria in Italien und besiegte den Amerikaner Darwin Blanch in vier Sätzen. Nach Carlos Alcaraz 2021 ist er der zweite Spanier, der den Titel holt. Landaluce, der an der Rafa-Nadal-Akademie trainiert, verlor im ganzen Turnier nur zwei Sätze.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/tenis/2026-12-13/martin-landaluce-gana-el-next-gen-atp-finals-tras-derrotar-en-la-final-a-darwin-blanch.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Früherer katalanischer Regionalpräsident Pasqual Maragall mit 85 Jahren gestorben",
+      "body": "Pasqual Maragall, früherer Regionalpräsident Kataloniens und früherer Bürgermeister von Barcelona, starb am 13. Dezember im Alter von 85 Jahren. Er machte 2007 seine Alzheimer-Diagnose öffentlich und förderte eine nach ihm benannte Stiftung, die nun seine Tochter Cristina leitet. Ein öffentlicher Abschied findet am 16. Dezember von 9:00 bis 21:00 Uhr im Palau de la Generalitat statt.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-muere-85-anos-pasqual-maragall-enfermo-alzheimer-2007-20261213230307.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Frische Lebensmittel verteuern sich vor Weihnachten schneller als die Inflation",
+      "body": "Frische Lebensmittel stiegen im November um 5,2 Prozent, über der allgemeinen Inflation von 4,1 Prozent. Die Verbraucherorganisation OCU sagt, der Weihnachtstisch könnte 8,6 Prozent teurer sein als 2025, der stärkste Anstieg seit 2018. Muscheln sind um 27 Prozent und Wolfsbarsch um 15 Prozent teurer. Energiekosten, teils wegen des Iran-Konflikts, dazu Extremwetter und Schädlinge treiben die Preise nach oben.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Madrider Lehrerstreik erreicht zwei Monate ohne Gespräche",
+      "body": "Der unbefristete Streik im öffentlichen Bildungswesen in Madrid, der längste in der Geschichte der Region, hat seit dem 14. Oktober 60 Tage erreicht, ohne Gespräche zwischen Regionalregierung und Streikenden. Über 30.000 Menschen demonstrierten am 13. Dezember. Die Regionalregierung um Isabel Díaz Ayuso nennt den Streik politisch und unrechtmäßig.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-12-14/dos-meses-de-la-huelga-educativa-mas-larga-de-la-historia-en-madrid-que-sigue-sin-tener-solucion.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Gericht ordnet Steuerrückerstattung von über 570 Millionen Euro für Firmen an",
+      "body": "Die Audiencia Nacional, ein nationales Gericht, hat das Finanzamt angewiesen, über 570 Millionen Euro an Firmen wie Telefónica, Ferrovial und Iberdrola zu erstatten. Brüssel hatte eine Steuererleichterung von 2002 für den Kauf ausländischer Unternehmen als unzulässige staatliche Beihilfe eingestuft, doch der EU-Gerichtshof sagte, die Firmen hätten sich darauf verlassen dürfen. El País beziffert die Gesamtsumme auf rund 1,5 Milliarden Euro.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-14/la-audiencia-exige-a-hacienda-devolver-570-millones-a-las-grandes-empresas-por-la-reforma-fiscal-de-aznar.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Kuba schließt Konsulate in Sevilla und Santiago",
+      "body": "Kuba stellt ab dem 1. Januar 2027 die Dienste für Staatsbürger in seinen Konsulaten in Sevilla und Santiago de Compostela ein und verlagert die Arbeit nach Madrid. Generalkonsulate bleiben in Madrid, Barcelona und Las Palmas de Gran Canaria. Anfang 2026 lebten rund 55.226 auf Kuba geborene Menschen in den betroffenen Regionen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/13/6b1effd7e85ece35608b4586.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof stärkt Vermieter von Ferienwohnungen auf Gran Canaria",
+      "body": "Zwei Urteile des Obersten Gerichtshofs stärken Eigentümer im Süden von Gran Canaria, die ihre Wohnungen selbst vermieten, ohne Touristikunternehmen. Viele wurden nach dem kanarischen Tourismusgesetz von 2017 mit Bußgeldern belegt. Die Tourismusbehörde der Region arbeitet an einem Dekret. Eine Eigentümergruppe sagt, es würde die Bußgelder verdoppeln und Zweitwohnungen verbieten. Die Behörde sagt, der Text sei noch nicht endgültig.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/canariasahora/sociedad/sentencias-avalan-propietarios-gobierno-canario-planeaba-multas-duras-pasa-afectados-ley-turistica_1_13730965.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ]
+}

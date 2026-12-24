@@ -17,8 +17,8 @@ Usage: python3 build.py [--out dist] [--listmonk local] [--analytics on|off|auto
   Local dev against the dev Listmonk instead of prod:
     python3 build.py --listmonk local
   (endpoint + dev list UUID are picked automatically; override with
-  --list-uuid / --es-list-uuid / --ru-list-uuid or env LISTMONK_URL /
-  LISTMONK_LIST_UUID / LISTMONK_ES_LIST_UUID / LISTMONK_RU_LIST_UUID)
+  --list-uuid / --<lang>-list-uuid or env LISTMONK_URL /
+  LISTMONK_LIST_UUID / LISTMONK_<LANG>_LIST_UUID)
 """
 
 import argparse
@@ -41,6 +41,7 @@ from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader, pass_context
 from markupsafe import Markup
 
+import lang_de
 import lang_es
 import lang_ru
 
@@ -77,6 +78,9 @@ LISTMONK_LOCAL_ES_LIST_UUID = "cc400145-5ebe-4a7c-98e1-b0a336250224"
 # Russian forms (lang=ru, the /ru/ pages).
 LISTMONK_PROD_RU_LIST_UUID = "71fba4cc-755a-4c39-b5a6-4be6ae6849e6"
 LISTMONK_LOCAL_RU_LIST_UUID = ""  # dev list not created yet; empty = WARN, never another list
+# German forms (lang=de, the /de/ pages).
+LISTMONK_PROD_DE_LIST_UUID = "bff7c88c-0544-474b-b25e-2ad336c9104c"
+LISTMONK_LOCAL_DE_LIST_UUID = ""  # dev list not created yet
 
 # Static pages rendered 1:1 from templates.
 # Pages listed here are rendered to dist root. NOINDEX_PAGES are still
@@ -242,6 +246,8 @@ class Language:
     percent: str = "{n}%"
     points: str = "{n} pp"  # percentage points
     per_month: str = "{amount}/mo"
+    # German writes nouns with a capital letter inside a sentence too.
+    capital_nouns: bool = False
     # Listmonk list UUID per --listmonk mode.
     list_uuids: tuple = ("", "")  # (prod, local)
 
@@ -253,6 +259,10 @@ class Language:
     def dir(self):
         """Output/URL directory with a trailing slash: "" or "es/"."""
         return "" if self.copy is None else f"{self.code}/"
+
+    def mid_sentence(self, name):
+        """A category name inside a sentence: "economy", but "Wirtschaft"."""
+        return name if self.capital_nouns else name.lower()
 
     @property
     def months(self):
@@ -284,6 +294,13 @@ LANGS = {lang.code: lang for lang in (
              thousands=NBSP, decimal=",", money="{n}" + NBSP + "€",
              points="{n}" + NBSP + "п. п.", per_month="{amount}/мес.",
              list_uuids=(LISTMONK_PROD_RU_LIST_UUID, LISTMONK_LOCAL_RU_LIST_UUID)),
+    Language("de", "Deutsch", "German", "de_DE", copy=lang_de, capital_nouns=True,
+             noindex=DIGEST_PAGES,  # as in Russian: an unedited translation
+             english_media=False,
+             long_date="{d}. {month} {y}", short_day="{d}. {month}",
+             thousands=".", decimal=",", money="{n}" + NBSP + "€", percent="{n}" + NBSP + "%",
+             points="{n}" + NBSP + "%-Punkte", per_month="{amount}/Monat",
+             list_uuids=(LISTMONK_PROD_DE_LIST_UUID, LISTMONK_LOCAL_DE_LIST_UUID)),
 )}
 # Every language but English, the source.
 TWIN_LANGS = [code for code in LANGS if code != "en"]
@@ -439,7 +456,7 @@ def register_i18n(env):
         t=pass_context(lambda ctx, text, lang=None, **kw: tr(lang or page(ctx), text, **kw)),
         lang_url=pass_context(lambda ctx, path, lang=None: localize(lang or page(ctx), path)),
         socials=pass_context(lambda ctx: SOCIALS.get(page(ctx), {})),
-        followers=pass_context(lambda ctx: load_social_stats()[page(ctx)]),
+        followers=pass_context(lambda ctx: load_social_stats().get(page(ctx), {})),
         num=pass_context(lambda ctx, x, digits=0: number(x, digits, page(ctx))),
         site_lang=pass_context(lambda ctx: LANGS[page(ctx)]),
         alternates=pass_context(lambda ctx, path: alternates(page(ctx), path)),
@@ -1059,12 +1076,13 @@ _TOC_PLACEHOLDER = "\x00toc\x00"
 def article_heading_id(text_html, used):
     """Anchor id for a heading: lowercase words joined by '-', unique in `used`."""
     plain = html.unescape(re.sub(r"<[^>]+>", "", text_html))
-    # Fold accents (autónomo -> autonomo) so ids stay readable, not "aut-nomo".
+    # Fold accents (autónomo -> autonomo) so ids stay readable, not "aut-nomo";
+    # "ß" has no accent to drop and becomes "ss".
     # Letters of other alphabets stay as they are ("где-искать-жильё").
     plain = "".join(
         ch if ch.isalpha() and not unicodedata.name(ch, "").startswith(("LATIN", "FEMININE", "MASCULINE"))
         else unicodedata.normalize("NFKD", ch).encode("ascii", "ignore").decode()
-        for ch in unicodedata.normalize("NFC", plain))
+        for ch in unicodedata.normalize("NFC", plain.replace("ß", "ss")))
     base = re.sub(r"[\W_]+", "-", plain.lower()).strip("-") or "section"
     hid, n = base, 2
     while hid in used:
@@ -3194,6 +3212,7 @@ def render_categories(env, digests, articles=(), lang="en"):
         meta_title, meta_desc = meta.get(slug, (tr(lang, "{name} News in Spain, in English — Spanified", name=name), ""))
         output = template.render(
             category_name=name,
+            category_inline=LANGS[lang].mid_sentence(name),
             category_h1=h1s.get(slug, name),
             slug=slug,
             emoji=CATEGORY_EMOJI.get(slug, "\U0001F4F0"),
@@ -3830,7 +3849,8 @@ def main():
         attach_related(twin["digests"])
         attach_share(twin["digests"])
         render_digests(env, twin["digests"], lang=lang)
-        render_og_images(twin["digests"], twin["articles"], out_dir, LANGS[lang].dir, og_text(lang))
+        render_og_images(twin["digests"], twin["articles"], out_dir, LANGS[lang].dir, og_text(lang),
+                         LANGS[lang].mid_sentence)
         if has_twin(lang, "/archive/"):
             render_archive(env, twin["digests"], lang=lang)
         if has_twin(lang, "/articles/"):

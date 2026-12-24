@@ -1,0 +1,128 @@
+{
+  "date": "2026-08-25",
+  "lang": "de",
+  "headline": "Spanien in 30 Sekunden",
+  "engagement": "Zimmer in Barcelona kosten jetzt 600 Euro im Monat. Was zahlst du, wo du wohnst? 🤔",
+  "items": [
+    {
+      "title": "Zimmerangebot wächst, während Barcelona auf 600 Euro klettert",
+      "body": "Das Angebot an Zimmervermietung in Spanien stieg im zweiten Quartal um 12 Prozent, die Durchschnittspreise um 1 Prozent auf 425 Euro. Barcelona bleibt mit 600 Euro pro Monat am teuersten, gefolgt von Palma und Madrid mit 550 Euro. Das Angebot wuchs in 35 Provinzhauptstädten, angeführt von Lugo (+89 Prozent) und Valencia (+52 Prozent), während es in Ceuta und Bilbao stark sank. Die günstigsten Zimmer kosten rund 250 Euro in Jaén.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/oferta-habitaciones-alquiler-se-dispara-los-250-euros-jaen-los-600-barcelona_7028624_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Strompreise für Haushalte in Spanien steigen um 8 Prozent, stärker als im EU-Schnitt",
+      "body": "Die Strompreise für spanische Haushalte stiegen im Juli im Jahresvergleich um 8,3 Prozent, gegenüber einem EU-Durchschnitt von 1,6 Prozent und einem Eurozonen-Durchschnitt von 2,1 Prozent. Unter den großen Volkswirtschaften verzeichnete nur Italien mit 13 Prozent einen größeren Anstieg, während die Rechnungen in Deutschland um 5,3 Prozent und in Frankreich um 1 Prozent sanken. Eurostat führt den Anstieg auf die Energiepreisschwankungen durch den Krieg im Iran zurück.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/25/electricidad-que-pagan-los-hogares-se-encarece-un-8-espana-cinco-puntos-mas-que-ue-2046930.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Studie: Jedes dritte spanische Kind ist von Armut bedroht",
+      "body": "Eine Studie der Fedea ergibt, dass 33,8 Prozent der Minderjährigen in Spanien von sozialer Ausgrenzung bedroht sind. Hauptursache sind vor allem die hohen Kosten für die Kindererziehung, nicht die Arbeitslosigkeit der Eltern. Die Quote finanzieller Armut bei Kindern lag 2025 bei 28,3 Prozent, weit über dem EU-Durchschnitt von 19,3 Prozent. Rund 9,48 Millionen Menschen oder 19,5 Prozent der Gesamtbevölkerung waren von finanzieller Armut bedroht.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/08/25/6a8c51e6e4d4d8347d8b457f.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Airbus-Beschäftigte bestätigen unbefristeten Streik ab Dienstag",
+      "body": "Die Beschäftigten von Airbus Spanien haben mit großer Mehrheit für einen unbefristeten Streik ab dem 25. August gestimmt, nachdem sie das jüngste Angebot der Geschäftsführung abgelehnt hatten. Die Gewerkschaften CGT, UGT und ÚTIL haben zum Streik aufgerufen; die Versammlung in Cádiz schließt sich am 1. September an. Die Geschäftsführung hatte eine an den IPC gekoppelte Lohnerhöhung, die Wiederherstellung der Telearbeitsbedingungen und die Rücknahme ihrer Klage beim Obersten Gerichtshof zu Krankengeld-Zuschlägen angeboten.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/24/plantilla-airbus-confirma-huelga-indefinida-martes-2046978.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "⚠️ Spanien akzeptiert einheitliche Führung in Ceuta und fordert EU-Notfallmittel",
+      "body": "Spanien hat Ceutas Forderung nach einer einheitlichen Führung akzeptiert und wird Ángel Víctor Torres als Koordinator benennen, fast einen Monat nachdem 80.000 Menschen aus Marokko gekommen sind. Madrid bat Brüssel außerdem um Notfallmittel für Grenzschutz und Aufnahme, auch für unbegleitete Minderjährige. Die Polizei warnt, dass fast 10.000 Migranten auf der Straße leben, und die Notrufe unter 091 sind stark gestiegen. Spanien wird 45.000 Impfdosen schicken; Experten lehnten Feijóos Forderung ab, die Migranten einzusperren.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/sanchez-acepta-mando-unico-ceuta-mes-despues-crisis-acelera-medidas-choque_1_13464207.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-solicita-bruselas-financiacion-emergencia-ante-crisis-migratoria-ceuta_7028902_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.infosalus.com/actualidad/noticia-sanidad-ccaa-acuerdan-enviar-25000-dosis-vacunas-ceuta-medida-preventiva-crisis-migratoria-20260824150741.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/expertos-responden-feijoo-no-existen-razones-salud-publica-justifiquen-confinamiento-ceuta_1_13463790.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Kraftstoff 21 Prozent teurer vor der Rückreise aus den Ferien",
+      "body": "Diesel erreichte am 23. August 1,875 Euro pro Liter, 21 Prozent mehr seit dem 1. Juli. Super 95 kostete 1,735 Euro, 13 Prozent mehr und der höchste Stand seit vier Jahren. Eine Füllung eines 55-Liter-Dieseltanks kostet jetzt etwa 103,10 Euro, rund 18 Euro mehr als Anfang Juli. Die Preise stiegen mit den internationalen Ölmärkten, Brent liegt bei etwa 72 Dollar.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/operacion-retorno-llega-con-las-gasolinas-un-21-mas-caras-que-cuando-arrancaron-las-vacaciones_7028899_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Lebensmittelpreise steigen weiter im August, Kartoffeln an der Spitze",
+      "body": "Kartoffeln verzeichneten im August den größten Preisanstieg bei Lebensmitteln, plus 14 Prozent. Ein 5-kg-Netz bei Hipercor stieg von 5,99 auf 7,75 Euro. Conference-Birnen bei Carrefour stiegen um 20,3 Prozent auf 2,55 Euro, und De-Cecco-Makkaroni um 10 Prozent auf 2,85 Euro. Natives Olivenöl extra fiel um 6 Prozent, kernlose weiße Trauben um 18 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-alimentos-tampoco-tregua-agosto-patatas-peras-conferencia-macarrones-mayores-subidas_7028783_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gerichte bestätigen 1.800 Euro Entschädigung für verweigerten Mutterschaftszuschlag",
+      "body": "Der Oberste Gerichtshof hat entschieden, dass Rentner, denen der alte Mutterschaftszuschlag verweigert wurde und die klagen mussten, Anspruch auf 1.800 Euro Entschädigung ohne Abzüge haben. Ein Rentner in Madrid war zunächst nur mit 600 Euro entschädigt worden. Das Urteil des EuGH von 2019 stellte fest, dass der Ausschluss von Männern vom Zuschlag diskriminierend war.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-24/tribunales-seguridad-social-indemnizar_4410229/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ryanair weist Ministeraussagen zum Flugzeugmangel in Spanien zurück",
+      "body": "Ryanair wies die Aussagen von Verkehrsminister Óscar Puente als falsch zurück. Die Kapazitätsentscheidungen in Spanien seien auf das Tarifmodell von Aena zurückzuführen, nicht auf einen Mangel an Flugzeugen. Die Airline sagt, sie habe alle 210 bestellten Boeing-MAX-8200-Flugzeuge erhalten und neue Maschinen Marokko, Italien, Albanien, Polen, der Slowakei und Schweden zugewiesen. Sie macht das Preismodell von Aena für das reduzierte Angebot an spanischen Regionalflughäfen verantwortlich.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ryanair-choque-oscar-puente-dice-declaraciones-falta-aviones-son-falsas_1_13464154.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

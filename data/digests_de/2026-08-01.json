@@ -1,0 +1,104 @@
+{
+  "date": "2026-08-01",
+  "lang": "de",
+  "headline": "Spanien in 30 Sekunden",
+  "engagement": "Italien hat Schengen mit Spanien gerade ausgesetzt. Bist du schon einmal innerhalb der EU an plötzlichen Grenzkontrollen hängen geblieben? Erzähl von deinen Erfahrungen 👇",
+  "items": [
+    {
+      "title": "⚠️ Italien setzt Schengen mit Spanien aus, Tote in Ceuta steigen auf 67",
+      "body": "Italien hat den Schengen-Raum mit Spanien an den See- und Luftgrenzen ab Samstag ausgesetzt. Auslöser ist der Massenzustrom von Migranten nach Ceuta, bei dem mindestens 67 Menschen starben. Rund 50.000 Migranten haben die spanische Exklave in den letzten Tagen erreicht. Spanien wird vor der Mole von Ceuta Bojen anbringen, um eine sichtbare Grenze für schnelle Rückführungen zu schaffen. Dies folgt einem Urteil des Obersten Gerichtshofs. Ministerpräsidentin Giorgia Meloni hat die einmonatige Aussetzung mit der nationalen Sicherheit begründet. Ministerpräsident Pedro Sánchez nannte die Ereignisse eine „Verletzung der territorialen Integrität“. Reisende zwischen Italien und Spanien müssen nun mit zusätzlichen Kontrollen rechnen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-italia-cierra-frontera-maritima-aerea-espana-pleno-choque-crisis-ceuta-20260731184133.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-numero-muertos-entrada-masiva-ceuta-asciende-67-personas-20260801095044.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-anuncia-colocacion-boyas-espigon-ceuta-para-crear-una-barrera-visual-que-permita-repatriaciones-expres_7021358_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Euribor steigt auf 2,86 Prozent, Hypothekenkosten klettern",
+      "body": "Der Euribor hat den Juli mit 2,855 Prozent abgeschlossen, den höchsten Stand seit September 2024. Die Inflation in der Eurozone erreichte im Juli 2,9 Prozent, angetrieben durch einen Anstieg der Energiepreise um 10 Prozent. Das macht eine Zinserhöhung der EZB im September wahrscheinlicher. Bei einer typischen variabel verzinsten Hypothek über 150.000 Euro mit 30 Jahren Laufzeit und einem Aufschlag von 0,99 Prozent steigen die Monatsraten um etwa 65 Euro, also 777 Euro im Jahr. Die Kerninflation stieg leicht auf 2,5 Prozent. Der höhere Euribor belastet Eigentümer mit variablen Krediten direkt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/euribor-cierra-julio-2-86-nivel-alto-septiembre-2024-avanza-hipotecas-caras_1_13420632.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/inflacion-eurozona-sube-2-9-julio-abre-puerta-subida-tipos-interes-septiembre_1_13419893.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Valencia erhöht Vermögensteuer-Freibetrag auf 2 Millionen Euro für 23.000 Vermögende",
+      "body": "Die Regierung in Valencia, geführt von der PP mit Unterstützung der Vox, hat den Freibetrag bei der Vermögensteuer auf 2 Millionen Euro angehoben. Damit müssen etwa 8 von 10 Vermögenden in der Region nichts zahlen. Rund 23.000 Vermögende sind jetzt befreit. Die Regionalregierung hat außerdem die Einkommensteuer für Einkommen über 100.000 Euro gesenkt. Die kumulierten Ersparnisse bei der Erbschafts- und Schenkungsteuer haben in dieser Legislaturperiode 630 Millionen Euro überschritten. Vermögende in der Valencianischen Gemeinschaft dürften ihre Steuerlast deutlich senken.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/pp-vox-vuelven-bajar-impuestos-ricos-valencianos-perdonan-62-millones-patrimonio-8-10_1_13417473.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Erwerbsunfähigkeitsrente wird mit Erreichen des Rentenalters nicht mehr überprüft, bestätigt Spanien",
+      "body": "Die spanische Sozialversicherung hat bestätigt, dass eine dauerhafte Erwerbsunfähigkeitsrente automatisch in eine Altersrente umgewandelt wird, sobald der Bezieher das reguläre Rentenalter erreicht. Danach sind keine weiteren ärztlichen Überprüfungen mehr erlaubt. Der Zahlbetrag bleibt gleich, zum Beispiel bei einer dauerhaften Erwerbsunfähigkeitsrente von 1.200 Euro monatlich. Artikel 200.2 des Allgemeinen Sozialversicherungsgesetzes verbietet danach Überprüfungen. Die Regel gibt älteren Beziehern finanzielle Sicherheit.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-01/seguridad-social-incapacidad-permanente_4397502/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "ICO vergibt ab 1. September 12,25 Milliarden Euro für bezahlbare Wohnungsdarlehen",
+      "body": "Die staatliche Kreditanstalt ICO startet am 1. September Darlehen von 12,25 Milliarden Euro für den Bau bezahlbarer Wohnungen. Mindestens die Hälfte ist für Mietwohnungen vorgesehen. Das Programm ist Teil des Fonds „España Crece“ und umfasst nicht rückzahlbare Hilfen für Mieten, die auf 9 Euro pro Quadratmeter begrenzt sind. Bisher haben nur etwa zehn Unternehmen ähnliche ICO-Finanzierungen genutzt, damit entstanden 3.720 Wohnungen. Die neuen Mittel könnten das Angebot an bezahlbarem Wohnraum ausweiten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ico-activara-septiembre-prestamos-12-250-millones-construir-vivienda-asequible_1_13421261.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Waldbrände in Spanien verbrennen fünfmal so viel Fläche wie im Vorjahr",
+      "body": "Waldbrände in der EU haben bis zum 29. Juli 457.459 Hektar zerstört, 31,8 Prozent mehr als 2025. Spanien ist mit 217.609 verbrannten Hektar am stärksten betroffen, das ist fünfmal so viel wie die 41.903 Hektar des Vorjahres. Große Brände betrafen den Südwesten Madrids, Ávila, Toledo, Guadalajara, Castellón und die französische Region Gironde. Umweltministerin Sara Aagesen nannte eine nationale Zahl von rund 180.000 Hektar. Die zunehmenden Brände bedrohen Gesundheit und Eigentum.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/07/31/incendios-forestales-arrasan-32-superficie-ano-2041500.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Navia in Asturien erlebt am 12. August Spaniens längste totale Sonnenfinsternis",
+      "body": "In der asturischen Stadt Navia herrscht bei der Sonnenfinsternis am 12. August fast 1 Minute und 50 Sekunden totale Dunkelheit. Das ist die längste Dauer in Spanien. Die partielle Finsternis beginnt um 19:30 Uhr, die Totalität dauert von 20:26 bis 20:28 Uhr, und das Ereignis endet um 21:21 Uhr. Es ist die erste totale Sonnenfinsternis, die seit über einem Jahrhundert von der Iberischen Halbinsel aus zu sehen ist. Die maximale Totalität auf der Erde erreicht laut dem Instituto Geográfico Nacional 2 Minuten und 18 Sekunden.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-08-01/navia-pueblo-asturias-mas-dura-eclipse-solar-12-agosto-1qrt_4398440/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

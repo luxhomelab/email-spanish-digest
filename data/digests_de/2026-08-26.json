@@ -1,0 +1,160 @@
+{
+  "date": "2026-08-26",
+  "lang": "de",
+  "headline": "Nichts ist heute in Spanien passiert. Außer das hier.",
+  "engagement": "Hast du schon einmal mehr als 10.000 Euro an Familie überwiesen und dich gefragt, ob die Hacienda nachfragt? 💬",
+  "items": [
+    {
+      "title": "Spanien reformiert Einwanderungsrecht und verschärft Rückführungen in Ceuta",
+      "body": "Spanien hat einen Gesetzentwurf zur Reform des Asyl- und Einwanderungsrechts gebilligt, der Rückführungen beschleunigt und die Identifizierungsfrist von sieben Tagen auf 72 Stunden verkürzt. Er aktualisiert die Flüchtlingsdefinitionen und nennt ausdrücklich Geschlecht, Geschlechtsidentität oder -ausdruck und Behinderung. Eine einheitliche Führung in Ceuta wird Rückführungen und Abschiebungen priorisieren. Ausländische Einwohner mit offenen Verfahren könnten schnellere Abläufe erleben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-aprueba-un-anteproyecto-para-reformar-las-leyes-extranjeria-asilo-plena-crisis-migratoria-ceuta_7029186_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-aprueba-mando-unico-ceuta-coordinacion-devolucion-repatriacion-inmigrantes-20260825142039.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Hacienda: Schenkungen per Überweisung über 10.000 Euro müssen gemeldet werden",
+      "body": "Banküberweisungen, die als Schenkungen gelten, unterliegen der spanischen Erbschafts- und Schenkungsteuer. Die Meldeschwelle liegt bei 10.000 Euro, ab 6.000 Euro erfolgt eine verschärfte Prüfung. Banken müssen diese Transaktionen nach dem Gesetz 10/2010 gegen Geldwäsche überwachen. Nicht gemeldete Schenkungen können Bußgelder zwischen 600 Euro und 50 Prozent des Schenkungswerts nach sich ziehen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/25/cuanto-dinero-puedo-ingresar-familiar-impuestos-hacienda-limite-transferencias-banco-1796863.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Uber Eats verschiebt Umsetzung des Ley Rider auf Jahresende",
+      "body": "Uber Eats setzt mehr als sieben Monate nach der Zusage, das Ley Rider einzuhalten, weiterhin auf selbstständige Fahrradkuriere. Die Gespräche mit den Gewerkschaften stocken seit Juni, obwohl seit Januar mehr als 10.000 Autónomos (Selbstständige) in ein Flottenmodell mit Anstellung gewechselt sind. Das Unternehmen hat eine Vereinbarung, um Sozialversicherungsschulden von über 110 Millionen Euro zu begleichen, und will den Übergang bis Jahresende abschließen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/08/26/6a8dac7821efa0e3518b4596.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanien hat 160.000 unbesetzte Stellen trotz hoher Arbeitslosigkeit",
+      "body": "Spanien hat fast 160.000 unbesetzte Stellen, obwohl 2,5 Millionen Menschen arbeitslos sind. Niedrige Löhne, eine alternde Belegschaft, regionale Unterschiede und die Wohnungskrise verursachen das Missverhältnis. Manche Stellen zahlen 1.300 Euro brutto in Städten, in denen Mieten über 1.500 Euro liegen. Bau, Transport und Gastgewerbe melden Probleme bei der Personalsuche. Ausländische Einwohner finden vielleicht Stellen, aber niedrige Löhne und hohe Wohnkosten bleiben bestehen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/hay-falta-mano-obra-sectores-vacantes-cubrir-espana-2-5-millones-parados_1_13454215.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Selbstständige geben fast 3.000 Euro im Monat nur fürs Arbeiten aus",
+      "body": "Ein Autónomo (Selbstständiger) ohne Angestellte und mit gemieteten Gewerberäumen gibt laut UPTA im Schnitt 2.980 Euro pro Monat aus, also 35.760 Euro pro Jahr, um das Geschäft zu führen. Die Schätzung basiert auf 286 Öffnungstagen pro Jahr. Das zeigt, warum Selbstständigkeit in Spanien finanziell schwierig sein kann.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/26/empleo-autonomos-euros-mes-poder-trabajar-2047159.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanische Banken streichen Filialen und Stellen, Ausfallquote auf Tief seit 17 Jahren",
+      "body": "Spaniens große Banken haben im Jahr bis Juni 440 Filialen geschlossen und das Netz auf 9.984 Büros verkleinert, bei Rekordgewinnen von 20.164 Millionen Euro im ersten Halbjahr. Santander schloss 266 Filialen, mehr als alle anderen Banken zusammen. Die Quote notleidender Kredite sank auf 2,54 Prozent, der niedrigste Stand seit August 2008, die notleidenden Kredite gingen um 272 Millionen Euro zurück. Weniger Filialen können das persönliche Bankgeschäft in ländlichen Gebieten erschweren.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/08/26/6a8d3030e4d4d8716b8b456d.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/morosidad-banca-espanola-nuevo-minimo_7029068_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien übernimmt volle Kontrolle über den Bau von Rechenzentren",
+      "body": "Die Regierung wird ein Königliches Dekret erlassen, um den Ausbau neuer Rechenzentren vollständig zu kontrollieren. Unternehmen müssen Konformitätserklärungen einreichen, und Projekte ohne Netzanschlussgenehmigung können gestoppt werden. Ziel ist, Strompreisspitzen und Netzungleichgewichte zu vermeiden, wie sie in Irland, den Niederlanden und den USA aufgetreten sind.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/08/25/6a8dc83521efa0ba2d8b458b.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Rentenausgaben erreichen im August Rekord von 14,47 Milliarden Euro",
+      "body": "Die monatlichen Rentenausgaben Spaniens erreichten im August einen Rekord von 14.470 Millionen Euro, 6,2 Prozent mehr als ein Jahr zuvor. Die Sozialversicherung zahlte 10,5 Millionen Renten an mehr als 9,5 Millionen Menschen, die durchschnittliche Rente stieg um 4,6 Prozent auf 1.373,40 Euro. Die durchschnittliche Altersrente liegt bei 1.575 Euro; neue Rentner erhalten im Schnitt 1.707,20 Euro. Steigende Rentenkosten sind wichtig für die langfristige Nachhaltigkeit des Systems.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gasto-pensiones-alcanza-nuevo-maximo-agosto-superar-los-14-470-millones_7029087_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Epidemiologe warnt vor Seuchenrisiko in der Migrationskrise in Ceuta",
+      "body": "Der Epidemiologe Joan Caylà warnt, Ceuta stehe vor einer Gesundheitskrise: Tausende Migranten, darunter über 2.000 Minderjährige, seien durch Tuberkulose- und Masernausbrüche gefährdet. Er schätzt, dass sich 5.000 bis 10.000 Migranten in Ceuta aufhalten, und setzt auf Unterkunft, Verpflegung und Gesundheitschecks statt auf Massenisolation. Er fordert höhere Impfquoten, um Herdenimmunität zu erreichen. Ein Ausbruch könnte sich über Ceuta hinaus ausbreiten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/joan-cayla-epidemiologo-si-no-revisamos-diagnosticamos-los-casos-ceuta-se-pueden-generar-brotes-epidemicos_7029110_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Kartoffelkrise in Frankreich und Hitzeschäden in Spanien drohen Preise zu treiben",
+      "body": "Ein Rückgang der französischen Kartoffelernte um 23 Prozent und eine von Hitze getroffene spanische Ernte könnten die Kartoffelpreise steigen lassen. Die französischen Importe sind bereits in einem Jahrzehnt um 33 Prozent gestiegen, von 708.000 Tonnen 2016 auf 941.000 Tonnen 2025. Die spanische Produktion wird auf 1,96 Millionen Tonnen geschätzt, doch COAG sagt, es bräuchte 20.000 Hektar mehr, um die Nachfrage zu decken.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/crisis-patata-francesa-cosecha-espanola-castigada-calor-amenazan-alza-precios_7029191_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Marokkanischer Minister erneuert Anspruch auf Ceuta und Melilla",
+      "body": "Marokkos Minister für islamische Angelegenheiten, Ahmed Toufiq, hat während einer religiösen Feier unter Vorsitz von König Mohamed VI. den marokkanischen Anspruch auf Ceuta und Melilla wiederholt. Die Aussage fiel vor Kronprinz Moulay Hassan und Ministerpräsident Aziz Ajanuch. Diese wiederkehrende Forderung zeigt die diplomatischen Spannungen zwischen Spanien und Marokko.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-ministro-marroqui-habla-liberacion-ceuta-melilla-mohamed-vi-celebracion-religiosa-20260825120003.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Eltern in Ceuta fürchten, ihre Kinder nach dem Zustrom zur Schule zu schicken",
+      "body": "In Ceuta wurden sieben Schulen verwüstet, und manche Eltern sagen, sie werden ihre Kinder nicht zur Schule schicken, wenn das Schuljahr am 8. September beginnt. Rund 8.000 Migranten ohne Papiere bleiben in der Stadt; über 2.900 Minderjährige kamen aus Marokko, aber es gibt nur 1.635 freie Schulplätze. Sofía Carrión, eine 32-jährige Mutter aus Peru, sagt, sie werde ihre 9-jährige Tochter zu Hause behalten, bis es sicher ist.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/08/25/6a8dd7f9fc6c83a6318b45bc.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

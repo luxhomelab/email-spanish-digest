@@ -1,0 +1,120 @@
+{
+  "date": "2026-05-30",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: 5-Minuten-Überblick ☕ 30.05.2026",
+  "engagement": "Wie stark ist deine Miete in den letzten fünf Jahren gestiegen? Erzähl uns deine Geschichte 👇",
+  "items": [
+    {
+      "title": "Mietenanstieg: Mieter in einem Jahrzehnt 19 Prozent ärmer",
+      "body": "Ein neuer Bericht der Gewerkschaft CCOO zeigt: Die neuen Mietverträge sind seit 2015 um 37 Prozent gestiegen. Die Löhne legten nur um 26 Prozent zu, bestehende Verträge stiegen um 21 Prozent. Am stärksten betroffen ist die Comunidad Valenciana, dort stiegen die neuen Mieten um 55 Prozent. Die Mieter verloren dadurch 19 Prozent Kaufkraft.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevos-contratos-alquiler-comen-19-adquisitivo-decada-empobrecimiento-provincia-provincia_1_13259751.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Euribor-Anstieg: Monatliche Hypothekenrate um bis zu 133 Euro höher",
+      "body": "Der Euribor schloss den Mai vorläufig bei 2,80 Prozent, der höchste Stand seit September 2024. Bei einer typischen Hypothek von 350.000 Euro mit variablem Zins und 30 Jahren Laufzeit steigt die monatliche Rate durch die jährliche Anpassung um 133 Euro. Sie klettert von 1.416 Euro auf 1.549,50 Euro.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/mercados/finanzas-personales/2026-05-30/euribor-hipotecas-cuota-tipos-de-interes-bce_4363587/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Autos mit gelbem B-Label und alte Diesel in spanischen Städten verboten",
+      "body": "Die Umweltzonen (ZBE) wurden ausgeweitet. Jetzt gelten Verbote für Autos mit dem gelben B-Umweltlabel (Benziner ab 2001, Diesel ab 2006) und für alle Diesel, die älter als 10 Jahre sind. Die Regel betrifft mehr als 15 Millionen Fahrzeuge in vielen Städten.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/29/ya-ha-entra-vigor-las-nuevas-restricciones-para-los-coches-con-etiqueta-b-los-diesel-con-mas-10-anos-2024082.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Sánchez' Partner fordern vorgezogene Wahlen, neue Korruptionsvorwürfe tauchen auf",
+      "body": "Junts und PNV, wichtige Partner im Parlament, fordern Pedro Sánchez auf, vorgezogene Wahlen anzusetzen. Hintergrund sind mehrere Korruptionsskandale. Laut Ermittlungen steht Santos Cerdán, die „Nummer zwei“ der PSOE, an der Spitze von drei kriminellen Netzwerken. Das verschärft die Krise der Regierung.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/29/6a19d320e85ecec4258b45bb.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/05/30/justicia-situa-ya-cerdan-frente-tres-tramas-delictivas-mientras-era-numero-dos-sanchez-2024789.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Mehrwertsteuer-Senkung auf Energie endet am 1. Juni, Inflation bei 3,2 Prozent",
+      "body": "Die spanische Inflation blieb im Mai bei 3,2 Prozent. Die Kerninflation stieg aber auf 2,9 Prozent. Die befristete Senkung der Mehrwertsteuer (IVA) auf Strom und Erdgas endet am Montag, dem 1. Juni, und die Haushaltsrechnungen steigen. Die Regierung prüft, ob sie andere Steuermaßnahmen über den 30. Juni hinaus verlängert.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ipc-mantiene-3-2-mayo-expiren-rebajas-iva-electricidad-gas-natural_1_13259168.html"
+        }
+      ],
+      "category": "economy",
+      "important": true
+    },
+    {
+      "title": "EU genehmigt 9 Milliarden Euro Beihilfe für Spaniens System gegen Stromausfälle",
+      "body": "Die Europäische Kommission hat ein Beihilfepaket über 9 Milliarden Euro genehmigt. Damit entsteht ein Kapazitätsmarkt für flexible Stromversorgung. Kraftwerke und Speicher werden belohnt, wenn sie auf Abruf Strom liefern. Große Industriebetriebe bekommen Geld, wenn sie in Spitzenzeiten weniger verbrauchen. Das System wurde nach dem Stromausfall im April 2025 entwickelt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-aprueba-ayuda-9-000-millones-sistema-antiapagones-espana_1_13259936.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Russische Drohne trifft Wohnblock in Rumänien, NATO zeigt sich verteidigungsbereit",
+      "body": "Eine russische Geran-2-Drohne hat in Galați, Rumänien, nahe der ukrainischen Grenze ein Wohngebäude getroffen. Eine Frau und ein Kind wurden verletzt, 70 Menschen mussten evakuiert werden. Die NATO erklärte, sie sei bereit, das gesamte Bündnisgebiet zu verteidigen. Rumänien nannte den Vorfall den schwerwiegendsten seit Kriegsbeginn.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/internacional/heridos-impactar-dron-edificio-rumania_1_13259120.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien reformiert Kündigungsschutz mit Gewerkschaften, Arbeitgeber dagegen",
+      "body": "Das Arbeitsministerium und die Gewerkschaften CCOO und UGT erarbeiten gemeinsam eine Reform. Sie soll die Kündigungsregeln an die Urteile zur Europäischen Sozialcharta anpassen. Vorgesehen sind höhere Abfindungen bei unfairen Kündigungen und Rechte auf Wiedereinstellung. Der Arbeitgeberverband CEOE lehnt den Plan entschieden ab.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/trabajo-disenara-con-los-sindicatos-reforma-legal-despido-contra-ceoe_6976897_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Gewerkschaft der Staatsbediensteten CSIF startet Proteste inmitten politischer Unsicherheit",
+      "body": "Die CSIF, die größte Gewerkschaft im öffentlichen Dienst, kündigt Proteste an. Die Verhandlungen über den 5. Tarifvertrag und den Zugang zur Teilrente stocken. Die Gewerkschaft wirft der schwachen Regierung vor, Fortschritte bei Gehältern, beruflicher Entwicklung und Arbeitsbedingungen zu blockieren.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-29/funcionarios-aprovechan-debilidad-gobierno-movilizaciones_4363896/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

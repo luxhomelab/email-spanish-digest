@@ -1,0 +1,80 @@
+{
+  "date": "2026-06-13",
+  "lang": "de",
+  "headline": "Spanien heute: Das Wichtigste",
+  "engagement": "Die Immobilienpreise erreichen Rekordhöhen. Ist der Kauf einer Wohnung in Spanien für dich noch ein realistisches Ziel? 🤔",
+  "items": [
+    {
+      "title": "Immobilienpreise erreichen Rekordhöhen, Erschwinglichkeit sinkt",
+      "body": "Die Immobilienpreise erreichten im 1. Quartal 2026 in neun autonomen Gemeinschaften historische Höchststände. Madrid führt mit 4.075 Euro pro Quadratmeter und einem Plus von 16,4 Prozent gegenüber dem Vorjahr. Extremadura ist die einzige Region unter 1.000 Euro pro Quadratmeter. Der Ökonom Santiago Niño-Becerra warnt, dass der Kauf einer Wohnung inzwischen mehr als acht volle Jahresgehälter erfordert, dazu 20 Prozent Anzahlung und Nebenkosten. Ohne finanzielle Hilfe können manche Käufer sich eine Immobilie erst mit 52 Jahren leisten.",
+      "sources": [
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-sigue-subiendo-bate-record-burbuja-inmobiliaria-varias-provincias_6982910_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Neues Webtool vereinfacht die Regularisierung von Migranten",
+      "body": "Eine katalanische Genossenschaft hat Integra gestartet, ein kostenloses mehrsprachiges Webtool, das den Regularisierungsprozess vereinfachen soll. Über einen Fragebogen prüft die Plattform die Berechtigung, nennt die nötigen Unterlagen und hilft beim Ausfüllen der Formulare. Die Initiative soll den bürokratischen Wirrwarr verringern und die Bearbeitungszeiten verkürzen.",
+      "sources": [
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/catalunya/cooperativa-crea-app-facilitar-regularizacion-migrantes-deberia-gobierno_1_13295245.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Vox übernimmt die Migrationspolitik in Kastilien und León",
+      "body": "Der Regionalpräsident von Kastilien und León, Alfonso Fernández Mañueco, hat den Vox-Chef Carlos Pollán zum ersten Vizepräsidenten ernannt. Pollán leitet das neue Ministerium für Deregulierung, Familie und Sozialhilfe, zu dem auch die Migrationszuständigkeiten gehören. María Isabel Blanco Llamas übernimmt das zweite Vizepräsidentenamt mit Wohnungsbau und weiteren Ressorts in der neuen Koalition aus PP und Vox.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/13/6a2d2debfdddffa87b8b45aa.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Wartezeit bei Hausärzten in Madrid erreicht 11 Tage",
+      "body": "Patienten in Madrid warten im Schnitt 11 Tage auf einen Termin bei einem Hausarzt. Das Primärversorgungssystem ist überlastet. Die Gesundheitszentren im ganzen Land müssen 2.500 neue Einwohner versorgen. Dazu kommen Bürokratie und hohe Patientenzahlen. Die langen Wartezeiten zeigen die anhaltende strukturelle Krise im öffentlichen Gesundheitswesen.",
+      "sources": [
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/sociedad/salud/10-dias-espera-ver-medico-crisis-perpetua-atencion-primaria_132_13295305.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Arbeitsüberlastung verletzt Grundrechte, sagt Experte",
+      "body": "Der Arbeitsrechtsprofessor Adrián Todolí argumentiert, dass übermäßige Arbeitsbelastung Grundrechte verletzt, schon bevor es zu einem klinischen Burnout kommt. Die Hälfte der spanischen Beschäftigten erlebt derzeit Zeitdruck oder Überlastung. Das trägt zu hohen Raten an arbeitsbedingtem Stress und Depressionen bei. Weltweit verursachen arbeitsbedingte Risiken jährlich 840.000 Todesfälle.",
+      "sources": [
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/economia/adrian-todoli-jurista-sobrecarga-trabajo-no-llegue-burnout-vulneracion-derechos_128_13296840.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Madrider Lehrer planen unbefristete Streiks für das nächste Schuljahr",
+      "body": "Mehr als 20 Bildungsorganisationen in Madrid fordern einen unbefristeten Lehrerstreik ab dem nächsten Schuljahr. Die Aktion reiht sich in die laufenden Proteste in ganz Spanien für bessere Arbeitsbedingungen und mehr Ressourcen ein. Lehrer in Katalonien und Valencia haben inzwischen regionale Vereinbarungen abgelehnt. Ein unruhiger Herbst für die Schulen zeichnet sich ab.",
+      "sources": [
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/sociedad/madrid-dara-continuidad-huelgas-indefinidas-profesorado-anticipa-otono-caliente-aulas_1_13297377.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}
