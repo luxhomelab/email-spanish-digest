@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-25",
+  "title": "Rent caps at risk, the King's speech, bank seizures",
+  "duration": 606,
+  "length": 9690521,
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 21.125,
+      "title": "Intro"
+    },
+    {
+      "startTime": 50.203,
+      "title": "Rent caps at risk"
+    },
+    {
+      "startTime": 138.133,
+      "title": "King's speech and party talks"
+    },
+    {
+      "startTime": 209.692,
+      "title": "More time for traffic fines"
+    },
+    {
+      "startTime": 243.656,
+      "title": "Food delivery strike"
+    },
+    {
+      "startTime": 284.506,
+      "title": "Over-52 unemployment subsidy"
+    },
+    {
+      "startTime": 329.48,
+      "title": "What the Tax Agency can seize"
+    },
+    {
+      "startTime": 386.38,
+      "title": "New jobs in rural Aragón"
+    },
+    {
+      "startTime": 442.63,
+      "title": "In brief"
+    },
+    {
+      "startTime": 548.722,
+      "title": "Outro"
+    }
+  ],
+  "summary": "Rent caps in 320 municipalities could end under the next government, and regions are looking for ways to keep them. The King speaks about housing and immigration, drivers get more time to pay fines after a cyberattack, and we explain which money the Tax Agency can take from a bank account. Plus, a handbag brand brings jobs back to rural Aragón.\n\nEnjoying Spain Daily? Support us: https://buymeacoffee.com/spanified",
+  "transcript": {
+    "version": "1.0.0",
+    "segments": [
+      {
+        "speaker": "Inna",
+        "startTime": 1.2,
+        "endTime": 6.124,
+        "body": "Say you owe the tax office money, and you open your banking app—"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 6.124,
+        "endTime": 9.662,
+        "body": "—and there's a bit less in there than I hoped?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 9.662,
+        "endTime": 16.048,
+        "body": "There's nothing. wait, what? In some cases, Spain's Tax Agency can take every euro."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 16.048,
+        "endTime": 21.125,
+        "body": "Hold on. Every euro? So when is my money safe, and how much of it?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 25.125,
+        "endTime": 34.267,
+        "body": "We'll get to that. Good morning, and Merry Christmas! It's Friday, the twenty-fifth of December, and this is Spain Daily, from Spanified dot com!"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 34.267,
+        "endTime": 49.903,
+        "body": "I'm Dima, here with Inna. Later, a corner of rural Aragón that lost its factories, and the unexpected thing they're making there now. And why drivers suddenly have more time to pay their fines. But first, the regions trying to save their rent caps."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 53.603,
+        "endTime": 71.532,
+        "body": "Rent caps now apply in three hundred and twenty municipalities. They're in Catalonia and several northern regions, including Navarre and Asturias. El País reports that PP and Vox, the parties negotiating a new government, have pledged to repeal them. So the regions are looking for ways to keep their limits."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 71.532,
+        "endTime": 89.984,
+        "body": "The obstacle is a court ruling from twenty twenty-two. The Constitutional Court said Catalonia couldn't set maximum rents without national legal backing. Navarre still believes it can keep its caps through its own laws, and a legal report is due in the coming weeks. Asturias plans to defend its housing law in court."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 89.984,
+        "endTime": 94.699,
+        "body": "Hang on, Dima. Catalonia already lost in that court. Why is Navarre so confident?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 94.699,
+        "endTime": 103.082,
+        "body": "It's counting on its own civil law and its own tax system. really? Catalonia is still looking at other options, and hasn't decided anything, so—"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 103.082,
+        "endTime": 112.861,
+        "body": "—so if you rent in Barcelona, you're nervous. Let me speak for that tenant. The regions say rents there fell more than four percent in two years. I'd want to keep that!"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 112.861,
+        "endTime": 122.815,
+        "body": "Sure, you already have the flat. ha Let me be the person still looking. Industry sources say the caps have slowed down new rentals. So there are fewer homes for me, right?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 122.815,
+        "endTime": 129.858,
+        "body": "Not quite. The data show less turnover, rather than fewer homes. So maybe people with a good rent just aren't moving out."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 129.858,
+        "endTime": 137.833,
+        "body": "I wouldn't move either. And if you're in a capped area today, your limit still applies. It only goes if the new majority changes the law."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 139.833,
+        "endTime": 155.228,
+        "body": "Housing even reached the King's Christmas message yesterday. Felipe the Sixth said the housing crisis makes it almost impossible to start life and family plans, especially for the young. He also asked for respect and dialogue as a new political term begins, El País reports."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 155.228,
+        "endTime": 160.734,
+        "body": "Almost impossible? Those are strong words for Christmas Eve. And what did he say about immigrants?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 160.734,
+        "endTime": 171.185,
+        "body": "He wants a deep and calm debate, with respect for immigrants' dignity and their basic rights. mhm And he said peaceful coexistence must never be broken, especially by public authorities."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 171.185,
+        "endTime": 185.119,
+        "body": "Next, the King turns to the new government. On December twenty-eighth and twenty-ninth, he holds nine meetings with party representatives. Then he'll propose a candidate for prime minister. That's expected to be Alberto Núñez-Feijóo, the PP leader."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 185.119,
+        "endTime": 193.941,
+        "body": "Vox says it'll vote for Feijóo, but it hasn't decided whether to join his government. The PP wants the debate to confirm him on January eleventh and twelfth."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 193.941,
+        "endTime": 198.323,
+        "body": "So the PP already has dates in mind, and Vox hasn't even said if it's joining?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 198.323,
+        "endTime": 203.886,
+        "body": "Right. And people close to the talks don't expect a deal with Vox before the first half of January."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 203.886,
+        "endTime": 209.392,
+        "body": "So the debate could come before the deal. Meanwhile, the current government stays on as caretaker."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 211.392,
+        "endTime": 231.682,
+        "body": "Drivers are waiting too, but for a website. The DGT, Spain's traffic authority, has suspended its online services after a cyberattack, Veinte Minutos reports. It has extended the deadlines for all its procedures, including paying fines. That started on December twenty-second, and lasts until services can be safely restored."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 231.682,
+        "endTime": 236.489,
+        "body": "Oh, a deadline that moves in your favour! So can I just forget about my fine?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 236.489,
+        "endTime": 243.356,
+        "body": "Nice try. You only get longer. And there's no date yet for the website coming back, so don't lose that letter."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 245.956,
+        "endTime": 264.705,
+        "body": "Food delivery workers are called out on strike today, until nine tomorrow morning. They're due to stop again from midnight on January first. El País reports it's the first national strike of employed riders, called by the union Comisiones Obreras. The organisers ask customers not to order from Glovo, Uber Eats or Just Eat."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 264.705,
+        "endTime": 268.929,
+        "body": "What are the riders striking over, Dima? And are all the unions on board?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 268.929,
+        "endTime": 284.206,
+        "body": "Pay and costs. Comisiones Obreras says pay is generally below the minimum wage, and riders cover work expenses themselves. But UGT, another big union, isn't backing the strike. It says talks are under way. So any disruption tonight depends on how many riders join."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 286.206,
+        "endTime": 306.946,
+        "body": "The minimum wage matters for another group: people over fifty-two who are out of work. Their subsidy is four hundred and eighty euros a month. To get it, their monthly income has to stay under a limit. Next year that limit would rise to about nine hundred and fifty-five euros. It depends on a minimum wage increase that still has to be confirmed."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 306.946,
+        "endTime": 311.847,
+        "body": "Okay, a bit more room for other income. But does the monthly payment itself go up?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 311.847,
+        "endTime": 320.753,
+        "body": "No. It's tied to a public index that hasn't moved in almost five years. no way What would go up is the pension contributions the state pays for them."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 320.753,
+        "endTime": 329.18,
+        "body": "Five years of supermarket prices, and the same payment. Still, higher contributions are worth having when you're getting close to retirement."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 331.18,
+        "endTime": 340.119,
+        "body": "That same minimum wage also protects part of your pay if you owe tax. So, Dima, do you want to guess how much the Tax Agency can take from a salary?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 340.119,
+        "endTime": 361.922,
+        "body": "Less than I feared. Heraldo reports that wages and pensions up to the minimum wage are protected. On net pay of eighteen hundred euros next year, the most they could seize is about a hundred and fifty-four euros. But a tax tribunal has ruled on bank balances too. If the money is shown to come only from income above the protected part, they can take all of it."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 361.922,
+        "endTime": 367.478,
+        "body": "Oof. So that's the empty account. And what happens if your salary is mixed with other money?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 367.478,
+        "endTime": 380.282,
+        "body": "That's the catch. If nobody can trace which euro is which, they assume you spent the protected part first. oh really? Savings made only from protected pay are safe, but only if no other money enters that account."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 380.282,
+        "endTime": 386.08,
+        "body": "So if you have a tax debt, it really matters what else lands in the same account as your salary."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 388.48,
+        "endTime": 400.074,
+        "body": "From money going out to jobs coming back. Inna, the Aranda district in Aragón used to be full of firms in the shoe business. Only a few were left. Guess what they're making there now?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 400.074,
+        "endTime": 418.636,
+        "body": "Handbags! La Vanguardia reports that a brand from Zaragoza, called Paris Sixty-Four, employs about fifty people in the area. Most are women who'd been out of work for ten to fifteen years. The brand has just opened its first shop in Barcelona, and it also sells in the United States and Japan."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 418.636,
+        "endTime": 426.745,
+        "body": "Oh, that's good news. Ten years without a job, and now your work is on sale in Japan! But how do you get from shoes to handbags?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 426.745,
+        "endTime": 437.008,
+        "body": "Leather. ah, right The shoe factories closed when production moved to Asia, but the people stayed. Some of these artisans have decades of experience with leather."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 437.008,
+        "endTime": 442.33,
+        "body": "I'd love other towns to copy that. But you can't order decades of experience online."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 443.83,
+        "endTime": 463.685,
+        "body": "In brief. Isabel Schnabel, from the European Central Bank's Executive Board, admits the bank was slow to react to inflation after the pandemic. She says low rates went on too long, and that was a mistake. Quick rate rises then helped bring inflation back to two percent, until a new energy shock arrived."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 464.435,
+        "endTime": 479.068,
+        "body": "In Congress, PP and Vox want to cut the public money that goes to parliamentary groups. Each group gets a fixed payment of just over thirty thousand euros a month. La Vanguardia reports it could be halved, with a decision due on January seventh."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 479.068,
+        "endTime": 483.309,
+        "body": "Saving public money sounds good. But which parties would lose the most?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 483.309,
+        "endTime": 491.312,
+        "body": "The smaller ones. That's everyone except PP, the Socialists and Vox. The variable part of the money may go up, but that isn't settled."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 492.312,
+        "endTime": 513.622,
+        "body": "On a more serious note, Madrid's regional government has told striking teachers to grade their students before January twelfth. It mainly affects the final year before university. The order doesn't name any penalty for teachers who refuse. Guillermo Sevilla, a philosophy teacher on strike since October fourteenth, says it takes away his right to strike."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 514.622,
+        "endTime": 532.346,
+        "body": "And the EU will discuss a three percent tax on big tech companies, proposed by European Council President António Costa. It would raise about five billion euros a year. US President Donald Trump has threatened measures against countries that tax American digital firms."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 532.346,
+        "endTime": 538.21,
+        "body": "Five billion for the EU budget, from very large firms. But who ends up paying it, really?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 538.21,
+        "endTime": 548.422,
+        "body": "Partly us, maybe. Economist Cristina Enache says Google, Amazon and Apple have already passed part of these taxes on to advertisers, sellers and consumers."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 550.822,
+        "endTime": 562.525,
+        "body": "So, for your diary. The King starts meeting the parties on December twenty-eighth. Riders are called out again on January first. And the PP wants its prime minister debate on January eleventh and twelfth."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 562.525,
+        "endTime": 575.948,
+        "body": "If you'd like to read more about any of this, get our free email digest at spanified dot com. Every morning you'll have all the day's stories in your inbox, each with a direct link to the original source, so you can check it yourself."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 575.948,
+        "endTime": 583.176,
+        "body": "And if Spain Daily is part of your morning, you can buy us a coffee on Buy Me a Coffee. The link's in the episode description."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 583.176,
+        "endTime": 589.429,
+        "body": "Thank you for spending a bit of your Christmas morning with us. Have a lovely day, wherever you're listening."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 589.429,
+        "endTime": 591.322,
+        "body": "That's Spain Daily. Hasta mañana!"
+      }
+    ]
+  }
+}
