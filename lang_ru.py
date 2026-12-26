@@ -240,6 +240,7 @@ STRINGS = {
     "Meet the editor": "О редакторе",
     "editions": {"one": "выпуск", "few": "выпуска", "many": "выпусков"},
     "since {date}": "с {date}",
+    "followers on Threads and Reddit, all languages combined": "подписаны на нас в Threads и Reddit, на всех языках вместе",
     "News by topic": "Новости по темам",
     "Latest news by topic": "Свежие новости по темам",
     "Interactive tools and quizzes": "Калькуляторы и тесты",
