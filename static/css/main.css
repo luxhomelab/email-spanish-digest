@@ -197,11 +197,15 @@ a { color: inherit; }
 }
 .card p:last-child { margin-bottom: 0; }
 
-/* Headings in translated pages. Other languages have longer words than
-   English, and a word wider than the screen pushes the page sideways: on
-   phones the big headings follow the screen width. A word that is still too
-   long gets a &shy; in its template; breaking anywhere is the last resort. */
-html:not([lang="en"]) :is(h1, h2, h3) { overflow-wrap: break-word; }
+/* Long words. Every text may break a word that is wider than its box, as the
+   last resort, so no page scrolls sideways; segment buttons keep theirs whole.
+   German also hyphenates words of 14 letters or more (browsers without a German
+   dictionary use the net above); a label in a narrow graphic has a &shy;.
+   Translated pages: on phones the big headings follow the screen width. */
+body { overflow-wrap: break-word; }
+.calc .seg button { overflow-wrap: normal; }
+html:lang(de) body { hyphens: auto; hyphenate-limit-chars: 14 5 5; }
+html:lang(de) :is(h1, h2, h3, button, .nav-cta, .lang-switch) { hyphens: manual; }
 /* Д, ц and щ have small feet: with skip-ink the underline breaks under them. */
 html[lang="ru"] { text-decoration-skip-ink: none; text-underline-offset: 0.2em; }
 @media (max-width: 420px) {
@@ -533,7 +537,7 @@ body.page-archive .digest-card:hover {
 .calc h1 { font-family: var(--font-display); font-size: 32px; font-weight: 700; color: var(--heading-color); margin-bottom: 8px; text-align: center; }
 .calc h1 .calc-year { color: #AA151B; }
 .calc .subtitle { color: #6C7A89; font-size: 16px; margin-bottom: 28px; text-align: center; }
-.calc-grid { display: grid; grid-template-columns: 360px 1fr; gap: 20px; align-items: start; margin-bottom: 20px; }
+.calc-grid { display: grid; grid-template-columns: 360px minmax(0, 1fr); gap: 20px; align-items: start; margin-bottom: 20px; }
 .calc .card { padding: 24px; text-align: left; margin-bottom: 0; }
 .calc-kicker { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6C7A89; margin-bottom: 16px; }
 .calc .field { margin-bottom: 16px; }
@@ -650,7 +654,7 @@ body.page-archive .digest-card:hover {
 body.page-calculator .calc { padding: 36px 0 16px 0; }
 body.page-calculator .calc h1 { font-size: 38px; letter-spacing: -0.5px; }
 @media (max-width: 900px) {
- .calc-grid { grid-template-columns: 1fr; }
+ .calc-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 520px) {
  body.page-calculator .calc { padding: 12px 0 12px 0; }
@@ -676,6 +680,7 @@ body.page-calculator .calc h1 { font-size: 38px; letter-spacing: -0.5px; }
  .calc .seg button { flex: 1 1 100%; min-height: 44px; }
 }
 @media (max-width: 360px) {
+ .calc .sheet td:first-child { overflow-wrap: anywhere; }
  /* Longer row labels than in English: give them the cell padding. */
  html:not([lang="en"]) .calc .sheet th, html:not([lang="en"]) .calc .sheet td { padding-left: 8px; padding-right: 8px; }
  html:not([lang="en"]) .calc .sheet .ind { padding-left: 18px; }
@@ -979,6 +984,12 @@ body.page-article .hub-cards-title::before {
 }
 @media (max-width: 400px) {
  body.page-article .hub-cards { padding: 0 16px; }
+}
+/* Small tablets: three cards in a row are too narrow for German titles. */
+@media (min-width: 721px) and (max-width: 820px) {
+ html:lang(de) .hub-cards ul { grid-auto-flow: row; }
+ html:lang(de) .hub-cards li + li { border-left: none; border-top: 1px dashed #E7DCC6; }
+ html:lang(de) .hub-cards a { align-items: center; padding: 14px 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
  .hub-cards a, .hub-title { transition: none; }
@@ -2068,6 +2079,7 @@ body.page-search #search { --pagefind-ui-primary: #AA151B; --pagefind-ui-text: #
 .ns-flex .field { margin-bottom: 8px; }
 @media (max-width: 360px) {
  html:not([lang="en"]) .ns-flex label { letter-spacing: 0; font-size: 10.5px; }
+ html:not([lang="en"]) .ns-flex-row:has(> :nth-child(2)) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
  html:not([lang="en"]) .ns-dislist-head { flex-wrap: wrap; }
 }
 .ns-dislist-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -2085,6 +2097,9 @@ body.page-search #search { --pagefind-ui-primary: #AA151B; --pagefind-ui-text: #
 .ns-muted .ry-group-body { opacity: 0.55; }
 
 /* Payslip */
+@media (max-width: 420px) {
+ html:lang(de) .ns-ps-head { flex-direction: column-reverse; gap: 8px; }
+}
 .ns-payslip {
  position: relative; background: #FFFFFF; border: 1px solid #E3D9C6; border-radius: 6px;
  box-shadow: 0 1px 0 #E3D9C6, 0 10px 30px -18px rgba(60,40,20,0.35);
@@ -3261,7 +3276,7 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  flex: none; padding: 2px 9px; border-radius: 99px;
  background-color: #E8F2EE; color: #2F6B57; font-size: 12.5px; font-weight: 700;
 }
-.ag-inv-yes-text { font-size: 14.5px; font-weight: 600; line-height: 1.35; color: #1F3A5F; }
+.ag-inv-yes-text { min-width: 0; font-size: 14.5px; font-weight: 600; line-height: 1.35; color: #1F3A5F; }
 
 /* Motion of censure: out, one vote, in. */
 .ag-censure-swap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1fr); gap: 14px; align-items: center; }
@@ -3396,7 +3411,7 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
 .ag-levels-level { font-family: var(--font-display); font-size: 17px; font-weight: 700; color: #1A1A16; }
 .ag-levels-chain { display: grid; grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr); gap: 10px; align-items: center; }
 .ag-levels-chip {
- display: flex; flex-direction: column; padding: 8px 12px; border-radius: 8px;
+ min-width: 0; display: flex; flex-direction: column; padding: 8px 12px; border-radius: 8px;
  background-color: var(--t); border-left: 3px solid var(--c);
 }
 .ag-levels-chip > span { font-size: 15px; font-weight: 700; line-height: 1.3; color: #1A1A16; }
@@ -4156,6 +4171,10 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
 .ag-arras-coins i { width: 16px; height: 16px; border-radius: 50%; background-color: #E9B200; box-shadow: inset 0 0 0 2px #B8870A; }
 .ag-arras-coins i.ag-arras-lost { background-color: transparent; box-shadow: none; border: 2px dashed #AA151B; box-sizing: border-box; }
 
+@media (max-width: 767px) {
+ .ag-arras-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* LTV: the same price, two valuations, two splits. */
 .ag-ltv-row { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 16px; align-items: start; margin-top: 16px; }
 .ag-ltv-viz { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
@@ -4322,7 +4341,7 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
 .ag-lv-keys i { width: 12px; height: 12px; border-radius: 3px; background-color: var(--c); }
 .ag-lv-key-saved i { background: repeating-linear-gradient(45deg, #2F6B57 0 2px, #DCEBE4 2px 4px); box-shadow: inset 0 0 0 1px #2F6B57; }
 .article-body .ag-lv { list-style: none; margin: 0; padding: 0; }
-.article-body .ag-lv-row { display: grid; grid-template-columns: 76px minmax(0, 1fr) 150px; gap: 12px; align-items: center; margin: 0; padding: 7px 0; }
+.article-body .ag-lv-row { display: grid; grid-template-columns: 76px minmax(0, 1fr) 162px; gap: 12px; align-items: center; margin: 0; padding: 7px 0; }
 .ag-lv-label { font-size: 14.5px; font-weight: 700; color: #1A1A16; font-variant-numeric: tabular-nums; }
 .ag-run-bar.ag-lv-bar { margin-top: 0; height: 24px; }
 .ag-lv-val { font-size: 12.5px; color: #6C7A89; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -4450,8 +4469,11 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  html:not([lang="en"]) .ag-state-pillar { padding: 16px 2px; }
  html:not([lang="en"]) .ag-state-who { font-size: 2.5vw; }
 }
-@media (min-width: 641px) {
- html:not([lang="en"]) .article-body .ag-lv-row { grid-template-columns: 76px minmax(0, 1fr) 162px; }
+@media (max-width: 360px) {
+ .ag-lv-val { grid-column: 1 / -1; }
+ .article-body .ag-run-table tbody th { overflow-wrap: anywhere; }
+ .ag-thr-plot, .ag-thr-labels { gap: 4px; }
+ .ag-thr-labels { font-size: 11px; }
 }
 @media (max-width: 640px) {
  html:not([lang="en"]) .ag-levels-voters span { white-space: normal; text-align: center; }
@@ -4518,6 +4540,11 @@ body.page-article .article-body > p:first-child { animation: art-in 0.5s ease-ou
  font-size: 28px; line-height: 1.15; font-weight: 800;
  letter-spacing: -0.5px; color: #AA151B;
  margin: 3px 0 1px 0;
+}
+
+/* Three cards on a small tablet: "15,20 €/m²" does not fit at full size. */
+@media (max-width: 760px) {
+ .article-body blockquote.art-fig strong { font-size: 24px; }
 }
 
 /* Key-takeaway box: "> TAKE: text". Warm gold panel, red label. */
@@ -5586,7 +5613,7 @@ body.page-article .article-faq-answer a:hover { color: #8A1019; background-color
 .el-party { border-bottom: 1px dashed #EFE7D8; }
 .el-party:last-child { border-bottom: none; }
 .el-party > summary {
- display: grid; grid-template-columns: minmax(0, 1fr) 96px 44px; align-items: center; gap: 12px;
+ display: grid; grid-template-columns: minmax(0, 1fr) 96px 54px; align-items: center; gap: 12px;
  min-height: 56px; padding: 10px 18px; cursor: pointer; list-style: none;
 }
 .el-party > summary::-webkit-details-marker { display: none; }
@@ -5646,6 +5673,9 @@ body.page-article .article-faq-answer a:hover { color: #8A1019; background-color
  .el-party-head { display: contents; }
  .el-party-name { grid-column: 1; grid-row: 1; white-space: nowrap; }
  .el-party-bloc { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 340px) {
+ .el-party > summary { grid-template-columns: minmax(0, 1fr) 36px 54px; gap: 2px 8px; }
 }
 @media (max-width: 400px) {
  html:not([lang="en"]) .el-party-name { white-space: normal; padding-left: 17px; text-indent: -17px; }

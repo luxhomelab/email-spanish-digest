@@ -26,7 +26,7 @@
   <h1>{{ category_h1 }}</h1>
   <p class="cat-sub">{{ t("{n} news · newest first · updated every morning", n=stories|length) }}</p>
   {% if category_description %}<p class="cat-desc">{{ category_description }}</p>{% endif %}
-  <a class="cat-subscribe" href="{{ lang_url('/subscribe') }}">{{ t("Get {name} news in your inbox every morning →", name=category_name|lower) }}</a>
+  <a class="cat-subscribe" href="{{ lang_url('/subscribe') }}">{{ t("Get {name} news in your inbox every morning →", name=category_inline) }}</a>
   {% with hub_heading=t("{name} in Spain: calculators and guides", name=category_name) %}{% include "partials/hub-cards.html" %}{% endwith %}
   {% for s in stories %}
   <article class="cat-item">

@@ -1,0 +1,169 @@
+{
+  "date": "2026-11-16",
+  "lang": "de",
+  "headline": "Spanien heute, ohne endloses Scrollen",
+  "subject": "Hypothekenschulden, EU-Mittel und Wohnungsversprechen der PSOE",
+  "engagement": "Welchen Hypothekenzins würdest du wählen? A) Fest B) Variabel C) Unsicher",
+  "items": [
+    {
+      "title": "490.586 Ausländer sind nach der Regularisierung in die Sozialversicherung eingetreten",
+      "body": "Das Regularisierungsverfahren für Migranten hat dazu geführt, dass 490.586 Ausländer in die Sozialversicherung eingetreten sind. Die Anträge wurden am 30. Juni 2026 geschlossen, doch die Entscheidungen stehen noch aus. Ein zugelassener Antrag erlaubt die Einstellung, während die Behörden ihn prüfen; eine endgültige Ablehnung hebt die Arbeitsgenehmigung wieder auf.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/negocios/2026-11-16/de-trabajar-sin-contrato-a-cotizar-te-cambia-la-vida-puedes-sonar-con-el-futuro.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Spaniens Hypothekenschulden erreichen ein Zehn-Jahres-Hoch",
+      "body": "Ausstehende Kredite für den Immobilienkauf erreichten im September 530,218 Milliarden Euro, den höchsten Stand seit einem Jahrzehnt. Höhere Hauspreise, weniger Barkäufe und langsamere Tilgungen trieben den Anstieg. Die durchschnittliche neue Hypothek liegt bei 181.285 Euro, 7,7 Prozent mehr als im Vorjahr, so Daten des INE (Nationales Statistikinstitut).",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261116/11684863/deuda-hipotecaria-llega-nivel-mas-alto-decada.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "EU-Wiederaufbauzahlung: Bewertung folgt nach der Wahl",
+      "body": "Die Europäische Kommission wird ihre Bewertung der letzten Zahlung Spaniens aus dem Wiederaufbaufonds, bis zu 25,861 Milliarden Euro, am 30. November bekannt geben, also nach der Wahl am 29. November. Nicht erfüllte Bedingungen lassen sich danach nicht mehr korrigieren. Voraussichtlich werden mindestens 260 Millionen Euro abgezogen, weil das Lobbygesetz im Kongress verfallen ist.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-16/bruselas-se-reserva-la-aprobacion-del-ultimo-pago-del-plan-de-recuperacion-hasta-el-dia-despues-de-las-elecciones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PSOE verspricht kürzere Arbeitswoche und längere Mietverträge",
+      "body": "Das Wahlprogramm der PSOE schlägt eine Arbeitswoche von 37,5 Stunden vor und Gespräche über 35 Stunden. Außerdem schlägt es längere Mietverträge vor, eine Steuer auf große „Geierfonds“ und 1 Prozent des BIP für bezahlbares Wohnen. Das sind Wahlversprechen, kein Gesetz; ihr Schicksal hängt von der Wahl am 29. November ab.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/programa-psoe-propone-aumentar-ley-duracion-alquileres-gravar-grandes-buitres-1-pib-casas-asequibles_1_13665879.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-psoe-incluye-programa-electoral-semana-laboral-37-horas-media-empezar-negociar-bajarla-35-20261115180445.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Entwurf zur Lohnerhöhung würde den Anspruch auf Arbeitslosenhilfe erweitern",
+      "body": "Ein Entwurf zur Mindestlohnerhöhung würde die Einkommensgrenze für die Arbeitslosenhilfe 2027 von 915,75 auf 964,50 Euro brutto im Monat anheben. Die Konsultation endet am 16. November; die Regierung muss das Königliche Dekret genehmigen, bevor es gilt. Die Zahlungen der Arbeitslosenhilfe bleiben unverändert.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/16/sepe-subira-964-euros-limite-rentas-cobrar-subsidio-desempleo-si-sube-smi-2027-2067868.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Käufe von Immobilien in Barcelona durch Nichtresidenten sinken um 35 Prozent",
+      "body": "Ausländer ohne Wohnsitz kauften 2025 in Barcelona 804 Wohnungen, 35 Prozent weniger; der Rückgang setzte sich Anfang 2026 fort. In ganz Katalonien kauften ausländische Einwohner mit 18.064 Wohnungen einen Rekord, 7 Prozent mehr. Die Branche führt die geringere Nachfrage von Nichtresidenten auf knappes Angebot, steigende Preise und die Marktregeln Kataloniens zurück.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261116/11684866/compra-vivienda-extranjeros-residentes-hunde-35-barcelona.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spanische Whiskybrenner sammeln internationale Auszeichnungen",
+      "body": "PX Cask Rye von Siderit wurde zum besten Rye der Welt gekürt, Toma 1492 von Liber zum besten spanischen Single Malt bei den World Whiskies Awards 2026. Ovalle gewann Silber für Bateeiro Galician Wood und Ovalle Ruby Single Malt sowie Bronze für Ovalle Gold Single Malt bei der International Spirits Challenge. Spanien hat mehr als 25 Brennereien.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/gastronomia/2026-11-16/el-whisky-espanol-vive-su-edad-de-oro-pequenas-destilerias-que-conquistan-el-mundo.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Frische Beeren führen den starken Anstieg der Lebensmittelpreise an",
+      "body": "Frische Beeren kosteten im Oktober 54,2 Prozent mehr als ein Jahr zuvor, während Fruchtgemüse wie Tomaten um 20,8 Prozent stiegen, so die Verbraucherpreisdaten des INE. Eier stiegen um 7,1 Prozent. Kaffee sank um 4,5 Prozent, Schokolade und Kakao um 4,4 Prozent und Zucker um 4,3 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-fresas-los-tomates-las-legumbres-verdes-las-frutas-tropicales-entre-los-alimentos-que-mas-se-encarecen-ultimo-ano_7061315_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Weihnachtlicher Streik im Straßentransport wegen Verzögerungen bei der Frührente",
+      "body": "Der Verband der Frachtunternehmen CETM bestätigt, dass er eine Streikankündigung der CCOO für 23. und 24. Dezember erhalten hat. Hintergrund sind verzögerte Frührentenregeln für Lkw- und Busfahrer. CCOO hat die Details noch nicht offiziell bestätigt, und UGT hat keine Unterstützung angekündigt. Lieferungen und Busverkehr könnten gestört werden.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-15/cc-oo-convoca-huelga-en-navidad-en-el-transporte-de-mercancias-por-el-retraso-del-gobierno-en-el-anticipo-de-la-jubilacion.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Studie zu Nolotil wirft Sicherheitsfragen in Alicante auf",
+      "body": "Eine unveröffentlichte Studie aus dem Jahr 2019 verknüpft neun Todesfälle in der Provinz Alicante 2016 bis 2017 mit einer Agranulozytose durch Metamizol, verkauft als Nolotil; sieben der Verstorbenen stammten aus Großbritannien. Die spanische Arzneimittelbehörde AEMPS sagt, der Bericht könne keine relativen Risiken berechnen, und die Belege könnten ein höheres Risiko in bestimmten Gruppen weder bestätigen noch ausschließen. Nach ihrer Einschätzung überwiegen weiterhin die Vorteile die Risiken.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/salud-y-bienestar/2026-11-16/un-estudio-destapa-nueve-muertes-por-el-uso-de-nolotil-en-dos-anos-en-alicante-siete-de-ellas-de-pacientes-britanicos.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "England beendet Spaniens Serie von 44 Spielen ohne Niederlage",
+      "body": "Spanien verlor am 15. November im Metropolitano mit 3-2 gegen England in der Nations League und beendete damit eine Serie von 44 Spielen ohne Niederlage. Spanien kämpfte sich von 0-3 zurück, konnte aber nicht ausgleichen. Die Mannschaft geht als zweiter Gesetzter in die Viertelfinal-Auslosung und spielt das Rückspiel auswärts.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/futbol/uefa-nations-league/2026/11/15/6afa04c8e85ece6b048b458b.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Digitale Bankeinlagen in Spanien fast vervierfacht",
+      "body": "Digitale Bankeinlagen stiegen von 20,349 Milliarden Euro im Jahr 2008 auf 80,329 Milliarden Euro im Jahr 2024, so eine Studie der Funcas. Das Wachstum beschleunigte sich 2022 bis 2024, als einige Digitalbanken bessere Sparzinsen boten als traditionelle Banken. Ihr Anteil an allen Bankeinlagen stieg von 3,8 auf 9,4 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-neobancos-multiplicaron-casi-por-cuatro-sus-depositos-entre-2008-2024-hasta-superar-los-80-000-millones_7061255_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spaniens Bevölkerung nähert sich einem Rekord von 50 Millionen",
+      "body": "Spaniens Bevölkerung liegt bei rekordverdächtigen rund 50 Millionen; Zuwanderung treibt das Wachstum, während die Geburtenzahlen sinken. Ein Podcast von El Mundo fragt, wie Spanien mit der Alterung der Bevölkerung und dem Ruhestand der Babyboomer umgehen wird.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/podcasts/el-mundo-al-dia/2026/11/16/6af75d4ae9cf4a10348b458e.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

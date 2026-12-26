@@ -1,0 +1,21 @@
+{% extends "de/base.html" %}
+{% block body_class %} class="page-success"{% endblock %}
+{% block title %}Anmeldung bestätigt | Spanien am Morgen{% endblock %}
+{% block description %}<meta name="description" content="Du hast „Spanien am Morgen“ abonniert: jeden Morgen die wichtigsten Nachrichten aus Spanien auf Deutsch.">
+<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+ <div class="centered-page">
+  <div class="card confirm-card">
+  <p class="confirm-kicker">Du bist dabei</p>
+  <h1>Anmeldung bestätigt</h1>
+  <p class="confirm-lead">Morgen früh hast du die erste Ausgabe im Postfach. So lange musst du aber nicht warten:</p>
+  <ol class="confirm-steps">
+   <li><div><strong>Lies die Ausgabe von heute</strong>: <a href="{{ lang_url('/') }}">das hättest du fast verpasst</a></div></li>
+   <li><div><strong>Stöbere im Archiv</strong>: <a href="{{ lang_url('/archive/') }}">alle bisherigen Ausgaben</a></div></li>
+   <li><div><strong>Speichere den Absender in deinen Kontakten</strong>, damit „Spanien am Morgen“ nicht im Spam landet</div></li>
+  </ol>
+  <p class="confirm-note">Doch nichts für dich? <a href="{{ lang_url('/unsubscribe') }}">Mit einem Klick abbestellen</a>, wir fragen nicht nach.</p>
+ </div>
+ </div>
+{% endblock %}

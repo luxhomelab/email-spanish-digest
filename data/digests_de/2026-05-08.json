@@ -1,0 +1,120 @@
+{
+  "date": "2026-05-08",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien — 08.05.2026",
+  "engagement": "Soll Spanien bei den Wohnungspreisen stärker eingreifen oder den Markt sich selbst regulieren lassen? Was hast du beim Mieten oder Kaufen erlebt?",
+  "items": [
+    {
+      "title": "Wohnungspreise steigen in zehn Jahren doppelt so schnell wie die Gehälter in Spanien",
+      "body": "Laut Pisos.com sind die Wohnungspreise seit 2016 um 68,4 Prozent gestiegen, die Durchschnittslöhne dagegen nur um 34 Prozent. Der Quadratmeterpreis liegt im Schnitt bei 2.164 Euro, in Madrid bei 5.157 Euro/m². Experten warnen, dass viele Käufer, vor allem junge Menschen, aus dem Markt gedrängt werden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/precio-vivienda-ha-subido-doble-que-los-salarios-los-ultimos-diez-anos-duda-es-si-comprador-aguantara-estos-ritmos_6967559_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Spanische Tankstellen verdienen in zwei Monaten 800 Millionen Euro extra durch den Krieg",
+      "body": "Seit Beginn des Konflikts im Iran sind die täglichen Einnahmen der spanischen Tankstellen von 52,2 Millionen Euro im Februar auf 68 Millionen Euro im März gestiegen. Bleibt das Niveau im April ähnlich, hat die Branche durch den Krieg über 800 Millionen Euro zusätzlich eingenommen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/08/las-gasolineras-espanolas-hacen-caja-con-guerra-recaudan-800-millones-extra-dos-meses-2018445.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hacienda verschickt 130.000 „Angstbriefe“ an Steuerzahler mit Fehlern",
+      "body": "Die spanische Steuerbehörde (AEAT) verschickt während der laufenden Einkommensteuer-Kampagne (IRPF) rund 130.000 Warnschreiben. Wer einen Fehler gemacht hat, kann ihn freiwillig korrigieren, bevor Strafen drohen. Die Strafen können 50 bis 150 Prozent des nicht gezahlten Betrags betragen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/08/hacienda-enviara-unas-130-000-cartas-preventivas-los-contribuyentes-que-hayan-hecho-esto-declaracion-renta-2018548.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Über 4.600 Einwanderer beantragen in nur 10 Tagen in Saragossa die Legalisierung",
+      "body": "Nachdem viele Einwanderer eine padrón (Meldebescheinigung der Gemeinde) beantragt haben, gibt es Termine nur noch bei 12 Behörden. Das außerordentliche Legalisierungsverfahren hat das System überlastet, und die Online-Verfahren funktionieren nur mühsam.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/05/08/mas-4-675-demandas-regularizacion-se-han-presentado-desde-zaragoza-10-dias-2018348.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "EU lockert Flugregeln, damit Kerosinmangel nicht zu Streichungen führt",
+      "body": "Die Europäische Kommission hat Ausnahmeregeln beschlossen, die Betankungspflichten und Slot-Regeln lockern. Grund ist der Kerosinmangel nach der Blockade der Straße von Hormus. Die IAG (Iberia, British Airways) meldete im 1. Quartal einen Gewinnanstieg um 71 Prozent auf 301 Millionen Euro, warnte aber, dass höhere Treibstoffkosten den Jahresgewinn senken werden.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-08/bruselas-flexibiliza-las-normas-del-sector-aereo-vuelos_4352137/"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/iag-gana-301-millones-hasta-marzo-pero-rebaja-previsiones-crisis-queroseno_6967869_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Großeinsatz gegen Hantavirus: Kreuzfahrtschiff mit Kurs auf die Kanaren",
+      "body": "23 Länder, die EU und die WHO stimmen einen Plan für das Kreuzfahrtschiff MV Hondius ab. An Bord sind 3 Tote und 5 Menschen mit Symptomen eines Hantavirus. Die Passagiere werden untersucht und sofort in ihre Heimatländer gebracht, ohne Kontakt zur örtlichen Bevölkerung.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/23-paises-coordinados-ue-oms-dispositivo-precedentes-evitar-propagacion-hantavirus_1_13203608.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "WHO warnt vor fehlerhaften Injektionsmitteln, die weltweit verteilt wurden",
+      "body": "Die WHO hat eine weltweite Warnung für drei jodhaltige Kontrastmittel herausgegeben (Accupaque, Omnipaque, Visipaque). Sie können Metallpartikel enthalten, die bei der Injektion Schlaganfall, Embolie oder Tod verursachen können. Betroffen sind nur Kunststoffbehälter mit 100 ml.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/05/08/oms-lanza-alerta-global-ts-inyectables-defectuosos-potencialmente-letales-2018589.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Stellantis baut neuen elektrischen Opel in Saragossa und könnte das Werk in Madrid an Leapmotor abgeben",
+      "body": "Stellantis wird ab 2028 im Werk Figueruelas einen neuen elektrischen Opel-C-SUV bauen. Zugleich plant der Konzern, das Werk Villaverde in Madrid an die chinesische Marke Leapmotor zu übergeben. Das ist Teil des Ausbaus der Elektroauto-Produktion in Spanien.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/stellantis-fabricara-nuevo-electrico-zaragoza-planea-traspasar-leapmotor-planta-madrid_1_13205390.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renfe zieht wegen Werkstätten gegen die Regulierungsbehörde vor Gericht",
+      "body": "Renfe hat die Vorgabe der CNMC (nationale Behörde für Märkte und Wettbewerb) angefochten, Ouigo und Iryo die Nutzung seiner großen Wartungswerkstätten zu erlauben. Renfe sieht darin eine Gefahr für den öffentlichen Dienst, die Behörde besteht auf diskriminierungsfreiem Zugang.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/renfe-choca-competencia-obligar-empresa-publica-ceder-talleres-ouigo-e-iryo_1_13203826.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

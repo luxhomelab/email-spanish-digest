@@ -46,7 +46,7 @@
     if (!el.getAttribute('aria-label')) {
       // Page language from <html lang>; a missing or empty label is English.
       var lang = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
-      el.setAttribute('aria-label', { es: 'Ver ayuda', ru: 'Показать подсказку' }[lang] || 'Show hint');
+      el.setAttribute('aria-label', { es: 'Ver ayuda', ru: 'Показать подсказку', de: 'Hinweis anzeigen' }[lang] || 'Show hint');
     }
   }
 

@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-06",
+  "lang": "de",
+  "headline": "Das Spanien-Update, das du wirklich brauchst",
+  "engagement": "Neue Transparenzregeln für die Arbeit gelten jetzt. Wirst du deinen Arbeitgeber nach den Details zu Algorithmen fragen? A) Ja B) Nein C) Vielleicht",
+  "items": [
+    {
+      "title": "Sánchez setzt vorgezogene Parlamentswahl auf 29. November an",
+      "body": "Ministerpräsident Pedro Sánchez hat vorgezogene Parlamentswahlen für den 29. November angekündigt und stellt die Abstimmung als Wahl zwischen einer „ultrarechten Welle“ und einer progressiven Regierung dar. Die Ankündigung setzt Gesetze zu Wohnen, Steuern und Migration für die Dauer des Wahlkampfs auf Eis.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-anuncia-elecciones-anticipadas-29-noviembre-20261005090901.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Wahlausruf lässt Renten- und Gehaltserhöhungen in der Schwebe",
+      "body": "Die Rentenanpassung, die vereinbarte Gehaltserhöhung für Beamte und die Erhöhung des Ingreso Mínimo Vital (IMV) hängen nun von einem Regierungsdekret ab, sodass mehr als 18 Millionen Menschen warten. Die Rentenanpassung betrifft 10,8 Millionen Rentner und 2,7 Millionen IMV-Empfänger. Quellen im Arbeitsministerium sagen, das Verfahren zur Erhöhung des Mindestlohns (SMI) laufe weiter.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/adelanto-electoral-deja-aire-subida-las-pensiones-mejora-salarial-los-funcionarios-pero-smi-seguira-adelante_7045008_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Vermieter und Mieter verschicken Burofaxe wegen Wohnungsdekreten",
+      "body": "Der Kongress hat die beiden Wohnungsdekrete der Regierung abgelehnt, und die vorgezogene Wahl hat die Unsicherheit bei Mietgeschäften wieder angefacht. Die Regierung will beide Dekrete über die Diputación Permanente erneut einbringen. Mindestens das erste dürfte durchkommen, das zweite würde wohl erneut abgelehnt. Burofaxe (amtliche Mahnschreiben mit Zustellnachweis) sind dabei das übliche Mittel zwischen Vermietern und Mietern.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/10/05/6ac384dce4d4d8f6438b45a6.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Strompreis über 200 Euro/MWh zum ersten Mal seit 2022",
+      "body": "Der Großhandelspool für Strom wird am Dienstag im Schnitt 201,99 Euro/MWh kosten, 2,6 Prozent mehr als am Montag. Es ist der höchste Tagesdurchschnitt seit dem 5. Dezember 2022, angetrieben durch höhere Nachfrage und teureres Gas. Haushalte mit variablen Tarifen könnten höhere Rechnungen bekommen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-05/precio-electricidad-mercado-mayorista-1hms_4438824/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "E-Rechnung: Termine stehen, Verifactu auf Oktober 2028 verschoben",
+      "body": "Die Steuerbehörde Hacienda hat die Verordnung im BOE veröffentlicht, die die verpflichtende elektronische Rechnungsstellung im B2B-Bereich regelt. Unternehmen mit einem Umsatz über 8 Millionen Euro müssen ab dem 6. Oktober 2027 umstellen, Selbstständige (autónomos) und kleinere Unternehmen ab dem 6. Oktober 2028. Die Verifactu-Software wurde auf Oktober 2028 verschoben, um sie an den Zeitplan der E-Rechnung anzupassen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/factura-electronica-obligatoria-autonomos-empresas-hacienda-activa-calendario-fechas_7044954_0.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-retrasa-por-tercera-vez-lanzamiento-verifactu-pospone-un-ano-su-puesta-marcha_7045017_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Neue Transparenzregeln für die Arbeit seit 5. Oktober in Kraft",
+      "body": "Unternehmen müssen Beschäftigten nun mehr Details zu Gehältern, Arbeitszeiten, Probezeiten sowie zu Algorithmen oder KI geben, die sie betreffen. Beschäftigte können die Informationen anfordern, und Arbeitgeber müssen innerhalb von 30 Werktagen antworten. Neue Verträge müssen diese zusätzlichen Angaben enthalten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nueva-informacion-deben-revelar-empresas-trabajadores-lunes_1_13547753.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Nobelpreis für Medizin 2026 geht an die Optogenetik",
+      "body": "Das Karolinska-Institut hat den Nobelpreis für Physiologie oder Medizin an Karl Deisseroth, Peter Hegemann und Georg Nagel verliehen, für Entdeckungen zu lichtaktivierten Ionenkanälen und zur Optogenetik. Die Methode erlaubt es Forschenden, Nervensignale mit Licht zu steuern, und wird erforscht, um das Sehvermögen wiederherzustellen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/premio-nobel-medicina-2026-creadores-optogenetica_1_13561670.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Wähler des Enkelgesetzes vor dem 29. November verunsichert",
+      "body": "Das Oberste Gericht hat das Wahlrecht von Spaniern, die nach dem Enkelgesetz (Ley de Nietos) eingebürgert wurden und ihre Abstammung von Exilierten nicht bei den Konsulaten nachgewiesen haben, vorläufig ausgesetzt. Die Maßnahme betrifft das Wählerverzeichnis CERA für die Parlamentswahl am 29. November.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/quien-puede-votar-las-elecciones-generales-que-pasa-con-los-nacionalizados-por-ley-nietos-los-saharauis_7044997_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "CCOO und UGT schließen sich Mieter-Gewerkschaft für Generalstreik im Herbst an",
+      "body": "CCOO und UGT haben angekündigt, sich der Sindicat de Inquilinas anzuschließen und im Herbst einen 24-stündigen Generalstreik wegen Wohnen und Löhnen auszurufen. Das endgültige Datum wird mit sozialen Organisationen festgelegt. Der Streik würde das Land während des Wahlkampfs weitgehend lahmlegen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-05/ccoo-y-ugt-se-unen-al-sindicato-de-inquilinas-para-convocar-una-huelga-general-en-otono_4438914/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanien geht mit Wirtschaftsrekorden und 5 Prozent Inflation zur Wahl",
+      "body": "Rekordsteuereinnahmen, steigendes BIP und historische Beschäftigungszahlen stehen neben einer Inflation von fast 5 Prozent. Wohnen ist die größte Sorge der Spanier. Die Wirtschaft wächst, aber steigende Preise und Mieten belasten die Haushalte weiter.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/06/espana-llega-las-urnas-con-records-macro-bolsillo-bajo-presion-2057290.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Richter kippt missbräuchliche Klauseln in Sareb-Sozialmietvertrag",
+      "body": "Ein Madrider Richter hat sich der PAH und der Mieterin Giselle angeschlossen und sieben Klauseln in einem Sozialmietvertrag der Sareb für nichtig erklärt, die einseitige Mieterhöhungen erlaubten. Ihre Miete stieg um 630 Prozent, von 110 auf 693 Euro. Das Urteil könnte Präzedenzwirkung für rund 10.000 ähnliche Verträge haben.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/juez-da-razon-giselle-clausulas-alquiler-social-sareb-son-abusivas_1_13563697.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "13 Festnahmen nach Demonstration für Wohnen in Barcelona",
+      "body": "Die Mossos d'Esquadra haben 13 Personen festgenommen, darunter einen Minderjährigen. 30 Beamte erlitten leichte Verletzungen nach Krawallen im Anschluss an eine Wohnungsdemonstration in Barcelona. Die Guardia Urbana schätzte die Teilnehmerzahl auf rund 20.000, die Veranstalter sprachen von 120.000.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cataluna/2026/10/05/6ac3c6b7e4d4d8f67a8b45af.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "⚠️ Zwei Vermisste nach Sturm in Katalonien, Katastrophengebiet wird geprüft",
+      "body": "Zwei Menschen werden vermisst und zwei sind gestorben, nachdem Starkregen Katalonien getroffen hat. Bürgermeister im Vallès Oriental und in der Selva haben die Regierung gebeten, ein Katastrophengebiet auszurufen. Endesa meldet 10.259 Kunden ohne Strom, am Flughafen Barcelona-El Prat wurden 29 Flüge gestrichen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/05/dos-desaparecidos-por-temporal-cataluna-que-puede-ser-declarada-zona-catastrofica-2057351.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Wichtige Woche für die Entscheidung der Ärzte über den Streik",
+      "body": "Die vorgezogene Wahl hat ein neues Szenario für den unbefristeten Streik der Ärzte eröffnet, der am 28. Oktober gegen das Estatuto Marco (Rahmenstatut) beginnen soll. Gesundheitstechniker haben ihre Streiks vom 13. Oktober ausgesetzt, während die Ärzteverbände diese Woche entscheiden, ob sie den Streik aufrechterhalten.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/10/05/semana-clave-para-decidir-si-se-mantiene-huelga-medicos-espana-tras-adelanto-electoral-con-las-demoras-alza-aragon-2057130.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

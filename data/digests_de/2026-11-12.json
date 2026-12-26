@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-12",
+  "lang": "de",
+  "headline": "In Spanien ist heute nicht viel passiert. Nur das hier.",
+  "subject": "Wohnungsabstimmung, Krankengeldänderungen und Pyrenäen-Förderung",
+  "engagement": "Würdest du eine zweijährige Mietverlängerung nutzen? A) Ja B) Nein C) Ich miete nicht",
+  "items": [
+    {
+      "title": "Wohnungsdekret muss am 12. November um sein Überleben bangen",
+      "body": "Der ständige Ausschuss des Parlaments stimmt am 12. November über das Königliche Gesetzesdekret 29/2026 ab, das seit 6. Oktober gilt. Die Annahme wird mit einer einzigen Stimme Mehrheit erwartet. Das Verbraucherschutzministerium schätzt die mittlere Ersparnis pro Haushalt auf 4.341 Euro, wenn alle berechtigten Mieter die zweijährige Verlängerung für Verträge beantragen, die vor dem 31. Dezember 2028 auslaufen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/diputacion-permanente-pone-colofon-huelga-aprobacion-decreto-ley-vivienda_1_13655575.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-12/consumo-calcula-que-la-prorroga-de-los-alquileres-ahorraria-4341-euros-por-hogar-y-beneficiaria-a-casi-cinco-millones-de-personas.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Leerstand könnte bis zu 150 Prozent Grundsteuer-Aufschlag bringen",
+      "body": "Das Königliche Gesetzesdekret 29/2026 erlaubt Kommunen, ab 2027 bis zu 150 Prozent auf die Grundsteuer (IBI) aufzuschlagen, abhängig davon, wie lange eine Wohnung leer steht und wem sie gehört. Jede Kommune muss Regeln festlegen und nachweisen, dass eine Wohnung ohne Begründung leer steht. Zweitwohnungen sind bis zu vier aufeinanderfolgende Jahre befreit. Das Dekret steht am 12. November zur Abstimmung.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/12/espana-modifica-normas-propietarios-mas-una-vivienda-sin-uso-habitual-podran-recibir-recargo-hasta-150-ibi-2067619.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Wohnungsstreik endet mit Zusammenstößen und Festnahmen",
+      "body": "Während des Generalstreiks zur Wohnungsfrage am 11. November wurden in ganz Spanien mindestens 100 Menschen festgenommen. In Barcelona gab es Plünderungen und brennende Barrikaden, in Madrid ging die Polizei gegen Demonstranten vor. Das Innenministerium verzeichnete 919 Vorfälle; Streikposten blockierten in beiden Regionen wichtige Straßen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/11/11/6af4d97dfc6c83e1258b459e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Berechnung des Krankengelds ändert sich ab 1. Dezember",
+      "body": "Das Königliche Gesetzesdekret 31/2026 ändert, wie das Krankengeld für Krankmeldungen ab 1. Dezember 2026 berechnet wird. Die Sozialversicherung nutzt künftig die Beitragsgrundlage von zwei Monaten statt von einem Monat. Die Sätze bleiben bei 0 Prozent für die Tage 1–3, 60 Prozent für die Tage 4–20 und 75 Prozent ab Tag 21. Das Krankengeld kann je nach den Beiträgen jedes Beschäftigten steigen oder sinken.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/11/seguridad-social-cambia-calculo-bajas-laborales-partir-diciembre-retrocedera-dos-meses-2026-2063410.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Richter verlängert Ermittlungen gegen Zapatero wegen Einflussnahme um sechs Monate",
+      "body": "Der Richter am Nationalen Gerichtshof, José Luis Calama, hat die Ermittlungen gegen den früheren Ministerpräsidenten José Luis Rodríguez Zapatero wegen mutmaßlicher Einflussnahme um sechs Monate verlängert. Ermittler prüfen, ob seine Beratungshonorare eine Provision von 500.000 Euro für die Rettung von Plus Ultra über 53 Millionen Euro verschleiern. Zeugenaussagen und polizeiliche Analysen stehen noch aus.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261111/11681907/juez-prorroga-seis-meses-causa-rodriguez-zapatero.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sabadell mit 16,5 Millionen Euro Strafe wegen Hypothekenversicherung belegt",
+      "body": "Die Banco de España hat Sabadell mit 16,5 Millionen Euro bestraft, weil die Bank Hypotheken zwischen Januar 2022 und März 2023 an den Abschluss von Versicherungsprodukten band. Die Bank hat vor Gericht Berufung eingelegt. Spanisches Recht verbietet Zwangskopplungen, erlaubt aber Pakete, die dem Kunden nützen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261111/11681834/banco-espana-multa-sabadell-venta-vinculada-productos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Naturschutzprojekt in den Pyrenäen erhält Zuschuss über 100.000 Euro",
+      "body": "Die Kilian-Jornet-Stiftung hat einen Impact-Zuschuss der ISPO Impact Foundation über 100.000 Euro gewonnen. Damit werden drei Jahre Wegerestaurierung und Forschung im Gebiet Cerdanya in den Pyrenäen finanziert. Das Projekt will mehr als 15 Kilometer Wege sanieren, erhöhte Stege über Feuchtgebiete bauen und gefährdete Arten beobachten.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/lugaresdeaventura/20261112/11681821/efecto-kilian-jornet-salvara-16-000-hectareas-pirineo-catalan.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Staatsanwaltschaft leitet Ermittlungen zu Kindesmissbrauchsinhalten auf TikTok ein",
+      "body": "Die Generalstaatsanwaltschaft unter Teresa Peramato hat nach einer Beschwerde des Faktenchecks Maldita eine Untersuchung zu sexuellen Missbrauchsinhalten an Kindern auf TikTok angeordnet. Maldita meldete mehr als 1.000 Videos mit über 48 Millionen Aufrufen. Spaniens Datenschutzbehörde wird TikTok zu seinen Löschmaßnahmen befragen, bevor sie eine Sperre des Zugangs anordnet.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/11/11/fiscalia-abre-investigacion-presuntos-casos-abuso-sexual-infantil-tiktok-2067780.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP will Leistungen an die Jobsuche koppeln",
+      "body": "PP-Vorsitzender und Kandidat für das Amt des Ministerpräsidenten Alberto Núñez Feijóo schlägt vor, das Mindesteinkommen und die Zuschüsse zu einem mit Arbeit vereinbaren „Aktivierungseinkommen“ zusammenzulegen. Empfänger würden Weiterbildungs- und Arbeitssucheverträge unterschreiben. Wiederholte Ablehnung passender Arbeit ohne Begründung würde die Hilfe schrittweise kürzen. Es handelt sich um einen Wahlvorschlag.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/11/feijoo-unificara-ingreso-minimo-vital-subsidios-renta-activacion-perdera-si-rechazan-empleos-sin-causa-justificada-2067773.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Energiehilfen: Stromrabatte und Heizkostenzahlungen",
+      "body": "Spaniens sozialer Strombonus gilt weiter und bietet berechtigten Haushalten Rabatte von 42,5 oder 57,5 Prozent innerhalb von Verbrauchsgrenzen. Voraussetzung ist ein regulierter PVPC-Tarif und eine vertraglich vereinbarte Leistung von höchstens 10 kW. Haushalte, die den Bonus am 31. Dezember halten, erhalten automatisch im Folgejahr die Heizkostenzahlung von 50 bis 373 Euro.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/descuentos-hasta-57-5-luz-hasta-373-euros-calefaccion-asi-funcionan-bono-social-electrico-termico_7058075_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

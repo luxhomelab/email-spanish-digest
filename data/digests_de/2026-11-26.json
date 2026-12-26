@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-26",
+  "lang": "de",
+  "headline": "Was heute in Spanien wichtig war",
+  "subject": "Längere Freistellung für Familien, Steuerentlastung und Euribor-Anstieg",
+  "engagement": "Was hältst du von der längeren Freistellung für Familien? A) Gut B) Zu wenig C) Unsicher",
+  "items": [
+    {
+      "title": "Längere Freistellung für Familien gilt ab 26. November",
+      "body": "Der Geburtsurlaub steigt ab 26. November auf 20 Wochen, bei Alleinerziehenden auf 34 Wochen, laut einem Königlichen Gesetzesdekret. Der Trauerurlaub wird auf 10 Arbeitstage verlängert. Der ständige Ausschuss des Kongresses muss das Dekret noch bestätigen. PP-Generalsekretär Miguel Tellado nannte die neuen Rechte „papel mojado“ (wertloses Papier).",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/20-semanas-permiso-nacimiento-10-dias-duelo-entran-vigor-jueves_1_13691325.html"
+        }
+      ],
+      "category": "work",
+      "important": true
+    },
+    {
+      "title": "Ministerrat billigt weniger Steuerabzug beim Mindestlohn ab 2027",
+      "body": "Der Ministerrat hat das Königliche Gesetzesdekret 38/2026 gebilligt, vorbehaltlich der Bestätigung durch den Kongress. Ab 1. Januar 2027 würde der Steuerabzug bei der Einkommensteuer (IRPF) für Beschäftigte mit Mindestlohn entfallen und für Löhne unter 23.171,89 Euro im Jahr gesenkt. Der Mindestlohn (SMI) stiege um 5,3 Prozent auf 18.004 Euro brutto im Jahr. Beschäftigte müssten nicht mehr auf eine Rückerstattung warten.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/25/es-oficial-gobierno-cambia-irpf-desde-1-enero-2027-los-trabajadores-que-cobren-salario-minimo-ya-no-tendran-retenciones-este-impuesto-su-nomina-2071667.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Euribor über 3,3 Prozent, Hypotheken werden teurer",
+      "body": "Der Euribor-Durchschnitt für November liegt über 3,3 Prozent, weil die Märkte im Dezember eine EZB-Zinserhöhung auf 2,75 Prozent erwarten. Eine jährliche Anpassung einer Hypothek von 150.000 Euro über 25 Jahre mit einem Aufschlag von einem Prozentpunkt würde rund 90 Euro im Monat mehr kosten. Höhere Energiepreise durch den Krieg im Nahen Osten haben die Inflation im Euroraum auf 4 Prozent getrieben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-encarece-hipotecas-aguarda-subida-tipos-bce_7065672_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Wahlmodell favorisiert PP-Vox-Mehrheit am 29. November",
+      "body": "Das Modell von El País gibt PP und Vox eine Chance von 83 Prozent auf eine Mehrheit bei der Wahl am 29. November, nachdem ein Trend zu linken Stimmen einberechnet wurde. Die Schätzung liegt bei rund 190 Sitzen; 176 wären nötig. Die PSOE hat den Vorsprung der PP in den Umfragen auf knapp zwei Punkte verringert. Es handelt sich um Simulationen, nicht um Wahlergebnisse.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Kanarische Inseln rufen Notstand nach Ankünften auf dem Seeweg aus",
+      "body": "Die Kanarischen Inseln haben am 25. November einen Notstand der Stufe 2 erklärt, nachdem innerhalb von drei Tagen mehr als 3.000 Migranten auf dem Seeweg angekommen waren. Die Militärische Notfalleinheit (UME) reist am 26. November nach El Hierro, um Triage und Erstversorgung zu leisten. Die Regionalbehörden sagen, Gesundheits- und Kinderbetreuungskapazitäten seien überlastet.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-25/sin-pausa-en-la-ruta-canaria-190-personas-mas-llegan-en-dos-cayucos-a-el-hierro.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Jährliche Umsatzsteuererklärung löst Warnungen vor Liquiditätsproblemen aus",
+      "body": "Der Ministerrat hat am 24. November eine jährliche Umsatzsteuererklärung für Selbstständige (Autónomos) mit einem Umsatz unter 85.000 Euro gebilligt. Wer sich dafür entscheidet, zahlt weiterhin Vorauszahlungen im April, Juli und Oktober und verliert das Recht, Zahlungen aufzuschieben oder zu teilen. Branchenverbände warnen, dass Vorauszahlungen auf Basis des Vorjahres angeschlagene Betriebe belasten könnten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-autonomos-alertan-que-tendran-que-anticipar-iva-tres-veces-ano-aunque-se-acojan-declaracion-anual_7065774_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Grosso Napoletano gewinnt Weltranking der Pizzaketten",
+      "body": "Die in Madrid gegründete Grosso Napoletano belegte zum dritten Mal den ersten Platz im Ranking 50 Top World Artisan Pizza Chains 2026, nach Siegen 2023 und 2024. Sie hat 45 Standorte in Spanien. Fünf weitere spanische Ketten schafften es in die Top 50; damit stehen insgesamt sechs spanische Ketten auf der Liste.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/metropoli/gastronomia/2026/11/25/6b06e714e85ecebd1a8b45ba.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Entwurf des Unfallberichts nennt Lücken beim Erkennen von Schienenbrüchen",
+      "body": "Ein Berichtsentwurf zum Bahnunfall besagt, dass der staatliche Bahnbetreiber Adif 2020 ein System genehmigt hat, obwohl bekannt war, dass es Schienenbrüche nicht erkennen kann. Die Ermittler drängen auf dringende Sicherheitsmaßnahmen auf der Hochgeschwindigkeitsstrecke Madrid–Andalusien nach dem Unglück bei Adamuz, bei dem 46 Menschen starben. Sie sagen, die Schiene sei 22 Stunden vor dem Unglück gebrochen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/andalucia/2026/11/25/6b06d406fdddffe3308b45b0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Streit um Mietdaten, während Madrid das Wohnungsdekret anficht",
+      "body": "Das Wohnungsministerium sagt, Daten der Steuerbehörde zeigten rund 475.000 zusätzliche Mietwohnungen in den Jahren 2021–2025, trotz weniger Anzeigen. Madrids Regierung will das am 12. November bestätigte Wohnungsdekret als verfassungswidrig anfechten. Es verlängert Verträge, die vor Ende 2028 auslaufen, um zwei Jahre und setzt Räumungen schutzbedürftiger Mieter ohne alternative Unterkunft aus.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-26/han-desaparecido-400000-pisos-de-alquiler-en-espana-hay-menos-anuncios-pero-mas-casas-alquiladas.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-11-25/el-gobierno-de-ayuso-interpondra-un-recurso-de-inconstitucionalidad-contra-el-decreto-de-vivienda.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Hypothekenabschlüsse steigen, während Hausverkäufe sinken",
+      "body": "Im September stiegen die Hypothekenabschlüsse um 2,3 Prozent auf 46.469, während die Verkäufe um 13,4 Prozent fielen, so das INE (nationales Statistikinstitut). Der Durchschnittskredit lag bei 178.352 Euro, der durchschnittliche Zinssatz stieg auf 3,05 Prozent. Januar bis September kamen 383.366 Abschlüsse zusammen, der höchste Wert für diesen Zeitraum seit 2010.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-25/las-hipotecas-mantienen-el-pulso-y-crecen-un-23-en-septiembre-pese-al-enfriamiento-general-de-las-ventas.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ]
+}

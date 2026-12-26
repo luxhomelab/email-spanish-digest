@@ -29,7 +29,7 @@ def site(tmp_path, monkeypatch):
     build.register_i18n(env)
     env.globals.update(current_year=2026, asset_version="t", js_version="t", js_importmap="{}", site_url=SITE,
                        analytics_enabled=False, site_socials=[], turnstile_enabled=False, pub_date=build.pub_date,
-                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u-en", "es": "u-es", "ru": "u-ru"})
+                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u-en", "es": "u-es", "ru": "u-ru", "de": "u-de"})
     en = [build.digest_context(_raw(d, "en")) for d in ("2026-10-17", "2026-10-16", EN_ONLY)]
     es = [build.digest_context(_raw(d, "es"), "es") for d in ("2026-10-17", "2026-10-16")]
     build.register_twins("es", es, build.collect_categories(en))
@@ -120,7 +120,7 @@ def test_sitemap_hreflang_for_registered_twins(monkeypatch):
 
 
 def test_tr_and_localize(monkeypatch):
-    monkeypatch.setattr(build, "TWIN_PATHS", {"es": {"/archive/"}, "ru": set()})
+    monkeypatch.setattr(build, "TWIN_PATHS", {"es": {"/archive/"}, "ru": set(), "de": set()})
     assert build.tr("en", "{n} news", n=3) == "3 news"
     assert build.tr("es", "{n} news", n=3) == "3 noticias"
     assert build.localize("es", "/archive/") == "/es/archive/"

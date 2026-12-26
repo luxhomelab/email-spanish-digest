@@ -1,0 +1,144 @@
+{
+  "date": "2026-07-30",
+  "lang": "de",
+  "headline": "Spanien heute, ohne Lärm",
+  "engagement": "Hat der steigende Euribor deine Pläne verändert, in Spanien eine Immobilie zu kaufen oder zu finanzieren? 💬",
+  "items": [
+    {
+      "title": "Euribor nähert sich 3 Prozent, variable Hypothek kostet bis zu 712 Euro im Jahr mehr",
+      "body": "Der 12-Monats-Euribor wird den Juli voraussichtlich mit durchschnittlich 2,8 Prozent abschließen. Das ist der höchste Stand seit September 2024. Bei einer typischen Hypothek über 150.000 Euro mit 25 Jahren Laufzeit bedeutet das 712 Euro mehr pro Jahr, also 8 Prozent mehr. Der Anstieg folgt auf Signale, dass die EZB die Zinsen im September weiter erhöhen wird. Inhaber variabel verzinster Hypotheken, darunter viele ausländische Einwohner, spüren das im Monatsbudget.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-encarece-hipotecas_7020460_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Lleida verliert Mietpreisbremse, Santiago, Basauri und Gebiete in Asturien erhalten sie",
+      "body": "Lleida ist als erste Provinzhauptstadt aus der Mietregulierung ausgeschieden, weil sie die Kriterien für einen angespannten Wohnungsmarkt nicht mehr erfüllt. Die Stadträtin Begoña Iglesias warnt, dass die Preise nach dieser Entscheidung stark steigen könnten. Gleichzeitig hat das Wohnungsministerium Santiago de Compostela, Basauri sowie Stadtteile in Gijón, Avilés und Gozón als angespannte Gebiete eingestuft. Damit gilt die Mietregulierung nun für 317 Gemeinden mit 9,3 Millionen Einwohnern. Die Änderungen stärken den Mieterschutz in manchen Gegenden und nehmen ihn in anderen wieder weg.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/lleida-primera-capital-deja-limite-precios-alquiler-estaremos-alerta-no-acaba_1_13413997.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-07-29/alquiler-zonas-tensionadas-vivienda-1tps_4397559/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Arbeitgeberverband CEOE stellt sich gegen Reform zur Lohntransparenz, sie gehe über EU-Recht hinaus",
+      "body": "Der Arbeitgeberverband CEOE hat einen umfassenden Änderungsantrag zum Gesetzentwurf der Regierung über Lohntransparenz eingebracht. Er sieht darin unnötige Bürokratie. Die Reform würde Unternehmen verpflichten, Gehaltsspannen offenzulegen, und Regeln verbieten, die Beschäftigten das Reden über ihren Lohn untersagen. Das Ministerium von Ministerin Yolanda Díaz sagt, die Maßnahme setze lediglich eine EU-Richtlinie um. Käme das Gesetz durch, könnten Bewerber besser einschätzen, was sie verdienen sollten.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/07/30/6a6a183dfc6c83f46f8b45a3.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Über 3.000 warten an marokkanischen Stränden, Aufnahme in Ceuta stößt an Grenzen",
+      "body": "Über 3.000 Menschen warten an marokkanischen Stränden darauf, nach Ceuta überzusetzen. Die Aufnahmekapazität der Stadt ist damit überfordert. Eine Quelle der Guardia Civil führt den Andrang auf einen „Ruf-Effekt“ zurück, nachdem ein Urteil des Obersten Gerichtshofs die direkten Zurückweisungen auf See eingeschränkt hat. Die anhaltende Ankunft hat die Ressourcen der autonomen Stadt erschöpft. Die Krise könnte die Grenzpolitik verändern und die Stabilität der Region beeinflussen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cronica/2026/07/29/6a6a29f9e4d4d8b3138b45b9.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "⚠️ Waldbrand zwingt zur Evakuierung von 12 Orten in Zamora, 950 Menschen vertrieben",
+      "body": "Ein schnell voranschreitender Waldbrand in Fermoselle in Zamora hat zur Evakuierung von 12 Orten und zur Ausgangssperre in zwei weiteren Orten geführt, darunter Pflegeheime. Rund 950 Menschen wurden vertrieben, bis zu 200 finden in einer Sporthalle in Bermillo de Sayago Unterkunft. Feuerwehrkräfte mit 12 Flugzeugen und 13 Löschfahrzeugen bekämpfen den Brand. Bewohner in den betroffenen Gebieten sollten den offiziellen Anweisungen folgen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/castilla-y-leon/noticia-declarado-indice-gravedad-incendio-fermoselle-zamora-20260729141457.html"
+        }
+      ],
+      "category": "health",
+      "important": true
+    },
+    {
+      "title": "Jede zehnte Wohnung in Spanien nicht versichert, Lücke wächst in einigen Provinzen",
+      "body": "Über 80 Prozent der spanischen Wohnungen sind versichert. In Provinzen wie Cuenca (57,7 Prozent), Ciudad Real (59,7 Prozent) und Almería (60,3 Prozent) sinkt der Wert aber deutlich. Das zeigt der Versicherungsbericht 2025 des Verbands UNESPA. Er weist große Lücken beim Schutz vor Bränden und Naturkatastrophen nach. Eigentümer in diesen Gebieten sollten prüfen, ob sie ausreichend abgesichert sind.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vivienda-espana-incendios-cuatro-10-casas-no-seguro-decena-provincias_1_13415701.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Hitzewelle hält an, Warnungen in 13 Regionen, Temperaturen bis 42 °C",
+      "body": "Die AEMET hat für 13 autonome Gemeinschaften Hitzewarnungen herausgegeben, während die Hitzewelle weite Teile Spaniens weiter fest im Griff hat. Im Inland liegen die Höchstwerte über 35 °C, in einigen Tälern werden 42 °C erreicht. Die extreme Witterung dürfte bis Anfang nächster Woche anhalten. Die Behörden raten, viel zu trinken und zu den heißesten Stunden auf Aktivitäten im Freien zu verzichten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/el-tiempo/ola-calor-sigue-abrasando-espana-aemet-activa-avisos-13-comunidades-pm_1_13415188.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Aena hebt Passagierprognose auf 3 Prozent wegen Sichere-Hafen-Effekt im Tourismus",
+      "body": "Der Flughafenbetreiber Aena hat im ersten Halbjahr einen Nettogewinn von 1.002 Millionen Euro erzielt, nach 893 Millionen Euro im Vorjahr. Die Passagierzahl stieg um 3,7 Prozent auf 156,2 Millionen. Das Unternehmen hebt seine Jahresprognose für das Verkehrswachstum auf 3 Prozent an. Als Gründe nennt es Spaniens Image als sicheres Reiseziel und Störungen beim Hochgeschwindigkeitszug. Das kann für volle Flughäfen und mehr Reiseoptionen sorgen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/aena-eleva-prevision-trafico-3-efecto-refugio-guerra-trasvase-tren_7020146_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Neuer EU-Zuschlag auf billige Importe dürfte Einkaufsgewohnheiten kaum ändern",
+      "body": "Ein Mindestzuschlag von 3 Euro pro Produktkategorie auf Importe aus Nicht-EU-Ländern unter 150 Euro gilt seit dem 1. Juli. Er betrifft Plattformen wie Shein, Temu und AliExpress. Der Ökonom Santiago Niño Becerra sagt, die Gebühr bringe vor allem Steuereinnahmen, lenke Verbraucher aber nicht in lokale Geschäfte. Über 90 Prozent dieser Importe kommen aus China. Wer diese Plattformen nutzt, könnte die Preise leicht steigen sehen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/07/29/nino-becerra-economista-sobre-nueva-tasa-shein-temu-aliexpress-influir-muchisimo-comercio-local-2039735.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "BYD vervierfacht den Umsatz in Spanien auf 789 Millionen Euro durch E-Auto-Boom",
+      "body": "Der chinesische Elektroautohersteller BYD hat seinen Gewinn vor Steuern auf der Iberischen Halbinsel 2025 um 349 Prozent auf 15,5 Millionen Euro gesteigert. Der Umsatz stieg von 176 Millionen auf 789 Millionen Euro. Das Unternehmen hat 30 Beschäftigte hinzugewonnen und beschäftigt jetzt 82 Personen. Es führt das auf höhere Produktivität und Größe zurück. Das Wachstum zeigt, wie sehr sich Elektroautos in Spanien durchsetzen, was den Ausbau der Ladenetze vorantreiben könnte.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/byd-multiplica-cuatro-ingresos-espana-disparar-ventas_7020361_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "CIS-Umfrage: 9 von 10 Spaniern glauben, dass Steuerbetrug weit verbreitet ist",
+      "body": "Ein neues Steuerbarometer des CIS zeigt, dass 77 Prozent der Spanier glauben, dass Steuern nicht gerecht gezahlt werden und Reiche zu wenig beitragen. 83 Prozent sind der Ansicht, dass Steuerhinterziehung allen schadet. 55 Prozent sagen, die Regierung tue zu wenig gegen Betrug. Die Umfrage zeigt außerdem einen starken Wunsch der Bevölkerung nach mehr Ausgaben für Wohnen und Gesundheit.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nueve-cada-10-espanoles-creen-que-hay-mucho-fraude-fiscal-que-gobierno-debe-destinar-mas-recursos-para-vivienda_7020373_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

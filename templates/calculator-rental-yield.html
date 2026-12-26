@@ -53,7 +53,8 @@
 {% block canonical %}<link rel="canonical" href="{{ page_url }}">{% endblock %}
 {% block extra_head %}{% if alt_path %}{% include "partials/hreflang.html" %}{% endif %}{% endblock %}
 {# The label's last word and its "?" mark are glued (.tip-unit) so the mark never wraps onto its own line; the unit wraps as one piece. #}
-{% macro lbl(label, tip='', unit='') %}{% set words = label.split(' ') %}{% if words|length > 1 %}{{ words[:-1]|join(' ') }} {% endif %}<span class="tip-unit">{{ words[-1] }}{% if tip %} <span class="tip" title="{{ tip }}">?</span>{% endif %}</span>{% if unit %} <span class="sub">{{ unit }}</span>{% endif %}{% endmacro %}
+{# The last word and its "?" stay on one line; a long word may break at its soft hyphen. #}
+{% macro lbl(label, tip='', unit='') %}{% set words = label.split(' ') %}{% if words|length > 1 %}{{ words[:-1]|join(' ') }} {% endif %}{% set parts = words[-1].rpartition('\u00ad') %}{{ parts[0] }}{{ parts[1] }}<span class="tip-unit">{{ parts[2] }}{% if tip %} <span class="tip" title="{{ tip }}">?</span>{% endif %}</span>{% if unit %} <span class="sub">{{ unit }}</span>{% endif %}{% endmacro %}
 {% macro num(key, label, tip='', unit='', step='any', data_show='', err=false) %}
     <div class="field"{% if data_show %} data-show="{{ data_show }}"{% endif %}>
      <label for="f-{{ key }}">{{ lbl(label, tip, unit) }}</label>

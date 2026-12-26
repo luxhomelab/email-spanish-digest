@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-09",
+  "lang": "de",
+  "headline": "Ruhiger Nachrichtentag in Spanien. Fast.",
+  "subject": "Strompreise plus 186 Prozent, höhere Sozialabgaben und teurere Vororte",
+  "engagement": "Die Großhandelspreise für Strom sind im Jahresvergleich um 186 Prozent gestiegen. Dein Heizplan für diesen Winter? A) Wie bisher B) Sparen C) Decken 👇",
+  "items": [
+    {
+      "title": "Großhandelspreise für Strom um 186 Prozent höher als vor einem Jahr",
+      "body": "Spaniens Großhandelspreis für Strom lag im November im Schnitt bei 167,89 Euro/MWh, 186 Prozent mehr als vor einem Jahr, weil Gas teurer wurde und kaltes Wetter die Nachfrage steigen ließ. Am 9. Dezember liegt der Durchschnitt bei 210,12 Euro/MWh. Eine geplante Senkung der Netzentgelte und Abgaben ab 1. Januar würde den Anstieg der Stromrechnungen bremsen. Die Mehrwertsteuersenkung aus dem Königlichen Gesetzesdekret 18/2026 wurde nicht ausgelöst.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-09/los-precios-de-la-luz-no-dan-tregua-y-suben-un-186-interanual-en-noviembre.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Sozialabgaben steigen 2027 für Gutverdiener",
+      "body": "Ab dem 1. Januar 2027 steigt der Solidaritätsbeitrag auf Gehälter oberhalb der monatlichen Höchstbeitragsgrundlage von 5.340,90 Euro je nach Stufe von 1,15–1,46 auf 1,38–1,75 Prozent. Der MEI-Beitrag zur Rente steigt von 0,90 auf 1 Prozent: Arbeitgeber zahlen 0,83 Prozent, Beschäftigte 0,17 Prozent, und Autónomos (Selbstständige) den vollen 1 Prozent. Beides fließt in den Rentenreservefonds.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sueldos-altos-2027-cuota-solidaridad-mas-alta_7070715_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Immobilienpreise steigen zunehmend in den Vororten der Großstädte",
+      "body": "Daten des INE (Nationales Statistikinstitut) zeigen Wohnungspreise 11,9 Prozent über dem Vorjahr. Käufer, die aus den Stadtzentren verdrängt werden, treiben die Preise in Pendlerorten nach oben. Die Stadt Madrid stieg nur um 0,1 Prozent auf 6.426 Euro/m², während Colmenar Viejo um 17,1 Prozent und Torrejón de Ardoz um 16,3 Prozent zulegten. Barcelona stieg um 3,5 Prozent, doch das nahe Mollet del Vallès sprang um 18,3 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/encarecimiento-vivienda-agota-margen-subida-los-precios-grandes-ciudades-suma-presion-su-periferia_7069488_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "OECD: Spanien braucht Sparprogramm von 28 Milliarden Euro",
+      "body": "Die OECD sagt, Spanien müsse 2026 bis 2028 eine fiskalische Anpassung von rund 28 Milliarden Euro (1,6 Prozent des BIP) vornehmen, um die EU-Regeln einzuhalten. Die Finanzaufsicht AIReF sieht die Ausgaben jährlich um 5,7 Prozent wachsen, gegenüber 3,2 Prozent, die Brüssel versprochen wurden. Damit bleibt der nächsten Regierung wenig Spielraum für die Steuersenkungen und Mehrausgaben in den Programmen von PP und Vox.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ajuste-28-000-millones-que-ocde-recomienda-espana-resta-margen-nuevo-gobierno-para-bajar-impuestos-subir-gasto_7070020_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Konsum sinkt vor Weihnachten um 3 Prozent",
+      "body": "Der Konsum lag Ende November um 3 Prozent unter dem Vorjahresniveau, zeigen Daten von BBVA Research. Die Preise steigen schneller als die Löhne: Vereinbarte Löhne steigen um 3,06 Prozent gegen 4,1 Prozent Inflation, und die Haushalte haben Ersparnisse aufgebraucht und sich mehr geliehen. In Madrid fiel der Konsum am stärksten, um 4,6 Prozent. Frische Weihnachtsprodukte kosten laut der Verbraucherorganisation OCU 8,6 Prozent mehr.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/12/08/6b17017721efa0026f8b4589.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Feijóo schlägt „Aktivierungseinkommen“ aus zusammengelegten Hilfen vor",
+      "body": "PP-Chef Alberto Núñez Feijóo, wahrscheinlich der nächste Ministerpräsident nach der Wahl vom 29. November, schlägt vor, das Mindesteinkommen und andere Beihilfen zu einem „Aktivierungseinkommen“ zusammenzulegen. Es ließe sich mit einer Arbeit kombinieren, würde aber schrittweise gekürzt, wenn man wiederholt passende Angebote ohne Grund ablehnt. Es ist ein Wahlversprechen, kein Gesetz.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/08/feijoo-agrupara-ingreso-minimo-vital-subsidios-desempleo-renta-activacion-perdera-si-rechazan-ofertas-trabajo-2067773.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Studie deutet darauf hin, dass viele Brustkrebspatientinnen auf Chemotherapie verzichten könnten",
+      "body": "Erste Ergebnisse einer Studie unter Leitung des Hospital Clínic in Barcelona deuten darauf hin, dass mehr als die Hälfte der Frauen mit Brustkrebs des Typs HR+/HER2- und hohem Risiko auf Chemotherapie verzichten könnten. Sechs Monate Hormontherapie plus Ribociclib vor der Operation machten die Tumoren von 547 der 1.055 Patientinnen risikoarm. Die Sicherheit muss noch bestätigt werden; Ergebnisse werden innerhalb eines Jahres erwartet.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/ciencia/20261209/11703201/analisis-genomico-evitar-quimioterapia-mujeres-cancer-mama.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Körperschaftsteuer nähert sich dem Rekord von 2007",
+      "body": "Das Finanzamt nahm von Januar bis Oktober 2026 42,5 Milliarden Euro Körperschaftsteuer ein, rund 2 Milliarden weniger als der Jahresrekord von 2007 mit 44,823 Milliarden Euro. Der Gewinnanstieg der großen Konzerne konzentrierte sich auf sieben Finanz- und Energiekonzerne mit Rekordgewinnen. Vorübergehende Einschränkungen bei Instrumenten, mit denen große Unternehmen ihre Steuerlast senken, haben ebenfalls geholfen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Feijóo sucht Fachleute für ein kleineres Kabinett",
+      "body": "PP-Chef Alberto Núñez Feijóo will technisch und managementorientierte Minister und verlangt keine Parteimitgliedschaft, heißt es aus Parteikreisen. Er plant 14 oder 15 Ministerien, nach 22 unter dem scheidenden Ministerpräsidenten Pedro Sánchez. Das neue Parlament konstituiert sich am 23. Dezember. Wenn Vox beitritt, würde dessen Vorsitzender Santiago Abascal einige Minister auswählen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-busca-perfiles-tecnicos-experiencia-gestion-gobierno-no-pedira-carnet-afiliado-pp-20261208095949.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Madrider Lehrer seit zwei Monaten im Streik",
+      "body": "Die Lehrer an öffentlichen Schulen in der Region Madrid streiken seit dem 14. Oktober 2026 und fordern mehr Ressourcen und kleinere Klassen. Sie protestieren regelmäßig, um die regionale Bildungsministerin Mercedes Zarzalejo zu Verhandlungen zu bewegen, doch ihr Ressort hat sich noch nicht mit ihnen an einen Tisch gesetzt. Auch in anderen Teilen Spaniens protestieren Lehrer.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-09/como-estan-los-profesores-de-la-publica-tras-dos-meses-de-huelga-no-es-solo-perder-salario-es-la-carga-mental.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanien hat den Status der Masernfreiheit in diesem Jahr verloren",
+      "body": "Spanien hat 2026 seinen Status als masernfrei verloren, weil sich das Virus seit 2024 weiter ausgebreitet hat. Die USA verloren ihren Status im November nach über 6.000 Fällen und 12 Todesfällen in diesem Jahr, dem schlimmsten Ausbruch seit über drei Jahrzehnten. Eine zitierte Quelle sagt, es bestehe kein Grund zur Panik, doch sehr hohe Impfquoten seien nötig, um Probleme zu vermeiden.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/regreso-sarampion-recuerda-no-existen-enfermedades-pasado_129_13720894.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

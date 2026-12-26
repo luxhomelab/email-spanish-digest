@@ -1,0 +1,152 @@
+{
+  "date": "2026-09-16",
+  "lang": "de",
+  "headline": "In Spanien ist heute nichts passiert. Außer das hier.",
+  "engagement": "Was hat dein monatliches Budget in letzter Zeit stärker belastet, Sprit oder Lebensmittel?",
+  "items": [
+    {
+      "title": "Spaniens Inflation erreicht 4,3 Prozent, weil die Spritpreise steigen",
+      "body": "Die Inflation stieg im August auf 4,3 Prozent, den höchsten Stand seit Anfang 2023. Treiber war ein Anstieg der Benzinpreise um 16,9 Prozent gegenüber dem Vorjahr. Die Kerninflation ohne Energie und frische Lebensmittel kühlte auf 2,9 Prozent ab, während die Lebensmittelpreise um 2,3 Prozent stiegen. Die Haushalte haben höhere Kosten für Kraftstoff und Lebensmittel zu tragen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ine-confirma-inflacion-cerro-4-3-agosto-maximo-2023-rebaja-diesel_1_13510110.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Neue Transparenzregeln für Arbeit gelten ab 5. Oktober",
+      "body": "Ab dem 5. Oktober müssen Unternehmen Beschäftigten mehr Informationen zu Gehältern, Dienstplänen, Probezeiten und zum Einsatz von Algorithmen oder KI bei Entscheidungen wie Bezahlung, Beförderung oder Kündigung bereitstellen. Bestehende Beschäftigte können die Daten anfordern; Arbeitgeber haben 30 Werktage Zeit zu antworten. Das Dekret setzt eine EU-Richtlinie von 2019 um.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/llega-nueva-transparencia-laboral-trabajadores-datos-salarios-horarios-e-ia-partir-5-octubre_1_13510302.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Kongress lehnt Sumar-Gesetz zum Verbot von Wohnungskäufen durch Fonds ab",
+      "body": "Der Kongress hat einen Vorschlag von Sumar zum zweiten Mal abgelehnt, den Verkauf von Wohnungen an juristische Personen zu verbieten. Damit sollte verhindert werden, dass Unternehmen massenhaft Wohnungen zur Vermietung kaufen. PP, Vox und Junts stimmten dagegen; PSOE und PNV enthielten sich. Die Entscheidung lässt die Wohnungspolitik vorerst unverändert.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/vivienda-vuelve-dividir-gobierno-psoe-abstiene-ley-sumar-prohibir-compra-pisos-fondos_1_13512576.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "EU erlaubt Arbeitnehmern, Sozialversicherungsansprüche über Grenzen hinweg geltend zu machen",
+      "body": "Die EU-Kommission hat Regeln für faire Arbeitsmobilität genehmigt, darunter einen digitalen europäischen Sozialversicherungspass. Arbeitnehmer und Unternehmen in der EU sollen bis Jahresende Dokumente wie die Europäische Krankenversicherungskarte und das Formular A1 digital anfordern und erhalten können.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ue-permitira-trabajadores-reclamar-seguridad-social-seguro-enfermedad-pais-ue_1_13510953.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Bolaños wirft Oberstem Gericht Eingriff in das Wählerverzeichnis vor",
+      "body": "Minister Félix Bolaños warf dem Obersten Gericht vor, das Wählerverzeichnis zu verändern, indem es das Wahlrecht von CERA-registrierten Personen aussetzte, die über das „Enkelgesetz“ die Staatsangehörigkeit erhalten haben. Er forderte ein endgültiges Urteil vor 2027 und sagte, es gebe nun Spanier erster und zweiter Klasse.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/bolanos-acusa-supremo-alterar-censo-electoral-con-su-decision-sobre-ley-nietos-le-exige-resolverla-antes-2027_7037221_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo will Staatsangehörigkeit bei schweren Verbrechen entziehen",
+      "body": "PP-Chef Alberto Núñez Feijóo kündigte ein Organgesetz an, mit dem eingebürgerten Ausländern, die wegen schwerer Straftaten wie Mord, Terrorismus oder wiederholter Vergewaltigung verurteilt sind, die spanische Staatsangehörigkeit entzogen werden kann. Er nannte die Staatsangehörigkeit „einen Vertrauensakt“, der erhalten bleiben müsse.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/09/15/feijoo-plantea-retirar-nacionalidad-extranjeros-delitos-graves-asesinos-terroristas-violadores-reincidentes-2052023.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Erste Diplodocus-Reste außerhalb Nordamerikas in Teruel gefunden",
+      "body": "Forschende in Teruel haben 14 Schwanzwirbel aus dem späten Jura, etwa 150 Millionen Jahre alt, der Gattung Diplodocus zugeordnet. Sollte sich das bestätigen, wäre es der erste Nachweis dieses Dinosauriers in Europa. Die Fossilien wurden in La Tejería in El Castellar gefunden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/ciencia/diplodocus-cruzo-atlantico-hallan-teruel-los-primeros-restos-este-dinosaurio-fuera-norteamerica_7036871_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Ceuta-Krise erreicht die EU, PP nimmt Marokko ins Visier",
+      "body": "Die PP drängte die Europäische Volkspartei, die Rolle Marokkos in der Grenzkrise von Ceuta in den EU-Institutionen zur Sprache zu bringen. Rund 80.000 Menschen kamen am 30. und 31. Juli nach Ceuta, und Marokko bot an, 10.000 Migranten zurückzunehmen. Die PP beschreibt das Verhalten Marokkos als „hybriden Krieg“.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-09-16/defensa-marruecos-psoe-resquebraja-equilibrios-ue-ceuta_4424028/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Madrider Krankenhäuser unter Verdacht, Wartelisten zu manipulieren",
+      "body": "Ein Krankenhaus in Madrid hat die Priorität von 57 Patienten, die auf eine Operation warten, herabgestuft, um die Wartelisten-Zahlen zu verbessern. Die Ärztegewerkschaft Amyts sagt, die Praxis sei verbreitet, und der Gesundheitsminister erklärte, sie sei „weder neu noch sanktioniert“. Patienten könnten länger warten, als es die offiziellen Zahlen nahelegen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/incentivos-perversos-sanidad-madrid-maquillar-listas-espera-pone-pelos-punta_1_13512500.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Bankinter erhöht Zins auf Digitalkonto auf 3 Prozent TAE",
+      "body": "Bankinter hat den Zins auf sein Digitalkonto für Neukunden von 2,5 auf 3 Prozent effektiven Jahreszins (TAE) erhöht, für Guthaben bis 100.000 Euro. Die Aktion läuft vom 15. September bis 28. Oktober. Kunden mit Gehaltseingang können im ersten Jahr bis zu 600 Euro brutto erhalten. Das Konto ist gebührenfrei und hat eine kostenlose Debitkarte.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/mercados/2026-09-15/bankinter-rentabilidad-cuenta-digital-pago-nomina_4423999/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien verlängert Grenzkontrollen zu Italien um 15 Tage",
+      "body": "Die Regierung hat die Grenzkontrollen auf Luft- und Seeverbindungen zu Italien um 15 Tage verlängert. Damit reagiert sie auf eine ähnliche Maßnahme Italiens nach dem Migrationsandrang in Ceuta. Vorübergehende Kontrollen können Reisen zwischen Spanien und Italien beeinträchtigen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-prorroga-15-dias-controles-fronterizos-italia-respuesta-medida-ejecutivo-meloni-20260915154357.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Aena investiert bis 2031 13 Milliarden Euro in Flughäfen",
+      "body": "Der Ministerrat hat DORA III genehmigt, den Regulierungsrahmen von Aena, mit fast 13 Milliarden Euro Investitionen für 2027 bis 2031 und einem durchschnittlichen jährlichen Anstieg der Flughafengebühren um 0,33 Prozent. Die Tarifänderungen können sich auf Flugpreise auswirken.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-gobierno-aprueba-dora-iii-aena-invertira-13000-millones-2031-subida-tasas-033-20260915133342.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

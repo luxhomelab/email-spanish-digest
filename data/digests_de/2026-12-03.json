@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-03",
+  "lang": "de",
+  "headline": "Was heute in Spanien wichtig war",
+  "subject": "Gespräche PP–Vox, Ermittlungsantrag gegen Sánchez und Urteil zu Steuerzinsen",
+  "engagement": "Spanien steuert dieses Jahr auf 100 Millionen Touristen zu. Ist das zu viel? A) Ja B) Nein C) Kommt darauf an 👇",
+  "items": [
+    {
+      "title": "Bericht der Guardia Civil verlangt Ermittlungen gegen Pedro Sánchez",
+      "body": "Ein Bericht der Guardia Civil bittet den Richter am Nationalen Gerichtshof Santiago Pedraz, Ermittlungen gegen Ministerpräsident Pedro Sánchez anzuregen. Er nennt 22 Sachverhalte, die ihn angeblich mit dem Netzwerk „Cloacas“ verbinden, dem vorgeworfen wird, Verfahren gegen die PSOE und seine Familie zu Fall bringen zu wollen. Nur der Oberste Gerichtshof kann gegen ihn ermitteln; Pedraz hat die Staatsanwaltschaft um eine Stellungnahme gebeten.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Vox will Koalitionsabkommen mit der PP im Dezember abschließen",
+      "body": "Vox will im Dezember ein Regierungsabkommen mit der PP schließen, nach der Wahl am 29. November. Generalsekretär Ignacio Garriga sagt, die Partei werde zuerst Inhalte und danach Posten vereinbaren, wie bei ihren Regionalpakten 2026. Ihre Prioritäten sind „nationaler Vorrang“, weniger Bürokratie, Steuersenkungen und „Remigration“.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-vox-espera-culminar-negociaciones-formar-gobierno-pp-diciembre-20261202151116.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Armengol führt PSOE-Übergangsteam nach Sánchez",
+      "body": "Francina Armengol, Vorsitz des Kongresses und PSOE-Chefin auf den Balearen, leitet das Übergangsgremium, das die Sozialistische Partei führt, bis der Nachfolger von Pedro Sánchez gewählt ist, mit Unterstützung aller Regionalchefs. Der Bundesausschuss legt am 5. Dezember keinen Parteitag fest. Sánchez wird PP-Chef Alberto Núñez Feijóo ein Übergangsteam für die Ministerien anbieten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/armengol-acepta-presidir-gestora-psoe-pilotara-sucesion-pedro-sanchez_1_13710544.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Steuerbehörde darf keine Zinsen für eigene Fehler verlangen",
+      "body": "Das Verfassungsgericht hat am 2. Dezember einstimmig entschieden, dass das Finanzamt keine Verzugszinsen für Verzögerungen erheben darf, die durch eigene formale Fehler entstanden sind, nachdem ein Bescheid aufgehoben wurde. Die Regel bestrafe Steuerzahler, die Einspruch einlegen, so das Gericht. Ein Steuerberater sagt, das helfe laufenden Einsprüchen; der Oberste Gerichtshof wird seine Rechtsprechung prüfen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-02/el-constitucional-declara-ilegal-que-hacienda-cobre-intereses-de-demora-cuando-el-error-es-de-la-administracion.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Regularisierung mildert den Rückgang bei Stellen im November",
+      "body": "Die Sozialversicherung hat im November 11.000 registrierte Beschäftigte verloren, 3.000 weniger als ein Jahr zuvor, weil die Regularisierung von Ausländern 17.300 neue ausländische Beitragszahler brachte. Die durchschnittliche Zahl der Versicherten erreichte mit 22,61 Millionen einen Novemberrekord. Im Jahresvergleich stiegen die Stellen um 787.900 (+3,6 Prozent). Im Gastgewerbe fielen im Monat 129.000 Stellen weg. Adecco erwartet 2027 langsamere Einstellungen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-02/la-regularizacion-de-extranjeros-atenua-la-caida-del-empleo-en-noviembre.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Moody's: Pläne von PP und Vox könnten die Wohnungspreise treiben",
+      "body": "Moody's warnt, dass die Pläne einer Regierung aus PP und Vox die Wohnungspreise steigen lassen könnten, weil Steuererleichterungen für Käufer schneller kämen als neue Wohnungen. Die PP will die Mehrwertsteuer auf erste Wohnungen von 10 auf 4 Prozent senken, Vox will 0 Prozent, und PP-Chef Alberto Núñez Feijóo verspricht eine Million Wohnungen. Einwanderungsbeschränkungen könnten den Fachkräftemangel der Bauwirtschaft verschärfen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-02/moodys-alerta-del-riesgo-de-que-los-planes-de-pp-y-vox-encarezcan-la-vivienda.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spanien auf Kurs zu 100 Millionen Touristen im Jahr 2026",
+      "body": "Spanien wird voraussichtlich erstmals in einem Jahr mehr als 100 Millionen internationale Touristen empfangen, sofern nichts Unerwartetes passiert. Frontur-Daten des INE (nationales Statistikinstitut), am 2. Dezember veröffentlicht, zeigen 90 Millionen ausländische Besucher bis Oktober, 4,9 Prozent mehr als im Vorjahr.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/03/turismo-espana-superara-primera-vez-100-millones-turistas-2074128.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Neue Liste schwer besetzbarer Stellen für ausländische Fachkräfte",
+      "body": "Der Staatsanzeiger (BOE) hat am 2. Dezember die Liste der schwer besetzbaren Berufe für das 4. Quartal 2026 veröffentlicht. Arbeitgeber können sie nutzen, um Erstaufenthalts- und Arbeitserlaubnisse für ausländische Fachkräfte zu beantragen. Sie umfasst Schiffsingenieure und Decksmatrosen, Elektriker im Bau, Metall- und PVC-Schreiner, Kranführer sowie Sportler und Trainer. Es ist keine Liste von Stellenangeboten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-catalogo-profesiones-para-las-que-se-facilita-contratacion-extranjeros-espana-electricistas-carpinteros-marinos_7068637_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ab Januar 2027 Rente mit 67 für alle ohne ausreichend lange Beitragszeit",
+      "body": "Ab 1. Januar 2027 erreicht das reguläre Rentenalter 67 für Beschäftigte ohne ausreichend lange Beitragszeit; damit wird der Anstieg abgeschlossen, den die Rentenreform von 2011 begonnen hat. Einige Beschäftigte können je nach Beitragsjahren, Berufsart oder persönlicher Lage weiterhin früher ohne Rentenabschlag gehen. Das Alter für beitragsunabhängige Renten bleibt bei 65.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/03/confirmado-gobierno-requisitos-jubilarse-antes-67anos-sin-penalizacion-2027-2074093.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Zapatero als Beschuldigter geladen wegen Juwelen und Bolivien",
+      "body": "Richter José Luis Calama vom Nationalen Gerichtshof hat den früheren Ministerpräsidenten José Luis Rodríguez Zapatero im Fall Plus Ultra als Beschuldigten für den 26. Februar 2027 vorgeladen. Es geht um Schmuck im Wert von über einer Million Euro, der in seinem Büro gefunden wurde und der nach dessen Angaben ein saudisches Königsgeschenk von 2007 war, sowie um 200.000 Euro, die angeblich für eine Vermittlung in Bolivien gezahlt wurden.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-juez-cita-zapatero-26-febrero-joyas-incautadas-cobros-gestiones-bolivia-20261202122905.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Mounjaro könnte nur bei Diabetes öffentlich finanziert werden",
+      "body": "Ein Preisausschuss der Regierung hat vorgeschlagen, Mounjaro (Tirzepatid) nur bei Typ-2-Diabetes in die öffentliche Gesundheitsversorgung aufzunehmen; das Gesundheitsministerium muss noch endgültig zustimmen. Die Erstattung würde für Patienten über 10 Jahre mit schlecht eingestelltem Diabetes gelten, die kein Metformin nehmen können. Wer es zur Gewichtsabnahme nutzt, zahlt weiterhin den vollen Preis.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/12/02/espana-financiara-farmaco-antiobesidad-mounjaro-solo-tratar-diabetes-salud-2074097.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "UNESCO nimmt die Jota in das Verzeichnis des immateriellen Kulturerbes auf",
+      "body": "Die UNESCO hat die Jota, eine traditionelle Musik- und Tanzform, am 2. Dezember bei einer Sitzung im chinesischen Xiamen in ihre Liste des immateriellen Kulturerbes aufgenommen. Die Bewerbung begann in Aragonien, 15 weitere Regionen schlossen sich an, nach mehr als acht Jahren Arbeit. Die Eintragung umfasst alle Formen der Jota in Spanien, nicht nur die aragonesische.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/aragon/cultura/jota-patrimonio-cultural-inmaterial-humanidad-aragon-celebra-reconocimiento-unesco_1_13710065.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Montag, 7. Dezember: Welche Regionen frei haben",
+      "body": "Der Tag der Verfassung (6. Dezember) fällt auf einen Sonntag. Deshalb haben neun Regionen und Melilla den Feiertag auf Montag, 7. Dezember, verlegt: Andalusien, Aragonien, Asturien, Kantabrien, Kastilien und León, Extremadura, Madrid, Murcia und La Rioja. Dienstag, 8. Dezember, ist in ganz Spanien gesetzlicher Feiertag. Anderswo, etwa in Katalonien, Valencia und auf den Balearen, ist der Montag ein Arbeitstag.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-11-30/puente-de-diciembre-en-espana-en-que-comunidades-es-festivo-el-lunes-7.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

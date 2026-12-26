@@ -1,0 +1,92 @@
+{
+  "date": "2026-06-07",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: Tagesüberblick 📋 07.06.2026",
+  "engagement": "Würdest du in deiner Region eine Wohnsitzpflicht von 10 Jahren für bezahlbaren Wohnraum unterstützen? 🤔",
+  "items": [
+    {
+      "title": "US-Beamter vergleicht Landung in der Normandie mit einer „Einwanderer-Invasion“",
+      "body": "Pete Hegseth, US-Kriegsminister, hat einen Sturm der Entrüstung ausgelöst. Er verglich die alliierte Landung in der Normandie im Zweiten Weltkrieg mit einer „kulturellen Invasion“ durch Einwanderer in Europa. Er machte die Äußerungen am D-Day-Jahrestag auf einem US-Friedhof in Frankreich.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/06/07/secretario-guerra-ee-uu-compara-desembarco-normandia-con-invasion-inmigrantes-europa-2026884.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Madrid verlangt 10 Jahre Melderegistrierung für Sozialwohnungen",
+      "body": "Die Region Madrid verlangt jetzt mindestens 10 Jahre Anmeldung im Melderegister (padrón), um eine subventionierte Wohnung zu kaufen. Kritiker sagen, das diskriminiere Einwanderer indirekt. Ähnliche Regeln auf den Kanaren mit 12 Jahren werden bereits vor Gericht angefochten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/asociaciones-critican-ayuso-exija-diez-anos-empadronamiento-optar-vivienda-publica-prioridad-nacional_1_13268171.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Hacienda warnt: Bargeld über 1.000 Euro kann Bußgelder auslösen",
+      "body": "Die spanische Steuerbehörde (Agencia Tributaria) verstärkt die Kontrolle von Bargeldgeschäften. Beträge über 1.000 Euro, die von Bankkonten ein- oder abgehoben werden, können Betrugsverdacht wecken und zu Bußgeldern führen. Ein gesetzliches Limit gibt es nicht. Hacienda behandelt solche Vorgänge aber als Warnsignal.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/07/confirmado-por-hacienda-multas-para-quienes-ingresen-retiren-efectivo-cajero-esta-manera-2024109.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Streik der Steuerprüfer fällt in die Hochphase der Einkommensteuer-Kampagne",
+      "body": "Die Beschäftigten der Agencia Tributaria (AEAT) streiken am Montag, dem 8. Juni, 24 Stunden lang. Das fällt mitten in die Hochphase der IRPF-Einreichung. Die Gewerkschaft CSIF fordert einen Karriereplan, der seit 2019 eingefroren ist, Rechte auf Homeoffice und Gefahrenzulagen für die Zollüberwachung.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/inspectores-agencia-tributaria-llamados-huelga-plena-campana-renta-claves-conflicto_1_13277796.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Regierung räumt Verzögerungen bei der außerordentlichen Regularisierung ein",
+      "body": "Ministerin Elma Saiz hat Verzögerungen im Verfahren zur außerordentlichen Regularisierung von Migranten eingeräumt. Sie versicherte aber, Antworten kämen „zur rechten Zeit und in der richtigen Form“. Sie lobte die Beamten, die das Verfahren bearbeiten, und verurteilte „Hetze“ über angebliche Vorteile.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-asume-algunas-demoras-proceso-regularizacion-pero-aclara-se-va-dar-respuesta-tiempo-forma_6980087_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "„Kitchen“-Affäre erfasst nach dem Sturz Rajoys auch Sánchez",
+      "body": "Im Prozess um die Operation „Kitchen“ aus der Regierungszeit der PP, bei der es um mutmaßliche staatlich angeordnete Spionage geht, gibt es eine Wendung. Neue Beweise legen nahe, dass die PSOE und Sánchez’ engster Kreis ähnliche Praktiken angewandt haben. Der Skandal könnte beide großen Parteien treffen, weil sie staatliche Sicherheitsapparate für politische Zwecke missbraucht haben sollen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/06/6a243a4ce85ecece638b45b5.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ärzte rebellieren gegen die Reform des Ministers, Regierung uneins",
+      "body": "Zehntausende Ärzte protestieren gegen die geplante Reform des Estatuto Marco. Sie sagen, sie ignoriere Forderungen nach besseren Arbeitsbedingungen, Renten und Gehältern. Das Gesundheitsministerium braucht die Zustimmung von Finanz-, Arbeits- und Sozialversicherungsministerium. Das sorgt für Streit innerhalb der Regierung.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/06/07/6a2301f6fc6c83cd568b45b9.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

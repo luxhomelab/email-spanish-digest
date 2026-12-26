@@ -1,0 +1,128 @@
+{
+  "date": "2026-05-27",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: Tagesüberblick 📋 27.05.2026",
+  "engagement": "Die Stromrechnung steigt im Juni um 7 bis 8 Euro. Wie stark erwartest du, dass deine nächste Rechnung steigt? Teile deine Zahlen unten! 👇",
+  "items": [
+    {
+      "title": "Marokkanischer Saisonarbeiter fast abgeschoben, bekommt Papiere bei der Legalisierung: „Ich habe keine Angst mehr“",
+      "body": "Mounir, ein marokkanischer Saisonarbeiter (temporero), wurde von der Polizei angehalten, als er sich für die außerordentliche Legalisierung bewerben wollte. Nach zwei Wochen im CIE (Abschiebehaft für Migranten) und drohender Abschiebung hat die Regierung seine Ausweisung aufgehoben und ihm eine vorläufige Aufenthalts- und Arbeitserlaubnis erteilt. „Vor einer Woche habe ich meine Tasche gepackt, um zu gehen, jetzt habe ich Papiere“, sagt er.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/temporero-marroqui-expulsado-plena-regularizacion-papeles-no-miedo_1_13252320.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Strompreise: Ab Juni steigen die Rechnungen um 7 bis 8 Euro im Monat",
+      "body": "Der staatliche Steuerschutz für Energie endet, da die Inflation nachlässt: Die Mehrwertsteuer (IVA) auf Strom und Gas steigt von 10 auf 21 Prozent, und die Sondersteuer auf Strom klettert von 0,5 auf 5,11 Prozent. Bei einer durchschnittlichen Monatsrechnung von 60 Euro bedeutet das eine automatische Erhöhung um 7 bis 8 Euro. Die Energie selbst wird nicht teurer, der Rabatt fällt einfach weg.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/entran-vigor-cambios-factura-luz-precio-disparara-junio_6974972_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gefälschte SMS im Namen der Steuerbehörde zielen auf Bankdaten, warnt Cybersicherheitsinstitut",
+      "body": "Das Incibe (Nationales Institut für Cybersicherheit) hat eine Kampagne entdeckt, bei der Betrüger sich per SMS als Agencia Tributaria ausgeben und falsche Steuererstattungen anbieten, um Opfer zum Klicken auf schädliche Links zu bringen. Die offizielle Steuerseite endet immer auf .gob.es oder .es, die gefälschten Links nutzen dagegen .top- oder .click-Domains. Die Steuerbehörde fragt per SMS oder E-Mail niemals vertrauliche Daten ab.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/alertan-mensajes-texto-falsos-que-suplantan-agencia-tributaria-para-robar-datos-bancarios_6975459_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Schnabel von der EZB signalisiert wahrscheinliche Zinserhöhung im Juni: „Ich halte sie für notwendig“",
+      "body": "Isabel Schnabel, deutsches Mitglied des EZB-Direktoriums, sagt, eine Zinserhöhung sei auf der Sitzung am 11. Juni nötig, weil die Inflation 3 Prozent erreicht habe und bis zum Jahresende auf 4 Prozent steigen dürfte. Das Ignorieren des anhaltenden Preisdrucks sei keine Option mehr, auch wenn eine Erhöhung die wirtschaftlichen Folgen verschärfen könnte.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-26/bce-inflacion-subida-tipos-interes-1hms_4361546/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Regierung weitet flexible Rente auf Selbstständige aus: Arbeiten bei laufender Rente erlaubt",
+      "body": "Der Ministerrat hat ein Dekret zur Reform der „flexiblen Rente“ (jubilación flexible) gebilligt. Selbstständige (Autónomos) dürfen nun in Teilzeit weiterarbeiten und gleichzeitig Rente beziehen, was bisher nur Angestellten erlaubt war. Die Reform erhöht zudem den Anteil der Rente, der mit Gehalt kombiniert werden darf, und erlaubt Zwangspensionierten, künftige Ansprüche neu zu berechnen. Die Änderungen gelten drei Monate nach Veröffentlichung im BOE.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-reforma-jubilacion-flexible-autonomos-podran-volver-trabajar-cobrar-pension_1_13249952.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Banco de España drängt Banken, Konten für Migranten ohne Papiere zu erleichtern",
+      "body": "Der Finanzinklusionsbericht 2025 der Banco de España zeigt, dass das Basiszahlungskonto (CPB) irreguläre Migranten kaum erreicht: Jährlich werden nur etwa 25.000 solcher Konten eröffnet, obwohl schätzungsweise 614.000 bis 838.000 undokumentierte Migranten leben. Banken zögern wegen der Geldwäscheregeln. Die Aufsicht fordert einfachere Verfahren.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-predisposicion-banca_6975176_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Moncloa rechnet mit einer „langen“ Krise, Ermittlungen gegen Zapatero bedrohen die Regierung Sánchez",
+      "body": "Die förmlichen Ermittlungen gegen den früheren Ministerpräsidenten Zapatero wegen mutmaßlicher Korruption gelten als die bisher schwerste Gefahr für die Koalition von Pedro Sánchez. Hinzu kommen der Ábalos-Skandal, die Ermittlungen gegen Begoña Gómez und die angespannte Unterstützung im Parlament. Quellen aus Moncloa sprechen von einer „langen Tortur“ mit „fünf Kugeln im Bauch der Regierung“.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/26/6a15ebbee85ece9d528b45b2.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Verfassungsgericht bestätigt Arbeitsreform, weist Einspruch von Vox wegen einer „irrtümlichen“ Abstimmung zurück",
+      "body": "Das Gericht hat die Klage von Vox gegen die Arbeitsmarktreform von 2021 einstimmig abgewiesen. Es bestätigte, dass die Regierung das Dekretverfahren korrekt angewendet hat und dass die fehlerhafte telefonische Stimme des PP-Abgeordneten Alberto Casero nicht korrigiert werden kann. Die Vorwürfe einer Verletzung der Verfassung werden ebenfalls zurückgewiesen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/tribunal-constitucional-desestima-recurso-vox-reforma-laboral-yolanda-diaz_1_13251861.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Gesundheitsministerium stellt 172,4 Millionen Euro für die Primärversorgung in ganz Spanien bereit",
+      "body": "Die Mittel, vom Ministerrat genehmigt, gehen an alle autonomen Gemeinschaften, um die Primärversorgung zu stärken: durch den Einsatz von KI, die Erneuerung von Klinikgeräten, mehr Kapazität bei der STI-Diagnostik und die Erkennung von geschlechtsspezifischer Gewalt in Gesundheitszentren. Die Investition ist Teil des Aktionsplans für Primär- und Gemeindeversorgung 2025–2027.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanidad-aprueba-reparto-172-4-millones-euros-para-que-las-comunidades-refuercen-atencion-primaria_6975114_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Trump zieht laut Der Spiegel die Hälfte der NATO-Bomber und alle U-Boote ab",
+      "body": "Laut Der Spiegel hat das US-Verteidigungsministerium den Verbündeten mitgeteilt, dass Washington künftig „deutlich weniger zentrale militärische Fähigkeiten“ bereitstellt, darunter Kampfjets, Bomber, Kriegsschiffe, Drohnen und Tankflugzeuge. Konkret betroffen sind die Hälfte aller Bomber und alle in Europa stationierten U-Boote.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/05/27/trump-retira-otan-mitad-bombarderos-tercio-cazas-todos-submarinos-2023748.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

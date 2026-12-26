@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-20",
+  "lang": "de",
+  "headline": "Spanien ist heute weitergezogen. In einer Minute auf dem Stand.",
+  "subject": "Lohnerhöhung im Januar, Rente mit 67 und Steuerrückzahlungen",
+  "engagement": "Würdest du früher aufhören zu arbeiten, wenn du könntest? A) Ja B) Nein C) Unsicher",
+  "items": [
+    {
+      "title": "Lohnzuschläge könnten die Mindestlohnerhöhung im Januar schmälern",
+      "body": "Ein veröffentlichtes Königliches Dekret setzt den Mindestlohn (SMI) ab 1. Januar 2027 auf 1.286 Euro brutto in 14 Zahlungen fest, ein Plus von 5,3 Prozent. Die Gewerkschaft CCOO schätzt 1,96 Millionen Begünstigte, die Regierung 2,7 Millionen. Arbeitgeber können Lohnzuschläge weiterhin auf den Mindestlohn anrechnen, was die Gewinne mancher Beschäftigten begrenzt.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/20/6afee304fc6c8331688b457f.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Wahlduell: Sánchez und Feijóo streiten über Wohnen, Steuern und Löhne",
+      "body": "Ministerpräsident Pedro Sánchez und PP-Chef Alberto Núñez Feijóo haben am 19. November ihr einziges direktes Duell vor der Wahl am 29. November ausgetragen. Sánchez räumte ein, das Wohnungsproblem nicht gelöst zu haben. Beide sprachen sich für mehr Wohnungsbau aus, waren sich aber über die Marktregulierung uneinig.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-19/feijoo-enmienda-ocho-anos-de-gobierno-ante-un-sanchez-que-evita-la-confrontacion.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Rente mit 67 kommt im Januar 2027",
+      "body": "Nach dem bestehenden Fahrplan der Rentenreform steigt das reguläre Rentenalter am 1. Januar 2027 auf 67 Jahre. Der Renteneintritt mit 65 bleibt mit mindestens 38 Jahren und sechs Monaten Beitragszeit möglich, 2026 waren es noch 38 Jahre und drei Monate. Damit ist der Übergang abgeschlossen, der 2013 begonnen hat.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/19/adios-jubilacion-66anos-desde-1enero-cambia-edad-jubilarse-espana-2027-2063834.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Reichste Steuerzahler erhalten den größten Teil der Vermieter-Entlastung",
+      "body": "Die reichsten 10 Prozent der Steuerzahler erhielten 2023 73 Prozent der Entlastung bei der Einkommensteuer (IRPF) für Vermieter, so eine Studie der Universität Alcalá. Die Entlastung kostete das Finanzamt schätzungsweise 1,133 Milliarden Euro. Besser Verdienende haben mehr Mieteinnahmen, und wegen der progressiven Steuersätze ist jeder Euro Entlastung für sie mehr wert.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-20/las-rentas-mas-altas-acaparan-tres-cuartas-partes-de-las-ventajas-fiscales-al-alquiler-de-vivienda.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "EU verschärft Verfahren wegen spanischer Krypto-Steuerregeln",
+      "body": "Die Europäische Kommission hat Spanien eine mit Gründen versehene Stellungnahme geschickt, weil die Regeln zur steuerlichen Transparenz bei Kryptowerten unvollständig umgesetzt sind. Spanien hat zwei Monate Zeit zu handeln, bevor eine Klage beim Europäischen Gerichtshof droht. Ein separates Verfahren der ersten Stufe betrifft fehlende Regeln für den Kryptomarkt; auch dafür gilt eine Frist von zwei Monaten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-da-dos-meses-espana-para-aplicar-las-normas-fiscales-sobre-criptomonedas-antes-escalar-tjue_7063221_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Über 1,5 Millionen Steuerzahler warten noch auf Erstattungen",
+      "body": "TaxDown schätzt, dass mehr als 1,5 Millionen Steuerzahler noch auf ihre Einkommensteuer-Erstattung für 2025 warten, oft weil die Erklärungen geprüft werden. Bei fristgerechter Abgabe ist das Jahresende die Zahlungsfrist; verspätete Erstattungen werden mit 4,0625 Prozent Jahreszinsen verzinst. Den Stand kannst du im Dienst Renta 2025 der Steuerverwaltung prüfen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-tiene-pendiente-aun-devolver-renta-mas-1-5-millones-contribuyentes_7063063_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Madrid empfängt Voyager-Signal aus mehr als einem Lichttag Entfernung",
+      "body": "Die Station der NASA in Robledo de Chavela bei Madrid hat das erste Signal von Voyager 1 empfangen, nachdem die Sonde mehr als einen Lichttag von der Erde entfernt war. Die 70-Meter-Antenne empfing die Übertragung am 19. November. Madrid war die einzige Station, die das Signal in diesem Moment empfangen konnte, weil die Sonde an den anderen Standorten unter dem Horizont lag.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/ciencia/2026-11-19/mas-alla-de-un-dia-luz-espana-capta-el-primer-saludo-de-la-voyager-1-desde-el-otro-lado-de-la-frontera-interestelar.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Madrider Parlament beschließt umstrittenes Bodennutzungsgesetz",
+      "body": "Die Versammlung von Madrid hat am 19. November das Bodennutzungsgesetz LIDER mit den Stimmen von PP und Vox beschlossen. Es soll Planungsgenehmigungen beschleunigen und Nutzungsänderungen erleichtern, um Wohnungen zu bauen. Oppositionsparteien und Bürgerinitiativen sagen, es schwäche die öffentliche Kontrolle und begünstige Spekulation.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/asamblea-madrid-aprueba-ley-suelo-ayuso-criticas-oposicion-asociaciones-favorecera-especulacion_1_13676646.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spaniens Hernández de Cos bewirbt sich um die EZB-Präsidentschaft",
+      "body": "Pablo Hernández de Cos, Präsident der Bank für Internationalen Zahlungsausgleich, ist ein Anwärter auf die Führung der Europäischen Zentralbank. Sein Rivale ist der niederländische Notenbankchef Klaas Knot. Deutschlands Plan, einen Kandidaten für den Posten des Chefvolkswirts zu nominieren, könnte ihm helfen. Die Regierungen wollen am 26. November eine Einigung erzielen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/plazo-presentar-candidatos-cupula-bce-concluye-este-viernes_7062756_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Mieterverbände rufen zu Protesten am 21. und 22. November in sechs Städten auf",
+      "body": "Mieterverbände haben für den 21. und 22. November Wohnungsproteste in Saragossa, Madrid, Barcelona, Alicante, Valencia und Castellón angekündigt. Sie schließen sich koordinierten europäischen Demonstrationen unter dem Motto „Menschen vor Profit“ an. Die Märsche folgen auf den spanischen Wohnungsstreik am 11. November und kommen vor der Wahl am 29. November.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/sindicatos-inquilinas-convocan-movilizaciones-semana-siguiendo-ola-europea_1_13677688.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Zugführer sagen Streik am 23. November ab",
+      "body": "Die Zugführer-Gewerkschaft Semaf hat ihren Streik für den 23. November nach einer Vereinbarung zur Bahnsicherheit abgesagt, die auch ein Protokoll für Schlechtwetter umfasst. CCOO, UGT und SCF hatten ihren Streik bei Adif am 19. November wegen Personalbesetzung und Arbeitszeitregeln bereits ausgesetzt. CSIF hat die Vereinbarung abgelehnt und setzt seine Proteste bei Adif fort.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/20/6affe386e85ece240e8b45a2.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Madrid verschärft Mindestdienste im Lehrerstreik ab 20. November",
+      "body": "Die strengeren Mindestdienste im unbefristeten Lehrerstreik in Madrid gelten ab 20. November. Lehrkräfte der Abiturfächer im letzten Bachillerato-Jahr müssen bis 31. Januar 2027 50 Prozent ihrer Stunden als Mindestdienst abdecken. CCOO kündigt an, die Änderung gerichtlich anzufechten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-11-19/la-comunidad-de-madrid-refuerza-los-servicios-minimos-de-la-huelga-indefinida-de-educacion-y-cifra-en-413076-las-horas-lectivas-no-impartidas.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Mounjaro-Nutzerinnen sollen zusätzlich verhüten",
+      "body": "Spaniens Arzneimittelbehörde rät Frauen, die die Pille nehmen und Mounjaro anwenden, vier Wochen nach Behandlungsbeginn und nach jeder Dosiserhöhung eine Barrieremethode zu nutzen oder auf nicht orale Verhütung umzusteigen. Eine europäische Überprüfung fand nur begrenzte Belege; eine mögliche Wechselwirkung bleibt unsicher.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261119/11688487/sanidad-advierte-toma-mounjaro-perder-peso-use-preservativo-evitar-embarazos.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "EU klagt gegen spanische Besteuerung ausländischer Pensionsfonds",
+      "body": "Die Europäische Kommission hat ein Vertragsverletzungsverfahren erster Stufe gegen Spaniens Besteuerung ausländischer Pensionsfonds und Lebensversicherer eröffnet. Sie argumentiert, vergleichbare spanische Einrichtungen erhielten Befreiungen und Abzüge, die Anbieter aus der EU und dem EWR verweigert werden. Spanien hat zwei Monate Zeit zu antworten. Ähnliche Verfahren wurden gegen sieben weitere Länder eröffnet.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-da-un-ultimatum-espana-por-discriminar-los-fondos-pensiones-aseguradoras-extranjeras_7063149_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    }
+  ]
+}

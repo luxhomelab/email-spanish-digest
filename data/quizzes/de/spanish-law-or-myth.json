@@ -1,0 +1,337 @@
+{
+  "title": "Spanisches Gesetz oder erfunden? Das Spanien-Quiz",
+  "meta_description": "Kuriose Gesetze in Spanien: Welche gelten wirklich, welche haben wir erfunden? Zehn Fragen, zwei Minuten.",
+  "card_kicker": "Gesetze-Quiz",
+  "hook_sub": "Die Hälfte dieser Regeln gilt in Spanien wirklich, die andere Hälfte haben wir erfunden. Erkennst du, welche?",
+  "real_label": "Echt: steht im Gesetz",
+  "fake_label": "Fake: frei erfunden",
+  "questions": {
+    "r1": {
+      "headline": "Trinken auf der Straße kann in Spanien 600 € kosten",
+      "summary": "Nach einem landesweiten Gesetz zur öffentlichen Sicherheit darf die Polizei Bußgelder verhängen, wenn jemand auf der Straße Alkohol trinkt und Lärm, Gedränge oder Müll die Ruhe stören. Der Grundrahmen reicht von 100 bis 600 €, bei Wiederholung oder in schweren Fällen wird es teurer. Gemeint ist der Botellón, das Massenvorglühen in Parks und auf Plätzen, nicht das Glas Wein zum Abendessen. Die meisten Städte setzen das zusätzlich über eigene Satzungen durch.",
+      "explanation": "Klingt nach einem Schauermärchen für Touristen, aber das Botellón-Verbot steht im spanischen Sicherheitsgesetz."
+    },
+    "r2": {
+      "headline": "Bis zu 60.000 € Strafe für Sand oder Muscheln vom Strand",
+      "summary": "Sand, Kiesel und Muscheln am Strand sind nach dem spanischen Küstengesetz geschütztes Staatseigentum, mitnehmen dürfen Besucher davon nichts. In den schwersten Fällen kostet das bis zu 60.000 €. Der Zoll hat an Flughäfen immer wieder ganze Koffer voll Sand und Muscheln entdeckt. Das Ziel ist einfach: Die Strände sollen nicht Korn für Korn als Souvenir verschwinden.",
+      "explanation": "Teurer Urlaubssand: Das Küstengesetz setzt die Obergrenze tatsächlich bei 60.000 € an."
+    },
+    "r3": {
+      "headline": "Trampen auf der Autobahn ist verboten und kostet 80 €",
+      "summary": "Auf Autobahnen und Schnellstraßen (autopistas und autovías) dürfen Fußgänger nach der spanischen Straßenverkehrsordnung weder gehen noch warten noch den Daumen raushalten. Wer es trotzdem versucht, zahlt 80 €, von der Gefahr auf sechs Spuren ganz abgesehen. Dieselben Regeln halten Fahrräder, Pferde und Traktoren fern. Autobahnen sind für Kraftfahrzeuge da, so deutlich steht es in der Verordnung.",
+      "explanation": "Zu Fuß auf die Autobahn, das verbietet eigentlich der gesunde Menschenverstand. In Spanien kostet es zusätzlich 80 €."
+    },
+    "r4": {
+      "headline": "Neues Tabakgesetz verbietet das Rauchen am Strand und auf Terrassen",
+      "summary": "Spaniens überarbeitetes Tabakgesetz dehnt das Rauchverbot auf Strände, die Terrassen von Bars und Restaurants, Unigelände und Autos mit Minderjährigen aus. Verstöße kosten ab 200 €. Begründet wurde es mit dem Schutz vor Passivrauch und damit, dass Zigaretten für Jugendliche nicht normal werden sollen. Vorausgegangen sind regionale Verbote, die schon an Hunderten Stränden gelten.",
+      "explanation": "Klingt wie aus dem Schlagzeilengenerator, aber das neue Tabakgesetz macht diese Verbote tatsächlich landesweit zur Regel."
+    },
+    "r5": {
+      "headline": "E-Scooter müssen runter vom Gehweg und dürfen höchstens 25 km/h fahren",
+      "summary": "Die spanischen Verkehrsregeln verbannen E-Scooter vom Gehweg auf Radwege und Fahrbahnen, und dort ist bei 25 km/h Schluss. Wer fährt, muss mindestens 15 sein und eine Haftpflichtversicherung haben. Ab 2026 ist diese Versicherung für jeden E-Scooter Pflicht. Die Polizei kontrolliert am Straßenrand, wer ohne unterwegs ist.",
+      "explanation": "Klingt nach dem Wunschzettel genervter Fußgänger, aber Gehwegverbot und Versicherungspflicht sind offizielle Regeln der Verkehrsbehörde DGT."
+    },
+    "r6": {
+      "headline": "Straßenmusiker in Madrid müssen vorspielen und Siesta halten",
+      "summary": "Wer in Madrid auf der Straße für Geld Musik machen oder singen will, muss vorher bei der Stadt vorspielen. Mit der Genehmigung in der Tasche heißt es dann zwischen 15 und 17 Uhr leise sein, das ist die Siesta der Stadt. Wer ohne Papiere oder in der Ruhezeit spielt, verliert die Genehmigung und zahlt. Eingeführt wurde das Vorspielen, um die Plätze zu entlasten und das Niveau zu heben.",
+      "explanation": "„Madrid sucht den Superstraßenmusiker“ klingt nach einer Fernsehshow, aber die Stadt lässt wirklich vorspielen."
+    },
+    "r7": {
+      "headline": "Madrid: Taubenfüttern kann 1.500 € kosten",
+      "summary": "Tauben auf öffentlichem Grund zu füttern, gilt in Madrid als Ordnungsverstoß, das Bußgeld geht bis 1.500 €. Die Stadt argumentiert, dass die Schwärme durch das Futter so riesig bleiben und ihren Kot auf den Plätzen verteilen. Touristen mit Brot werden erst ermahnt, dann wird es teuer. Die Regel steht neben den Strafen für weggeworfenen Müll und für Hundekot auf dem Gehweg.",
+      "explanation": "Ein paar Krümel wirken harmlos, aber in der Madrider Satzung kosten sie bis zu 1.500 €."
+    },
+    "r8": {
+      "headline": "Madrid stuft liegen gelassene Hundehaufen als „schwer“ ein: bis zu 1.500 €",
+      "summary": "Wer in Madrid den Haufen seines Hundes nicht wegräumt, begeht nach der Reinigungssatzung keinen leichten, sondern einen schweren Verstoß. Das kostet 751 bis 1.500 €, deutlich mehr als kleinere Ordnungswidrigkeiten. Die Stadt stellt im Jahr Tausende Bescheide aus und kontrolliert vor allem in den Parks. Außerdem sollen Halter Wasser dabeihaben, um die Stelle abzuspülen.",
+      "explanation": "Klingt nach einer Legende aus dem Hundepark, aber der „schwere Verstoß“ steht wörtlich in der Satzung."
+    },
+    "r9": {
+      "headline": "Barcelona: Oben ohne durch die Stadt kostet 120 bis 300 €",
+      "summary": "Wer in Barcelona weitab vom Wasser in Badekleidung oder mit nacktem Oberkörper durch die Straßen läuft, verstößt gegen die städtischen Benimmregeln. Dafür sind 120 bis 300 € fällig, Bußgelder gibt es dort auch fürs Urinieren auf der Straße und anderes schlechtes Benehmen. Gemeint ist vor allem die Gegend um Barceloneta, wo sich Touristen ausziehen, kaum dass sie den Sand verlassen haben. Die Polizei verwarnt erst und kassiert dann.",
+      "explanation": "Klingt nach Modepolizei, aber ein Stadtbummel ohne Hemd kostet in Barcelona wirklich bis zu 300 €."
+    },
+    "r10": {
+      "headline": "Rauchen an 14 Stränden bei Barcelona: bis zu 750 € Strafe",
+      "summary": "Vierzehn Gemeinden rund um Barcelona haben das Rauchen an ihren Stränden verboten, das Bußgeld geht bis 750 €. Aufseher gehen durch den Sand und verwarnen, bevor sie Bescheide ausstellen. Begründet wird das Verbot genauso mit Kippen im Meer wie mit dem Passivrauchen. Orte wie Badalona und Sant Adrià waren früh dabei.",
+      "explanation": "Klingt nach Symbolpolitik, aber das Verbot und die 750 € gelten in 14 Küstenorten."
+    },
+    "r11": {
+      "headline": "Barcelona: Pinkeln auf der Straße kostet 750 bis 1.500 €",
+      "summary": "Urinieren in der Öffentlichkeit steht in Barcelonas Satzung für das Zusammenleben in derselben Stufe wie andere schwere Verstöße: 750 bis 1.500 €. Seit die Regel gilt, werden mehr Fälle gemeldet, vor allem in den Ausgehstraßen. Die Beamten verwarnen erst und kassieren bei allen, die sie auf frischer Tat ertappen. Der Stadt geht es nach eigenen Worten um Sauberkeit und Gesundheit.",
+      "explanation": "Ganz schön teuer für ein kleines Geschäft, aber der Betrag steht so in der Satzung der Stadt."
+    },
+    "r12": {
+      "headline": "Sevilla verbietet Domino auf Barterrassen",
+      "summary": "Auf den Terrassen der Bars darf in Sevilla nach der Straßensatzung weder Domino gespielt noch gewürfelt werden, sonst sind mindestens 300 € fällig. Klappernde Steine und ausgefahrene Ellbogen störten Anwohner und Nebentische, argumentiert die Stadt. Die Kellner sollen die Bretter abräumen und den Gruppen die Spiele wegnehmen. Gleich daneben stehen Regeln zum Trinken im Stehen und zum Rollen von Bierfässern.",
+      "explanation": "Als wollte jemand Rentner ärgern: Sevilla hat Domino auf Terrassen tatsächlich verboten."
+    },
+    "r13": {
+      "headline": "Sevilla verbietet das Trinken im Stehen und das Rollen von Fässern",
+      "summary": "An Laternen, Pollern und anderem Straßenmobiliar darf in Sevilla niemand im Stehen trinken oder essen. Dieselbe Klausel verbietet es, Bierfässer über den Gehweg oder die Terrasse zu rollen. Wer im Stehen trinkt, versperre den Gehweg und remple Passanten an, sagt die Stadt. Zahlen müssen im Zweifel Bar und Gast.",
+      "explanation": "Klingt nach Satire auf den Feierabend, aber beide Regeln stehen wörtlich in der Satzung."
+    },
+    "r14": {
+      "headline": "In Sevillas Müllcontainern wühlen kostet 90 bis 750 €",
+      "summary": "Öffentliche Müllcontainer zu durchsuchen, ist in Sevilla nach der Reinigungssatzung eine Ordnungswidrigkeit, sie kostet 90 bis 750 €. Dabei werde Abfall verstreut, Ungeziefer angelockt und die Müllabfuhr behindert, so die Stadt. Unter dieselbe Klausel fällt, wer Säcke herauszieht oder Container umkippt. Entsorgt werden soll an den offiziellen Wertstoffstellen.",
+      "explanation": "Hart, aber wahr: Die Containerregel steht so in Sevillas Reinigungssatzung."
+    },
+    "r15": {
+      "headline": "Sevilla will für Flamenco auf der Straße eine Lizenz verlangen",
+      "summary": "Wer in Sevilla auf der Straße für Geld Flamenco singt, tanzt oder Gitarre spielt, soll nach den neuen Regeln für Straßenkünstler eine städtische Lizenz brauchen. Vorspielen und ein Zeitplan entscheiden, wer wo auftritt. Die belebtesten Ecken von Santa Cruz seien von Gruppen ohne Lizenz besetzt, heißt es bei der Stadt. Auch Ruhezeiten und eine Höchstzahl an Auftretenden sieht der Entwurf vor.",
+      "explanation": "Wie man das kontrollieren will, ist eine andere Frage, aber Sevilla hat die Lizenz für Straßenflamenco wirklich auf den Weg gebracht."
+    },
+    "r16": {
+      "headline": "Zamora verbietet das Schreien auf der Straße, und zwar rund um die Uhr",
+      "summary": "Die Satzung für das Zusammenleben in Zamora untersagt es, auf der Straße zu schreien, zu singen oder Krach zu machen, bei Tag und bei Nacht. Balkone und Fassaden dürfen nur zwischen 23 und 9 Uhr gewässert werden, wenn das Wasser seltener jemanden trifft. Die Bußgelder beginnen niedrig und steigen bei Wiederholung. Auch laute Musik aus Wohnungen und Autos ist geregelt.",
+      "explanation": "Wer sich darüber aufregt, sollte es leise tun: Schreiverbot und Gießzeiten stehen beide wörtlich in Zamoras Satzung."
+    },
+    "r17": {
+      "headline": "Ein Ort hat Putzeimer auf dem Balkon verboten",
+      "summary": "In Villanueva de la Torre in der Provinz Guadalajara darf keine fregona, also kein Wischmopp samt Eimer, am Balkongeländer stehen. Tropfende Mopps machten Flecken auf der Fassade und ließen es auf die Leute darunter regnen, sagt die Gemeinde. Nach Beschwerden von Nachbarn entstand eine ganze Liste von Balkonregeln, das Verbot ist eine davon. Zum Abräumen bekamen die Bewohner eine Schonfrist.",
+      "explanation": "Klingt nach Kleinstadtsatire, aber das Eimerverbot ist echter Satzungstext."
+    },
+    "r18": {
+      "headline": "In diesem Ort dürfen Hunde nachts und zur Siesta nicht bellen",
+      "summary": "In Villanueva de la Torre ist Hunden das Bellen zwischen 22 und 8 Uhr verboten, ebenso während der Siesta von 15 bis 17 Uhr. Bringen die Halter ihr Tier nicht zur Ruhe, droht ein Bußgeld. Anlass waren Beschwerden, das Gebell sei seit dem Lockdown nicht mehr auszuhalten. Auch für Hähne, Papageien und andere laute Haustiere gilt die Regel.",
+      "explanation": "Dem Hund hat es vermutlich keiner vorgelesen, aber die Bellpause steht wirklich in der Satzung des Ortes."
+    },
+    "r19": {
+      "headline": "Dieser Ort verbietet Wäsche auf Balkonen, die man von der Straße sieht",
+      "summary": "Auf Balkonen zur Straße darf in Villanueva de la Torre keine Wäsche hängen. Die Gemeinde wünscht sich einen gepflegten Anblick im Ortskern. Trocknen dürfen die Bewohner ihre Sachen auf dem Dach oder im Innenhof. Nach einer ersten Verwarnung wird es für Wiederholungstäter teuer.",
+      "explanation": "Klingt nach Kehrwoche auf Spanisch, aber das Wäscheverbot gibt es wirklich."
+    },
+    "r20": {
+      "headline": "Strandplatz mit dem Handtuch reserviert: bis zu 3.000 € in Cullera",
+      "summary": "Wer in Cullera ein Stück Sand mit Handtuch, Stuhl oder Sonnenschirm belegt und dann verschwindet, zahlt bis zu 3.000 €. Aufseher gehen den Strand ab und räumen herrenlose Sachen weg. Die Stadt hat der Handtuch-Guerilla den Krieg erklärt, die sich im Morgengrauen die besten Plätze sichert. Strände in der Nachbarschaft haben die Regel übernommen.",
+      "explanation": "Klingt nach einem Witz über Deutsche im Urlaub, aber in Cullera kostet der reservierte Platz wirklich bis zu 3.000 €."
+    },
+    "r21": {
+      "headline": "Calp: Sonnenschirme erst ab 9:30 Uhr",
+      "summary": "Vor 9:30 Uhr darf an den Stränden von Calp niemand Schirme, Stühle oder Liegen aufstellen. Frühaufsteher hätten im Morgengrauen ganze Schirmwälder gepflanzt und die Zugänge versperrt, sagt die Stadt. Aufseher räumen die Sachen weg oder verhängen Bußgelder gegen die Ersten am Platz. Das gilt die gesamte Badesaison.",
+      "explanation": "Warum ausgerechnet 9:30 Uhr? So steht es jedenfalls wirklich in der Strandsatzung von Calp."
+    },
+    "r22": {
+      "headline": "Nackt durch Valencia: 1.500 bis 3.000 €",
+      "summary": "Völlig nackt auf der Straße zu gehen, stuft Valencia als sehr schweren Verstoß ein, das kostet 1.500 bis 3.000 €. Die Regeln für das Zusammenleben wurden vor der Sommersaison verschärft. Andere Stufen betreffen Lärm, illegale Ferienvermietung und Straßenverkauf ohne Lizenz. Bei Wiederholung wird der obere Rand fällig.",
+      "explanation": "Klingt prüde, aber die Stufe „sehr schwer“ für Nacktheit steht in Valencias Satzung."
+    },
+    "r23": {
+      "headline": "Benidorm verbietet Strandtennis im Wasser: bis zu 3.000 €",
+      "summary": "Im Meer vor Benidorm darf niemand mit Schlägern spielen, sonst werden 700 bis 3.000 € fällig. Verirrte Bälle und schwingende Schläger verletzten im vollen Wasser andere Badende, sagt die Stadt. Gespielt werden darf auf ausgewiesenen Sandflächen, weit weg von den Badegästen. Rettungsschwimmer und Ortspolizei achten gemeinsam darauf.",
+      "explanation": "Klingt nach Spielverderbern, aber das Verbot und die 3.000 € sind offizielle Regeln in Benidorm."
+    },
+    "r24": {
+      "headline": "Ceuta: Kein Feuer und kein Grill am Strand",
+      "summary": "Die Strandsatzung von Ceuta verbietet Lagerfeuer, Grills und jede offene Flamme am Ufer. Das Bußgeld liegt zwischen 150 und 450 €. Die Stadt verweist auf verbrannten Sand, beschädigte Dünen und schwelende Mülleimer. Grillausrüstung wird im Sommer sofort eingezogen.",
+      "explanation": "Klingt nach gesundem Menschenverstand, steht mitsamt den Beträgen aber wörtlich in Ceutas Strandsatzung."
+    },
+    "r25": {
+      "headline": "Ceuta verbietet Ballspiele direkt am Wasser",
+      "summary": "Unmittelbar an der Wasserlinie sind in Ceuta nach der Strandsatzung weder Ball- noch Schlägerspiele erlaubt. Wer trotzdem weiterspielt, zahlt bis zu 150 €. Der Grund: Bälle landen auf Schwimmern und Handtücher in der Brandung. Gespielt wird auf freien Sandflächen, weg von den Badenden.",
+      "explanation": "Kleinlich oder nicht: Das Verbot steht wirklich in Ceutas Strandsatzung."
+    },
+    "r26": {
+      "headline": "In der Saison sind an Ceutas Stränden alle Tiere verboten",
+      "summary": "Während der Badesaison hält Ceutas Strandsatzung sämtliche Tiere vom Sand fern, nicht nur Hunde. Auch Katzen, Vögel und alles, was im Körbchen getragen wird, fallen darunter. Assistenztiere sind nur in ausgewiesenen Bereichen ausgenommen. Sonst folgen ein Bußgeld und der direkte Heimweg.",
+      "explanation": "Da darf nicht mal der Wellensittich mit: Die Satzung verbietet wirklich alle Tiere und nicht nur Hunde."
+    },
+    "r27": {
+      "headline": "San Sebastián verbietet Zigaretten und Lautsprecher am Strand",
+      "summary": "Wer sich in San Sebastián an La Concha, Ondarreta oder Zurriola eine Zigarette anzündet, zahlt 100 bis 750 €. Dieselbe Satzung verbietet laute Boxen im Sand. Aufseher verwarnen zuerst, danach gibt es Bescheide. Es geht um die Kippen genauso wie um den Beschallungskrieg zwischen den Gruppen.",
+      "explanation": "Klingt nach dem Wunschkonzert eines genervten Badegasts, aber beide Verbote sind städtisches Recht."
+    },
+    "r28": {
+      "headline": "Agüimes auf Gran Canaria sperrt mehrere Strände für Hunde",
+      "summary": "Nach der Strandsatzung von Agüimes dürfen Hunde weder nach Arinaga und Vargas noch an andere Strände der Gemeinde. Schilder weisen auf jeden gesperrten Abschnitt hin, die Ortspolizei kann Bußgelder gegen Halter verhängen. Als Gründe nennt die Gemeinde sauberen Sand und brütende Vögel. Zum Gassigehen gibt es hundefreundliche Abschnitte außerhalb der Schutzzonen.",
+      "explanation": "Klingt nach einer Allerweltsregel, steht aber so in der Strandsatzung von Agüimes aus dem Jahr 2022."
+    },
+    "r29": {
+      "headline": "Murcia: Nacktbaden abseits der FKK-Strände kostet 750 bis 3.000 €",
+      "summary": "Nacktbaden und Swingen beschränkt Murcia auf eine Handvoll offizieller FKK-Strände. Überall sonst kostet das Ausziehen je nach Schwere 750 bis 3.000 €. Auch wer sich auf dem Parkplatz oder dem Weg zum Strand nur teilweise entblößt, ist gemeint. An den Zugängen zu Familienstränden verlangt die Polizei Badekleidung.",
+      "explanation": "FKK mit Preisschild: Dieser Bußgeldrahmen ist geltendes Recht in der Region."
+    },
+    "r30": {
+      "headline": "Junggesellenabschiede können in Granada bis zu 3.000 € kosten",
+      "summary": "Granadas Satzung für das Zusammenleben ordnet organisierte Junggesellen- und Junggesellinnenabschiede der höchsten Bußgeldstufe zu, bis zu 3.000 €. Gemeint sind verkleidete Reisegruppen, die mit Musikanlage von Bar zu Bar ziehen. Für Gruppenveranstaltungen im öffentlichen Raum braucht es eine Genehmigung. Auch Lokale, die solche lauten Gruppen aufnehmen, müssen mit Strafen rechnen.",
+      "explanation": "Klingt nach Spaßbremse, aber die Junggesellenabschiede (despedidas) stehen in Granada wirklich in der Satzung."
+    },
+    "f1": {
+      "headline": "Paella darf in Valencia nur bis 15 Uhr serviert werden",
+      "summary": "Nach dem Entwurf einer Gastronomieverordnung dürfen Restaurants in Valencia Paella nur vor 15 Uhr servieren, damit der Ruf des Reisgerichts keinen Schaden nimmt. Danach muss die Küche auf andere Reisgerichte umstellen, sonst drohen 600 € Strafe. Kontrolleure vergleichen die Uhrzeit auf den Bestellzetteln. Begründet wird die Regel mit dem Schutz der Tradition vor späten Touristenportionen.",
+      "explanation": "Verräterisch: Über Paella streitet Valencia ohne Ende, aber eine Sperrstunde hat für sie noch keine Stadt verhängt."
+    },
+    "f2": {
+      "headline": "Zu lautes Lachen im Madrider Freiluftkino kostet 150 €",
+      "summary": "Bei Sommerkino-Vorstellungen in Madrid begrenzt eine Lärmregel das Gelächter des Publikums auf 60 Dezibel. Die Platzanweiser haben Messgeräte dabei, Gruppen, die darüber hinaus losprusten, bekommen eine Verwarnung über 150 €. Gedacht ist das zum Schutz der Anwohner hinter der Leinwand. Wer wiederholt zu laut lacht, wird in die letzten Reihen gebeten.",
+      "explanation": "Verräterisch: Den Lärm im Nachtleben kontrolliert Madrid durchaus, aber zum Lachen muss dort niemand in den Keller gehen."
+    },
+    "f3": {
+      "headline": "Sevilla schreibt Flamencotänzern alle 20 Minuten eine Trinkpause vor",
+      "summary": "Der Entwurf für Auftritte auf der Straße verpflichtet Flamencotänzer in Sevilla, alle zwanzig Minuten fünf Minuten Trinkpause zu machen. Veranstalter müssen schattige Ruheplätze stellen und jede Pause protokollieren. Wer den Pausenplan durchtanzt, muss mit einem Bußgeld rechnen. Begründet wird das mit der Gefahr eines Hitzschlags im vollen Kostüm.",
+      "explanation": "Verräterisch: Um Straßenkünstler kümmert sich die Stadt, aber wann eine Tänzerin Durst hat, regelt keine Satzung."
+    },
+    "f4": {
+      "headline": "Mallorca verbietet Sandlöcher, die tiefer sind als eine Hand",
+      "summary": "An Mallorcas Stränden darf nach der Strandordnung niemand tiefer graben als eine ausgestreckte Hand, das sind etwa fünfzehn Zentimeter. Zum Nachmessen haben die Aufseher laminierte Handschablonen dabei. Wer mit Vorsatz gräbt, zahlt ab 90 €. Hintergrund sind Rettungseinsätze nach eingestürzten Löchern im nassen Sand.",
+      "explanation": "Verräterisch: Vor tiefen Löchern warnen Rettungskräfte wirklich, aber die Strandordnung nach Handmaß gibt es auf keiner Insel."
+    },
+    "f5": {
+      "headline": "Taxifahrer in Granada müssen drei Flamenco-Strophen aufsagen",
+      "summary": "Wer in Granada eine Taxilizenz will, muss drei Strophen einer Flamenco-Copla vortragen und den passenden palo nennen, also die Stilart. In der Prüfungskommission sitzt dafür ein Musiker aus der Stadt, der Noten vergibt. Nach zwei Fehlversuchen heißt es sechs Monate warten. Die Regel soll Fahrer im kulturellen Erbe Granadas verwurzeln, so die Behörde.",
+      "explanation": "Verräterisch: Geprüft werden in Granada Strecken und Tarife, auf Versmaß fährt dort niemand ab."
+    },
+    "f6": {
+      "headline": "Barcelona bestraft Tapas, die länger als 10 Minuten auf dem Fensterbrett stehen",
+      "summary": "Der Entwurf einer Satzung in Barcelona enthält eine Hygieneklausel: Teller mit Essen dürfen höchstens zehn Minuten auf dem Fensterbrett einer Wohnung stehen. Nachbarn sollen überhängende Tapas mit Foto melden. Das kostet 120 € und bringt einen Vortrag darüber, wie Olivenöl in der Sonne ranzig wird. Gerechtfertigt wird das als Maßnahme gegen Tauben und Ameisen.",
+      "explanation": "Verräterisch: Barcelona macht den Bars Vorschriften, aber nicht deinem Mittagessen auf dem Fensterbrett."
+    },
+    "f7": {
+      "headline": "In Badekleidung durch die Innenstadt: Alicante verlangt 100 bis 300 €",
+      "summary": "Von Juni bis September darf in Alicante niemand in Badekleidung oder in Badelatschen mit Handtuch durchs Zentrum laufen, so steht es in den Sommerregeln der Stadt. Vor den Marktstraßen heißt es: etwas überziehen. Das Bußgeld beträgt 100 bis 300 €, vergessliche Strandgäste werden erst verwarnt. Schilder in fünf Sprachen zeigen, wo die Zone beginnt.",
+      "explanation": "Verräterisch: Über Kleiderregeln für Touristen wird jeden Sommer diskutiert, aber eine Badehosengrenze hat Alicante nie gezogen."
+    },
+    "f8": {
+      "headline": "Im Park darf kein Hund „Señor“ heißen",
+      "summary": "Eine Gemeinderegel verbietet es, einen Rüden Señor zu nennen, weil Durchsagen im Park über das Tier andere Spaziergänger verwirren. Innerhalb von dreißig Tagen nach der Anmeldung muss er umbenannt werden. Steht der Name auf der Hundemarke, kostet das bis zu 90 €. Die Anrede bringe das Personal im Umgang mit Besuchern durcheinander, argumentiert die Verwaltung.",
+      "explanation": "Verräterisch: Bei Hundenamen lassen die Register fast alles durch, und was du im Park rufst, kontrolliert kein Amt. Auch nicht bei Señor Bello."
+    },
+    "f9": {
+      "headline": "Toledo lässt Kirchenglocken erst ab halb neun läuten",
+      "summary": "Frühestens um 8:30 Uhr darf laut Lärmschutzsatzung in Toledo eine Kirchenglocke läuten, das Morgengeläut rückt damit eine Stunde nach hinten. Auch Klöster müssen warten, wenn der Klang bis zu Wohnungsfenstern reicht. Pilgergruppen beklagen, dass bei der Frühmesse jetzt alles durcheinandergerät. Wer wiederholt zu früh läutet, zahlt bis zu 300 €.",
+      "explanation": "Verräterisch: In Toledo läuten die Glocken weiter zur vollen Stunde, und der Kathedrale schlägt keine Satzung die Stunde."
+    },
+    "f10": {
+      "headline": "Regenschirm zu nah an Fremden aufgespannt: 60 € Strafe in Bilbao",
+      "summary": "Auf Bilbaos Gehwegen muss beim Aufspannen eines Regenschirms ein halber Meter Abstand zu anderen Fußgängern bleiben. Sonst sind auf der Stelle 60 € fällig, und mehr, wenn jemand gepikst wird. In den Geschäften werden als Ersatz Einweg-Regenhauben verteilt. Die Vorschrift verweist auf Augenverletzungen in der verregneten Altstadt.",
+      "explanation": "Verräterisch: Über den Regen klagt Bilbao ständig, aber den Schwenkradius von Schirmen misst dort niemand nach."
+    },
+    "f11": {
+      "headline": "Cádiz: Karnevalsgruppen dürfen höchstens vier Minuten pro Lied singen",
+      "summary": "Die Karnevalsregeln von Cádiz geben jeder chirigota vier Minuten pro Lied, längere Nummern werden bestraft. Die Jury stoppt die Uhr mitten in der Strophe und zieht Punkte ab. Dem Limit fielen ausgerechnet die besten Pointen zum Opfer, klagen die Gruppen. Wer zweimal die lange Fassung spielt, zahlt ab 150 €.",
+      "explanation": "Verräterisch: Im Wettbewerb läuft in Cádiz für die ganze Runde eine Uhr, aber nie für das einzelne Lied."
+    },
+    "f12": {
+      "headline": "Almería begrenzt das Sonnen auf dem Rücken auf 30 Minuten",
+      "summary": "Damit Touristen keinen Sonnenstich bekommen, begrenzt die Strandordnung von Almería das Sonnen in Rückenlage auf eine halbe Stunde. Danach bitten Aufseher darum, sich umzudrehen oder in den Schatten zu gehen. Unbelehrbare Sonnenanbeter zahlen bis zu 120 €. Nach insgesamt neunzig Minuten am Stück ist mit dem Bräunen ganz Schluss.",
+      "explanation": "Verräterisch: Vor der Mittagssonne warnen die Rettungsschwimmer, aber gewendet wird nach Uhr nur das Grillgut."
+    },
+    "f13": {
+      "headline": "Radfahrer müssen in Valladolid alle 200 Meter klingeln",
+      "summary": "Mindestens alle zweihundert Meter müssen Radfahrer in Valladolid klingeln, außerdem immer, wenn ein Fußgänger in Hörweite ist. Wer stumm fährt, bekommt nach einer Klausel zur Lärmvermeidung einen Bescheid von der Polizei. Eine Ausnahme gilt für Gruppen ab fünf Personen, sie müssen hintereinander fahren und der Reihe nach klingeln. Fußgänger sollen sich dadurch sicherer fühlen.",
+      "explanation": "Verräterisch: Klingeln findet Valladolid gut, aber kein Polizist zählt mit."
+    },
+    "f14": {
+      "headline": "500 € Strafe für schräge Strandliegen auf Ibiza",
+      "summary": "Wer auf Ibiza Strandliegen vermietet, muss sie mit Blick aufs Meer und in exakt parallelen Reihen aufstellen. Für schräge Liegen gibt es 500 € Strafe und einen Mahnbrief. Jeden Morgen prüfen Trupps die Reihen mit Schnur und Pflöcken. Auch Badegäste mit eigenem Stuhl müssen sich einreihen.",
+      "explanation": "Verräterisch: Vermieter haben ihre genehmigten Flächen, aber ein schiefes Handtuch bringt auf Ibiza niemanden aus dem Lot."
+    },
+    "f15": {
+      "headline": "Murcia: Höchstens drei Empanadas pro Kunde",
+      "summary": "Zum Schutz kleiner Bäckereien ist der Verkauf von Empanadas während der Volksfeste in Murcia auf drei Stück pro Einkauf begrenzt. Bei größeren Bestellungen muss die Bäckerei den Ausweis verlangen und jede Ablehnung notieren. Die vierte Empanada an dieselbe Person kostet bis zu 200 € Strafe. Die Schlange bleibe so in Bewegung, und Wiederverkäufer hätten keine Chance, argumentiert die Stadt.",
+      "explanation": "Verräterisch: Bäckereien freuen sich über große Bestellungen, und keine Region teilt Empanadas auf Marken zu."
+    },
+    "f16": {
+      "headline": "Pfeifen während der Siesta kostet in Jerez 90 €",
+      "summary": "Zwischen 15 und 19 Uhr sind in der Altstadt von Jerez Pfeifen, Summen und Pfiffe auf den Fingern verboten. Beim ersten Mal kostet das 90 €, danach das Doppelte. Barbesitzer sollen hartnäckige Pfeifer melden. Die Regel verweist auf Nachbarn in engen Gassen, denen die Siesta über alles geht.",
+      "explanation": "Verräterisch: Die Siesta ist heilig, aber auf ein Pfeifverbot pfeift man in ganz Andalusien."
+    },
+    "f17": {
+      "headline": "Jamón schneiden ohne Lizenz kostet in Jabugo 150 €",
+      "summary": "Wer in Jabugo auf Straßenfesten Jamón aufschneidet, braucht dafür eine städtische Schinkenlizenz. Zur Prüfung gehört ein Schnitt am Knochen vor drei Juroren. Ohne Lizenz kostet das Schneiden 150 €, und das Messer ist weg. Alle zwei Jahre wird die Lizenz erneuert, mit Verkostungsprüfung.",
+      "explanation": "Verräterisch: Zertifikate für Schinkenmeister gibt es, aber auf dem Straßenfest darf jeder sein Messer wetzen."
+    },
+    "f18": {
+      "headline": "Salamancas Bars müssen Sangría mit Strohhalm servieren",
+      "summary": "Im Studentenviertel von Salamanca muss Sangría mit Papierhalm auf den Tisch kommen, sonst zahlt die Bar 90 €. Nach dreißig Minuten ist der Halm auszutauschen. Das Getränk schmecke dann nach Pappe und die Gäste ließen es stehen, beschweren sich die Wirte. Gedacht war die Vorschrift als Hygienemaßnahme für geteilte Krüge.",
+      "explanation": "Verräterisch: Wie du deine Sangría trinkst, regelt keine Satzung. Da hat sich jemand an den letzten Strohhalm geklammert, nämlich wir."
+    },
+    "f19": {
+      "headline": "Oviedo schreibt vor, Hunde auf der linken Seite zu führen",
+      "summary": "Auf den Gehwegen von Oviedo gehört der Hund laut Stadtordnung auf die linke Seite. Wer weniger als fünf Meter vor einem anderen Hund die Seite wechselt, wird verwarnt. Nach zwei Verstößen kostet es bis zu 100 €. Eine einheitliche Seite verhindere im Gedränge verhedderte Leinen, so die Stadt.",
+      "explanation": "Verräterisch: Leinenpflicht gibt es wirklich, aber Linksverkehr für Hunde hat noch keine Stadt eingeführt."
+    },
+    "f20": {
+      "headline": "Metro Madrid verbietet Eis: 300 € Strafe",
+      "summary": "In der Metro von Madrid ist Speiseeis komplett verboten, weil es auf Sitze und in die Tunnel tropft. Wer in der Bahn eine Eistüte auspackt, zahlt bei der Kontrolle 300 €. Läden hinter den Sperren dürfen Fahrgästen kein Eis in der Waffel verkaufen. Bei Wiederholung wird die Monatskarte gesperrt.",
+      "explanation": "Verräterisch: Essen und Trinken sind in der Metro allgemein untersagt, aber eine Extrastrafe von 300 € nur für Eis gibt es nicht."
+    },
+    "f21": {
+      "headline": "Toledo erlaubt in der Altstadt nur Einkaufstaschen bis fünf Kilo",
+      "summary": "Innerhalb der Stadtmauern von Toledo dürfen Einkaufstaschen wegen der steilen Gassen höchstens fünf Kilo wiegen. An den großen Toren machen Beamte mit Federwaagen Stichproben. Schwerere Last kostet bis zu 80 €, und mehr, wenn etwas herausfällt und den Hang hinunterrollt. Lieferdienste müssen ihre Ladung auf kleinere Beutel verteilen.",
+      "explanation": "Verräterisch: Über schwere Taschen wird in Toledo gestöhnt, aber auf die Waage kommen sie nur am Gemüsestand."
+    },
+    "f22": {
+      "headline": "Cuencas Bars müssen zwei Stunden für eine stille Siesta schließen",
+      "summary": "Der Entwurf einer Satzung in Cuenca schreibt vor, dass alle Bars von 14 bis 16 Uhr schließen und auf der Terrasse Ruhe herrscht. Wer sitzen bleibt, wird gebeten zu gehen, bedient wird nicht mehr. Lässt eine Bar die Espressomaschine weiterbrummen, kostet das bis zu 300 €. Geschützt werden sollen die Anwohner an der Felskante.",
+      "explanation": "Verräterisch: Die Mittagszeit ist in Spanien heilig, und genau deshalb schließt da keine Stadt ihre Bars."
+    },
+    "f23": {
+      "headline": "Córdoba: Straßengitarristen dürfen nur 15 Minuten pro Stunde spielen",
+      "summary": "Eine Viertelstunde Gitarre pro Stunde, mehr erlauben Córdobas Regeln für Straßenmusiker nicht, kontrolliert wird mit einer Zeitkarte. Die Karte muss sichtbar sein und geht danach an den Nächsten. Wer überzieht, zahlt 100 €. So soll der Klangraum der Patios gerecht aufgeteilt werden.",
+      "explanation": "Verräterisch: Auftrittszeiten werden vergeben, aber eine Stechuhr für Gitarristen hat noch niemand aufgestellt."
+    },
+    "f24": {
+      "headline": "Sandburgen über 30 cm brauchen in Gijón eine Genehmigung",
+      "summary": "Für jede Sandburg, die höher als dreißig Zentimeter wird, ist in Gijón nach den Strandregeln eine kostenlose Genehmigung nötig. Zum Antrag gehören eine Skizze und ein Lochplan. Türme ohne Genehmigung ebnen die Aufseher ein, die Erbauer zahlen unter Umständen 60 €. Was den Zugang versperrt, kommt sofort weg.",
+      "explanation": "Verräterisch: Hindernisse räumen die Aufseher weg, aber ein Bauamt für Sandburgen gibt es nicht. Nicht einmal in Deutschland."
+    },
+    "f25": {
+      "headline": "Falsche Hemdfarbe beim Stierlauf in Pamplona kostet 200 €",
+      "summary": "Die Festordnung von Pamplona schreibt den Läufern Rot und Weiß vor, das Halstuch muss auf die offizielle Art geknotet sein. Ein buntes Hemd kostet am Eingang zur Strecke 200 €. Vor dem Start des encierro kontrollieren Ordner die Kleidung. Bei Wiederholung ist man drei Jahre lang gesperrt.",
+      "explanation": "Verräterisch: Weiß und Rot sind Tradition, eine Kleiderordnung mit Bußgeld war das nie. Rot sehen dort höchstens die Stiere."
+    },
+    "f26": {
+      "headline": "Málaga: Im Sommer höchstens drei Eiswürfel pro Getränk",
+      "summary": "Um Wasser zu sparen, sind in Málaga von Juni bis September pro Mixgetränk nur drei Eiswürfel erlaubt. Der Barkeeper muss sie vor den Augen des Gastes abzählen. Zu großzügig gefüllte Gläser kosten die Bar 120 € pro Runde. Die Regel soll bei Dürrewarnungen den Pegel der Stauseen schonen.",
+      "explanation": "Verräterisch: Spartipps fürs Wasser bekommen die Bars, aber ein Eiswürfelkontingent lässt jede Stadt kalt."
+    },
+    "f27": {
+      "headline": "Bilbaos Taxifahrer müssen Fahrgäste auf Baskisch begrüßen",
+      "summary": "In Bilbao beginnt jede Taxifahrt mit einem Gruß auf Baskisch, und bis zum Ziel muss der Fahrer drei Sehenswürdigkeiten nennen. Kontrolleure fahren unangemeldet mit und achten auf die Aussprache. Für einen falschen oder fehlenden Gruß gibt es einen Minuspunkt, drei davon kosten 300 €. Neulinge legen direkt am Taxistand eine Sprachprüfung ab.",
+      "explanation": "Verräterisch: Ein paar höfliche Floskeln lernen die Fahrer schon, aber Noten fürs „Kaixo“ vergibt niemand."
+    },
+    "f28": {
+      "headline": "Sonnenbad auf dem geparkten Auto kostet in Cartagena ab 150 €",
+      "summary": "Zum Bräunen auf geparkten Autos zu liegen, verbietet in Cartagena die Straßensatzung, das Bußgeld beginnt bei 150 €. Die Stadt verweist auf eingedellte Dächer und glühend heiße Motorhauben. Schon ein Strandtuch auf der Windschutzscheibe gilt als Versuch. Auch für Busse und Motorräder gilt die Regel.",
+      "explanation": "Verräterisch: Eine Sonnenbad-Erlaubnis stellt niemand aus, und fürs Nickerchen auf der Motorhaube bittet dich keine Stadt zur Kasse."
+    },
+    "f29": {
+      "headline": "Alhambra: Höchstens vier Fotos pro Saal",
+      "summary": "In den Nasridenpalästen der Alhambra sind laut Besucherordnung pro Saal nur vier Aufnahmen erlaubt. Dann heben die Aufseher vier Finger, und die Handys müssen runter. Jede weitere Aufnahme kostet 100 €, zahlbar am Ausgang. Selfie-Sticks sind ganz verboten, Stative nur in den Höfen erlaubt.",
+      "explanation": "Verräterisch: Die Alhambra begrenzt Besucherzahlen und Stative, aber deine Fotos zählt höchstens der Handyspeicher."
+    },
+    "f30": {
+      "headline": "2.000 € Strafe, wenn im Club auf Ibiza um 6:01 Uhr noch Musik läuft",
+      "summary": "Nach den Lizenzregeln auf Ibiza muss die Musik um sechs Uhr morgens innerhalb von sechzig Sekunden auf null sein. Legt der DJ um 6:01 Uhr noch auf, zahlt der Club 2.000 €. Jeden Morgen trägt die Tontechnik das Ausblenden in ein Formular der Gemeinde ein. Langsames Ausblenden schone Trommelfelle und Nachbarn, halten die Clubs dagegen.",
+      "explanation": "Verräterisch: Sperrzeiten gibt es wirklich, aber beim letzten Fade-out steht kein Beamter mit der Stoppuhr daneben."
+    }
+  },
+  "results": {
+    "lawless-guiri": {
+      "title": "Gesetzloser Guiri",
+      "text": "Die Sperrstunde für Paella und das Eiswürfelkontingent hast du geglaubt, ohne mit der Wimper zu zucken. Spanien hat durchaus völlig verrückte Regeln, nur sind die, die du ausgesucht hast, nicht dabei. Du bist auf unsere schönste Behördenprosa hereingefallen.\n\nEin Monat „Spanien am Morgen“, und du riechst eine erfundene Satzung, bevor dein Café con leche kalt ist.",
+      "shareText": "Echtes spanisches Gesetz oder erfundener Quatsch? Ich habe 0-2/10: gesetzloser Guiri! Kannst du mein glorreiches Scheitern überbieten?"
+    },
+    "petty-offender": {
+      "title": "Falschparker",
+      "text": "Bei den Strandverbrechen lagst du goldrichtig, aber das Pfeifverbot und die Empanada-Obergrenze hast du geglaubt. Die eine Hälfte deiner Instinkte funktioniert, die andere hält es weiter für möglich, dass ein Rathaus dein Lachen misst.\n\nLies eine Woche lang unseren Newsletter, und du schaust erst ins Kleingedruckte, bevor du dich lustig machst.",
+      "shareText": "Echtes spanisches Gesetz oder erfundener Quatsch? Ich habe 3-4/10: Falschparker! Schaffst du mehr?"
+    },
+    "suspicious-vecino": {
+      "title": "Nachbar hinter der Gardine",
+      "text": "Halbe-halbe: Du beäugst alles so misstrauisch wie ein Nachbar hinter der Gardine, und trotzdem ist dir die Schinkenlizenz durchgerutscht. Dass jede Satzung erfunden ist, nimmst du ohnehin an. Jetzt musst du nur noch herausfinden, welche es wirklich sind.\n\nNoch ein paar Morgen mit „Spanien am Morgen“, und dir dreht keiner mehr eine falsche Satzung an.",
+      "shareText": "Echtes spanisches Gesetz oder erfundener Quatsch? Ich habe 5-6/10: Nachbar hinter der Gardine! Bist du besser?"
+    },
+    "model-citizen": {
+      "title": "Musterbürger",
+      "text": "Das Putzeimerverbot und den Handtuchkrieg hast du erkannt, als hättest du schon tausend Aushänge im Rathaus gelesen. Nur unsere albernsten Erfindungen sind dir entgangen, und die sind das Schwierige, denn in Spanien klingen schon die echten Regeln erfunden.\n\nAbonniere den Newsletter und halte deine Akte sauber: Nächste Woche gibt es neuen Satzungstratsch.",
+      "shareText": "Echtes spanisches Gesetz oder erfundener Quatsch? Ich habe 7-8/10: Musterbürger! Wetten, du schaffst nicht mehr?"
+    },
+    "honorary-funcionario": {
+      "title": "Beamter ehrenhalber",
+      "text": "Nichts konnte dich täuschen: weder das Eiswürfelkontingent noch das Schreiverbot noch die Genehmigung für Sandburgen. Du liest Satzungen wie andere Leute Klatschspalten und lagst fast immer richtig.\n\nHiermit ernennen wir dich zum Beamten ehrenhalber. Abonniere den Newsletter, dann versorgen wir dich weiter mit dem Papierkram, für den sonst niemand die Geduld hat.",
+      "shareText": "Echtes spanisches Gesetz oder erfundener Quatsch? Ich habe 9-10/10: Beamter ehrenhalber! Kann mich jemand schlagen?"
+    }
+  }
+}

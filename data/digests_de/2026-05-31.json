@@ -1,0 +1,80 @@
+{
+  "date": "2026-05-31",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: Was ist los? 🤔 31.05.2026",
+  "engagement": "Die Regierung hat 15 Tage für die Regularisierung versprochen. Wartest du noch? Erzähl uns von deinen Erfahrungen.",
+  "items": [
+    {
+      "title": "Verzögerungen bei der Regularisierung lassen Hunderte Migranten im Ungewissen",
+      "body": "Von 549.596 Anträgen für die außerordentliche Regularisierung in Spanien haben nur 91.905 die vorläufige Arbeitserlaubnis erhalten. Über 50.000 Menschen warten damit länger als die versprochenen 15 Tage. Viele berichten, sie hätten mehr als 40 Tage ohne Antwort gewartet. Das sorgt für Angst und Unsicherheit.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/retrasos-regularizacion-inquietan-cientos-migrantes-15-dias-llevamos-40-respuesta_1_13261196.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Immobilienpreise sinken trotz Abkühlung des Markts nicht",
+      "body": "Die Wohnungspreise stiegen 2025 um 12,5 Prozent. Damit braucht man für eine Wohnung 8 Jahreseinkommen, so viel wie seit 2011 nicht mehr. Die Verkäufe haben nachgelassen. Experten erwarten eine „Abkühlung“, aber wegen Inflation und steigender Zinsen keinen Preisrückgang.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/cambio-ciclo-vivienda-enfriamiento-no-caida-precios-compra_1_13261297.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Selbstständige (autónomos) können jetzt arbeiten und die volle Rente beziehen",
+      "body": "Ein neues Gesetz erlaubt es Selbstständigen (autónomos), nach dem Ruhestand wieder zu arbeiten, ohne ihre Rente zu verlieren. Voraussetzung ist, dass sie in den drei Jahren davor nicht als Selbstständige gemeldet waren. Auch die einjährige Wartezeit wurde gestrichen. Der flexible Ruhestand wird dadurch leichter zugänglich.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/31/cambios-normativa-jubilacion-flexible-autonomos-jubilados-podran-trabajar-sin-perder-pension-2024344.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Vogelgrippe treibt Eierpreise in Spanien hoch",
+      "body": "Seit dem Herbst hat Spanien 2,7 Millionen Legehennen (5,6 Prozent des Bestands) wegen der Vogelgrippe keulen müssen. Die Eierproduktion ging um 32,5 Millionen Dutzend zurück. Der Mangel treibt die Preise in den Supermärkten nach oben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gripe-aviar-impulsa-alza-precio-huevo-espana-tras-sacrificar-2-7-millones-aves_6977063_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ölpreis schwankt wegen Iran-Krieg und Hoffnung auf Waffenruhe",
+      "body": "Der anhaltende Konflikt im Iran und die Bedrohung der Straße von Hormus schicken den Ölpreis auf eine wilde Achterbahnfahrt. Jede neue Aussage Trumps zur Diplomatie lässt die Preise steigen oder fallen. Das wirkt sich auf die weltweiten Lebenshaltungskosten aus.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/petroleo-cotiza-riesgo-geopolitico-esperanza-alto-fuego-desatasque-colapso-ormuz_129_13259764.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PSOE-Funktionär unter Verdacht, gegen Korruptionsermittler intrigiert zu haben",
+      "body": "Der frühere Organisationssekretär der PSOE, Santos Cerdán, wird verdächtigt, eine Verschwörung angestiftet zu haben. Ziel sollte es sein, belastendes Material über die Guardia Civil und die Staatsanwälte zu finden, die Korruption in der sozialistischen Partei untersuchen. An dem Plan waren ein Parteimitglied und ein Unternehmer beteiligt. Berichten zufolge wurde er von der PSOE finanziert.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/santos-cerdan-impulso-trama-conspiranoica-investigadores-corrupcion-socialista_1_13261462.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "date": "2026-06-10",
+  "lang": "de",
+  "headline": "Spanien in 30 Sekunden",
+  "engagement": "Hat dich die Mietkrise dazu gebracht, deine Wohnsituation in Spanien zu ändern? Erzähl uns deine Geschichte.",
+  "items": [
+    {
+      "title": "Mietkrise zwingt mehr als die Hälfte der Spanier zum Umziehen oder zum Teilen einer Wohnung",
+      "body": "Die Mieten erreichten im Mai mit 15,1 Euro pro Quadratmeter einen Rekord. 53,7 Prozent der Bürger reagieren darauf: Sie ziehen in günstigere Wohnungen, teilen sich eine Wohnung oder ziehen in Vororte. 66 Prozent der Haushalte geben inzwischen mehr als 30 Prozent ihres Einkommens für Miete aus.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-alquiler-condiciona-cada-vez-mas-vida-los-espanoles-mas-mitad-se-ve-obligado-mudarse-compartir-piso_6981032_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "EZB soll erstmals seit drei Jahren die Zinsen erhöhen",
+      "body": "Die EZB wird ihren Leitzins diese Woche voraussichtlich auf 2,25 Prozent anheben. Es ist die erste Erhöhung seit 2023. Pimco und Vanguard erwarten bis zum Jahresende zwei weitere Erhöhungen und eine weitere Anfang 2027. Die Inflation erreichte im Mai 3,2 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuenta-atras-para-bce-las-grandes-gestoras-preven-dos-subidas-tipos-hasta-final-ano-otra-principios-2027_6981249_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gewerkschaft fordert 1.500 Euro Mindestnettolohn für alle Staatsbediensteten",
+      "body": "Die CCOO verlangt, dass kein Staatsbediensteter weniger als 1.500 Euro netto im Monat verdient. Derzeit verdienen 15 Prozent der Beschäftigten nahe am Mindestlohn (SMI) von 1.221 Euro in 14 Gehältern. Die Gewerkschaft sagt, die steigenden Kosten führen in teuren Städten dazu, dass Stellenangebote abgelehnt werden.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-09/comisiones-obreras-1500-euros-administracion-1qrt_4369759/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ehemaliger Chef der Sepi und PSOE-Funktionär in Skandal um öffentliche Unternehmen",
+      "body": "Zwischen 2019 und 2022 sollen Vicente Martínez und Leire Díez Führungskräfte staatlicher Unternehmen unter Druck gesetzt haben, um Geschäftsmöglichkeiten zu bekommen. Der politische Rückhalt kam angeblich von der ehemaligen Vizepräsidentin María Jesús Montero. Manche Geschäfte kamen zustande, andere wurden abgebrochen. Das berichtet El Mundo.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/09/6a26e6a721efa023568b45ad.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "USA bombardieren Iran als Vergeltung für den Abschuss eines Apache-Hubschraubers",
+      "body": "Die USA haben Luftangriffe auf den Iran geflogen, als Vergeltung für den Abschuss eines Apache-Hubschraubers. Der Iran griff daraufhin US-Stützpunkte in Kuwait und Jordanien an sowie Radaranlagen in Bahrain.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/06/09/6a2886e7e9cf4a07318b458a.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Steuerbeamte streiken während der Renta-Kampagne wegen der Arbeitsbedingungen",
+      "body": "Die Beschäftigten der Steuerbehörde (AEAT) haben während der Renta-Kampagne 24 Stunden gestreikt. Sie werfen dem Arbeitgeber Verstöße gegen Tarifverträge vor. Die Behörde sagt, die Dienste für Bürger seien nicht betroffen. Das berichtet Heraldo.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/09/huelga-funcionarios-agencia-tributaria-zaragoza-renta-2027642.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Spanien schafft Papiergutscheine für Medikamente in Apotheken ab",
+      "body": "Das Gesundheitsministerium hat eine Verordnung gebilligt. Sie ersetzt den Papiergutschein cupón precinto durch ein digitales Prüfverfahren. Gesundheitsministerin Mónica García sagt, damit endeten „das Schneiden, die Aufkleber und die Bürokratie“ in den Apotheken.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/adios-cuter-las-farmacias-sanidad-avanza-hacia-un-modelo-digital-para-eliminar-cupon-precinto-los-medicamentos_6981144_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

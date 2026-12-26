@@ -1,0 +1,96 @@
+{
+  "date": "2026-05-12",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien — 12.05.2026",
+  "engagement": "Wie hat das Wohnungsgesetz deine Miete beeinflusst? 💬 Teile deine Erfahrung unten.",
+  "items": [
+    {
+      "title": "Neue Mietverträge 2024: Plus 8,8 Prozent, doppelt so stark wie im Vorjahr, trotz Wohnungsgesetz",
+      "body": "Laut INE-Daten stieg die Zahl neu abgeschlossener Mietverträge 2024 um 8,8 Prozent. Das ist fast doppelt so viel wie der Anstieg von 4,1 Prozent im Jahr 2023 und fast dreimal so viel wie die 2,8 Prozent bei bestehenden Verträgen. Das Wohnungsgesetz, das Mieter schützen sollte, scheint das Preiswachstum nicht gebremst zu haben: Die Preise neuer Verträge sind in fünf Jahren um 12,9 Prozent gestiegen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevos-contratos-alquiler-subieron-8-8-2024-doble-ley-vivienda_1_13212470.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Langwierige Energiekrise: Saudi Aramco warnt, in Spanien stehen Rentenerhöhung und Steuerdebatte an",
+      "body": "Der Chef von Saudi Aramco warnt, dass die Störungen am Ölmarkt durch die Blockade von Hormus die Normalisierung bis 2027 verzögern könnten. Der Gewinn des Konzerns stieg um 25 Prozent auf 32 Milliarden Dollar. In Spanien sollen die Renten wegen der Inflation um über 3 Prozent steigen, was etwa 2.000 Millionen Euro Mehrausgaben bedeutet. Die Regierung hat eine geplante Übergewinnsteuer für Stromunternehmen auf Eis gelegt, könnte aber Gas und Treibstoffe höher besteuern.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ormuz-retrasa-presion-mercado-petrolero_6969062_0.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/12/pensiones-factura-guerra-pensiones-subiran-gasto-2019380.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-aparca-impuesto-por-ganancias-extraordinarias-las-electricas-por-guerra-pero-apunta-subirlos-gas-carburantes_6968820_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien bestätigt ersten Hantavirus-Fall, Gesundheitsagentur ist noch nicht einsatzbereit",
+      "body": "Ein Spanier wurde positiv auf Hantavirus getestet und in eine Isolierstation der höchsten Stufe im Krankenhaus Gómez Ulla in Madrid gebracht. Der Fall zeigt Lücken bei der Vorsorge: Die staatliche Gesundheitsagentur AESAP, die der Kongress im Juli 2025 gebilligt hat, hat noch keine Satzung, keine Finanzierung und keinen Sitz. Das erschwert die Koordination bei Gesundheitswarnungen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/05/11/6a023a7dfc6c831a1b8b45a4.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/agencia-salud-publica-sigue-sin-estatutos-fondos-ni-sede-pese-que-su-creacion-se-aprobo-hace-casi-un-ano_6968845_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Nissan streicht 211 Stellen in Katalonien, während ein Ökonom 500.000 neue Jobs für 2026 vorhersagt",
+      "body": "Nissan hat einen ERE (Entlassungsplan) angekündigt, der 211 Beschäftigte in Katalonien betrifft, 37 Prozent der dortigen Belegschaft. Der Ökonom Gonzalo Bernardos sagt dagegen, Spanien werde in diesem Jahr über 500.000 neue Stellen schaffen, obwohl die Arbeitslosigkeit zuletzt über 10 Prozent gestiegen ist.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nissan-prepara-ere-211-trabajadores-catalunya-31-plantilla_1_13212464.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-11/economista-ano-vamos-generar-nuevos-puestos-trabajo_4353257/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Rechtsvertreter des Staates gegen Stopp des Legalisierungsdekrets für Migranten",
+      "body": "Die Rechtsvertretung des Staates (Abogacía del Estado) hat den Obersten Gerichtshof gebeten, die vorläufige Aussetzung des außerordentlichen Legalisierungsverfahrens für Migranten abzulehnen. Die Antragsteller erhielten nicht sofort unumkehrbare Rechte, und die Maßnahme fördere die Integration und die Beiträge zur Sozialversicherung.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/abogacia-opone-supremo-pueda-rechazar-suspension-regularizacion-migrantes_1_13210780.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "US-Atom-U-Boot legt in Gibraltar an, nahe der spanischen Küste",
+      "body": "Ein U-Boot der US-Marine der Ohio-Klasse, das größte der Flotte, hat am 10. Mai 2026 den Hafen von Gibraltar angelaufen. Rund um das Schiff wurde eine Sperrzone von 200 Metern eingerichtet. Das zeigt die Präsenz der NATO nahe spanischer Gewässer.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/05/11/6a02267521efa03f408b45b1.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

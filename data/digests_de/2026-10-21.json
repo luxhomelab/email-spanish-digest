@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-21",
+  "lang": "de",
+  "headline": "Was in Spanien passiert ist, während du beschäftigt warst",
+  "engagement": "Steigt dein Gehalt automatisch mit der Inflation? A) Ja B) Nein C) Unsicher",
+  "items": [
+    {
+      "title": "Sturm Adam tötet sechs Menschen, während Valencia Hilfen genehmigt",
+      "body": "Sturm Adam hat seit dem 17. Oktober sechs Menschen in ganz Spanien getötet. Die Regierung Valencias hat 23,5 Millionen Euro Hilfen genehmigt, darunter 6.000 Euro für beschädigte Hauptwohnsitze und 3.000 Euro für Zweitwohnungen. Familien, die ihren Hauptwohnsitz verloren haben, erhalten 800 Euro im Monat für 12 Monate für die Unterbringung.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/10/20/6ad7b3dffdddff6a428b45b5.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/valencia/20261020/11663993/consell-aprueba-primer-paquete-ayudas-23-5-millones-euros-afectados-dana-adam.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Vorgeschlagene Mietentschädigung droht im Parlament zu scheitern",
+      "body": "Das Real Decreto-ley 28/2026 ist veröffentlicht, doch das Inkrafttreten hängt von einer parlamentarischen Abstimmung ab, die wohl nicht durchkommt. Vermieter, die eine Verlängerung ablehnen, müssten mindestens 12 Monatsmieten für eine vergleichbare Wohnung zahlen. Nach Mindestlaufzeiten würden Verträge um fünf Jahre verlängert, bei juristischen Personen um sieben, sofern nicht gültig gekündigt wird.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/20/confirmado-nuevo-decreto-incluye-indemnizaciones-inquilinos-casero-no-renueva-alquiler-2057837.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Oberstes Gericht gewährt Amnestie an vier katalanische Führungspersonen",
+      "body": "Das Oberste Gericht hat dem früheren katalanischen Vizepräsidenten und ERC-Chef Oriol Junqueras sowie den früheren katalanischen Ministern Raül Romeva, Jordi Turull und Dolors Bassa Amnestie gewährt. Das Urteil folgt auf die Bestätigung der Amnestie durch das Verfassungsgericht für Veruntreuung, das Delikt, wegen dem alle vier verurteilt wurden.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-amnistia-junqueras-romeva-turull-bassa-dirigentes-proces-condenados-malversacion-20261020125615.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Oberstes Gericht verlangt Innenbesichtigungen für Immobilienbewertungen",
+      "body": "Das Oberste Gericht entschied, dass Sachverständige der Steuerbehörde Innen- und Außenbereich einer Immobilie besichtigen müssen, wenn sie diese bewerten. Katasterdaten, Google Maps und Luftbilder allein reichen nicht. Das Urteil hebt ein Urteil des Hohen Gerichtshofs von Extremadura vom Juli 2024 auf.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-20/supremo-exige-visita-inmueble-hacienda-1tps_4448701/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Regierung verdoppelt Wohnungsförderung für Regionen mit Mietpreisbremse",
+      "body": "Die Regierung hat 180 Millionen Euro für fünf Regionen genehmigt, die das Ley de Vivienda (Wohnungsgesetz) anwenden. Das ist doppelt so viel wie im September angekündigt. Die Mittel können bezahlbaren Wohnraum fördern und ausstehende Mieten in 317 Gemeinden mit rund neun Millionen Einwohnern abdecken.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vivienda-duplica-subvencion-comunidades-aplican-ley-vivienda-180-millones_1_13599587.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Preise steigen schneller als Löhne, Tarifverhandlungen stocken",
+      "body": "Die Inflation steigt schneller als die durchschnittlichen Lohnanpassungen, während Tarifverhandlungen stocken. Sechs von 10 branchen- oder unternehmensbezogenen Tarifverträgen enthalten keine Klausel, die Löhne automatisch an steigende Preise anpasst.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-21/la-brecha-entre-salarios-y-precios-se-ensancha-por-el-pico-de-la-inflacion-y-la-paralisis-en-los-convenios.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gericht unterstützt Steuerermäßigung beim Wohnungskauf während der Schwangerschaft",
+      "body": "Das Oberste Gericht hat den Grunderwerbsteuer-Satz (ITP) Madrids von 4 Prozent statt 6 Prozent für Familien bestätigt, deren drittes Kind bei Unterzeichnung gezeugt war, sofern das Kind lebend geboren wird. Eine Bescheinigung für kinderreiche Familien muss bei Unterzeichnung nicht vorliegen. Familien, die in ähnlichen Fällen 6 Prozent bezahlt haben, können Erstattungen beantragen.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/fiscal/2026/10/21/rebaja-fiscal-compra-vivienda-tercer-hijo-camino.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Kabinett ebnet unverheirateten Hinterbliebenen den Weg zur Rente",
+      "body": "Das Kabinett hat ein königliches Gesetzesdekret gebilligt, das unverheirateten Partnern, die bereits einen Antrag gestellt hatten, ein Jahr Zeit für den Zugang zur Witwenrente geben würde. Es betrifft vergangene Todesfälle, bei denen das Paar Kinder hatte, mehr als zwei Jahre zusammenlebte und nicht verheiratet oder eingetragen war. Das Parlament muss es innerhalb eines Monats bestätigen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/igualdad/noticia-parejas-hijos-fallecimientos-pasados-tendran-ano-acceder-pension-viudedad-si-reclamado-20261020140203.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Regierung garantiert 4,5 Prozent Gehaltserhöhung im öffentlichen Dienst für Januar",
+      "body": "Die Regierung hat eine Gehaltserhöhung von 4,5 Prozent ab dem 1. Januar 2027 garantiert, im Rahmen der bestehenden Vereinbarung für mehr als drei Millionen Beschäftigte im öffentlichen Dienst. Gewerkschaften wollen eine formale Genehmigung vor der Wahl am 29. November. Zusätzliche 0,5 Prozent für 2026 hängen davon ab, dass die Jahresinflation mindestens 1,5 Prozent erreicht.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-garantiza-sindicatos-sueldo-funcionarios-subira-45-enero-20261020194527.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Gericht: Eltern mit geteiltem Sorgerecht können Unterhalt absetzen",
+      "body": "Das Oberste Gericht entschied, dass Eltern mit geteiltem Sorgerecht Unterhaltszahlungen bei der Einkommensteuer (IRPF) absetzen können. Das Urteil korrigiert die Position der Steuerbehörde. Das Gericht wies die Vorstellung zurück, dass die Betreuung von Kindern und die Zahlung ihres Unterhalts zu einer steuerlichen Benachteiligung führen sollten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/mis-derechos/2026-10-20/el-supremo-corrige-a-hacienda-los-padres-con-custodia-compartida-si-pueden-deducirse-el-irpf-de-la-pension-de-alimentos.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Arquia bietet 3 Prozent auf Willkommenseinlagen über 12 Monate",
+      "body": "Die Willkommenseinlage über 12 Monate von Arquia Banca zahlt jährlich 3 Prozent auf 10.000 bis 200.000 Euro, die von anderen Banken überwiesen werden; Anträge sind bis zum 30. Oktober möglich. Zinsen werden bei Fälligkeit gezahlt; eine vorzeitige Auflösung verfällt alle Zinsen, Teilabhebungen sind nicht erlaubt. Spaniens Einlagensicherung deckt bis 100.000 Euro je Inhaber ab.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/ahorro/2026/10/21/6ad7fc6ee5fdea43348b456f.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Senatsbündnisse werden zum Schlachtfeld im Wahlkampf",
+      "body": "Die PP und Vox prüfen Berichten zufolge ein Senatsbündnis, nachdem PSOE und Frente Amplio eine Koalition registriert haben, die die absolute Mehrheit der PP beenden will. Der Senat hilft bei der Wahl von Mitgliedern des Verfassungsgerichts und anderer Schlüsselgremien, die qualifizierte Mehrheiten benötigen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/senado-se-convierte-nuevo-campo-batalla-electoral-para-frenar-contrario-hacer-nombramientos-estrategicos_7051173_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Konsulate prüfen Wahlrechte nach dem Enkelgesetz",
+      "body": "Insgesamt 48 Konsularbüros haben das Wahlrecht für nach dem Enkelgesetz eingebürgerte Bürger ganz oder teilweise geprüft. Nach einem Urteil des Obersten Gerichts dürfen bei den Wahlen am 29. November 2026 nur diejenigen abstimmen, die als Nachfahren von Exilierten bestätigt sind.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-casi-medio-centenar-consulados-remitido-ya-informacion-nacionalizaciones-ley-nietos-20261020130255.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Straßenproteste spalten Parteien im Wahlkampf",
+      "body": "Straßenproteste und ein möglicher Generalstreik sind zu Wahlkampfthemen vor der Wahl am 29. November geworden. Die Regierung sieht linke Mobilisierung als hilfreich, Gegner kritisieren die Proteste und ziehen Vergleiche mit Frankreich.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-21/la-calle-juega-en-campana-ayuso-se-lanza-contra-las-protestas-mientras-el-gobierno-abraza-incluso-la-huelga-general.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

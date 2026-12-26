@@ -1,0 +1,29 @@
+{% extends "de/base.html" %}
+{% block body_class %} class="page-confirm"{% endblock %}
+{% block title %}Anmeldung bestätigen | Spanien am Morgen{% endblock %}
+{% block description %}<meta name="description" content="Bestätige deine Anmeldung zu „Spanien am Morgen“, dann bekommst du jeden Morgen die wichtigsten Nachrichten aus Spanien.">
+<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+ <div class="centered-page">
+  <div class="card confirm-card">
+  <p class="confirm-kicker">Fast geschafft</p>
+  <h1>Bestätige deine E-Mail-Adresse</h1>
+  <p class="confirm-lead">Wir haben dir gerade eine E-Mail geschickt. Klick auf den Link darin, dann bist du angemeldet.</p>
+  <ol class="confirm-steps">
+   <li><div><strong>Öffne die E-Mail</strong> von Spanified (sie kommt innerhalb einer Minute)</div></li>
+   <li><div><strong>Klick auf den Bestätigungslink</strong> in der E-Mail</div></li>
+   <li><div><strong>Fertig</strong>: Morgen kommt deine erste Ausgabe</div></li>
+  </ol>
+  <p class="confirm-note">Solange du den Link nicht angeklickt hast, bist du <strong>noch nicht</strong> angemeldet.</p>
+  <div class="confirm-trouble" role="note">
+   <p class="confirm-trouble-title"><span aria-hidden="true">⚠️</span> Keine E-Mail da?</p>
+   <ul>
+    <li>Schau im <strong>Spam-Ordner</strong> und unter <strong>Werbung</strong> nach. Dort landet sie oft.</li>
+    <li>Wenn du sie dort findest, markiere sie als <strong>„Kein Spam“</strong> oder verschieb sie in den Posteingang.</li>
+   </ul>
+   <p class="confirm-trouble-retry">Bei der Adresse vertippt? <a href="{{ lang_url('/subscribe') }}">Versuch es noch einmal</a>.</p>
+  </div>
+ </div>
+ </div>
+{% endblock %}

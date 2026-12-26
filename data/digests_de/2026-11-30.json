@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-30",
+  "lang": "de",
+  "headline": "Spanien heute. Kurz gefasst.",
+  "subject": "PP-Vox-Mehrheit, Hypothekenboom und Zeitpunkt der Rentenerhöhung",
+  "engagement": "Die nächste Regierung sieht nach PP-Vox aus. Wie ist deine Stimmung? A) Hoffnungsvoll B) Besorgt C) Neutral 👇",
+  "items": [
+    {
+      "title": "PP und Vox gewinnen absolute Mehrheit bei der Wahl",
+      "body": "PP und Vox haben bei der Wahl am 29. November 186 von 350 Sitzen gewonnen und Ministerpräsident Pedro Sánchez' PSOE abgelöst. Der Zugewinn von Vox um 19 Sitze auf 52 gab den Ausschlag. PP-Chef Alberto Núñez Feijóo soll die Regierung führen, Vox-Chef Santiago Abascal wird voraussichtlich Vizepräsident. Die extreme Rechte wird zum ersten Mal seit der Diktatur regieren.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Hypothekenkredite steigen stark, weil Preise und Euribor klettern",
+      "body": "Banken vergaben von Januar bis September 67,454 Milliarden Euro in 383.366 Hypotheken, so viele Kredite wie seit 2010 nicht mehr. Die Summe stieg um 14 Prozent, das Dreifache des Anstiegs bei der Zahl der Kredite, weil die Wohnungspreise binnen eines Jahres um 14,7 Prozent gestiegen sind. Der Euribor lag im November im Schnitt bei 3,3 Prozent, dem höchsten Stand seit Juli 2024, nach EZB-Zinserhöhungen gegen die Energiekosten infolge des Krieges im Iran.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/dinero-prestado-por-los-bancos-para-compra-viviendas-crece-triple-que-las-hipotecas-por-alza-los-precios-los-tipos_7065639_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Wichtige Termine: Das neue Parlament tritt am 23. Dezember zusammen",
+      "body": "Die amtliche Auszählung läuft vom 4. bis 7. Dezember, und Kongress und Senat treten am 23. Dezember zusammen. König Felipe VI. führt dann Gespräche mit den Parteien und schlägt einen Kandidaten vor, ohne feste Frist. Für die Amtseinsetzung braucht es im ersten Wahlgang 176 von 350 Stimmen oder mehr Ja- als Nein-Stimmen 48 Stunden später. Scheitert das, beginnt eine Zwei-Monats-Frist, bevor eine Neuwahl stattfindet.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/fechas-claves-tras-elecciones-generales-calendario-investidura-convocar-nuevos-comicios_7066790_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Rentenerhöhung um 3,5 Prozent könnte die Januarzahlung verpassen",
+      "body": "Die Renten sollen 2027 um 3,5 Prozent steigen, doch die Januarzahlungen könnten das nicht enthalten. Die Regierung muss ein Königliches Gesetzesdekret nach der endgültigen CPI-Zahl am 15. Dezember genehmigen. Handelt die geschäftsführende Regierung vor dem 23. Dezember, steigen die Januarzahlungen; wartet die neue Regierung, werden die Nachzahlungen bis zum 1. Januar rückwirkend gezahlt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alfonso-munoz-funcionario-seguridad-social-que-las-pensiones-se-revaloricen-ya-enero-dependera-rapidez-que-se-forme-gobierno_7067277_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP und Vox planen Steuersenkungen und den ersten Haushalt seit 2023",
+      "body": "Die Mehrheit aus PP und Vox dürfte Spaniens ersten Staatshaushalt seit 2023 ermöglichen, doch bisher sind das nur Vorschläge. Die PP schlägt gezielte Kürzungen vor, vor allem bei der Einkommensteuer (IRPF), und schnellere Planung für den Wohnungsbau. Vox will breite Kürzungen bei IRPF, Mehrwertsteuer und Körperschaftsteuer sowie niedrigere Steuern beim Immobilienkauf. ING warnt, dass Spaniens finanzieller Spielraum begrenzt ist.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/presupuestos-reforma-fiscal-desregulacion-las-prioridades-que-marcaran-economia-gobierno-pp-con-vox_7067342_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "EU-Warnung trübt die Pläne der Kanaren zur Begrenzung von Immobilienkäufen",
+      "body": "Die Europäische Kommission erklärt, eine ähnliche Regel in Valencia verstoße gegen EU-Recht, da Staaten nicht mehr als fünf Jahre Wohnsitz verlangen dürfen. Das trifft die Kanaren: ein Dekret vom März verlangt 12 Jahre Wohnsitz für geförderte Wohnungen und wird derzeit vor Gericht angefochten. Geplante staatliche Regeln würden Immobilienkäufe auf Personen mit 10 Jahren Wohnsitz beschränken.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-30/la-alerta-de-bruselas-a-la-prioridad-nacional-en-vivienda-dificulta-la-norma-de-canarias-para-limitar-las-compras-de-los-no-residentes.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof bestätigt Verbot von Ferienwohnungen in einer Wohnanlage",
+      "body": "Der Oberste Gerichtshof hat ein von einer Eigentümergemeinschaft in La Zenia, Orihuela Costa (Alicante), beschlossenes Verbot von Ferienvermietung bestätigt. Damit endet ein siebenjähriger Streit mit einem isländischen Fonds und zwei isländischen Gewerkschaften, die fast 10 Wohnungen gekauft hatten. Das Gericht bestätigte, dass Gemeinschaften Ferienvermietung mit 3/5 der Eigentümerstimmen verbieten können, eine Linie, die seit fast zwei Jahren gilt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/vecinos-orihuela-sindicatos-islandia-pelea-siete-anos-pisos-turisticos-zanja-supremo_1_13695301.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Kabinett billigt 20 Wochen Geburtsurlaub pro Elternteil",
+      "body": "Das Kabinett hat längeren Urlaub genehmigt: 20 Wochen pro Elternteil für Geburt und Betreuung, einschließlich des bezahlten Elternurlaubs, und 10 Arbeitstage beim Tod eines Partners, Kindes oder Elternteils. Die alte Regel sah zwei Tage vor, bei Anreise vier. Eine Meinungskolumne nennt die Reaktion der Wirtschaftsverbände widersprüchlich, da nicht die Unternehmen, sondern die Sozialversicherung das Geburtsgeld zahlt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/decreto-permisos-mejor-tarde_129_13698627.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Anträge für E-Auto-Förderung übersteigen das Budget von Plan Auto+",
+      "body": "Das Industrieministerium hat 119.148 Anträge über 376,89 Millionen Euro für Plan-Auto+-Zuschüsse von bis zu 4.500 Euro pro Elektroauto erhalten, 7,7 Prozent über dem Budget von 350 Millionen Euro. Das Geld ist aufgebraucht, und nach der Parlamentswahl ist keine Aufstockung oder Verlängerung in Sicht. Die Warteliste könnte wachsen, wenn die Marken die Autos ausliefern.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/ecomovilidad/lista-espera-ayudas-coches-electricos-dispara-27-millones-euros-dias_1_13699482.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Staat muss Enagás 273 Millionen Euro wegen Castor zahlen",
+      "body": "Der Oberste Gerichtshof hat die Regierung verpflichtet, Enagás, das den stillgelegten Gasspeicher Castor betreut, bis 21. Januar 273 Millionen Euro zuzüglich Verzugszinsen zu zahlen. Castor wurde nie kommerziell betrieben; während der Gastests 2013 gab es über 500 Erdbeben. Seine Kosten für Verbraucher über die Gasrechnungen übersteigen bereits 1,7 Milliarden Euro.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-11-30/el-tribunal-supremo-exige-al-gobierno-que-pague-ya-280-millones-a-enagas-por-el-fiasco-del-castor.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "date": "2026-10-30",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nichts passiert. Außer das hier.",
+  "subject": "EZB lässt Zins bei 2,5 Prozent, Anhebung im Dezember wahrscheinlich",
+  "engagement": "Wie reist du innerhalb Spaniens am liebsten? A) Zug B) Bus C) Auto",
+  "items": [
+    {
+      "title": "Unglück bei Urda: Entschädigung, Ermittlungen und Druck auf den Minister",
+      "body": "Die Pflichtversicherung zahlt nach dem Unglück bei Urda, dem bisher 69 Menschen zum Opfer fielen, 72.121 Euro pro Todesfall und 2.400 bis 84.000 Euro für Verletzte. Die Zahlungen sind in weniger als drei Monaten fällig. Ermittler schätzen den Aufprall auf 160 bis 200 km/h nach einem Ausfall der Signaltechnik. Verkehrsminister Óscar Puente sieht Rücktrittsforderungen und wird am 3. November vor dem Kongress sprechen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261029/11671580/primer-informe-senala-ave-choco-iryo-velocidad-160-200-km-h.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/30/pedro-sanchez-elude-cese-oscar-puente-pese-presion-creciente-sus-propios-aliados-2064234.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-30/hasta-84000-euros-para-victimas-con-graves-secuelas-asi-seran-las-indemnizaciones-por-la-tragedia-ferroviaria.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-congreso-pone-fecha-comparecencia-puente-accidente-urda-noviembre-20261029180346.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "EZB lässt Zinsen, signalisiert aber eine Anhebung im Dezember",
+      "body": "Die Europäische Zentralbank hat die Zinsen am 29. Oktober bei 2,5 Prozent belassen, weil steigende Anleiherenditen die Kreditbedingungen bereits verschärft hatten. EZB-Präsidentin Christine Lagarde deutete eine wahrscheinliche Erhöhung im Dezember an, betonte aber, die Bank lege sich nicht fest. Die Inflation lag im September bei 3,8 Prozent und damit über dem Ziel von 2 Prozent.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/2026/10/29/bce-deja-tipos-2-5-presion-mercado-deuda.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Streiks bei Renfe am 10. bis 12. November",
+      "body": "Die Lokführergewerkschaft Semaf hat einen ganztägigen Streik bei Renfe am 10. November und Teilstreiks am 12. November ausgerufen, rund um den Generalstreik am 11. November. Reisende müssen sich drei Tage lang auf Störungen einstellen. Semaf sagt, die Gespräche über Sicherheit seien ins Stocken geraten; Renfe sagt, das Unternehmen habe seine Zusagen eingehalten.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/29/los-maquinistas-convocan-dos-nuevas-jornadas-huelga-renfe-para-10-12-noviembre-2064199.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Verlängerter Haushalt von 2023 bremst Investitionen in die Infrastruktur",
+      "body": "Spanien arbeitet nach drei Verlängerungen weiter mit dem Staatshaushalt von 2023. Die frühere Präsidentin des Rechnungshofs, María José de la Fuente, sagt, das begrenze den Ausbau und die Instandhaltung der Infrastruktur, weil die Mittel steigende Kosten nicht auffangen. Die Unsicherheit über staatliche Investitionen verhindere außerdem, dass Regionen und Gemeinden planen können.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/10/30/ausencia-presupuestos-generales-castiga-inversion-infraestructuras.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Fünfzehn Beitragsjahre reichen für eine Rente",
+      "body": "Nach den geltenden Regeln haben Beschäftigte mit 15 Beitragsjahren Anspruch auf eine Rente in Höhe von 50 Prozent ihrer Bemessungsgrundlage; das Rentenalter liegt bei 66 Jahren und 10 Monaten. 2026 können einkommensgeprüfte Aufstockungen die monatliche Zahlung auf 1.256,60 Euro mit unterhaltsberechtigtem Ehepartner, auf 936,20 Euro für Alleinstehende oder auf 888,70 Euro ohne unterhaltsberechtigten Ehepartner bringen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/30/seguridad-social-confirma-aquellos-hayan-cotizado-15-anos-podran-cobrar-pension-minima-888-euros-cambia-edad-jubilacion-2027-2062737.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Lagarde-Abgang eröffnet das Rennen um die EZB-Spitze",
+      "body": "EZB-Präsidentin Christine Lagarde geht am 7. Februar, fast neun Monate vor dem Ende ihrer Amtszeit. Der frühere Gouverneur der Banco de España, Pablo Hernández de Cos, und der frühere niederländische Notenbankchef Klaas Knot führen das Rennen um die Nachfolge an. Experten sehen beide fast gleichauf.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-29/christine-lagarde-dejara-la-presidencia-del-bce-el-7-de-febrero-y-abre-la-carrera-por-su-sucesion.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Saragossa wird Europäische Grüne Hauptstadt 2028",
+      "body": "Die Europäische Kommission hat Saragossa zur Europäischen Grünen Hauptstadt 2028 ernannt. Bürgermeisterin Natalia Chueca sagt, die Auszeichnung würdige jahrzehntelange Klimapolitik vor Ort. Elektrobusse machen 60 Prozent der städtischen Flotte aus, und 250.000 Bäume wurden auf dem Weg zum Ziel von 700.000 Bäumen gepflanzt. Das Programm 2028 soll sich auf den Kampf gegen den Klimawandel und die Anpassung an ihn konzentrieren.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-10-30/natalia-chueca-alcaldesa-de-zaragoza-todos-vivimos-las-consecuencias-del-cambio-climatico-y-negar-la-obviedad-tiene-poco-recorrido.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Kaufbeschränkungen für Immobilien in Katalonien noch in Verhandlung",
+      "body": "Ein katalanisches Gesetz steckt noch im Änderungsverfahren; eine Abstimmung im Plenum wird im Dezember erwartet. Die geplanten Änderungen der Comuns würden Eigentümer von weniger als fünf Wohnungen in angespannten Wohnungsmärkten von den Kaufbeschränkungen ausnehmen. Die Regionalregierung hat sich noch nicht geeinigt und will stattdessen die Wohnnutzung regeln, nicht den Verkauf.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-10-30/comuns-suaviza-su-ley-contra-la-compra-especulativa-para-los-pequenos-propietarios-pero-rechaza-el-plan-del-govern.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Milei plant Reise zum Gipfel in Madrid ab 4. November",
+      "body": "Der argentinische Präsident Javier Milei will laut argentinischen Regierungskreisen am Ibero-Amerikanischen Gipfel vom 4. bis 5. November in Madrid teilnehmen, vorbehaltlich einer offiziellen Bestätigung. Zu dem Treffen kommen Staats- und Regierungschefs aus 22 Ländern. Seine Rückkehr folgt auf Beleidigungen gegen Ministerpräsident Pedro Sánchez bei einem früheren Madrid-Besuch.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/argentina/2026-10-30/milei-vuelve-a-espana-despues-de-sacudir-la-campana-con-sus-insultos-a-pedro-sanchez.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

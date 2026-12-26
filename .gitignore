@@ -29,6 +29,7 @@ podcast.xml
 !/es/t.html
 /ru/*
 !/ru/t.html
+/de/
 # Root-level page names above (subscribe.html, ...) are unanchored and would
 # also match source templates in subfolders such as templates/es/.
 !/templates/**

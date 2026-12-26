@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-18",
+  "lang": "de",
+  "headline": "Spanien heute, bevor dein café con leche kalt wird",
+  "subject": "Steuererleichterungen für Mieten, Mindestlohn und Jobs in Sevilla",
+  "engagement": "Hat dein Gehalt mit den steigenden Preisen Schritt gehalten? A) Ja B) Nein C) Unsicher",
+  "items": [
+    {
+      "title": "Steuererleichterungen für Mieten ab 1. Dezember",
+      "body": "Das Königliche Gesetzesdekret 29/2026 ist veröffentlicht; die Änderungen gelten ab 1. Dezember, die parlamentarische Bestätigung steht noch aus. Vermieter, die die Miete um mehr als 5 Prozent senken, können unter Bedingungen bis zu 100 Prozent Entlastung bei den Nettomieteinnahmen aus der Einkommensteuer (IRPF) erhalten. Berechtigte Mieter können eine Verlängerung um ein oder zwei Jahre beantragen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/17/ya-oficial-propietarios-podran-reducir-irpf-bajan-alquiler-respecto-contrato-previo-2067612.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ministerrat billigt Mindestlohnerhöhung um 5,3 Prozent",
+      "body": "Der Ministerrat hat eine Erhöhung des Mindestlohns (SMI) um 5,3 Prozent auf 18.004 Euro im Jahr ab Januar 2027 gebilligt. Ein Abzug bei der Einkommensteuer (IRPF) von 1.033,58 Euro würde bei diesem Lohn die Steuer vollständig streichen; er läuft ab einem Einkommen von 23.172 Euro aus. Das Steuerdekret braucht vor dem 29. November noch die parlamentarische Bestätigung. Beschäftigte mit Mindestlohn hätten außerdem keinen monatlichen Steuerabzug vom Lohn.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-17/el-gobierno-elimina-las-retenciones-del-irpf-al-salario-minimo-para-que-la-subida-llegue-integra-desde-enero.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-17/gobierno-sube-smi-18-000-euros-elimina-retenciones-irpf_4466629/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Gerichtliche Aussetzung betrifft 113.326 Wähler nach dem Ley de Nietos",
+      "body": "Eine vorsorgliche Aussetzung durch den Obersten Gerichtshof verhindert, dass 113.326 nach dem Ley de Nietos (Enkelregelung) eingebürgerte Bürger am 29. November wählen dürfen, weil sie keine Abstammung von Exilierten nachgewiesen haben. Die Partei Iustitia Europa wird das Gericht bitten, die Einhaltung zu prüfen und weitere Wählerdaten zu klären.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-ine-cifra-113326-nacionalizados-ley-nietos-no-podran-votar-elecciones-20261117132128.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ministerrat billigt Gehaltserhöhung von 4,5 Prozent im öffentlichen Dienst",
+      "body": "Der Ministerrat hat ein Königliches Gesetzesdekret für eine Gehaltserhöhung von 4,5 Prozent im Jahr 2027 gebilligt, die mehr als drei Millionen Beschäftigte im öffentlichen Dienst betrifft. Die Beschäftigten der Zentralverwaltung bekommen die Erhöhung in der Gehaltsabrechnung im Januar 2027.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprueba-subir-45-sueldo-funcionarios-indemnizaciones-razon-residencia-20261117132300.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Brüssel hebt Wachstumsprognose an, die Inflation bleibt hoch",
+      "body": "Die Europäische Kommission erwartet für Spanien ein Wachstum von 2,6 Prozent 2026 und 2,1 Prozent 2027, getragen von KI-bezogenen Exporten und einem robusten Arbeitsmarkt. Die Inflation nach dem Verbraucherpreisindex (CPI) soll 2026 im Schnitt bei 3,9 Prozent liegen, weil Störungen in der Straße von Hormus den Öl- und Gasmarkt verzerren. Höhere Zinsen machen Kredite teurer.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-17/bruselas-mejora-las-previsiones-economicas-de-la-zona-euro-y-espana-pese-a-la-guerra-y-la-inflacion.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Immobilienverkäufe sinken, während geförderter Wohnraum (VPO) schrumpft",
+      "body": "Die Wohnungsverkäufe sanken im September im Jahresvergleich um 13,4 Prozent auf 54.548, bei hohen Preisen und knappem Angebot. Der Anteil geförderten Wohnraums (VPO) an den Verkäufen fiel von 10,25 Prozent im Jahr 2016 auf 6,39 Prozent im Zeitraum Januar bis September 2026. Wenige neue geförderte Projekte und Wohnungen, die ihren geförderten Status verlieren, erklären den Rückgang.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-17/la-tension-del-mercado-provoca-una-caida-de-la-venta-de-viviendas-del-134-en-septiembre.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-18/la-vivienda-protegida-pierde-peso-en-el-mercado-inmobiliario-en-plena-crisis-habitacional.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ryanair plant Triebwerkzentrum in Sevilla für 500 Millionen Euro",
+      "body": "Ryanair will 500 Millionen Euro in sein erstes europäisches Wartungszentrum für Triebwerke in Sevilla investieren und 600 Fachkräftestellen schaffen. Das Gelände mit 28.000 m² soll Mitte 2029 den Betrieb aufnehmen. Die Airline plant außerdem eine Ingenieursakademie in der Stadt.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/companias/2026-11-17/el-primer-centro-europeo-de-mantenimiento-de-motores-de-ryanair-se-instalara-en-sevilla.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Wahlprogramme uneinig bei der Inflationsgarantie für Renten",
+      "body": "PP, PSOE und Frente Amplio versprechen, die Renten im Takt des CPI (Verbraucherpreisindex) steigen zu lassen; das Programm von Vox enthält keine solche Zusage. PSOE und Frente Amplio schlagen außerdem eine verfassungsrechtliche Garantie vor. Dafür wären zwei Drittel des Parlaments nötig, weit mehr, als die Umfragen erwarten lassen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-18/pensiones-la-derecha-evita-hablar-de-sus-dudas-sobre-el-sistema-y-la-izquierda-promete-reforzarlo-pese-a-la-tension-de-las-cuentas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien will Frontex-Regeln für die Kanaren ändern",
+      "body": "Spanien bittet die EU, die Frontex-Regeln so zu ändern, dass Schiffe und Flugzeuge vor Senegal und Gambia patrouillieren können. Ein formeller Einsatzantrag wurde noch nicht gestellt; die Zustimmung Senegals wäre nötig. Auslöser ist die Zahl von 12.121 irregulären Ankünften auf der Kanarenroute bisher im November.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261118/11686899/espana-presiona-ue-desplegar-buques-aviones-frontex-frenar-cayucos-canarias.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP schlägt 20 Prozent Steuer für ausländische Tech-Fachkräfte vor",
+      "body": "Das Wahlprogramm der PP sieht für sechs Jahre einen Steuersatz von 20 Prozent für Beschäftigte vor, die für große Tech-Projekte nach Spanien ziehen. Nach dem Vorbild des Beckham-Gesetzes würde die Regel auch Spanier ansprechen, die aus dem Ausland zurückkehren. Der Vorschlag ist kein Gesetz; das Programm verspricht außerdem persönliche Weiterbildungsgutscheine für KI.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/11/17/6af60134e9cf4a93598b45c1.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Wahlduell der Kandidaten am 19. November",
+      "body": "PSOE-Kandidat Pedro Sánchez und PP-Kandidat Alberto Núñez Feijóo treten am 19. November um 22:00 Uhr in einem zweistündigen TV-Duell gegeneinander an. Auf der Agenda stehen Wohnen, Steuern, öffentliche Dienste, Korruption und Migration. RTVE, Atresmedia, Mediaset und regionale Sender übertragen das Duell vor der Wahl am 29. November.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asi-sera-cara-cara-pedro-sanchez-feijoo-debate-electoral-mas-esperado-elecciones-generales-29n_7062051_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ein Kind großzuziehen kostet jetzt 835 Euro im Monat",
+      "body": "Ein Kind in Spanien kostet im Schnitt 835 Euro im Monat, 2,7 Prozent mehr als 2024, meldet Save the Children. Den größten Anteil haben Wohnen und Ernährung, zusammen fast die Hälfte der Gesamtsumme. Rund 847.000 Haushalte mit Kindern haben nicht genug Einkommen, um die Kosten zu decken.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gasto-asociado-vivienda-crece-un-61-desde-2018-empuja-hasta-los-835-euros-coste-criar-un-hijo_7062166_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

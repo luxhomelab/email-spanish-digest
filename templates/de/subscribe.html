@@ -1,0 +1,105 @@
+{% extends "de/base.html" %}
+{% set alt_path = "/subscribe" %}
+{# German /subscribe: hero + form with the latest German edition, how it is
+   made, editor, FAQ. Skips the English page's testimonials, reader counts and
+   social section: this edition has no readers or social accounts to show yet. #}
+{% block title %}Spanien-Newsletter auf Deutsch | Spanien am Morgen{% endblock %}
+{% block description %}<meta name="description" content="Kostenloser Spanien-Newsletter auf Deutsch: das Wichtigste in 5 Minuten, eine E-Mail am Tag. Jederzeit abbestellbar.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spanien-Newsletter auf Deutsch | Spanien am Morgen">
+<meta property="og:description" content="Kostenloser Spanien-Newsletter auf Deutsch: das Wichtigste in 5 Minuten, eine E-Mail am Tag. Jederzeit abbestellbar.">
+<meta property="og:url" content="{{ site_url }}/de/subscribe">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spanien-Newsletter auf Deutsch | Spanien am Morgen">
+<meta name="twitter:description" content="Kostenloser Spanien-Newsletter auf Deutsch: das Wichtigste in 5 Minuten, eine E-Mail am Tag. Jederzeit abbestellbar.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+{% block extra_head %}
+{% include "partials/hreflang.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage", "@id": "{{ site_url }}/de/subscribe#webpage", "name": "Newsletter „Spanien am Morgen“ abonnieren",
+ "url": "{{ site_url }}/de/subscribe", "inLanguage": "de",
+ "isPartOf": {"@id": "{{ site_url }}/de/#website"}, "about": {"@id": "{{ site_url }}/de/#spain-daily"},
+ "publisher": {"@id": "{{ site_url }}/de/#org"}, "isAccessibleForFree": true}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "@id": "{{ site_url }}/de/subscribe#faq", "inLanguage": "de", "mainEntity": [{% for q, a in faq %}
+  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}{% endfor %}
+ ]}
+</script>
+{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/de/subscribe">{% endblock %}
+{% block body_class %} class="page-subscribe"{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<section class="sub-hero">
+ <div class="sub-hero-main">
+  <h1>Abonniere „Spanien am Morgen“</h1>
+  <p class="sub-lede">Der kostenlose Spanien-Newsletter auf Deutsch: die wichtigsten Nachrichten, kurz und verständlich. Eine E-Mail am Tag, gegen 08:00 Uhr Madrider Zeit.</p>
+  {% set btn_label = "Kostenlos abonnieren" %}
+  {% set btn_icon = true %}
+  {% set success_url = lang_url('/confirm') %}
+  {% set turnstile_appearance = "interaction-only" %}
+  {% include "partials/subscribe-form.html" %}
+  <div class="reader-proof">
+   <div class="reader-proof-text">
+    <strong>„Spanien am Morgen“ erscheint jeden Tag</strong>
+    <span>{{ proof.total_issues_de }} Ausgaben im Archiv, die erste vom {{ proof.first_issue_de }}</span>
+   </div>
+  </div>
+  <ul class="sub-promises">
+   <li>Kostenlos und ohne Bezahlschranke</li>
+   <li>In jeder E-Mail mit einem Klick abbestellbar</li>
+   <li>Deine E-Mail-Adresse nutzen wir nur, um dir „Spanien am Morgen“ zu schicken (<a href="{{ lang_url('/privacy') }}">Datenschutz</a>)</li>
+  </ul>
+ </div>
+ {% if latest %}{% include "partials/latest-edition-preview.html" %}{% endif %}
+</section>
+
+<section class="sub-steps" aria-labelledby="sub-steps-title">
+ <h2 id="sub-steps-title">So entsteht jede Ausgabe</h2>
+ <ol>
+  <li><strong>Wir lesen die spanische Presse</strong><span>Jeden Morgen überregionale und regionale Zeitungen, dazu die Agentur Europa Press.</span></li>
+  <li><strong>Wir wählen aus, was in Spanien wichtig ist</strong><span>Zuerst Mieten, Steuern, Visa, Arbeit und Politik. Internationales nur, wenn es Spanien betrifft.</span></li>
+  <li><strong>Wir übersetzen und fassen zusammen</strong><span>Mithilfe von KI, in einfachem Deutsch und mit Link zu jedem Originalartikel.</span></li>
+  <li><strong>Ein Redakteur prüft</strong><span>Auswahl und Zusammenfassungen kontrolliert ein Mensch, die Übersetzung ins Deutsche macht die KI. Gegen 08:00 Uhr geht die Ausgabe raus.</span></li>
+ </ol>
+ <p class="sub-outlets">Zu den Quellen gehören El País, Cinco Días, El Mundo, La Vanguardia, elDiario.es, El Confidencial, 20 Minutos, Heraldo, Diario Sur, Expansión und Europa Press.</p>
+</section>
+
+<section class="sub-people">
+ <div class="sub-who">
+  <h2>Für wen ist „Spanien am Morgen“?</h2>
+  <p>Für alle, die wissen wollen, was in Spanien los ist, ohne dafür ein Dutzend Websites zu lesen. Ob du schon hier lebst, den Umzug planst oder das Land aus der Ferne verfolgst: Du bekommst Politik, Wirtschaft, Gesellschaft, Kultur und Alltag in fünf Minuten, verständlich und mit Link zu jeder Quelle.</p>
+  {% if latest %}<p class="subscribe-sample">Noch unsicher? <a href="{{ latest.url }}">Lies erst einmal die neueste Ausgabe ({{ latest.date_display }})</a>, ganz ohne Anmeldung.</p>
+  {% else %}<p class="subscribe-sample">Noch unsicher? <a href="{{ lang_url('/archive/') }}">Lies erst einmal ein paar ältere Ausgaben</a>, ganz ohne Anmeldung.</p>{% endif %}
+ </div>
+ <div class="sub-editor">
+  <div class="sub-editor-top">
+   <img class="sub-editor-avatar" src="/static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }}" srcset="/static/img/editor/dmytro-shvechikov-48.webp?v={{ asset_version }} 48w, /static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }} 96w, /static/img/editor/dmytro-shvechikov-160.webp?v={{ asset_version }} 160w" sizes="52px" alt="" width="52" height="52" loading="lazy" decoding="async">
+   <div>
+    <p class="sub-editor-name"><a href="{{ lang_url('/editor') }}">Dmytro Shvechikov</a></p>
+    <p class="sub-editor-role">Gründer und Redakteur, lebt in Spanien</p>
+   </div>
+  </div>
+  <p>Ich schaue mir jede Ausgabe an, bevor sie rausgeht. Wenn du trotzdem mal einen Fehler findest oder etwas wissen willst, schreib mir einfach an <span class="sub-nowrap"><a href="mailto:support@spanified.com">support@spanified.com</a>.</span></p>
+  <p class="sub-editor-links"><a href="{{ lang_url('/editor') }}">Mehr über mich</a><a href="https://www.linkedin.com/in/dshvechikov" target="_blank" rel="noopener">LinkedIn</a></p>
+ </div>
+</section>
+
+<section class="sub-faq hm-faq" aria-labelledby="sub-faq-title">
+ <div class="hm-faq-head">
+  <h2 id="sub-faq-title">Bevor du abonnierst</h2>
+  <p>Kurze Antworten auf die üblichen Fragen. Noch etwas offen? <a href="{{ lang_url('/contact') }}">Schreib uns</a>.</p>
+ </div>
+ <div class="hm-faq-list">
+  {% for q, a in faq %}
+  <details>
+   <summary>{{ q }}</summary>
+   <p>{{ a }}</p>
+  </details>
+  {% endfor %}
+ </div>
+</section>
+
+<script type="module" src="/static/js/subscribe-form.js?v={{ js_version }}"></script>
+{% endblock %}

@@ -1,0 +1,12 @@
+{# German copy of ../scale.html (same markup); `d` = load_election_2026("de"). #}
+<figure class="ag ag-el-scale">
+ <div class="ag-panel">
+  <ol class="el-scale">
+{% for r in d.ratings %}
+   <li><span class="el-badge el-r-{{ r.key }}" aria-hidden="true">{{ r.key }}</span><span class="el-scale-text"><b>{{ r.label }}.</b> {{ r.desc }}</span></li>
+{% endfor %}
+  </ol>
+  <p class="el-scale-note">Zu jedem Versprechen steht außerdem, ob es in den nächsten vier Jahren umgesetzt werden dürfte: <i>ja</i>, <i>teilweise</i> oder <i>nein</i>. Dazu kommt eine Liste, was dafür nötig ist, zum Beispiel ein Organgesetz, die Regionen oder die Zustimmung der EU.</p>
+ </div>
+ <figcaption>Die Bewertung zeigt, wie schwer ein Versprechen umzusetzen ist, und nicht, ob es eine gute Idee ist.</figcaption>
+</figure>

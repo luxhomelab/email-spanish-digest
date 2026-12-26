@@ -1,0 +1,120 @@
+{
+  "date": "2026-06-02",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: Tagesüberblick 📋 02.06.2026",
+  "engagement": "Die Strompreise sind um 28 Prozent gestiegen, und die Mehrwertsteuer-Senkung ist weg. Wie wirkt sich das auf dein Haushaltsbudget aus?",
+  "items": [
+    {
+      "title": "Stromrechnungen steigen um 28 Prozent, Ende der Mehrwertsteuer-Senkung; Díaz fordert dringende Verordnung",
+      "body": "Für Familien kommt es doppelt hart: Die Strompreise stiegen im Mai um 27,8 Prozent, und die ermäßigte Mehrwertsteuer (IVA) ist ausgelaufen, es gilt wieder der Satz von 21 Prozent. Vizepräsidentin Yolanda Díaz verlangt eine dringende Verordnung, um die Steuersenkungen auf Energie wiederherzustellen und die Mieten einzufrieren. Bisher fehlte der Regierung aber die Unterstützung im Parlament für ähnliche Maßnahmen. Die Entlastungen werden zurückgefahren, nachdem die Inflation im April auf 3,2 Prozent kletterte.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/02/energia-las-familias-afrontan-un-doble-golpe-factura-luz-dispararse-su-precio-un-28-decaer-rebaja-iva-2025366.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/yolanda-diaz-exige-un-decreto-urgente-para-recuperar-rebaja-fiscal-luz-gas-congelacion-los-alquileres_6977566_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ölpreis steigt, weil Iran die Verhandlungen mit den USA aussetzt",
+      "body": "Brent-Rohöl stieg um mehr als 4,5 Prozent auf fast 95 Dollar pro Barrel. Der Iran hatte die Gespräche mit den USA gestoppt, nachdem Israel den Libanon angegriffen hatte. Trump hat zwar eine Waffenruhe im Libanon verkündet, die Schwankungen bleiben aber hoch. Die Gefahr von Störungen bei Energielieferungen durch die Straße von Hormus besteht weiter.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/mercados-y-bolsa/petroleo-dispara-suspension-negociaciones-iran-eeuu_6977749_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "EU drängt auf Abschiebezentren nach Meloni-Vorbild, Spanien bleibt isoliert",
+      "body": "Die EU ist einen großen Schritt weitergekommen, Rückführungszentren für Migranten in Drittstaaten einzurichten. Das Modell stammt von der italienischen Ministerpräsidentin Giorgia Meloni. Spanien ist das einzige Mitgliedsland, das dagegen stimmt. Damit steht es in der EU-Migrationspolitik allein da.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/06/01/6a1de38221efa004378b45b3.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Lehrerstreik spitzt sich zu, die PAU-Prüfungen beginnen in Valencia",
+      "body": "Der unbefristete Lehrerstreik in der Region Valencia geht in die vierte Woche. Die Regionalpräsidentin wirft den Gewerkschaften vor, „vandalistische Aktionen“ zu fördern. Der Konflikt fällt mit dem Start der PAU zusammen, der Zulassungsprüfung für die Universität. Die Bildungsbehörde hat garantiert, dass die Prüfungen stattfinden.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/06/02/6a1dd205e4d4d84e558b45b0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ärzte drohen fünften Streik des Jahres wegen festgefahrener Verhandlungen",
+      "body": "Die Ärztegewerkschaften werfen dem Gesundheitsministerium vor, den Konflikt um die Reform des Estatuto Marco nicht lösen zu wollen. Ein fünfter Ärztestreik ist für den 15. bis 19. Juni geplant. Beim letzten Treffen gab es keine konkreten Vorschläge.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-sindicatos-medicos-denuncian-nula-capacidad-sanidad-para-desbloquear-conflicto-evitar-quinta-huelga-ano_6977768_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Feijóo fordert katalanische Wirtschaftselite auf, Misstrauensantrag zu unterstützen",
+      "body": "PP-Chef Alberto Núñez Feijóo wird beim einflussreichen Cercle d’Economia sprechen. Er wird sagen, Katalonien „kann diese Blockade nicht hinnehmen“. Zudem fordert er einen Misstrauensantrag, der nur dazu dient, Ministerpräsident Sánchez zu stürzen und Neuwahlen auszulösen. Die PP will über Wirtschaftsführer Druck auf Junts und PNV ausüben.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/01/6a1dbda4fc6c8390668b4586.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien zieht die meisten chinesischen Autoinvestitionen in Europa an",
+      "body": "SAIC (MG) hat Spanien für seine erste europäische Autofabrik gewählt. Damit reiht sich das Unternehmen neben Chery, Leapmotor und CATL ein, die in Elektroautos und Batterien investieren. Die Regierung hat jedoch fast den Zuschlag für ein drittes BYD-Werk in Europa verloren.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/motor/2026/06/02/6a1daaf521efa084728b4598.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Steuerbehörde zahlt 5,71 Milliarden Euro an 8,3 Millionen Steuerzahler zurück",
+      "body": "In den ersten zwei Monaten der Einkommensteuer-Kampagne (IRPF) für 2025 hat die Agencia Tributaria 5.710 Millionen Euro an 8,28 Millionen Steuerzahler erstattet. Das entspricht 61 Prozent der beantragten Beträge. Der Service für persönliche Termine zur Abgabe startete am Montag.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/agencia-tributaria-devuelve-5-710-millones-que-va-campana-renta-8-3-millones-contribuyentes_6977750_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Boris Vujčić folgt De Guindos als Vizepräsident der EZB",
+      "body": "Der kroatische Ökonom Boris Vujčić hat das Amt des EZB-Vizepräsidenten angetreten. Die Amtszeit dauert acht Jahre und ist nicht verlängerbar. Er ersetzt den Spanier Luis de Guindos. Seine Ernennung fällt in eine Debatte über Zinserhöhungen von 2 Prozent, um die Inflation durch den Iran-Krieg zu bekämpfen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-vicepresidente-bce_6977549_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

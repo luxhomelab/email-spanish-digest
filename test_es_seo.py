@@ -9,6 +9,8 @@ from html import unescape
 
 import pytest
 
+import build
+
 SITE = "https://spanified.com"
 # Digest titles are story-led and cut at 82 characters in both languages
 # (digest_meta_title); every other page keeps to the usual ~60-70.
@@ -108,12 +110,15 @@ def test_canonical_og_and_hreflang_pairs(dist, indexable):
     for url, html in indexable.items():
         assert canonical(html) == [url], url
         assert meta(html, "og:url") == [url], url
-        # Russian digests, archive lists and categories are noindex, so nothing names them.
-        ru = not url.startswith((f"{SITE}/es/archive/", f"{SITE}/es/category/"))
-        assert meta(html, "og:locale:alternate") == ["en_GB"] + ["ru_RU"] * ru, url
+        # A language that keeps its digests, archive lists and categories out of
+        # the index (Russian, German) is not named on them.
+        path = url[len(f"{SITE}/es"):]
+        others = [la for code, la in build.LANGS.items() if code not in ("en", "es") and not path.startswith(la.noindex)]
+        locales = [la.og_locale for la in others]
+        assert meta(html, "og:locale:alternate") == ["en_GB"] + locales, url
         assert meta(html, "og:title") and meta(html, "og:description"), url
         alt = hreflang(html)
-        assert set(alt) == {"en", "es", "x-default"} | ({"ru"} if ru else set()) and alt["es"] == url, (url, alt)
+        assert set(alt) == {"en", "es", "x-default", *(la.code for la in others)} and alt["es"] == url, (url, alt)
         assert alt["x-default"] == alt["en"], url
         en_file = url_file(dist, alt["en"])
         assert en_file, (url, alt["en"])
@@ -121,7 +126,7 @@ def test_canonical_og_and_hreflang_pairs(dist, indexable):
         assert hreflang(en_html) == alt, (url, alt["en"])
         assert canonical(en_html) == [alt["en"]], alt["en"]
         assert meta(en_html, "og:locale") == ["en_GB"], alt["en"]
-        assert meta(en_html, "og:locale:alternate") == ["es_ES"] + ["ru_RU"] * ru, alt["en"]
+        assert meta(en_html, "og:locale:alternate") == ["es_ES"] + locales, alt["en"]
 
 
 def test_json_ld_parses_and_is_spanish(indexable):

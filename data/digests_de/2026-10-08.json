@@ -1,0 +1,136 @@
+{
+  "date": "2026-10-08",
+  "lang": "de",
+  "headline": "Spanien heute. Kurz gefasst.",
+  "engagement": "Maricarmen ist kurz nach ihrer Räumung gestorben. Wann hast du deine erste Wohnung gekauft? 1) Unter 30 2) 30 bis 40 3) Ich miete noch",
+  "items": [
+    {
+      "title": "Mietverwaltungen sagen Besichtigungen wegen rechtlicher Unsicherheit ab",
+      "body": "Internationale Mietverwaltungen in Spanien, darunter Savills, Fidere, Testa, MVGM und Alkira, sagen Besichtigungen ab, weil Kunden die Vermarktung wegen rechtlicher Unsicherheit aussetzen. Savills' Medasil Homes allein verwaltet mehr als 2.000 Mietwohnungen. Der Markt hat seit 2018 fast 400.000 Mietwohnungen verloren.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/10/07/6ac68846fdddff237e8b459f.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/08/oferta-alquiler-hunde-mercado-pierde-casi-400-000-viviendas-desde-2018-espana-2057903.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Erneut genehmigte Wohnungsdekrete: Was Mieter und Eigentümer erwartet",
+      "body": "Das erneut genehmigte Wohnungspaket wartet noch auf die Bestätigung durch die Diputación Permanente. Es behält den Räumungsschutz bei, verlängert das Verbot spekulativer Käufe unter 70 Prozent des Marktpreises bis 2030 und erlaubt Mietverlängerungen um bis zu zwei Jahre für Verträge, die vor dem 31. Dezember 2028 auslaufen. In angespannten Gebieten müssen Inserate den Referenzpreisindex anzeigen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevos-decretos-vivienda-detalle-veto-fondos-buitre-indemnizacion-inquilinos_1_13567889.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/guia-para-propietarios-inquilinos-tras-adelanto-electoral-que-pasa-con-las-ayudas-alquiler-contratos-decretos-vivienda_7046071_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Fristen für E-Rechnungen für Selbstständige und Firmen festgelegt",
+      "body": "Das BOE hat die Verordnung zur Einführung der verpflichtenden elektronischen B2B-Rechnung in Spanien veröffentlicht. Unternehmen mit einem Jahresumsatz über 8 Millionen Euro müssen sie ab dem 6. Oktober 2027 einführen; andere Selbstständige (autónomos) und kleine Unternehmen haben bis zum 6. Oktober 2028 Zeit. Rechnungen an Privatpersonen sind ausgenommen, und Firmen können ihre übliche Software oder die kostenlose Plattform der Hacienda nutzen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/08/oficial-confirmado-boe-activa-cuenta-atras-factura-electronica-obligatoria-autonomos-empresas-espana-fechas-2057245.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "BBVA erwartet Wohnungspreise 17,6 Prozent höher bis 2027",
+      "body": "BBVA Research prognostiziert, dass die Wohnungspreise zwischen 2026 und 2027 kumuliert um 17,6 Prozent steigen. Das Plus von 11,5 Prozent in diesem Jahr kühlt sich im nächsten Jahr auf 5,5 Prozent ab. Die Zahl der Haushaltsgründungen übersteigt weiterhin das neue Angebot, und die Preise steigen schneller als Löhne und Lebenshaltungskosten. Die Bank hat ihre Bauprognose auf 130.000 bis 140.000 Wohnungen für 2026 und 2027 gesenkt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bbva-todavia-espera-una-subida-vivienda-17-6-acumulado-entre-este-ano-que-viene_7045983_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Generalstreik wegen Wohnen für den 11. November ausgerufen",
+      "body": "Mietergewerkschaften und große Gewerkschaften, darunter UGT, CCOO, CGT und CNT, haben einen 24-stündigen Generalstreik für Mittwoch, den 11. November, wegen der Wohnungskrise in Spanien ausgerufen. Auslöser ist die Ablehnung der zwei Wohnungsdekrete durch den Kongress und die erneute Genehmigung, die noch bestätigt werden muss. Pedro Sánchez hat vorgezogene Wahlen für den 29. November angesetzt. Die Gewerkschaften verknüpfen die Wohnkosten mit stagnierenden Löhnen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-sindicatos-confirman-huelga-general-vivienda-11-noviembre-20261007210859.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Arbeitsministerin Yolanda Díaz bereitet Mindestlohnerhöhung 2027 vor",
+      "body": "Arbeitsministerin Yolanda Díaz hat die Beratungskommission einberufen, um die Erhöhung des SMI (salario mínimo interprofesional) für 2027 vor der Wahl am 29. November vorzubereiten. Die Kommission gibt normalerweise eine Spanne für Arbeitgeber und Gewerkschaften vor, doch die Regierung kann den SMI auch in geschäftsführender Funktion anheben. Der SMI 2026 beträgt 1.221 Euro brutto im Monat in 14 Zahlungen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-07/diaz-convoca-a-los-expertos-para-preparar-la-subida_4440407/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Rosalía gewinnt den Premio Nacional de las Músicas Actuales",
+      "body": "Rosalía hat den Premio Nacional de las Músicas Actuales 2026 für ihr Album „Lux“ gewonnen. Die Jury beschrieb das Album als ambitioniert, innovativ und transformativ und verwies auf einhellige Anerkennung von Kritik und Publikum. Der Preis würdigt ihre internationale Karriere und ihren Beitrag zur weltweiten Verbreitung spanischer Musik.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cultura/musica/rosalia-premio-nacional-musicas-actuales-2026_1_13569324.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Arbeitsaufsicht hat 2025 über 47.000 falsche Selbstständige in Anstellung überführt",
+      "body": "Die spanische Arbeitsaufsicht hat 2025 47.143 falsche Selbstständige in ein reguläres Beschäftigungsverhältnis überführt, sechsmal so viele wie 2024. Auslöser war eine außerordentliche Kampagne gegen digitale Plattformen und Lieferdienste, die das Ley Rider nicht einhalten. Insgesamt wurden 131.645 Stellen in die formelle Wirtschaft überführt und Sozialbeiträge von 1.212 Millionen Euro aufgedeckt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/trabajo-regularizo-47-000-falsos-autonomos-2025-intensificar-inspeccion-plataformas-digitales_1_13565529.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Maricarmen Abascal, Symbol des Kampfes ums Wohnen, stirbt mit 87 Jahren",
+      "body": "Maricarmen Abascal, die zum Symbol des spanischen Kampfes ums Wohnen wurde, nachdem sie aus ihrem Zuhause von 71 Jahren zwangsgeräumt worden war, ist am Mittwoch im Alter von 87 Jahren gestorben, laut der Sindicato de Inquilinas. Ihre Räumung hatte das Protestcamp an der Puerta del Sol ausgelöst. Ihr Tod erhöht den Druck auf die Wohnungspolitik vor der Wahl am 29. November.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/madrid/noticia-muere-maricarmen-abascal-convertida-simbolo-lucha-vivienda-desahucio-20261007203240.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Räumung verstärkt Druck auf Migrantenzonen in Ceuta",
+      "body": "Die Räumung des Lagers El Trampolín durch die Polizei hat Migranten, darunter viele Minderjährige, in das nahegelegene Elendsviertel Guano in Ceuta gedrängt. Dutzende Minderjährige leben jetzt in Zelten und provisorischen Unterkünften nahe dem Strand. Das Gebiet ist nach den großen Ankünften am 30. und 31. Juli gewachsen, und Anwohner sagen, sie könnten nicht mehr damit umgehen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/10/08/6ac6472dfdddff23758b4586.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}
