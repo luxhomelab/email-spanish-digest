@@ -1,0 +1,195 @@
+{
+  "items": [
+    {
+      "title": "Regulated power bills jump 40% as solar takes the lead",
+      "body": "An average family on the regulated tariff is paying around €104 for electricity in December, 40% more than a year earlier, consumer group OCU says. Solar is set to end 2026 as Spain's top power source, with 21.3% of production, grid operator Red Eléctrica estimates. It has never led a full year before, not counting self-consumption.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/26/sol-desbanca-viento-como-principal-productor-electricidad-pero-factura-se-dispara-un-40-2079959.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ikea and Iberia report customer data breaches",
+      "body": "Ikea and Iberia said on December 25 that intruders had accessed customer names, contact details, and order or flight data. Iberia ruled out leaks of passwords or bank data. Endesa, Renfe, and the Tax Agency have also reported recent breaches. Experts warn of scam messages: use official apps and websites, not links sent by email, SMS, or WhatsApp.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "AVE rail cut cost Andalusia an estimated €468 million",
+      "body": "High-speed trains between Madrid and Andalusia stopped for 51 days after a collision near Urda (Toledo) killed 69 people on October 28. Francisco Ferraro, director of Andalusia's Observatorio Económico, puts the cost at about €468 million but expects a gradual recovery. Seville, Córdoba, and Málaga suffered most. Service resumed on December 17.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Wildfires burned 302,131 hectares in Spain in 2026",
+      "body": "Spain accounted for 42.8% of the EU's burned land between January 1 and December 23. Its total was still about 90,000 hectares lower than in 2025. A July fire in Los Gallardos (Almería) killed 13 people. Experts blame heat, lack of rain, and rural abandonment, and say fires increasingly threaten housing developments and tourist areas.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-suma-302-131-hectareas-quemadas-2026-por-calor-abandono-rural-segun-expertos-que-piden-mas-prevencion_7077712_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Judge closes case against businessman in Begoña Gómez affair",
+      "body": "A Madrid judge found no signs of crime in public contracts won by businessman Juan Carlos Barrabés. The contracts were allegedly backed by letters signed by Begoña Gómez, wife of the acting prime minister. A court had already split this matter from the case against her. European prosecutors are still investigating possible misuse of EU funds.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanish companies borrow more from non-bank lenders",
+      "body": "New private credit (loans from investment funds and other non-banks) rose 7.5% year on year in the first half of 2026. All such lending reached €33.1 billion in 2025, up from €4.4 billion in 2021. Around 80% comes from funds based abroad, especially in the US. The Bank of Spain sees no immediate weak points but is watching the sector.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Deaths on Spain's interurban roads fall 7% in 2026",
+      "body": "At least 1,015 people died on roads outside towns and cities between January 1 and December 16. That compares with 1,089 in the same period of 2025, a drop of 7%.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-ano-2026-deja-mas-1000-fallecidos-carreteras-20261225104450.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Flu and other respiratory infections climb across Spain",
+      "body": "Acute respiratory infections rose from 465.3 to 677.4 cases per 100,000 people in the week of December 14-20. Estimated flu cases almost doubled, from 88 to 168.6 per 100,000, and flu hospital admissions also rose. RSV (respiratory syncytial virus) is up too. The overall rate is still below the 836.2 seen at this point last season.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.infosalus.com/actualidad/noticia-infecciones-respiratorias-suben-espana-aumentos-tambien-gripe-vrs-20261225160040.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spain drops to 29th in world press freedom ranking",
+      "body": "Spain fell six places in the 2026 index from Reporters Without Borders (RSF), scoring 75.42 points, down from 77.35. The group points to job insecurity, lawsuits used to pressure journalists, political influence over media, and rising violence against reporters, especially women. It says press freedom worldwide is at its worst in 25 years.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-libertad-prensa-2026-espana-cae-seis-puestos-situa-29-ranking-rsf-20261225111451.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Euro cash nears 25: what changed for Spain",
+      "body": "Euro notes and coins began circulating on January 1, 2002. A set lunch that cost about €4.81 in 2001 now averages €14.70. The euro brought stability, but Spain could no longer devalue its currency in a crisis, so wages took the hit. A 2015 Bank of Spain study found the euro had not brought the lasting rise in growth per person that was expected.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261226/11716717/euro-cumple-25-anos-asi-cambiado-economia-espanola-moneda-unica.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "engagement": "Ikea, Iberia, Endesa, Renfe: has a company told you your data was leaked this year? A) Yes B) No C) Lost count 👇",
+  "subject": "Power bills up 40%, Ikea data breach and wildfire losses",
+  "threads_hook": "Solar is set to finish 2026 as Spain's top source of electricity. So, cheaper bills? Not quite. An average family on the regulated tariff is paying around €104 in December, 40% more than a year earlier.",
+  "variant": "What mattered in Spain today",
+  "headline": "What mattered in Spain today",
+  "date": "2026-12-26",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-26T07:01:55.153052+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 370,
+    "items_selected_pass1": 10,
+    "fact_sheets_extracted": 10,
+    "items_after_importance_filter": 10,
+    "items_in_digest": 10
+  },
+  "selection_reasons": {
+    "2": "Private credit boom at 7.5% growth, with Banco de España scrutiny of a fast-growing, lightly regulated lending channel that affects the financial system.",
+    "155": "Electricity bills up about 40% despite record solar output, with the regulated tariff near €104 in December: a direct cost-of-living hit for households.",
+    "29": "Respiratory infections rising with new weekly figures (677.4 per 100,000), relevant to healthcare pressure and public health.",
+    "353": "Wave of cyberattacks on major Spanish firms and public bodies (Ikea, Iberia, Endesa, Renfe, Agencia Tributaria, DGT) exposing customer data, with 14 breaches this month.",
+    "9": "Fifty-one days without AVE high-speed rail, costing Andalusia an estimated 0.2% of GDP, with a slow recovery expected. Large economic impact beyond one region.",
+    "103": "302,131 hectares burned in 2026, 42.8% of the EU total, a national-scale environmental and climate story.",
+    "346": "Road deaths of 1,015 so far in 2026, down 7% on 2025, with specific figures on national road safety.",
+    "245": "The euro's 25th anniversary and its effect on the Spanish economy: a national milestone and a positive, uplifting story.",
+    "347": "Spain falls six places to 29th in RSF's press freedom ranking, a national-level rights and democracy indicator.",
+    "268": "Judge dismisses the case against businessman Juan Carlos Barrabés in the Begoña Gómez probe, a high-profile legal decision that shapes the political-judicial landscape."
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html",
+      "reason": "Private credit boom at 7.5% growth, with Banco de España scrutiny of a fast-growing, lightly regulated lending channel that affects the financial system."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/26/sol-desbanca-viento-como-principal-productor-electricidad-pero-factura-se-dispara-un-40-2079959.html",
+      "reason": "Electricity bills up about 40% despite record solar output, with the regulated tariff near €104 in December: a direct cost-of-living hit for households."
+    },
+    {
+      "url": "https://www.infosalus.com/actualidad/noticia-infecciones-respiratorias-suben-espana-aumentos-tambien-gripe-vrs-20261225160040.html",
+      "reason": "Respiratory infections rising with new weekly figures (677.4 per 100,000), relevant to healthcare pressure and public health."
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+      "reason": "Wave of cyberattacks on major Spanish firms and public bodies (Ikea, Iberia, Endesa, Renfe, Agencia Tributaria, DGT) exposing customer data, with 14 breaches this month."
+    },
+    {
+      "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html",
+      "reason": "Fifty-one days without AVE high-speed rail, costing Andalusia an estimated 0.2% of GDP, with a slow recovery expected. Large economic impact beyond one region."
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/espana-suma-302-131-hectareas-quemadas-2026-por-calor-abandono-rural-segun-expertos-que-piden-mas-prevencion_7077712_0.html",
+      "reason": "302,131 hectares burned in 2026, 42.8% of the EU total, a national-scale environmental and climate story."
+    },
+    {
+      "url": "https://www.europapress.es/sociedad/noticia-ano-2026-deja-mas-1000-fallecidos-carreteras-20261225104450.html",
+      "reason": "Road deaths of 1,015 so far in 2026, down 7% on 2025, with specific figures on national road safety."
+    },
+    {
+      "url": "https://www.lavanguardia.com/economia/20261226/11716717/euro-cumple-25-anos-asi-cambiado-economia-espanola-moneda-unica.html",
+      "reason": "The euro's 25th anniversary and its effect on the Spanish economy: a national milestone and a positive, uplifting story."
+    },
+    {
+      "url": "https://www.europapress.es/sociedad/noticia-libertad-prensa-2026-espana-cae-seis-puestos-situa-29-ranking-rsf-20261225111451.html",
+      "reason": "Spain falls six places to 29th in RSF's press freedom ranking, a national-level rights and democracy indicator."
+    },
+    {
+      "url": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html",
+      "reason": "Judge dismisses the case against businessman Juan Carlos Barrabés in the Begoña Gómez probe, a high-profile legal decision that shapes the political-judicial landscape."
+    }
+  ]
+}
