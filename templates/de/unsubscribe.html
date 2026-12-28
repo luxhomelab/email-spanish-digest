@@ -1,4 +1,5 @@
 {% extends "de/base.html" %}
+{% set switch_path = "/unsubscribe" %}
 {% block body_class %} class="page-unsubscribe"{% endblock %}
 {% block title %}Newsletter abbestellen | Spanien am Morgen{% endblock %}
 {% block description %}<meta name="description" content="So bestellst du „Spanien am Morgen“ ab: über den Link am Ende jeder E-Mail.">
@@ -21,4 +22,14 @@
   </ol>
   <p class="confirm-trouble">Du findest keine E-Mail oder hast nie eine bekommen? <a href="{{ lang_url('/contact') }}">Schreib uns</a>, dann tragen wir dich von Hand aus.</p>
  </div>
+ {% if socials() %}
+ <div class="subscribe-trust unsub-keep">
+  <p class="confirm-kicker">Bleib dran</p>
+  <h2>Lieber Schlagzeilen ohne E-Mail?</h2>
+  <p>Folge „Spanien am Morgen“ in den sozialen Netzwerken: dieselben Top-Meldungen, nichts im Postfach.</p>
+  <div class="unsub-social">
+   {% include "partials/social.html" %}
+  </div>
+ </div>
+ {% endif %}
 {% endblock %}

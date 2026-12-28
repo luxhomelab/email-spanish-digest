@@ -120,7 +120,11 @@ def test_json_ld_parses_and_names_the_page_language(pages, lang):
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             data = json.loads(block)
             for node in data.get("@graph", [data]):
-                assert node.get("inLanguage", lang) == lang, (url, node["@type"])
+                if node["@type"] == "VideoObject":  # the video's languages, not the page's
+                    video = build.load_videos()[node["embedUrl"].rsplit("/", 1)[1]]
+                    assert node["inLanguage"] == (["en", "es"] if video.get("audio_es") else "en"), url
+                else:
+                    assert node.get("inLanguage", lang) == lang, (url, node["@type"])
 
 
 MEDIA_RE = re.compile(r"""podcast\.xml|podcast-player|class="pp-|og:audio|AudioObject|VideoObject|video-embed"""
@@ -175,6 +179,22 @@ def test_articles_match_their_english_twin(lang):
     assert {a["slug"] for a in twins} == set(en)
     for a in twins:
         assert a["date"] == en[a["slug"]]["date"] and len(a["faq"]) == len(en[a["slug"]]["faq"]), a["slug"]
+
+
+@by_lang
+def test_quizzes_match_their_english_twin(lang):
+    en = {q["slug"] for q in build.load_quizzes()}
+    assert en and {q["slug"] for q in build.load_quizzes(lang)} == en
+
+
+@by_lang
+def test_missing_digest_translation_only_warns(capsys, lang):
+    digests = [{"date": "2026-10-01"}, {"date": "2026-10-02"}]
+    build.warn_missing_digests(digests, {lang: {"digests": digests[:1]}})
+    err = capsys.readouterr().err
+    assert err.startswith("WARN: 1 digest(s)") and err.rstrip().endswith(": 2026-10-02")
+    build.warn_missing_digests(digests, {lang: {"digests": digests}})
+    assert not capsys.readouterr().err
 
 
 CALC_COPY = Path(build.TEMPLATES_DIR) / "calc-copy"
@@ -297,3 +317,14 @@ def test_calculator_lastmod_follows_the_language_copy(monkeypatch, lang):
     for calc in build.CALC_AMOUNT_SOURCES:
         assert any(p.startswith(f"templates/calc-copy/{lang}/") and p.endswith("-amount.html")
                    for p in build.calc_lastmod(calc, amount_page=True, lang=lang)), calc
+
+
+@pytest.mark.parametrize("lang", list(build.LANGS))
+def test_unsubscribe_links_only_its_own_social_accounts(pages, lang):
+    html = pages[lang][f"{SITE}/{build.LANGS[lang].dir}unsubscribe"]
+    own = set(build.SOCIALS[lang].values())
+    # The page's own block: the footer links the same accounts.
+    block = re.search(r'<div class="unsub-social">(.*?)</div>', html, re.S)
+    assert block and set(re.findall(r'href="([^"]+)"', block.group(1))) == own
+    # Nowhere on the page an account of another language.
+    assert not [url for accounts in build.SOCIALS.values() for url in accounts.values() if url not in own and f'href="{url}"' in html]

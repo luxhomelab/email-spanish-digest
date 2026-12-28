@@ -23,6 +23,7 @@ Usage: python3 build.py [--out dist] [--listmonk local] [--analytics on|off|auto
 
 import argparse
 import calendar
+import functools
 import hashlib
 import html
 import json
@@ -1025,6 +1026,8 @@ def video_embed_html(video_id, lang="en"):
                      else "{caption}. <a {link}>Watch on YouTube</a>")
     ld = {
         "@context": "https://schema.org", "@type": "VideoObject",
+        # The same on every page that embeds the video, whatever its language.
+        "inLanguage": ["en", "es"] if v.get("audio_es") else "en",
         "name": v["title"], "description": v["description"],
         "thumbnailUrl": [thumb, f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"],
         "uploadDate": v["upload_date"], "duration": f"PT{mins}M{s}S",
@@ -1525,6 +1528,16 @@ def quiz_flow_paths(lang="en"):
             for page in ["subscribed", "success"] + [f"result-{r['slug']}" for r in q.get("results", [])]]
 
 
+def quiz_image(lang, slug, name):
+    """Site path of a quiz picture: static/img/quiz/<slug>/<lang>/<name> when
+    that localised copy exists (tools/localize_quiz_images.py), else the
+    English static/img/quiz/<slug>/<name>."""
+    base = f"/static/img/quiz/{slug}"
+    if lang != "en" and os.path.isfile(os.path.join(SCRIPT_DIR, *base.split("/"), lang, name)):
+        return f"{base}/{lang}/{name}"
+    return f"{base}/{name}"
+
+
 def load_quiz_cards(homepage=False, lang="en"):
     """Light metadata for every quiz (load_quizzes(lang)).
 
@@ -1541,9 +1554,8 @@ def load_quiz_cards(homepage=False, lang="en"):
         title = quiz.get("title")
         if not slug or not title:
             continue
-        cover = f"/static/img/quiz/{slug}/quiz-cover.jpg"
-        if homepage and slug == "ai-or-real":
-            cover = f"/static/img/quiz/{slug}/quiz-hook.jpg"
+        name = "quiz-hook.jpg" if homepage and slug == "ai-or-real" else "quiz-cover.jpg"
+        cover = quiz_image(lang, slug, name)
         cards.append({
             "slug": slug,
             "title": title,
@@ -1590,7 +1602,6 @@ def render_llms_txt(digests, articles=(), salary_pages=(), autonomo_pages=(), re
         f"- Home: {SITE_URL}/",
         f"- Archive (all editions): {SITE_URL}/archive/",
         f"- Articles (guides): {SITE_URL}/articles/",
-        f"- Search (newest first): {SITE_URL}/search",
         f"- About & methodology: {SITE_URL}/about",
         f"- Editor: {SITE_URL}/editor",
         f"- Subscribe: {SITE_URL}/subscribe",
@@ -2523,6 +2534,10 @@ def render_quizzes(env, proof=None, latest_url=None, lang="en"):
     for quiz in load_quizzes(lang):
         slug = quiz["slug"]
         others = [c for c in cards if c.get("slug") != slug]
+        quiz_img = functools.partial(quiz_image, lang, slug)
+        if lang != "en":  # quiz.js and the success page read result.image
+            quiz = dict(quiz, results=[dict(r, image=quiz_img(f"og-quiz-{r['slug']}.jpg"))
+                                       for r in quiz.get("results", [])])
         quiz_json = _json.dumps(quiz)
         quiz_base = lang_path(lang, f"/quiz/{slug}")
         base = f"{SITE_URL}{quiz_base}"
@@ -2540,7 +2555,7 @@ def render_quizzes(env, proof=None, latest_url=None, lang="en"):
             quiz=quiz, quiz_json=quiz_json, crumbs=crumbs,
             js_version=js_version(), share=share, proof=proof,
             other_quizzes=others, latest_digest_url=latest_url,
-            page_lang=lang, quiz_base=quiz_base,
+            page_lang=lang, quiz_base=quiz_base, quiz_img=quiz_img,
         )
         pages = [
             ("quiz.html", f"quiz/{slug}.html", f"/quiz/{slug}"),
@@ -2566,6 +2581,7 @@ def render_quizzes(env, proof=None, latest_url=None, lang="en"):
             result_share = share_links(result_url, share_text, share_long)
             result_ctx = dict(
                 quiz=quiz,
+                quiz_img=quiz_img,
                 result=result,
                 all_results=quiz.get("results", []),
                 friend_score=None,
@@ -3758,6 +3774,16 @@ def load_twins(lang, digests, articles):
     }
 
 
+def warn_missing_digests(digests, twins):
+    """List the English editions without a translation. A warning only: a late
+    translation must not block the deploy."""
+    for lang, twin in twins.items():
+        missing = sorted({d["date"] for d in digests} - {d["date"] for d in twin["digests"]})
+        if missing:
+            print(f"WARN: {len(missing)} digest(s) have no {LANGS[lang].english_name} translation in "
+                  f"data/digests_{lang}: " + ", ".join(missing), file=sys.stderr)
+
+
 def main():
     args = parse_args()
     out_dir = os.path.abspath(args.out)
@@ -3814,6 +3840,7 @@ def main():
     attach_digest_hubs(digests, articles)
     en_categories = collect_categories(digests)
     twins = {lang: load_twins(lang, digests, articles) for lang in TWIN_LANGS}
+    warn_missing_digests(digests, twins)
     for lang, twin in twins.items():
         register_twins(lang, twin["digests"], en_categories, twin["articles"], articles)
         TWIN_PATHS[lang].update(calculator_paths() + quiz_paths(lang) + quiz_flow_paths(lang))

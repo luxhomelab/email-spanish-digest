@@ -2,7 +2,11 @@
 {% set alt_path = "/contact" %}
 {% block body_class %} class="page-contact"{% endblock %}
 {% block title %}Contact — Spanified{% endblock %}
-{% block description %}<meta name="description" content="Contact Spanified with questions, corrections, feedback, tips or press enquiries — we read everything and usually reply within a couple of days.">{% endblock %}
+{% block description %}<meta name="description" content="Contact Spanified with questions, corrections, feedback, tips or press enquiries — we read everything and usually reply within a couple of days.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — Spanified">
+<meta property="og:description" content="Contact Spanified with questions, corrections, feedback, tips or press enquiries — we read everything and usually reply within a couple of days.">
+<meta property="og:url" content="{{ site_url }}/contact">{% endblock %}
 
 {% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
 {% block canonical %}<link rel="canonical" href="{{ site_url }}/contact">{% endblock %}

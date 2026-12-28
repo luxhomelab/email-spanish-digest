@@ -1834,10 +1834,11 @@ button.cta-button { border: none; cursor: pointer; font-family: inherit; }
 .unsub-keep { text-align: center; }
 .unsub-keep .confirm-kicker { text-align: center; }
 .unsub-social {
- display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+ display: flex; flex-wrap: wrap; justify-content: center; /* three per row, short rows centred */
  gap: 12px; max-width: 580px; margin: 6px auto 0;
 }
 .unsub-social .soc {
+ flex: 0 0 calc((100% - 24px) / 3); box-sizing: border-box;
  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
  border: 1px solid #E3D9C4; border-radius: 999px;
  padding: 9px 18px; font-size: 14px; font-weight: 600;
@@ -1850,8 +1851,8 @@ button.cta-button { border: none; cursor: pointer; font-family: inherit; }
  border-color: #AA151B; background-color: #F8EFDD; transform: translateY(-1px);
 }
 @media (max-width: 520px) {
- .unsub-social { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
- .unsub-social .soc { padding: 12px 14px; font-size: 15px; }
+ .unsub-social { gap: 10px; }
+ .unsub-social .soc { flex-basis: calc((100% - 10px) / 2); padding: 12px 14px; font-size: 15px; }
 }
 /* ---------- Share buttons: always one row, never page scroll (shared partial) ---------- */
 .share-wrap { display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; max-width: 100%; min-width: 0; overflow: hidden; }

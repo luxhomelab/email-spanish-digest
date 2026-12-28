@@ -19,7 +19,7 @@
     <div class="quiz-score-text"><p id="quiz-success-line" class="quiz-score-title"></p></div>
    </div>
    <div class="quiz-persona">
-    <img id="quiz-success-img" class="quiz-result-img" src="/static/img/quiz/{{ quiz.slug }}/quiz-cover.jpg" alt="{{ t('{title} quiz result', title=quiz.title) }}" width="1200" height="630" hidden>
+    <img id="quiz-success-img" class="quiz-result-img" src="{{ quiz_img('quiz-cover.jpg') }}" alt="{{ t('{title} quiz result', title=quiz.title) }}" width="1200" height="630" hidden>
     <p class="quiz-kicker">{{ t("Your persona") }}</p>
     <h2 id="quiz-success-title"></h2>
     <div id="quiz-success-text" class="quiz-result-text"></div>
@@ -64,16 +64,18 @@ try {
     document.getElementById('quiz-success-num').textContent = saved.score;
     document.getElementById('quiz-success-line').textContent = fillText(S.scoreLine, { score: saved.score, total: TOTAL });
     document.getElementById('quiz-success-title').textContent = result.title;
-    // Persona card art — same file the static result pages use for OG.
+    // Persona card art — same file the static result pages use for OG
+    // (result.image: the localised copy, set by build.py).
+    const art = result.image || `/static/img/quiz/{{ quiz.slug }}/og-quiz-${result.slug}.jpg`;
     const simg = document.getElementById('quiz-success-img');
     if (simg) {
-      simg.src = `/static/img/quiz/{{ quiz.slug }}/og-quiz-${result.slug}.jpg`;
+      simg.src = art;
       simg.alt = result.title;
       simg.hidden = false;
     }
     // Point the page OG at the persona card so reshares carry the result.
     const og = document.querySelector('meta[property="og:image"]');
-    if (og) og.setAttribute('content', `https://spanified.com/static/img/quiz/{{ quiz.slug }}/og-quiz-${result.slug}.jpg`);
+    if (og) og.setAttribute('content', `https://spanified.com${art}`);
     const rt = document.getElementById('quiz-success-text');
     rt.innerHTML = '';
     String(result.text).split(/\n\n+/).forEach(p => {

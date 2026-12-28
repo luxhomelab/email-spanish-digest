@@ -6,7 +6,7 @@ meta_description: Guía en primera persona para cambiar de compañía eléctrica
 date: 2026-10-02
 updated: 2026-12-20
 author: Dmytro Shvechikov
-excerpt: Un año después de firmar con Naturgy, una subida del 20 % me empujó a probar en mi propia casa lo de cambiar de compañía. Esto es lo que pasó.
+excerpt: Un año después de firmar con Naturgy, una subida de precio me empujó a probar en mi propia casa lo de cambiar de compañía. Esto es lo que pasó.
 image_alt: Factura de la luz española con el código QR y el enlace al comparador de la CNMC
 story_keywords: factura de la luz, facturas de la luz, precio de la luz, tarifa eléctrica, tarifas eléctricas, PVPC, tarifa regulada, compañía eléctrica, compañías eléctricas, comercializadora eléctrica, comercializadoras, factura energética, recibo de la luz
 story_categories: economy, housing, property, events, health, taxes
