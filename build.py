@@ -133,6 +133,7 @@ STATIC_COPY = [
     "t.html",
     "es/t.html",  # Spanish twin of /t: Threads -> /es/subscribe
     "ru/t.html",  # Russian twin of /t: Threads -> /ru/subscribe
+    "de/t.html",  # German twin of /t: Threads -> /de/subscribe
     "yt.html",
     "wa.html",
     "mail.html",
