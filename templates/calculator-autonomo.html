@@ -64,7 +64,7 @@
 ]}
 </script>
  <div class="calc">
-  <h1>{{ t("Autónomo Tax Calculator") }} <span class="calc-year">{{ calc_year }}</span></h1>
+  <h1>{{ t("Autónomo Tax Calculator Spain") if page_lang|default("en") == "fr" else t("Autónomo Tax Calculator") }} <span class="calc-year">{{ calc_year }}</span></h1>
   <p class="subtitle">{{ t("Taxes for autónomos in Spain, whether you freelance or are self-employed: Social Security quota + IRPF by region, income and family situation.") }}</p>
 
   <div class="calc-grid">

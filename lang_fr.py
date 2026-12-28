@@ -532,7 +532,7 @@ STRINGS = {
     "From 65 your personal minimum rises by €1,150, and by €1,400 more from 75.": "À partir de 65\u00a0ans, votre abattement personnel augmente de 1\u00a0150\u00a0€, et de 1\u00a0400\u00a0€ de plus à partir de 75\u00a0ans.",
     "Contract": "Contrat",
     "Permanent": "Durée indéterminée",
-    "Temporary (under 1 year)": "Temporaire (< 1\u00a0an)",
+    "Temporary (under 1 year)": "Temporaire (<\u00a01\u00a0an)",
     "Temporary contracts pay 1.60% unemployment contribution instead of 1.55%, and contracts under a year have a 2% minimum withholding.": "Avec un contrat temporaire, la cotisation chômage est de 1,60\u00a0% au lieu de 1,55\u00a0%. Si le contrat dure moins d’un an, la retenue est d’au moins 2\u00a0%.",
     "Your disability": "Votre handicap",
     "Officially recognised degree. It raises your minimum and your deductible expenses. \"With help\" means you need assistance from others or have reduced mobility.": "Taux reconnu officiellement. Il augmente votre abattement et vos frais déductibles. «\u00a0Avec aide\u00a0» veut dire que vous avez besoin de l’aide d’une autre personne ou que votre mobilité est réduite.",
