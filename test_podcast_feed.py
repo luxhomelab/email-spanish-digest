@@ -57,3 +57,23 @@ def test_title_strips_date_and_numbers_by_date(tmp_path, monkeypatch):
     titles = [i.findtext("title") for i in ET.parse(tmp_path / "podcast.xml").findall("channel/item")]
     assert titles == ["#2 T & co | Spain Daily News | 17 Oct 2026",
                       "#1 Old story | Spain Daily News | 16 Oct 2026"]
+
+
+def test_long_title_drops_show_name_to_fit_youtube():
+    ep = dict(EP, date="2026-12-24",
+              title="Record income tax, Catalonia's rent cap fine, and donation tax tips")
+    assert build.podcast_episode_title(ep, 20) == (
+        "#20 Record income tax, Catalonia's rent cap fine, and donation tax tips | 24 Dec 2026")
+
+
+def test_title_of_exactly_the_limit_keeps_show_name():
+    title = build.podcast_episode_title(dict(EP, title="x" * 63), 20)
+    assert len(title) == 100
+    assert "| Spain Daily News |" in title
+
+
+def test_oversized_title_is_cut_at_a_word_and_keeps_the_date():
+    title = build.podcast_episode_title(dict(EP, title="housing " * 20), 1234)
+    assert len(title) <= 100
+    assert title.startswith("#1234 housing ")
+    assert title.endswith(" housing… | 17 Oct 2026")
