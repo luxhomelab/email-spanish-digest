@@ -84,7 +84,7 @@ LISTMONK_LOCAL_RU_LIST_UUID = ""  # dev list not created yet; empty = WARN, neve
 LISTMONK_PROD_DE_LIST_UUID = "2ee2e322-2229-4622-b45e-adf41fd623fb"
 LISTMONK_LOCAL_DE_LIST_UUID = ""  # dev list not created yet
 # French forms (lang=fr, the /fr/ pages).
-LISTMONK_PROD_FR_LIST_UUID = ""  # TODO: UUID of the "L’Espagne au quotidien" list
+LISTMONK_PROD_FR_LIST_UUID = "75a673c3-5f39-4868-b4a8-1f4096782a57"
 LISTMONK_LOCAL_FR_LIST_UUID = ""  # dev list not created yet
 
 # Static pages rendered 1:1 from templates.
