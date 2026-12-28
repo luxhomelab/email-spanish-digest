@@ -79,7 +79,7 @@ LISTMONK_LOCAL_ES_LIST_UUID = "cc400145-5ebe-4a7c-98e1-b0a336250224"
 LISTMONK_PROD_RU_LIST_UUID = "71fba4cc-755a-4c39-b5a6-4be6ae6849e6"
 LISTMONK_LOCAL_RU_LIST_UUID = ""  # dev list not created yet; empty = WARN, never another list
 # German forms (lang=de, the /de/ pages).
-LISTMONK_PROD_DE_LIST_UUID = "bff7c88c-0544-474b-b25e-2ad336c9104c"
+LISTMONK_PROD_DE_LIST_UUID = "2ee2e322-2229-4622-b45e-adf41fd623fb"
 LISTMONK_LOCAL_DE_LIST_UUID = ""  # dev list not created yet
 
 # Static pages rendered 1:1 from templates.

@@ -59,7 +59,7 @@ def test_heading_ids_keep_eszett_readable():
 
 
 def test_form_posts_to_the_german_list(monkeypatch):
-    assert build.listmonk_list_uuid(_args(), "de") == "bff7c88c-0544-474b-b25e-2ad336c9104c"
+    assert build.listmonk_list_uuid(_args(), "de") == "2ee2e322-2229-4622-b45e-adf41fd623fb"
     assert build.listmonk_list_uuid(_args(listmonk="local"), "de") == ""  # no dev list yet
     monkeypatch.setitem(build.TWIN_PATHS, "de", {"/confirm", "/privacy", "/terms"})
     html = _render(page_lang="de")
