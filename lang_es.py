@@ -12,6 +12,13 @@ STRINGS = {
     # Brand / breadcrumbs / navigation
     "Home": "Inicio",
     "Archive": "Archivo",
+    # 404 page (swapped in by its script under /<lang>/)
+    "Page not found — Spanified": "Página no encontrada | Spanified",
+    "Not found": "No encontrada",
+    "Lost in Spain?": "¿Te has perdido por España?",
+    "This page doesn't exist (anymore).": "Esta página no existe (o ya no).",
+    "Here's the way back": "Así puedes volver",
+    "Today's digest": "La edición de hoy",
     "Page {n}": "Página {n}",
     "Spain Daily Digest": "España al Día",
     # Category display names (slug.capitalize() is the key)

@@ -134,7 +134,8 @@ def test_json_ld_parses_and_is_spanish(indexable):
         blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
         assert blocks, url
         nodes = [n for b in blocks for n in (lambda j: j.get("@graph", [j]))(json.loads(b))]
-        langs = {n.get("inLanguage") for n in nodes if isinstance(n, dict)}
+        # Videos are in English on whatever page embeds them.
+        langs = {n.get("inLanguage") for n in nodes if isinstance(n, dict) and n.get("@type") != "VideoObject"}
         assert "es" in langs, (url, langs)
         assert "en" not in langs, (url, langs)
         assert all(n.get("@id", "").startswith((f"{SITE}/es/", f"{SITE}/#")) for n in nodes if n.get("@id")), url

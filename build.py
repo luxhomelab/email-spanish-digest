@@ -1024,7 +1024,7 @@ def video_embed_html(video_id, lang="en"):
     caption_label = ("{caption}. Spanish audio. <a {link}>Watch on YouTube</a>" if dubbed
                      else "{caption}. <a {link}>Watch on YouTube</a>")
     ld = {
-        "@context": "https://schema.org", "@type": "VideoObject",
+        "@context": "https://schema.org", "@type": "VideoObject", "inLanguage": "en",
         "name": v["title"], "description": v["description"],
         "thumbnailUrl": [thumb, f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"],
         "uploadDate": v["upload_date"], "duration": f"PT{mins}M{s}S",
@@ -1590,7 +1590,6 @@ def render_llms_txt(digests, articles=(), salary_pages=(), autonomo_pages=(), re
         f"- Home: {SITE_URL}/",
         f"- Archive (all editions): {SITE_URL}/archive/",
         f"- Articles (guides): {SITE_URL}/articles/",
-        f"- Search (newest first): {SITE_URL}/search",
         f"- About & methodology: {SITE_URL}/about",
         f"- Editor: {SITE_URL}/editor",
         f"- Subscribe: {SITE_URL}/subscribe",
@@ -3758,6 +3757,16 @@ def load_twins(lang, digests, articles):
     }
 
 
+def warn_missing_digests(digests, twins):
+    """List the English editions without a translation. A warning only: a late
+    translation must not block the deploy."""
+    for lang, twin in twins.items():
+        missing = sorted({d["date"] for d in digests} - {d["date"] for d in twin["digests"]})
+        if missing:
+            print(f"WARN: {len(missing)} digest(s) have no {LANGS[lang].english_name} translation in "
+                  f"data/digests_{lang}: " + ", ".join(missing), file=sys.stderr)
+
+
 def main():
     args = parse_args()
     out_dir = os.path.abspath(args.out)
@@ -3814,6 +3823,7 @@ def main():
     attach_digest_hubs(digests, articles)
     en_categories = collect_categories(digests)
     twins = {lang: load_twins(lang, digests, articles) for lang in TWIN_LANGS}
+    warn_missing_digests(digests, twins)
     for lang, twin in twins.items():
         register_twins(lang, twin["digests"], en_categories, twin["articles"], articles)
         TWIN_PATHS[lang].update(calculator_paths() + quiz_paths(lang) + quiz_flow_paths(lang))

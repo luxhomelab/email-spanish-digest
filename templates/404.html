@@ -7,11 +7,62 @@
 {% block content %}
 {% include "partials/breadcrumbs.html" %}
  <div class="about">
-  <h1>Lost in Spain?</h1>
-  <p class="subtitle">This page doesn't exist (anymore).</p>
+  <h1 data-k="heading">Lost in Spain?</h1>
+  <p class="subtitle" data-k="subtitle">This page doesn't exist (anymore).</p>
   <div class="card card-centered">
-   <h2>Here's the way back</h2>
-   <p><a href="/">Today's digest</a> · <a href="/archive/">Archive</a> · <a href="/about">About</a></p>
+   <h2 data-k="back">Here's the way back</h2>
+   <p><a href="/" data-k="today">Today's digest</a> · <a href="/archive/" data-k="archive">Archive</a> · <a href="/about" data-k="about">About</a></p>
   </div>
  </div>
+{# GitHub Pages serves this one page for wrong URLs under /es/, /ru/ and /de/
+   too: swap the texts by path prefix. English stays without JavaScript. #}
+<script data-404-i18n>
+(function(){
+ var all={
+ {%- for l in language_links() if l.code != 'en' %}
+  {{ l.code|tojson }}: {{ {
+   "title": t("Page not found — Spanified", lang=l.code),
+   "heading": t("Lost in Spain?", lang=l.code),
+   "subtitle": t("This page doesn't exist (anymore).", lang=l.code),
+   "back": t("Here's the way back", lang=l.code),
+   "today": t("Today's digest", lang=l.code),
+   "archive": t("Archive", lang=l.code),
+   "about": t("About", lang=l.code),
+   "home": t("Home", lang=l.code),
+   "notFound": t("Not found", lang=l.code),
+   "language": t("Language", lang=l.code),
+   "links": {"today": lang_url("/", lang=l.code), "archive": lang_url("/archive/", lang=l.code),
+             "about": lang_url("/about", lang=l.code), "home": lang_url("/", lang=l.code)}
+  }|tojson }}{% if not loop.last %},{% endif %}
+ {%- endfor %}
+ };
+ var lang=location.pathname.split('/')[1];
+ if(!Object.prototype.hasOwnProperty.call(all,lang))return;
+ var c=all[lang];
+ document.documentElement.lang=lang;
+ document.title=c.title;
+ document.querySelectorAll('.about [data-k]').forEach(function(el){
+  var k=el.getAttribute('data-k');
+  el.textContent=c[k];
+  if(c.links[k])el.setAttribute('href',c.links[k]);
+ });
+ var home=document.querySelector('.breadcrumbs a'),here=document.querySelector('.crumb-current');
+ if(home){home.textContent=c.home;home.setAttribute('href',c.links.home);}
+ if(here)here.textContent=c.notFound;
+ // Header language switcher: this language becomes the current one, English a link.
+ var nav=document.querySelector('.lang-switch');
+ if(!nav)return;
+ var to=nav.querySelector('a[hreflang="'+lang+'"]'),from=nav.querySelector('span[aria-current]');
+ if(!to||!from)return;
+ var en=document.createElement('a'),cur=document.createElement('span');
+ en.setAttribute('href','/');en.setAttribute('hreflang','en');en.setAttribute('lang','en');en.textContent=from.textContent;
+ cur.setAttribute('aria-current','true');cur.setAttribute('lang',lang);cur.textContent=to.textContent;
+ from.replaceWith(en);to.replaceWith(cur);
+ nav.setAttribute('aria-label',c.language);
+ var summary=nav.querySelector('summary'),sr=summary.querySelector('.sr-only'),name=sr.querySelector('span');
+ sr.firstChild.textContent=c.language+': ';
+ name.setAttribute('lang',lang);name.textContent=cur.textContent;
+ summary.lastChild.textContent=lang.toUpperCase();
+})();
+</script>
 {% endblock %}

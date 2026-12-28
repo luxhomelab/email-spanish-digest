@@ -19,7 +19,8 @@
 {"@context": "https://schema.org", "@type": "WebPage", "@id": "{{ site_url }}/ru/subscribe#webpage", "name": "Подписка на рассылку «Испания за день»",
  "url": "{{ site_url }}/ru/subscribe", "inLanguage": "ru",
  "isPartOf": {"@id": "{{ site_url }}/ru/#website"}, "about": {"@id": "{{ site_url }}/ru/#spain-daily"},
- "publisher": {"@id": "{{ site_url }}/ru/#org"}, "isAccessibleForFree": true}
+ "publisher": {"@id": "{{ site_url }}/ru/#org"}, "isAccessibleForFree": true,
+ "reviewedBy": {"@type": "Person", "name": "Дмитрий Швечиков", "alternateName": "Dmytro Shvechikov", "url": "{{ site_url }}{{ lang_url('/editor') }}", "jobTitle": "Основатель и редактор", "sameAs": ["https://www.linkedin.com/in/dshvechikov"]}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "@id": "{{ site_url }}/ru/subscribe#faq", "inLanguage": "ru", "mainEntity": [{% for q, a in faq %}

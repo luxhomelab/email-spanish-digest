@@ -19,7 +19,8 @@
 {"@context": "https://schema.org", "@type": "WebPage", "@id": "{{ site_url }}/de/subscribe#webpage", "name": "Newsletter „Spanien am Morgen“ abonnieren",
  "url": "{{ site_url }}/de/subscribe", "inLanguage": "de",
  "isPartOf": {"@id": "{{ site_url }}/de/#website"}, "about": {"@id": "{{ site_url }}/de/#spain-daily"},
- "publisher": {"@id": "{{ site_url }}/de/#org"}, "isAccessibleForFree": true}
+ "publisher": {"@id": "{{ site_url }}/de/#org"}, "isAccessibleForFree": true,
+ "reviewedBy": {"@type": "Person", "name": "Dmytro Shvechikov", "url": "{{ site_url }}{{ lang_url('/editor') }}", "jobTitle": "Gründer und Redakteur", "sameAs": ["https://www.linkedin.com/in/dshvechikov"]}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "@id": "{{ site_url }}/de/subscribe#faq", "inLanguage": "de", "mainEntity": [{% for q, a in faq %}

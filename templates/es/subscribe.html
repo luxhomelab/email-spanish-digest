@@ -24,7 +24,8 @@
 {"@context": "https://schema.org", "@type": "WebPage", "@id": "{{ site_url }}/es/subscribe#webpage", "name": "Suscríbete a la newsletter España al Día",
  "url": "{{ site_url }}/es/subscribe", "inLanguage": "es",
  "isPartOf": {"@id": "{{ site_url }}/es/#website"}, "about": {"@id": "{{ site_url }}/es/#spain-daily"},
- "publisher": {"@id": "{{ site_url }}/es/#org"}, "isAccessibleForFree": true}
+ "publisher": {"@id": "{{ site_url }}/es/#org"}, "isAccessibleForFree": true,
+ "reviewedBy": {"@type": "Person", "name": "Dmytro Shvechikov", "url": "{{ site_url }}{{ lang_url('/editor') }}", "jobTitle": "Fundador y editor", "sameAs": ["https://www.linkedin.com/in/dshvechikov"]}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "@id": "{{ site_url }}/es/subscribe#faq", "inLanguage": "es", "mainEntity": [{% for q, a in faq %}

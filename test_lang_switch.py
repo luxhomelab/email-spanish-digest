@@ -3,7 +3,9 @@ partials/lang-switch.html): each other language links to the page's twin when
 TWIN_PATHS has one (indexed or not), else to that language's home; the current
 language is marked aria-current and is not a link. The list sits in a <details>
 whose closed state shows the current code only."""
+import json
 import re
+import subprocess
 from pathlib import Path
 
 import jinja2
@@ -95,6 +97,58 @@ def test_legal_pages_set_alt_path_for_header(env):
         hrefs = {"en": "/privacy", "es": "/es/privacy", "ru": "/ru/privacy", "de": "/de/privacy"}
         del hrefs[lang]
         assert _switch(env.get_template(template).render())[2] == hrefs
+
+
+@pytest.mark.parametrize("page", ["confirm", "success", "unsubscribe"])
+def test_signup_pages_switch_to_their_twins(env, page):
+    """noindex pages: the switcher links the exact twins, and no hreflang."""
+    for code, language in build.LANGS.items():
+        html = env.get_template(f"{language.dir}{page}.html").render()
+        assert _switch(html)[2] == {other: build.lang_path(other, f"/{page}") for other in build.LANGS if other != code}
+        assert 'rel="alternate" hreflang' not in html
+        assert re.search(r'<meta name="robots" content="noindex', html)
+
+
+# Runs the 404 page's script against a stand-in DOM and prints what it changed.
+DOM_404 = r"""
+const made = () => ({attrs: {}, textContent: '', setAttribute(k, v) { this.attrs[k] = v; }, getAttribute(k) { return this.attrs[k]; },
+                     replaceWith(n) { this.replacement = n; }});
+const texts = ['heading', 'subtitle', 'back', 'today', 'archive', 'about'].map(k => Object.assign(made(), {attrs: {'data-k': k}}));
+const home = made(), crumb = made(), to = made(), from = made(), nav = made(), name = made(), last = {}, first = {};
+to.textContent = 'native'; from.textContent = 'English';
+nav.querySelector = s => s.startsWith('a[') ? to : s.startsWith('span[') ? from
+    : {lastChild: last, querySelector: () => ({firstChild: first, querySelector: () => name})};
+const document = {documentElement: {lang: 'en'}, title: 'en', createElement: made,
+    querySelectorAll: () => texts,
+    querySelector: s => ({'.breadcrumbs a': home, '.crumb-current': crumb, '.lang-switch': nav})[s]};
+const location = {pathname: process.argv[1]};
+"""
+
+
+@pytest.mark.parametrize("path", ["/es/nope", "/ru/a/b", "/de", "/nope", "/estonia", "/constructor"])
+def test_404_speaks_the_language_of_the_path(env, path):
+    """GitHub Pages serves the root 404.html for every wrong URL."""
+    for twins in build.TWIN_PATHS.values():  # a copy (env); the build registers this one
+        twins.add("/archive/")
+    html = env.get_template("404.html").render(crumbs=[{"name": "Home", "url": "/"}, {"name": "Not found", "url": "/404", "current": True}])
+    assert '<html lang="en"' in html and "Lost in Spain?</h1>" in html  # the no-JavaScript page
+    script = re.search(r"<script data-404-i18n>(.*?)</script>", html, re.S).group(1)
+    report = ("console.log(JSON.stringify({lang: document.documentElement.lang, title: document.title,"
+              " texts: texts.map(e => e.textContent), hrefs: texts.map(e => e.attrs.href).concat(home.attrs.href),"
+              " crumbs: [home.textContent, crumb.textContent], current: from.replacement && to.replacement.attrs.lang,"
+              " code: last.textContent}))")
+    out = json.loads(subprocess.run(["node", "-e", DOM_404 + script + report, "--", path], check=True,
+                                    capture_output=True, encoding="utf-8").stdout)
+    code = path.split("/")[1]
+    if code not in build.TWIN_LANGS:
+        assert out["lang"] == "en" and out["title"] == "en" and not any(out["texts"])
+        return
+    assert (out["lang"], out["current"], out["code"]) == (code, code, code.upper())
+    assert out["title"] == build.tr(code, "Page not found — Spanified")
+    assert out["texts"][0] == build.tr(code, "Lost in Spain?") and all(out["texts"])
+    assert out["crumbs"] == [build.tr(code, "Home"), build.tr(code, "Not found")]
+    home = f"/{code}/"
+    assert out["hrefs"] == [None, None, None, home, f"/{code}/archive/", f"/{code}/about", home]
 
 
 def test_closed_control_names_the_current_language(env):

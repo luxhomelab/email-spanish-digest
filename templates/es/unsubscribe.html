@@ -1,4 +1,5 @@
 {% extends "es/base.html" %}
+{% set switch_path = "/unsubscribe" %}
 {% block body_class %} class="page-unsubscribe"{% endblock %}
 {% block title %}Darse de baja de España al Día{% endblock %}
 {% block description %}<meta name="description" content="Cómo darse de baja de España al Día: usa el enlace que hay al final de cualquier email.">
@@ -21,4 +22,14 @@
   </ol>
   <p class="confirm-trouble">¿Has perdido el email o nunca te llegó? <a href="/es/contact">Escríbenos</a> y te daremos de baja a mano.</p>
  </div>
+ {% if socials() %}
+ <div class="subscribe-trust unsub-keep">
+  <p class="confirm-kicker">Sigamos en contacto</p>
+  <h2>¿Prefieres los titulares sin el email?</h2>
+  <p>Sigue a España al Día en redes: las mismas noticias principales, sin nada en tu bandeja de entrada.</p>
+  <div class="unsub-social">
+   {% include "partials/social.html" %}
+  </div>
+ </div>
+ {% endif %}
 {% endblock %}
