@@ -58,16 +58,16 @@ wrong, translate it as is and report it.
 - digest / edition = Ausgabe. archive = Archiv. newsletter = Newsletter (der).
 - subscribe = abonnieren / anmelden; unsubscribe = abbestellen / abmelden.
 
-## No English media, no social accounts, no audience claims
+## No English media, own social accounts only, no audience claims
 
 - The videos and the podcast are in English. German pages have no video embeds,
   no podcast player, no links to YouTube or podcast platforms, and no sentences
   that mention them ("im Video unten"). Drop the `::: video …` directives and
   any such sentence. Links to Spanish or English official sources and press
   stay.
-- The German edition has no social accounts yet: no links to Threads, Reddit,
-  Facebook, Telegram and no "folge uns". Share buttons and the editor's personal
-  LinkedIn stay.
+- The German edition's own accounts are r/SpanienAmMorgen on Reddit and
+  spanienammorgen on Facebook (SOCIALS in `build.py`). Never link another
+  language's accounts.
 - The German list starts from zero: no subscriber or reader counts, no "so kam
   sie bei unseren Lesern an". No testimonials.
 - The newsletter goes out every day around 08:00 Madrid time; that promise

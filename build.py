@@ -435,6 +435,10 @@ SOCIALS = {
         "telegram": "https://t.me/Glavnoe_ES",
         "facebook": "https://www.facebook.com/glavnoees",
     },
+    "de": {
+        "reddit": "https://www.reddit.com/r/SpanienAmMorgen/",
+        "facebook": "https://www.facebook.com/spanienammorgen",
+    },
 }
 
 

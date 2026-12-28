@@ -69,15 +69,15 @@ def test_form_posts_to_the_german_list(monkeypatch):
     assert 'href="/de/privacy"' in html and 'href="/de/terms"' in html
 
 
-def test_no_social_block_without_accounts(dist):
-    """Not even an empty row or its heading: footer, home, subscribe, success."""
-    if "de" in build.SOCIALS:
-        pytest.skip("German has accounts now")
-    files = list((dist / "de").rglob("*.html"))
-    assert files
-    for f in files:
-        found = re.search(r'class="(?:footer-social|soc-label|soc|sub-social[\w-]*)"', f.read_text(encoding="utf-8"))
-        assert not found, (f.name, found.group(0))
+def test_social_links_without_follower_counts(dist):
+    """The accounts are new: link them, but claim no audience."""
+    for page in ("index.html", "success.html"):
+        html = (dist / "de" / page).read_text(encoding="utf-8")
+        for url in build.SOCIALS["de"].values():
+            assert f'href="{url}"' in html, (page, url)
+    for f in (dist / "de").rglob("*.html"):
+        html = f.read_text(encoding="utf-8")
+        assert "followers on" not in html and 'class="sub-social' not in html, f.name
 
 
 def test_nouns_keep_their_capital_inside_a_sentence(dist):
