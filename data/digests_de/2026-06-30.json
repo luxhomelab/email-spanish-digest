@@ -1,0 +1,180 @@
+{
+  "date": "2026-06-30",
+  "lang": "de",
+  "headline": "Spanien heute, ohne Lärm",
+  "engagement": "Hast du deinen Antrag auf Regularisierung vor der heutigen Frist eingereicht? Teile deine Erfahrung. 👇",
+  "items": [
+    {
+      "title": "⚠️ Frist für Massenregularisierung endet, Oberster Gerichtshof droht mit Aussetzung",
+      "body": "Bis zur Frist am 30. Juni sind über 1 Million Anträge für die außerordentliche Regularisierung von Migranten eingegangen, weit mehr als die Schätzung der Regierung von 750.000. Der Oberste Gerichtshof hat jedoch Bedenken geäußert, dass das Verfahren gegen EU-Migrationsrecht verstoßen könnte, und erwägt, den Fall dem Gerichtshof der Europäischen Union vorzulegen, was das gesamte Programm aussetzen könnte. Die Beteiligten haben fünf Tage Zeit für ihre Argumente. Die Regularisierung, die Menschen ohne Papiere einen legalen Status verschafft, gilt seit dem 14. April, doch Anträge könnten bei einer Aussetzung unsicher werden.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/ultimas-horas-pedir-regularizacion-plazo-acaba-millon-solicitudes-presentadas_1_13343287.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/29/6a42ab3821efa0986f8b45bd.html"
+        }
+      ],
+      "category": "visa",
+      "important": true
+    },
+    {
+      "title": "Spanien trifft am 2. Juli im WM-Sechzehntelfinale auf Österreich",
+      "body": "Spanien, das ungeschlagen Gruppenerster wurde, spielt im Sechzehntelfinale der WM 2026 gegen Österreich. Das Spiel findet am 2. Juli um 21:00 Uhr spanischer Festlandzeit im mexikanischen Guadalajara statt. Das Nationalteam strebt seinen zweiten WM-Titel an.",
+      "sources": [
+        {
+          "name": "Marca",
+          "url": "https://www.marca.com/futbol/mundial/2026/06/29/espana-camino-segunda-estrella-vive-dieciseisavos-final-mundial-austria.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Regierung will Mehrwertsteuer auf Ferienwohnungen auf 21 Prozent erhöhen",
+      "body": "Die Regierung plant, im Juli per königlichem Dekret ein Wohnungspaket zu verabschieden, das eine Erhöhung der Mehrwertsteuer auf Ferienwohnungen auf 21 Prozent vorsieht. Das zwischen PSOE und Sumar ausgehandelte Paket enthält außerdem Maßnahmen zur Stabilisierung der Mieten und gegen Mietbetrug. Die Erhöhung zielt direkt auf den kurzfristigen Mietmarkt, einen Bereich, der bei Immobilieninvestoren und Touristen beliebt ist.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-gobierno-impulsa-paquete-medidas-vivienda-eleva-21-iva-pisos-turisticos-20260629132135.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Richter am Obersten Gerichtshof bezweifelt Gültigkeit von Mietverlängerungen",
+      "body": "Ein Richter am Obersten Gerichtshof hat Zweifel an der Rechtmäßigkeit außerordentlicher Mietvertragsverlängerungen geäußert, die bis zu 1 Million Mieter betreffen. Die Verlängerungen gelten für Verträge, die zwischen dem 30. April und dem 31. Dezember auslaufen, und könnten für ungültig erklärt werden, sodass Mieter kein Recht auf Verlängerung hätten. Die Regierung kündigt ein neues Wohnungspaket mit weiteren Verlängerungen an, doch für viele Haushalte bleibt die rechtliche Unsicherheit bestehen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/magistrada-supremo-reconoce-dudas-validez-prorroga-extraordinaria-alquileres_1_13343177.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Euribor bei 2,80 Prozent, variable Hypotheken kosten bis zu 1.500 Euro mehr im Jahr",
+      "body": "Der Euribor schloss im Juni bei 2,80 Prozent. Er hat sich zwar stabilisiert, doch Inhaber variabler Hypotheken müssen trotzdem jährlich bis zu 1.500 Euro mehr zurückzahlen als im Vorjahr. Die nächste Sitzung der EZB ist am 23. Juli, bis dahin dürften die Zinsen zwischen 2,6 und 2,9 Prozent bleiben. Inhaber variabler Kredite werden den Druck den ganzen Sommer über spüren.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/mercados/finanzas-personales/2026-06-29/euribor-hipoteca-bce-tipos-de-interes-cuota_4380310/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "EZB unter Christine Lagarde signalisiert moderate weitere Zinserhöhungen trotz Iran-Konflikt",
+      "body": "Die EZB unter Christine Lagarde hat angedeutet, dass künftige Zinserhöhungen moderat ausfallen werden, obwohl der Konflikt im Iran die Inflation antreibt. Die EZB hat die Zinsen im Juni um 0,25 Prozentpunkte erhöht, die Inflation im Mai lag bei 3,2 Prozent. Lagarde sagte, die europäische Wirtschaft sei widerstandsfähiger als während der Ukraine-Krise 2022–2023, weshalb die Kreditkosten nicht stark steigen dürften.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/lagarde-sugiere-que-subida-los-tipos-interes-sera-limitada-pese-guerra-iran_7008465_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zahl ausländischer Selbstständiger (autónomos) in Spanien erreicht Rekordstand",
+      "body": "Spanien hat im Mai 2026 einen Rekord von 519.137 ausländischen Selbstständigen (autónomos) registriert, ein Plus von 7,25 Prozent gegenüber dem Vorjahr und 119 Prozent seit 2008. Die Gesamtzahl der Selbstständigen im Land beträgt 3,46 Millionen. Der Anstieg spiegelt die wachsende Rolle ausländischer Unternehmer wider und dürfte mit dem laufenden Regularisierungsverfahren zunehmen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/06/29/6a42c707e4d4d867018b45b3.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Enkelgesetz löst politischen Streit aus: PP wirft Regierung Stimmenfang vor",
+      "body": "Das Enkelgesetz, das Nachkommen von Exilanten des Bürgerkriegs die spanische Staatsangehörigkeit ermöglicht, stößt bei der Volkspartei PP auf heftige Kritik, die von ‚Wahlkalkül‘ spricht. Offizielle Zahlen zeigen 2,4 Millionen Terminanfragen und über 544.000 bewilligte Einbürgerungen seit Inkrafttreten des Gesetzes. Die Regierung verteidigt die Maßnahme als wiedergutmachende Gerechtigkeit, doch die Kontroverse könnte politische Herausforderungen nach sich ziehen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/29/6a42ac2ce4d4d8d05b8b45b2.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien schafft Stromerzeugungssteuer schrittweise ab, Stromrechnungen der Haushalte sinken um bis zu 6 Prozent",
+      "body": "Die Regierung wird die Stromerzeugungssteuer (IVPEE) bis 2028 abschaffen und sie 2026 auf 5 Prozent und 2027 auf 3,5 Prozent senken, bevor sie vollständig entfällt. Die Maßnahme dürfte typische Stromrechnungen von Haushalten um bis zu 6 Prozent senken, kostet den Staat aber in zwei Jahren etwa 2,7 Milliarden Euro an Einnahmen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-accede-ahora-reclamacion-historica-industria-elimina-un-impuesto-electrico-que-bajara-luz-un-6_7008198_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Steuerbehörde durchsucht 41 Immobilienfirmen bei Betrugsermittlung in sechs Regionen",
+      "body": "Spaniens Steuerbehörde hat die Operation Insulae gestartet und 170 Beamte eingesetzt, um 41 Immobilienunternehmen in sechs autonomen Gemeinschaften auf mutmaßlichen Steuerbetrug zu prüfen. Ermittelt wird wegen nicht erfasster Barzahlungen und illegaler Provisionen in Valencia, Andalusien, Katalonien, Madrid, auf den Kanarischen Inseln und auf den Balearen. Insgesamt werden 49 Unternehmen und 18 Personen untersucht.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/agencia-tributaria-despliega-una-operacion-contra-fraude-fiscal-inmobiliario-seis-comunidades_7008282_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Küstenferienwohnungen auf Rekordhoch: über 1.100 Euro pro Woche",
+      "body": "Die durchschnittliche Wochenmiete für eine Sommerimmobilie an der spanischen Küste ist im Jahresvergleich um 17,5 Prozent auf einen Rekordwert von 1.142 Euro gestiegen. Die Balearen sind mit 2.923 Euro pro Woche am teuersten, an der Costa del Sol betrug der Anstieg 23,3 Prozent. Keine Küstenregion verzeichnete einen Preisrückgang, was Ferienvermietungen für viele unerschwinglich macht.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alquiler-verano-costa-mas-caro-que-nunca-las-playas-atlanticas-cantabricas-marcan-ritmo-las-subidas_6983795_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "US-Gericht weist Spaniens Aussetzungsantrag ab, Weg für Schiedssprüche zu erneuerbaren Energien frei",
+      "body": "Der Oberste Gerichtshof der USA hat den Aussetzungsantrag Spaniens abgelehnt und damit ein Urteil des Berufungsgerichts des District of Columbia bestätigt, das die Vollstreckung internationaler Schiedssprüche gegen Spanien erlaubt. Die Schiedssprüche beruhen auf den rückwirkenden Kürzungen Madrids bei Subventionen für erneuerbare Energien, die ausländische Investoren trafen. Die Entscheidung eröffnet Klägern die Möglichkeit, Millionen Euro einzutreiben.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/legal-00345/noticia-supremo-eeuu-rechaza-recurso-espana-despeja-camino-ejecutar-laudos-renovables-20260629161520.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Junge Menschen in Spanien stehen schlechter da als vor drei Jahrzehnten, zeigt Bericht",
+      "body": "Junge Menschen in Spanien sind sozial und wirtschaftlich schlechter gestellt als 1995, laut einem neuen Indikator der Fundación PwC. Der Index erfasst 39 Variablen aus Demografie, Beschäftigung, Bildung und Wohnen und zeigt, dass sich die Lage seit der Finanzkrise 2008 stetig verschlechtert hat und nie wieder das Niveau vor der Krise erreicht hat.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-29/juventud-espana-vivienda-empleo-demografia-1hms-1svm_4380429/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Kongress stimmt dafür, Arzneimittelpreise im öffentlichen Gesundheitssystem geheim zu halten",
+      "body": "Spaniens Kongress hat einen Änderungsantrag gebilligt, wonach die Preise von Medikamenten im öffentlichen Gesundheitssystem geheim sind. Die Maßnahme wurde einem Gesetz zum Neugeborenen-Screening angehängt und von Podemos wegen geringerer Transparenz kritisiert. Die unmittelbaren Auswirkungen auf den Zugang von Patienten zu Medikamenten sind unklar.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/06/30/sanidad-precios-medicamentos-sanidad-publica-secretos-ley-2033183.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

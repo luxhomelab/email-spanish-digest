@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-11",
+  "lang": "de",
+  "headline": "Ein gewöhnlicher Tag in Spanien. Meistens.",
+  "subject": "Generalstreik, Mietdekret und 4,9 Prozent Inflation",
+  "engagement": "Welche Energiekosten bereiten dir die meisten Sorgen? A) Kraftstoff B) Strom C) Gas",
+  "items": [
+    {
+      "title": "Spanien erlebt am 11. November einen Generalstreik",
+      "body": "CCOO und UGT führen am 11. November ihren ersten Generalstreik seit 14 Jahren durch, wegen Wohnkosten, Löhnen und Preisen. Die Gewerkschaften rufen außerdem zu Demonstrationen am Nachmittag auf, 18 Tage vor der Wahl am 29. November. Eine Umfrage von 40dB ergab, dass 23 Prozent der befragten Beschäftigten streiken und 36,3 Prozent nicht streiken werden.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-10/los-sindicatos-llaman-a-espana-a-una-huelga-general-por-primera-vez-en-14-anos.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Mietdekret würde Zahlungen bei Nichtverlängerung vorschreiben",
+      "body": "Das veröffentlichte Königliche Gesetzesdekret 28/2026 wartet auf eine Abstimmung zur Bestätigung, bevor es in Kraft tritt. Vermieter, die Mietverträge beenden, müssten mindestens 12 Monatsmieten für eine vergleichbare Wohnung zahlen und sechs statt vier Monate vorher kündigen. Der Regierung fehlt die Mehrheit für die Bestätigung; die Abstimmung dürfte kaum durchkommen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/10/oficial-nuevo-decreto-incluye-indemnizaciones-inquilinos-casero-no-renueva-alquiler-2057837.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "PP schlägt Einwanderungskontingente und Steuervorteile für junge Beschäftigte vor",
+      "body": "Das Programm der PP für die Wahl am 29. November sieht jährliche Kontingente für die Arbeitsaufnahme vor, die sich an Arbeitsplätzen, Wohnraum und Dienstleistungen orientieren. Beschäftigte von 18–35 Jahren zahlen im ersten Jahr keine Einkommensteuer (IRPF); danach sinkt die Steuer in den folgenden drei Jahren um 75, 50 und 25 Prozent. Grundnahrungsmittel sollen bei anhaltender Inflationskrise mit 0 Prozent Mehrwertsteuer belegt werden.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/10/6af36a00fc6c833b5f8b4575.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pp-promete-que-los-jovenes-no-pagaran-irpf-su-primer-ano-cuota-cero-para-autonomos-primerizos-atajar-absentismo_7059395_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Steuerbefreiung für den Mindestlohn bräuchte einen höheren Freibetrag",
+      "body": "Die Regierung prüft eine Befreiung von der Einkommensteuer (IRPF) für den geplanten SMI (Mindestlohn) 2027 von 1.286 Euro brutto im Monat, verteilt auf 14 Zahlungen. Die Gewerkschaft der technischen Fachkräfte im Finanzministerium, Gestha, sagt, der Abzug müsse von 591 auf 1.033,66 Euro steigen, was rund 1,1 Milliarden Euro kosten würde.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gestha-cifra-1-034-euros-deduccion-necesaria-salario-minimo-no-pague-irpf_1_13652577.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Steuergericht: Abfindungen bei freiwilligem Ausscheiden sind steuerpflichtig",
+      "body": "Das zentrale Steuergericht hat entschieden, dass Abfindungen bei freiwilligem Ausscheiden und Frühverrentung der Einkommensteuer (IRPF) unterliegen, sofern beim Unterzeichnen kein förmliches Verfahren zur Massenentlassung läuft. Die Befreiung ist auf 180.000 Euro begrenzt. Das Urteil bindet das Finanzamt, Beschäftigte können aber weiterhin klagen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-11/hacienda-obliga-a-tributar-las-prejubilaciones-voluntarias-si-no-se-enmarcan-en-un-despido-colectivo.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Inflation bleibt bei 4,9 Prozent, Energiekosten steigen",
+      "body": "Spaniens Jahresinflation blieb im Oktober laut Schnellschätzung des INE (Nationales Statistikinstitut) bei 4,9 Prozent. Der Iran-Krieg hat die Kosten für Kraftstoff, Strom und Gas erhöht; hohe Jahresraten dürften mindestens bis März 2027 anhalten. Die Märkte erwarten, dass die EZB die Zinsen im Dezember erneut anhebt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sabias-que-inflacion-va-seguir-alta-durante-varios-meses_7059483_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spaniens Verteidiger Pau Cubarsí gewinnt den Golden Boy",
+      "body": "Barcelonas und Spaniens Innenverteidiger Pau Cubarsí, 19, hat den Golden Boy 2026 als bester U21-Spieler Europas gewonnen. Er erhielt 475 von 500 möglichen Punkten von 50 Journalisten und ist damit der sechste spanische Preisträger. Die Auszeichnung wird er am 14. Dezember in Turin entgegennehmen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/futbol/2026-11-11/pau-cubarsi-de-la-frustracion-de-la-gala-del-balon-de-oro-a-la-alegria-por-el-reconocimiento-como-golden-boy.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Kabinett billigt erweiterte Leistungen für Alleinerziehende",
+      "body": "Das Kabinett hat am 10. November ein Königliches Gesetzesdekret gebilligt, nach dem Alleinerziehende mit zwei Kindern dieselben Leistungen erhalten wie kinderreiche Familien. Der ständige Ausschuss des Kongresses muss es noch bestätigen. Der neue Familientitel soll ab 1. Januar 2027 gelten; das Ministerium schätzt, dass mehr als 760.000 Familien profitieren würden.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-11-10/el-gobierno-creara-un-titulo-de-familia-monoparental-las-que-tengan-dos-hijos-tendran-los-mismos-beneficios-de-las-numerosas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Kabinett beschließt Notbremsbefugnisse für Lokführer",
+      "body": "Das Kabinett hat am 10. November ein Königliches Gesetzesdekret gebilligt, mit dem Lokführer einen Zug anhalten oder den Neustart verweigern können, wenn sie eine ernste und unmittelbare Gefahr erkennen. Die Maßnahme soll die Bahnsicherheit und den sozialen Schutz der Bahnbeschäftigten stärken.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-gobierno-aprueba-decreto-faculta-maquinistas-parar-no-reiniciar-tren-riesgo-grave-20261110114044.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Rendite dreimonatiger Schatzwechsel erreicht Zweijahreshoch",
+      "body": "Spaniens dreimonatige Schatzwechsel brachten bei der Auktion am 10. November 2,665 Prozent, ein Zweijahreshoch, da die Märkte eine Zinserhöhung der EZB im Dezember erwarten. Neunmonatige Papiere brachten 2,946 Prozent, leicht unter der vorherigen Auktion. Beide Renditen liegen unter der Oktoberinflation von 4,9 Prozent.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-10/las-letras-del-tesoro-a-tres-meses-pagan-el-tipo-mas-alto-en-dos-anos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Schutz vor Pandemieverlusten für Unternehmen läuft am 31. Dezember aus",
+      "body": "Eine Regel, die Unternehmen erlaubt, Verluste aus den Jahren 2020 und 2021 bei der Prüfung einer Auflösungspflicht auszuklammern, läuft am 31. Dezember 2026 aus. Ökonomen schätzen, dass sie rund 80.000 Unternehmen und 600.000 bis 800.000 Arbeitsplätze schützt. Ohne Verlängerung müssten Unternehmen diese Verluste erneut berücksichtigen, auch wenn Experten keine Massenschließungen erwarten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-11-11/el-fin-del-escudo-antiquiebras-coloca-a-80000-empresas-al-borde-de-la-causa-de-disolucion.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Binance schließt spanische Konten am 31. Dezember",
+      "body": "Binance hat Nutzer in Spanien aufgefordert, ihre Vermögenswerte abzuziehen, bevor das Unternehmen ihre Konten am 31. Dezember 2026 schließt, da ihm die in Europa vorgeschriebene MiCA-Lizenz fehlt. Konten mit Vermögenswerten zahlen im November und Dezember monatliche Gebühren von 0,025 Prozent des Guthabens oder 10 USDC, je nachdem, was höher ist. Verbleibende Vermögenswerte könnten später umgetauscht oder übertragen werden.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/criptoactivos/2026-11-10/binance-fija-para-el-31-de-diciembre-el-cierre-de-las-cuentas-de-sus-usuarios-en-espana.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

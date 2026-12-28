@@ -1,0 +1,169 @@
+{
+  "date": "2026-10-27",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nicht viel passiert. Nur das.",
+  "subject": "Hypothekenzinsen in Spanien über 3 Prozent, Banken verschärfen Kredite",
+  "engagement": "Schaust du nach deiner künftigen staatlichen Rente? A) Regelmäßig B) Gelegentlich C) Nie",
+  "items": [
+    {
+      "title": "Regierung sagt erneut steuerfreie Mindestlohnerhöhung zu",
+      "body": "Die Regierung plant, die nächste SMI-Erhöhung (Mindestlohn) von der IRPF (Einkommensteuer) befreit zu lassen. Das Arbeitsministerium will seinen Vorschlag in der Woche des 2. November veröffentlichen; die Minister legen dann die Höhe fest. Rund 2,5 Millionen Beschäftigte verdienen laut Regierung den SMI.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-confirma-que-salario-minimo-seguira-sin-pagar-irpf-ano-que-viene_7053574_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spaniens durchschnittlicher Hypothekenzins übersteigt 3 Prozent",
+      "body": "Der durchschnittliche Zinssatz für neue Hypotheken in Spanien lag im August über 3 Prozent, weil Banken die Kreditvergabe verschärften und der Euribor stieg. Der durchschnittliche Kredit erreichte mit 181.285 Euro einen Rekord. Spanien liegt jetzt auf Platz fünf der günstigsten im Euroraum, zuvor auf Platz drei. Die Zahl der Hypothekenabschlüsse stieg dennoch.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hipotecas-espana-no-son-tan-baratas-tipo-medio_7053496_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Sánchez verspricht Verfassungsschutz für Rentenerhöhungen",
+      "body": "Ministerpräsident Pedro Sánchez hat am 26. Oktober zugesagt, die Verfassung zu reformieren, um Rentenerhöhungen an den Verbraucherpreisindex (CPI) zu koppeln, falls er nach der Wahl am 29. November im Amt bleibt. Es ist ein Wahlversprechen ohne formellen Vorschlag. Eine reguläre Verfassungsreform braucht 210 Abgeordnete; eine Mehrheit im Kongress liegt bei 176 Sitzen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-promete-reformara-constitucion-blindar-subida-pensiones-conforme-ipc-20261026195312.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP-Vox-Senatsbündnis könnte das Verfassungsgericht umgestalten",
+      "body": "Ein Senatsbündnis von PP und Vox könnte bei der Wahl am 29. November 156 bis 167 Sitze gewinnen, laut einer El-Mundo-Projektion auf Basis einer Umfrage von Sigma Dos. Mit 161 Sitzen könnten die Parteien vier Richter des Verfassungsgerichts ohne die PSOE ernennen und so die progressive Mehrheit des Gerichts beenden. Die Projektion hängt vom Wahlverhalten ab.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/10/26/6adfc1a4fdddff58628b4571.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Krawalle in Barcelona: 130 Festnahmen, überwiegend Minderjährige",
+      "body": "Insgesamt 130 Personen, überwiegend Minderjährige, wurden nach den Protesten vom 24. Oktober in Barcelona festgenommen, die in Plünderungen, Bränden und Zusammenstößen endeten. Anonyme Social-Media-Konten verbreiteten den Aufruf als Protest gegen weiterführende Schulen. Bürgermeister Jaume Collboni bezifferte den Schaden an Stadtmobiliar auf rund 36.000 Euro und sagte, die Stadt werde betroffene Geschäfte unterstützen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-ve-vandalismo-instigado-desde-las-redes-las-protestas-barcelona-mientras-desde-su-gobierno-apuntan-ultraderecha_7053532_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Studie schätzt 250.000 Wähler nach dem Enkelgesetz",
+      "body": "Eine Studie von CEU-CEFAS schätzt, dass das Enkelgesetz rund 250.000 Wähler zum Auslandswählerverzeichnis hinzugefügt hat, 87.000 mehr als die Zählung der Regierung. Ihr Wahlrecht ist für die Wahl am 29. November ausgesetzt. Die Frist des Obersten Gerichts für die Übergabe der Liste durch die Regierung endet ungefähr am 28. Oktober.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/un-estudio-cifra-250-000-los-electores-nacionalizados-con-ley-nietos-casi-90-000-mas-que-las-estimaciones-gobierno_7053485_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanischer Fußball feiert Erfolge bei den Ballon-d’Or-Preisen",
+      "body": "Alexia Putellas gewann den Ballon d’Or der Frauen zum dritten Mal; Lamine Yamal holte den Nachwuchspreis ebenfalls zum dritten Mal. Nationaltrainer Luis de la Fuente und Pere Romeu, Trainer der Barcelona-Frauen, erhielten Trainerpreise. Unai Simón und Cata Coll gewannen die Torhüterpreise, Vicky López den Nachwuchspreis der Frauen, und Barcelona wurde beste Frauenmannschaft.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/futbol/2026/10/26/6adfd73afdddffea718b456d.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Vermögensteuer schwächt den Anreiz, die Region zu wechseln",
+      "body": "Eine Studie führt die 2022 eingeführte Vermögensteuer auf den ersten Nettoabfluss von Steuerzahlern in Madrid mit Vermögen von über 3,7 Millionen Euro im Jahr 2023 zurück. Regionen wie Madrid strichen Rabatte, was den Anreiz zum Umzug beseitigte, während Vermögensumschichtungen das steuerpflichtige Vermögen senkten. Forscher Dmitry Petrov sagt, es sei zu früh, die Steuer allein dafür verantwortlich zu machen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-27/el-nuevo-impuesto-a-los-ricos-frena-la-mudanza-de-fortunas-entre-comunidades-pero-dispara-la-ingenieria-fiscal.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Baskische Polizei verhaftet 19 nach Bränden in Bilbao",
+      "body": "Die baskische Polizei hat 19 Personen festgenommen, nachdem am 26. Oktober in Bilbao Fahrzeuge und Mülltonnen brannten. Rund 300 Jugendliche waren beteiligt, nachdem die meisten Teilnehmer eine Protestaktion gegen den abgesagten Auftritt des Influencers Vito Quiles verlassen hatten. Feuer zerstörten ein Motorrad der Stadtpolizei und etwa sechs Autos.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/pais-vasco/2026/10/26/6adfa586e85ece80418b45bc.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Madrider Bildungsstreikende drohen mit rechtlichen Schritten",
+      "body": "Das Streikkomitee der Madrider Bildung droht mit rechtlichen Schritten, falls die Regionalregierung nicht über den seit dem 14. Oktober laufenden Streik verhandelt. Die Forderungen umfassen kleinere Klassen und 600 Euro mehr Gehalt im Monat in 14 Zahlungen. Die Bildungsbehörde unter Mercedes Zarzalejo nennt die Forderungen unerreichbar.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-10-26/el-comite-de-la-huelga-de-educacion-de-madrid-llevara-a-la-justicia-al-gobierno-de-ayuso-si-no-negocia.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "58,3 Prozent der Selbstständigen planen Preiserhöhungen",
+      "body": "Eine ATA-Umfrage ergibt, dass 58,3 Prozent der Selbstständigen (Autónomos) bis Jahresende Preiserhöhungen planen, da steigende Energie- und Produktionskosten die Betriebe belasten. 81 Prozent berichten von steigenden Kosten. Der Anteil derjenigen, die innerhalb von drei Jahren Schließung oder einen starken Rückgang befürchten, stieg auf 17,5 Prozent, nach 11 Prozent im Juni.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/58-los-autonomos-subira-precios-antes-que-acabe-ano-uno-cada-seis-ve-peligro-continuidad-su-negocio_7053388_0.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/27/pesimismo-autonomos-ve-peligrar-negocio-escalada-costes-2063004.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Trotz Wirtschaftswachstum: Mehr Menschen in schwerer Entbehrung",
+      "body": "Schwere materielle und soziale Entbehrung betraf 2025 in Spanien 8,1 Prozent der Menschen, nach 7,4 Prozent im Jahr 2015, zeigt ein Bericht von Funcas. Spanien hat nun die fünfthöchste Quote in der EU, trotz Wirtschaftswachstums. Die Quote erreichte 10,7 Prozent bei Haushalten mit Kindern unter 16 Jahren. Funcas fordert mehr Unterstützung für Familien.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-26/la-pobreza-severa-empeora-en-espana-pese-a-una-decada-marcada-por-el-crecimiento-economico.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renfe-Lokführer streiken am Donnerstag, 29. Oktober",
+      "body": "Ein landesweiter Streik der Renfe-Lokführer am Donnerstag, 29. Oktober, kann den Bahnverkehr beeinträchtigen. Die Behörden haben Mindestdienste festgelegt: In Katalonien müssen 66 Prozent zu Spitzenzeiten und 33 Prozent sonst fahren. Die Gewerkschaft SEMAF fordert strengere Sicherheitsregeln bei Unwetterwarnungen. Renfe rät Reisenden, den Betrieb vor der Fahrt zu prüfen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/catalunya/20261026/11668679/huelga-maquinistas-reducira-servicio-renfe-66-horas-punta-33-resto-dia.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

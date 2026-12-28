@@ -1,0 +1,37 @@
+{% extends "de/base.html" %}
+{% set alt_path = "/contact" %}
+{% block body_class %} class="page-contact"{% endblock %}
+{% block title %}Kontakt | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Schreib uns: Fragen, Korrekturen, Feedback, Hinweise oder Presseanfragen. Wir lesen alles und antworten meist innerhalb weniger Tage.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kontakt | Spanified">
+<meta property="og:description" content="Fragen, Korrekturen, Feedback oder Presseanfragen: Schreib an support@spanified.com. Wir antworten meist innerhalb weniger Tage.">
+<meta property="og:url" content="{{ site_url }}/de/contact">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kontakt | Spanified">
+<meta name="twitter:description" content="Fragen, Korrekturen, Feedback oder Presseanfragen: Schreib an support@spanified.com. Wir antworten meist innerhalb weniger Tage.">
+<meta name="twitter:image" content="https://spanified.com/logo.jpg">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/de/contact">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ContactPage",
+ "name": "Kontakt | Spanified",
+ "url": "{{ site_url }}/de/contact",
+ "description": "Schreib uns: Fragen, Korrekturen, Feedback, Hinweise oder Presseanfragen. Wir lesen alles und antworten meist innerhalb weniger Tage.",
+ "inLanguage": "de",
+ "isPartOf": {"@id": "{{ site_url }}/de/#website"},
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/de/",
+  "contactPoint": {"@type": "ContactPoint", "email": "support@spanified.com",
+   "contactType": "customer support", "availableLanguage": ["German", "English"]}}}
+</script>
+ <div class="contact">
+  <h1>Schreib uns</h1>
+  <p class="subtitle">Fragen, Feedback, Korrekturen, Presse: Wir lesen alles.</p>
+  <div class="card">
+   <a class="mail-link" href="mailto:support@spanified.com">support@spanified.com</a>
+   <p class="note">Wir antworten meist innerhalb weniger Tage.</p>
+  </div>
+ </div>
+{% endblock %}

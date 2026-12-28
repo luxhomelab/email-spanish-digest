@@ -1,0 +1,168 @@
+{
+  "date": "2026-09-14",
+  "lang": "de",
+  "headline": "Spanien in 30 Sekunden",
+  "engagement": "Welche größte Veränderung bei den Wohnkosten hast du in Spanien in den letzten drei Jahren bemerkt?",
+  "items": [
+    {
+      "title": "Spanien hat keinen erprobten Notfallplan für Migranten, warnt die EU",
+      "body": "Die EU-Kommission hat im Mai gewarnt, dass Spanien keinen erprobten Notfallplan für Massenankünfte von Migranten hat und dass es an Grenzpersonal mangelt. Im Schengen-Bericht 2026 verzeichnete Spanien 19 Mängel, der höchste Wert in der EU. Brüssel gab 115 Millionen Euro für Ceuta frei, verstärkte Frontex und verlegte 864 Migranten in eine neue Übergangsunterkunft in Los Rosales.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/09/13/6aa3eb3021efa047018b4595.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-mas-860-migrantes-ceuta-son-ubicados-nueva-instalacion-temporal-acondicionada-20260913103819.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Wohnungspreise steigen dreimal so schnell wie die Löhne",
+      "body": "Die Wohnungspreise in Spanien sind in den letzten drei Jahren um 36,3 Prozent gestiegen, die Löhne nur um 12,3 Prozent. Der Preisindex für Wohnungen steigt seit 49 Quartalen und hat sich seit 2014 verdoppelt. María Matos von Fotocasa warnt, die Nachfrage stoße langsam an ihre Grenzen, was den Zugang zu Wohnraum verschlechtert.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/precio-vivienda-ha-subido-triple-que-los-sueldos-los-ultimos-tres-anos-parte-demanda-empieza-quedarse-sin-margen_7034628_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ratingagenturen halten Spaniens Bonität trotz politischer Blockade",
+      "body": "S&P und Fitch haben Spaniens Bonitätsnoten unverändert gelassen, Scope hat das Land von A auf A+ angehoben. Moody’s hat im Juli eine Heraufstufung abgelehnt. Die politische Schwäche blockiert Haushalte, Reformen und Dekrete und begrenzt die Wirtschaftsreformen trotz des Wachstums.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/14/6aa68682fdddff994f8b458f.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Debatte um Mindestlohn dreht sich um die Anrechnung von Gehaltszulagen",
+      "body": "Nachdem die Inflation im August auf 4,3 Prozent gestiegen ist, fordern die Gewerkschaften CCOO und UGT eine Reform der Regeln, nach denen Unternehmen Mindestlohnerhöhungen über Gehaltszulagen verrechnen können. Der Mindestlohn (SMI) liegt bei 1.221 Euro brutto im Monat. Ein Beschäftigter mit 1.250 Euro – 1.150 Euro Grundgehalt plus 100 Euro Nachtzulage – bekam keine Erhöhung, als der SMI stieg. Der Oberste Gerichtshof hat die Verrechnungspraxis bestätigt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/subida-salario-minimo-centrando-reforma-pendiente-absorcion-pluses_1_13498191.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Arbeitsministerium prüft Kündigungen in der Probezeit nach fünffachem Anstieg",
+      "body": "Kündigungen wegen Nichtbestehens der Probezeit bei unbefristeten Verträgen stiegen von 132.534 im Jahr 2019 auf 723.763 im vergangenen Jahr, mehr als das Fünffache. Insgesamt überschritten die Kündigungen in der Probezeit eine Million, ein Plus von 51,5 Prozent gegenüber 675.555 im Jahr 2019. Das Arbeitsministerium untersucht den mutmaßlich missbräuchlichen Einsatz der Probezeiten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trabajo-declara-guerra-despido-periodo-prueba-tras-dispararse-un-446-indefinidos-desde-2019_7035820_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Steuerbehörde kann fast alles abfragen, sagt ehemaliger Mitarbeiter",
+      "body": "Ein ehemaliger Mitarbeiter der Steuerbehörde sagt, Hacienda könne auf umfangreiche Steuerdaten zugreifen, darunter Banktransaktionen. Für das Betreten einer Wohnung ist aber ein richterlicher Beschluss nötig. Unternehmen mit einem Umsatz über 6 Millionen Euro müssen Rechnungen innerhalb weniger Tage über das elektronische System SII übermitteln. Baena schätzt, dass Hacienda 75 bis 80 Prozent der Rechnungsstellung in Spanien kontrolliert.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-09-13/emilio-baena-trabajador-de-la-agencia-tributaria_4418707/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Spaniens Basketballerinnen gewinnen WM-Bronze",
+      "body": "Spanien besiegte den Gastgeber Deutschland mit 81:58 und sicherte sich bei der FIBA-Basketball-WM der Frauen 2026 in Berlin die Bronzemedaille. Der Sieg folgte auf die Halbfinalniederlage gegen die USA.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/deportes/baloncesto-00163/noticia-espana-le-toma-medida-anfitrion-celebra-bronce-mundial-femenino-20260913181909.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Steuern auf Ersparnisse in Spanien gehören zu den höchsten in der EU, sagt Studie",
+      "body": "Die effektive Besteuerung von Finanzprodukten in Spanien liegt bei 22 Prozent und damit über dem EU-Durchschnitt von 14 Prozent und dem OECD-Durchschnitt von 16 Prozent. Einlagen und Staatsanleihen unterliegen einer effektiven Besteuerung von rund 30 Prozent, gegenüber 25 Prozent in der EU und 29 Prozent in der OECD. Der Bericht von IEE und EFPA España besagt, dass das spanische System die Nettorendite von Ersparnissen stärker mindert als vergleichbare Länder.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sablazo-fiscal-ahorro-se-ceba-con-depositos-bonos-acciones-sistema-espana-reduce-rentabilidad_7020359_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Gastgewerbe kämpft mit gravierendem Personalmangel",
+      "body": "Fehlendes Fachpersonal zwingt Bars und Restaurants in Spanien zur Schließung. Laut einem Bericht von The Fork nennen 22 Prozent der Gastronomen Schwierigkeiten bei der Personalsuche als Hauptgrund für die dauerhafte Schließung. Hostelería España bestätigt, dass Betriebe Öffnungszeiten oder Servicebereiche kürzen; im ersten Quartal 2026 gab es mehr als 138.000 offene Stellen im Dienstleistungssektor.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/09/13/6aa4356021efa0401e8b4578.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Tägliche Pille schenkt einem Krebspatienten zusätzliche Lebensmonate",
+      "body": "José María Tejedor, ein Rentner aus Soria mit nicht operablem Bauchspeicheldrüsenkrebs, sagt, eine tägliche Pille schenke ihm Monate mit Lebensqualität. Weniger als 20 Prozent der Patienten mit Bauchspeicheldrüsenkrebs kommen bei der Diagnose für eine Operation infrage, und knapp über 10 Prozent überleben fünf Jahre. Im vergangenen Jahr erhielten fast 300.000 Spanier eine Krebsdiagnose; 3,5 Prozent davon betrafen die Bauchspeicheldrüse.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/salud/2026/09/13/6aa5669ffc6c834b518b4599.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spanien wird zur günstigen Tankstelle für Franzosen und Portugiesen",
+      "body": "Steigende Spritpreise durch den Krieg im Iran, Spannungen in der Straße von Hormus und ukrainische Angriffe auf russische Raffinerien treiben französische und portugiesische Autofahrer dazu, in Spanien zu tanken. Französische Fahrer tanken im Norden Spaniens, portugiesische im Westen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/14/energia-espana-convierte-gasolinera-barata-francia-portugal-2051534.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Revolut erreicht 7 Millionen Kunden in Spanien",
+      "body": "Revolut hat Spanien zum drittgrößten Markt gemacht, mit 7 Millionen Kunden, rund 9 Prozent der weltweit 80 Millionen Nutzer. Die Marktdurchdringung liegt bei etwa 15 Prozent, und jeder Dritte zwischen 25 und 34 Jahren hat ein Konto. Das Unternehmen plant, bis Januar mehr als 8 Millionen Kunden zu erreichen, und Anfang 2027 eine Filiale in Barcelona zu eröffnen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/revolut-espana-tercer-mercado-siete-millones-clientes_7035701_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Imserso-Reisen 2026–2027 starten mit 50-Euro-Pauschale",
+      "body": "Einkommensschwache Rentner können sich für Imserso-Reisen zur Pauschale von 50 Euro in der Saison 2026–2027 anmelden. In der letzten Saison profitierten 5.221 Personen von der Pauschale, gegenüber 523 Plätzen unter dem früheren Rabatt von 50 Prozent. Minister Pablo Bustinduy stellte die Saison in León vor; zur Auswahl stehen kurze Ausflüge, Inseln und die Küste des Festlands.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/viajes/viajes-imserso-2026-2027-solicitar-lunes-tarifa-plana-50-euros_1_13506899.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-18",
+  "lang": "de",
+  "headline": "Was in Spanien heute wichtig war",
+  "engagement": "Verschiebst du Reisen bei starkem Regen? A) Immer B) Manchmal C) Nie",
+  "items": [
+    {
+      "title": "Sturzregen bringt Überschwemmungen in Ostspanien",
+      "body": "Sturm Adam brachte am 17. Oktober sintflutartigen Regen und Überschwemmungen in den Osten und Südosten Spaniens. Feuerwehrleute suchen eine Frau, die in Cabrera de Mar in einen Bach gestürzt ist. Notfallwarnungen warnten mehrere katalanische Gebiete vor Starkregen, während Rettungskräfte in Sentmenat zwei ältere Menschen aus einem eingeschlossenen Auto befreiten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/temporal-lluvia-espana-hoy-directo-comunidad-valenciana-cataluna-murcia-almeria-alerta-las-proximas-horas_7050013_6.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Mietangebote pausieren, während Wohnungsdekrete auf Bestätigung warten",
+      "body": "Wohnungsdekrete vom 7. Oktober warten auf die parlamentarische Bestätigung. Immobilienportale und Branchenverbände berichten von einer vorübergehenden Sperrung von 2 bis 5 Prozent der Mietinserate, nicht von einem massiven Rückzug. Die Verlängerungen würden Mieter schützen, deren Verträge vor 2029 auslaufen, vor Räumung oder Mieterhöhungen bei Ablauf.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/han-retirado-caseros-ofertas-alquiler-decretos-vivienda_1_13591130.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Renten und Wohnen dominieren Spaniens Wahlkampf",
+      "body": "Sánchez und Feijóo sehen den Wahlkampf beide auf ihrer Seite, doch Experten erkennen eine Konstellation, die einer PP-Vox-Option zugutekommt. Sánchez hat seinen Vorwahlkampf am 17. Oktober für die Wahl am 29. November gestartet und vor Rentenkürzungen durch die PP gewarnt. Feijóo sieht Mínguez’ Rücktritt als Schwächung der Wohnungsbotschaft der PSOE.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-lanza-precampana-apelando-movilizacion-alertando-contra-motosierra-pensiones-20261017133128.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-18/los-dos-grandes-creen-que-la-campana-se-va-colocando-donde-querian.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Gericht hält Wahlbeschränkungen für neu eingebürgerte Nachfahren aufrecht",
+      "body": "Das Oberste Gericht hat die vorübergehende Wahlsperre für 163.020 Personen bestätigt, die nach dem Enkelgesetz eingebürgert wurden, für die Wahl am 29. November. Sie gilt für diejenigen, denen die Staatsbürgerschaft nach einer späteren Anweisung verliehen wurde, die ein Exil vermutet. Wer direkt unter das Gesetz fällt, darf wählen; rechtliche Einsprüche bleiben offen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261018/11661560/batalla-nietos-voto.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ausländische Wohnungskäufe sinken in ganz Spanien um 13 Prozent",
+      "body": "Wohnungskäufe durch Ausländer sind in der ersten Jahreshälfte um 13 Prozent gesunken, der stärkste Rückgang seit 2020. Die meisten Regionen verzeichneten Rückgänge, auch Urlaubsgebiete, während die Käufer höhere Kosten zu tragen hatten. Niederländische Käufer führten unter den Nicht-Residenten, und die Comunidad Valenciana war das bevorzugte Ziel ausländischer Nicht-Residenten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/frenazo-compra-extranjera-vivienda-donde-se-concentra-cual-es-su-nacionalidad_7050017_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spanien hat 1.000 Tage ohne neues Haushaltsgesetz hinter sich",
+      "body": "Spanien ist seit mehr als 1.000 Tagen ohne einen neuen Haushaltsentwurf der Regierung und nutzt weiterhin die verlängerten Haushaltspläne von 2023. Experten warnen, dass wiederholte Verlängerungen Investitionen und Transparenz behindern. Die öffentlichen Ausgaben laufen weiter, und Spaniens Regeln sehen keine Haushaltssperren nach US-Vorbild vor.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/negocios/2026-10-17/mas-de-1000-dias-sin-nuevos-presupuestos-hasta-cuando-puede-vivir-espana-con-las-cuentas-de-2023.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Neue Renten im Schnitt über 1.700 Euro",
+      "body": "Neue Altersrenten der Beitragsversicherung liegen im Schnitt bei 1.711,4 Euro im Monat und haben damit erstmals 1.700 Euro überschritten. Diese Zahl gilt nur für neu bewilligte Altersrenten. Im gesamten Rentensystem lag der Septemberdurchschnitt bei 1.374,6 Euro, ein Plus von 4,6 Prozent im Jahresvergleich.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/17/subida-pensiones-2027-espana-nuevos-jubilados-superaran-1700euros-media-mes-2055234.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Beschäftigungswachstum lässt Arbeitslosigkeit nur langsam sinken",
+      "body": "Die Zahl der Sozialversicherten stieg im Jahresvergleich um fast 750.000, die Arbeitslosigkeit sank aber nur um 42.000. Die Beitragszahler erreichten einen Rekord von 22,43 Millionen. Die registrierte Arbeitslosigkeit sank im September im Jahresvergleich um 1,74 Prozent, gegenüber 5,97 Prozent im Vorjahr. Das zeigt, dass das Beschäftigungswachstum nicht im gleichen Maß zu einem starken Rückgang der Arbeitslosigkeit führt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/18/empleo-casi-750-000-nuevos-empleos-un-ano-pero-solo-42-000-parados-menos-por-que-2060504.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Gericht lehnt jährliche Obergrenze für bezahlten Pflegeurlaub ab",
+      "body": "Das Oberste Gericht entschied, dass Beschäftigte bei jeder neuen berechtigten Situation Anspruch auf fünf Tage bezahlten Pflegeurlaub haben, und lehnte eine jährliche Obergrenze von fünf Tagen ab. Der Urlaub gilt bei schwerer Krankheit, Unfällen, Krankenhausaufenthalten und Operationen, die Ruhe zu Hause erfordern, für berechtigte Angehörige und Personen, die im Haushalt der Beschäftigten leben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/cambios-permiso-cuidar-familiar-enfermo-supremo-aclara-cuantas-veces-puedes-pedir-dias_7050024_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Züge Madrid–Barcelona: längere Fahrzeiten und Ausfälle",
+      "body": "Geschwindigkeitsbeschränkungen und Ausfälle verlängern die Fahrzeiten auf der Hochgeschwindigkeitsstrecke Madrid–Barcelona. Einige Abschnitte sind auf 160 km/h begrenzt, und Betreiber haben Fahrpläne angepasst und Verbindungen gestrichen. Ein AVE-Zugbrand in Ricla am 12. Oktober verschärfte die Störungen auf einer Strecke, die seit Januar bereits eingeschränkt ist.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-10-18/la-alta-velocidad-entre-barcelona-y-madrid-pierde-frecuencias-fiabilidad-y-rapidez.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renfe-Lokführer rufen zum Streik am 29. Oktober auf",
+      "body": "Semaf hat einen 24-stündigen Streik der Renfe-Lokführer für den 29. Oktober ausgerufen, nachdem die Gespräche am 16. Oktober gescheitert waren. Die Gewerkschaft sagt, Zusagen zu Sicherheit und Personal seien stehen geblieben; Renfe sagt, es habe sie erfüllt. Semaf kündigte außerdem Streiks bei Ouigo am 30. Oktober sowie am 2., 6. und 9. November und am 4. und 8. Dezember an.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-17/el-sindicato-de-maquinistas-semaf-llama-a-una-huelga-de-24-horas-en-renfe-para-el-dia-29.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Madrider Lehrer nutzen Unterstützungsfonds, um den Streik durchzuhalten",
+      "body": "Lehrer in Madrid nutzen rotierende Schichten und Widerstandsfonds, um den unbefristeten Streik durchzuhalten; jeder Streiktag kostet etwa 100 Euro Lohn. Frühpädagogen auf der Plattform PLEI streiken seit April. Der Streik erhöht den Druck auf Ayuso.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sostener-paro-indefinido-educacion-perdiendo-100-euros-dia-huelga-sufrimiento_1_13590517.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Werbeanrufe brauchen ab 17. Oktober die Vorwahl 400",
+      "body": "Seit dem 17. Oktober müssen Werbeanrufe neunstellige Nummern mit der Vorwahl 400 verwenden, damit man sie von Kundendienstanrufen unterscheiden kann. Auf diese Nummern kann man nicht zurückrufen. Wer Werbeanrufe von anderen Nummern erhält, kann sich bei der Nutzerbehörde für Telekommunikation (OAUT) beschweren oder sie bei der CNMC melden.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/sociedad/2026/10/17/llamadas-comerciales-deberan-identificarse-hoy-codigo-400.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Banderas und Cage spielen in der fünften Staffel von True Detective",
+      "body": "HBO Max hat Antonio Banderas und Nicolas Cage als Hauptdarsteller der fünften Staffel von True Detective angekündigt; die Produktion beginnt 2027. Banderas spielt Rai García, Cage spielt Henry Logan. Issa López kehrt als Showrunner zurück, und beide Schauspieler fungieren auch als ausführende Produzenten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/television/series/2026-10-17/antonio-banderas-y-nicolas-cage-protagonizaran-de-la-quinta-temporada-de-true-detective.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

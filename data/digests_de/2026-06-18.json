@@ -1,0 +1,152 @@
+{
+  "date": "2026-06-18",
+  "lang": "de",
+  "headline": "Spanien heute, ohne Lärm",
+  "engagement": "Wenn man zum Kaufen 2.000 Euro Gehalt braucht: Ist Wohneigentum für ausländische Residenten in Spanien noch machbar?",
+  "items": [
+    {
+      "title": "Im Schnitt 2.000 Euro Gehalt nötig, um in Spanien eine Wohnung zu kaufen",
+      "body": "Ein Nettogehalt von durchschnittlich 1.999 Euro im Monat ist laut einer Studie von Accumin Intelligence nötig, um in Spanien ohne Überschuldung eine Immobilie zu kaufen. In San Sebastián brauchen Käufer 5.074 Euro, in Barcelona und Madrid mehr als 4.000 Euro. Zamora ist mit 1.279 Euro die günstigste Provinzhauptstadt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/comprar-una-vivienda-exige-media-un-sueldo-neto-2-000-euros-pero-las-grandes-ciudades-requiere-mas-4-000_6984438_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Euribor steigt über 2,8 Prozent; Ökonom rät zum Wechsel der Hypothek",
+      "body": "Der 12-Monats-Euribor ist im Juni über 2,8 Prozent gestiegen, der Tageswert liegt bei 2,929 Prozent. Dadurch könnten die Raten einer variablen Hypothek um bis zu 133 Euro im Monat steigen. Ökonom Gonzalo Bernardos empfiehlt den Wechsel zu Festzins- oder Hypotheken mit Zinsobergrenze, um niedrigere Raten zu sichern.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-17/gonzalo-bernardos-ante-subida-euribor-cambien-de-hipoteca-1qrt_4374572/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Inflation in der Eurozone steigt im Mai auf 3,2 Prozent",
+      "body": "Die jährliche Inflation in der Eurozone hat sich im Mai auf 3,2 Prozent beschleunigt, nach 3,0 Prozent im April. Treiber ist ein Anstieg der Energiepreise um 10,8 Prozent. Die Kerninflation ohne Energie und Lebensmittel lag bei 2,6 Prozent. Die Teuerung verteuert das Leben für Haushalte im gesamten Euroraum.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-17/inflacion-de-la-eurozona-sigue-al-alza_4374221/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Inditex vereinbart 12,5 Prozent mehr Lohn für Filialbeschäftigte",
+      "body": "Inditex hat sich mit den Gewerkschaften auf eine Gehaltserhöhung von 12,5 Prozent bis 2028 für fast 30.000 Beschäftigte in Spanien geeinigt. Die Vereinbarung sieht jährlich 4 Prozent mehr in den Jahren 2026, 2027 und 2028 vor. Der Sonntagslohn steigt bis 2028 auf 11,25 Euro pro Stunde, der Feiertagslohn auf 13,50 Euro. Die Geburtshilfe steigt von 450 auf 506 Euro.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/inditex-pacta-subida-salarial-12-2028-30-000-empleados-tiendas-espana_1_13311293.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Europarat fordert Spanien auf, das Kündigungsrecht zu reformieren",
+      "body": "Der Europarat hat bekräftigt, dass die Entschädigung von 33 Tagen pro Jahr bei ungerechtfertigter Kündigung in Spanien gegen die Europäische Sozialcharta verstößt. Er fordert Reformen, damit die Entschädigung den tatsächlichen Schaden abdeckt und abschreckend wirkt. Die spanische Regierung soll das Gesetz ändern, was die Arbeitsplatzsicherheit für alle Beschäftigten stärken könnte.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/consejo-europa-reitera-espana-debe-reformar-despido-improcedente-hacerlo-restaurativo_1_13312399.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Europaparlament billigt die härtesten EU-Migrationsregeln",
+      "body": "Das Europäische Parlament hat die nach eigenen Angaben schärfsten Migrationsregeln der EU-Geschichte gebilligt. Im vergangenen Jahr wurden in der EU mehr als 719.000 irreguläre Migranten erfasst, doch nur gut ein Viertel der 491.000 Ausweisungsanordnungen wurde vollzogen. In Spanien wurden nur 5.705 von 53.700 Anordnungen umgesetzt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/06/18/parlamento-europeo-aprueba-normativa-inmigracion-mas-dura-historia-ue-2030021.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Fed-Chef lässt Leitzins bei 3,5 bis 3,75 Prozent",
+      "body": "Kevin Warsh, der neue Chef der US-Notenbank Fed, hat die Zinsen in seiner ersten Sitzung unverändert bei 3,5 bis 3,75 Prozent belassen und verwies auf steigende Inflation. Die Entscheidung fiel einstimmig. Die Ölpreise fielen, nachdem sich die USA und Iran vorläufig geeinigt hatten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevo-presidente-fed-nombrado-trump-mantiene-tipos-interes-inalterables_1_13312798.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Magnific (ehemals Freepik) streicht 30 Prozent der spanischen Stellen",
+      "body": "Magnific, früher Freepik, hat ein ERE-Entlassungsverfahren gestartet, das 30 Prozent der Belegschaft in Spanien betrifft, rund 100 Beschäftigte. Das Unternehmen mit 350 Beschäftigten in Spanien und 196 Millionen Euro wiederkehrendem Jahresumsatz (ARR) restrukturiert sich, um sich auf KI zu konzentrieren, nicht wegen finanzieller Probleme.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/andalucia/malaga/magnific-freepik-web-europea-ia-usada-mundo-negocia-ere-30-plantilla-espana_1_13312360.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Katalanische Ärzte streiken zum zwölften Mal und drohen mit Eskalation",
+      "body": "Ärzte in Katalonien haben vor dem Sommer ihren zwölften Streiktag abgehalten und bessere Arbeitsbedingungen gefordert. Die Gewerkschaft Metges de Catalunya droht im September mit einer Verschärfung des Konflikts, falls die Regierung nicht verhandelt. Die Regierung meldet eine Streikbeteiligung von 4,2 Prozent, die Gewerkschaft spricht von 29 Prozent.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/medicos-movilizan-catalunya-ultima-huelga-verano_1_13312434.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Intensive Hitzewelle ab Sonntag in Spanien erwartet",
+      "body": "Der staatliche Wetterdienst AEMET warnt vor einer intensiven und anhaltenden Hitzewelle ab Sonntag, dem 21. Juni. Im Inland könnten die Temperaturen 36–38 °C übersteigen, im Osten 40 °C und lokal bis 42 °C erreichen. Der Höhepunkt wird am Montag, dem 22. Juni, erwartet.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-aemet-avisa-episodio-calor-intenso-persistente-gran-parte-peninsula-partir-domingo-20260617145228.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Chinesischer Autobauer Changan richtet europäische Zentrale in Madrid ein",
+      "body": "Der chinesische Autohersteller Changan hat seine europäische Zentrale in Alcobendas bei Madrid eingerichtet. Das Unternehmen will innerhalb von drei Jahren 300.000 Fahrzeuge in Europa verkaufen und prüft den Bau eines Werks in Aragonien.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/changan-quiere-conquistar-europa-espana-sede-madrid-posible-planta_1_13313237.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Verbrannte Waldfläche in Spanien 2026 bereits verdreifacht",
+      "body": "Von Januar bis Juni 2026 sind in Spanien 39.296 Hektar verbrannt, dreimal so viel wie im gleichen Zeitraum 2025 mit 12.625 Hektar. Es gab 254 Waldbrände nach 76, darunter acht Großbrände, doppelt so viele wie im Durchschnitt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/superficie-quemada-espana-supera-ya-las-39-000-hectareas-triple-que-hace-un-ano_6984392_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

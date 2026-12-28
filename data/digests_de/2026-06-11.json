@@ -1,0 +1,112 @@
+{
+  "date": "2026-06-11",
+  "lang": "de",
+  "headline": "Spanien erklärt",
+  "engagement": "Die Inflation soll in diesem Jahr auf 3,8 Prozent steigen. Wie passt du dein Budget und deine Ausgaben an? 🤔",
+  "items": [
+    {
+      "title": "Iran-Krieg treibt die Inflation auf 3,8 Prozent, EZB will Zinsen erhöhen",
+      "body": "Die Revolutionsgarde des Iran hat nach US-Angriffen Drohnenangriffe auf US-Stützpunkte in Bahrain geflogen. Der Konflikt im Nahen Osten eskaliert damit weiter. BBVA Research erwartet nun für Spanien eine Inflation von 3,8 Prozent im Jahr 2026, wegen der „intensiven und anhaltenden“ Folgen des Krieges. Die EZB dürfte die Zinsen zum ersten Mal seit drei Jahren erhöhen. Der Euribor liegt bereits bei 2,8 Prozent, Hypotheken werden teurer.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-guerra-estados-unidos-israel-contra-iran-directo-ultima-hora-estado-negociaciones-paz-20260610074451.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bbva-dispara-3-8-prevision-inflacion-2026-golpe-intenso-persistente-guerra-iran_1_13289856.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/mercados-y-bolsa/bce-prepara-primera-subida-tipos-interes_6981657_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien verliert Wasserstoff-Investition über 1 Milliarde Euro an Portugal",
+      "body": "Das schwedische Unternehmen Stegra hat Portugal für eine Anlage für grünen Wasserstoff im Wert von 1 Milliarde Euro gewählt. Dort entstehen 500 Arbeitsplätze. Der Grund: Red Eléctrica konnte in Spanien keinen Netzanschluss garantieren. Das zeigt, dass das spanische Stromnetz ausgelastet ist und wichtige Industrieinvestitionen verliert.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-pierde-ante-portugal-una-inversion-mil-millones-500-empleos-para-generar-hidrogeno-verde-por-falta-capacidad-red_6981578_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Regularisierte Migranten machen ein Drittel der neuen Beschäftigungsmeldungen aus",
+      "body": "Im Mai waren 25.000 der mehr als 60.000 neuen Sozialversicherten in Spanien Migranten aus der außerordentlichen Regularisierung. Das sagt Wirtschaftsminister Carlos Cuerpo. Das zeigt die direkte Wirkung der Regularisierung auf den Arbeitsmarkt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/06/11/un-tercio-los-nuevos-afiliados-son-inmigrantes-acogidos-regularizacion-extraordinaria-2028025.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Ärztestreik am Montag, nachdem die Regierung den Konflikt nicht gelöst hat",
+      "body": "Das Gesundheitsministerium und die Regionalregierungen konnten sich mit den Ärzten nicht einigen. Deshalb findet am Montag der fünfte Streik des Jahres statt. Gesundheitsministerin Mónica García gibt den Regionen die Schuld, weil sie Lösungen blockieren.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanidad-comunidades-fracasan-conflicto-medicos-antes-huelga-proximo-lunes_6981594_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "DGT verschärft Fahrtauglichkeitsprüfungen für Senioren mit Jahrgang 1956 bis 1961",
+      "body": "Ab 65 Jahren wird die Gültigkeit des Führerscheins kürzer. Dann sind häufiger ärztliche Untersuchungen nötig. Die DGT hat die Kontrollen speziell für Fahrer der Jahrgänge 1956 bis 1961 verstärkt, um die Verkehrssicherheit zu erhöhen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/motor/2026/06/10/cambios-permiso-conducir-norma-afecta-conductores-nacieron-entre-1956-1961-2026-2019250.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Anwalt zeigt Gesetzeslücke: Job kündigen und trotzdem Arbeitslosengeld bekommen",
+      "body": "Der Arbeitsrechtler Víctor Salazar erklärt: Eine private Vereinbarung zwischen Beschäftigtem und Arbeitgeber kann es ermöglichen, die Firma zu verlassen, ohne dass es als freiwillige Kündigung gilt. So bleibt der Anspruch auf Arbeitslosengeld erhalten. Beide Seiten müssen bei den Bedingungen Kompromisse eingehen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-11/victor-salazar-abogado-laborista-irte-empresa_4370270/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Staatsanwaltschaft verschwieg Treffen mit Verdächtigen der PSOE-Korruption",
+      "body": "Diego Villafañe, der frühere Stellvertreter der Generalstaatsanwaltschaft, hat sich mindestens zweimal mit Leire Díez und Jacobo Teijelo getroffen. Beide werden im Skandal um die „Cloacas de Ferraz“ untersucht. Über die Treffen wurde kein Dokument angelegt.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/10/6a29ab2ae9cf4a4c1a8b4597.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Vermögensteuer nach 15 Jahren: kaum Einnahmen",
+      "body": "Fünfzehn Jahre nach ihrer Wiedereinführung bringt die Vermögensteuer (Impuesto sobre el Patrimonio) immer noch nur etwa 0,15 Prozent des BIP ein. Das zeigt ihre geringe wirtschaftliche Bedeutung, trotz der Kontroversen um sie.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/triste-aniversario-impuesto-patrimonio_129_13292017.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    }
+  ]
+}

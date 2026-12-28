@@ -1,0 +1,169 @@
+{
+  "date": "2026-11-25",
+  "lang": "de",
+  "headline": "Worüber heute ganz Spanien spricht",
+  "subject": "Obergrenze für Verbraucherkredite, Verkehrsrabatte und Steuersenkungen",
+  "engagement": "Wie oft nutzt du öffentliche Verkehrsmittel? A) Täglich B) Wöchentlich C) Selten",
+  "items": [
+    {
+      "title": "Ministerrat beschließt Steuersenkungen für Selbstständige",
+      "body": "Der Ministerrat hat am 24. November Senkungen der Einkommensteuer (IRPF) für Selbstständige gebilligt. Der Abzug für Betriebsausgaben würde von 5 auf 10 Prozent steigen, die Obergrenze von 2.000 auf 3.000 Euro. Ein freiwilliges Verfahren würde für berechtigte Betriebe mit einem Umsatz unter 85.000 Euro gelten; die Kontrollen der Rechnungsstellung nach Verifactu würden auf Oktober 2028 verschoben.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-aprueba-una-rebaja-para-los-autonomos-irpf-465-millones-un-nuevo-regimen-iva_7065106_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Ministerrat billigt Obergrenze für Verbraucherkredite und Bankenabgabe",
+      "body": "Der Ministerrat hat ein Gesetzesdekret gebilligt, das Verbraucherkredite auf einen effektiven Jahreszins (APR) von 22 Prozent begrenzt, einschließlich bestehender Revolving-Karten. Außerdem wurde die Bankenabgabe bis 2027 verlängert, um den Wohnungsbau zu finanzieren. Die Verlängerung muss noch vom ständigen Ausschuss des Parlaments bestätigt werden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-prorroga-impuesto-banca_7065091_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Rekord bei Migranten-Ankünften belastet Aufnahme auf El Hierro",
+      "body": "Seenotretter haben am 24. November über 2.100 Migranten nach El Hierro gebracht, der höchste jemals registrierte Tageswert in Spanien. Darunter waren 127 Kinder. Der Präsident der Kanarischen Inseln, Fernando Clavijo, warnte, das Aufnahmenetz mit 7.000 Plätzen könne überlastet werden, und bat die Europäische Kommission um Hilfe bei gemeinsamen Patrouillen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-24/seis-nuevos-cayucos-llegan-a-canarias-con-900-personas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ministerrat beschließt Verkehrsrabatte für 2027",
+      "body": "Der Ministerrat hat ein Königliches Gesetzesdekret gebilligt, das die Rabatte im öffentlichen Nahverkehr bis 2027 verlängert. Monatskarten für Cercanías und Rodalies bleiben bei 20 Euro, für junge Menschen bei 10 Euro, Kinder bis 14 Jahre fahren kostenlos. Die einheitliche Fahrkarte würde auch auf regionale und lokale Netze ausgeweitet.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-prorroga-ayudas-transporte-mantiene-abono-unico-jovenes_1_13688832.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Brüssel warnt Spanien vor einem übermäßigen Defizit",
+      "body": "Die Europäische Kommission warnt, dass Spanien 2026 und 2027 ein übermäßiges Defizit riskiert, selbst mit einer Ausnahme für Verteidigungsausgaben. Kommissionskreise nennen verlängerte Energiehilfen und höhere Gehälter im öffentlichen Dienst als wichtigste Ausgabenbelastungen. Die Prognosen sehen Abweichungen von 0,9 Prozent 2026 und 1,3 Prozent 2027.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/comision-europea-advierte-espana-riesgo-deficit-excesivo-2026-2027_1_13688720.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Volle Rente ab 2027 mit 37 Beitragsjahren",
+      "body": "Nach der bestehenden Rentenreform verlangt der Januar 2027 37 Beitragsjahre, um 100 Prozent der Berechnungsgrundlage zu erhalten. Der Renteneintritt mit 65 erfordert mindestens 38 Jahre und sechs Monate Beiträge. Wer kürzere Zeiten hat, muss bis 67 warten.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/25/alfonso-munoz-funcionario-seguridad-social-jubilacion-seran-necesarios-anos-completos-cotizacion-tener-derecho-base-reguladora-2071433.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Torrevieja und Benidorm führen beim Bevölkerungswachstum großer Städte",
+      "body": "Torrevieja wuchs 2025 um 4,6 Prozent und Benidorm um 4,1 Prozent und führt damit bei den großen Gemeinden Spaniens. Die Volkszählung des INE (nationales Statistikinstitut) bezifferte die spanische Bevölkerung am 1. Januar 2026 auf 49.618.622, ein Plus von 1 Prozent. Ausländer machten 14,7 Prozent der Einwohner aus.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/torrevieja-benidorm-son-los-municipios-donde-mas-crece-poblacion-mientras-coslada-cadiz-lideran-los-descensos_7065144_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Plus Ultra stellt Flüge ein, nachdem Finanzierungsgespräche scheitern",
+      "body": "Plus Ultra hat den Betrieb eingestellt, nachdem Gespräche zur Stärkung der Finanzen gescheitert sind, und Tausende Passagiere bleiben ohne Flug. Die Airline bedient Peru, Argentinien und Venezuela. Viele Reisende warten auf Erstattungen oder Alternativen; EU-Regeln verpflichten die Airline, schriftlich über Entschädigung und Betreuung zu informieren.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261124/11691833/plus-ultra-deja-miles-personas-vuelo-sepi-atolladero.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien gibt weniger für Gesundheit aus, liegt aber bei der Lebenserwartung vorn",
+      "body": "Spanien gibt 3.319 Euro pro Person für das Gesundheitswesen aus, rund 16 Prozent unter dem EU-Durchschnitt, zeigt ein Bericht der OECD und der Europäischen Kommission. Haushalte zahlen 21 Prozent der Gesundheitskosten direkt, EU-weit sind es 16 Prozent. Die Lebenserwartung ist mit 84 Jahren die höchste in der EU.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/tiron-orejas-ocde-espana-gasto-sanitario-se-situa-3-319-por-habitante-un-16-menos-que-media-europea_7065115_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Balearen-Parlament beschließt Gesetz zur Begrenzung von Fahrzeugen auf Mallorca und Menorca",
+      "body": "Das Parlament der Balearen hat ein Gesetz gebilligt, das vor dem nächsten Sommer Fahrzeugbegrenzungen auf Mallorca und Menorca ermöglicht, nach Protesten wegen Überfüllung. Die Inselräte müssen die Obergrenzen noch festlegen, einschließlich Grenzen für Mietwagen. Die Inselbewohner sind nicht betroffen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261124/11692259/mallorca-menorca-limitaran-entrada-vehiculos-partir-proximo-verano.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Wohnungsmangel prägt die Wahldebatte über Enteignungen",
+      "body": "Spanien braucht 750.000 Wohnungen, schätzt die Banco de España. In den Wahlvorschlägen will Frente Amplio Wohnungen von Fonds enteignen, die mehr als 1.000, dann 700 und dann 50 Immobilien halten; Podemos würde Unternehmen, Fonds und Banken mit mehr als 10 Immobilien ins Visier nehmen. Die PSOE schließt Enteignungen in ihrem Programm aus, und Arbeitgeber lehnen sie ab.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/videos/2026-11-25/que-proponen-los-partidos-para-abordar-la-escasez-de-vivienda-en-espana-las-medidas-clave-para-el-29n.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/expropiacion-200-000-casas-fondos-propuesta-frente-amplio-ataca-sector_1_13681788.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Bank wegen Hürden beim Online-Kündigen von Konten untersucht",
+      "body": "Verbraucherbehörden haben ein Verfahren gegen eine landesweit tätige, nicht genannte Bank eröffnet, nachdem die Organisation OCU sich über Hürden beim Online-Schließen von Konten beschwert hatte. Kunden haben das Recht, Verträge über denselben Weg zu beenden, über den sie geöffnet wurden. Die Untersuchung legt nicht fest, ob die Bank gegen Regeln verstoßen hat.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261124/11691576/consumo-abre-expediente-banco-trabas-cerrar-cuentas-abiertas-online.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Marc Márquez gewinnt zehnten Motorrad-Weltmeistertitel",
+      "body": "Der spanische Fahrer Marc Márquez hat seinen 10. Weltmeistertitel beim Großen Preis von Portugal gewonnen. Sein achter Titel in der Königsklasse gleicht den Rekord des früheren Champions Giacomo Agostini aus. Márquez holte ein Defizit von 102 Punkten auf, die größte Punkteaufholjagd in der Geschichte des Sports.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/deportes/futuro-marc-marquez-piloto-responde-cabeza-no-nadie-pm_1_13690362.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

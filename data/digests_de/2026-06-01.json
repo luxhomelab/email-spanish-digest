@@ -1,0 +1,80 @@
+{
+  "date": "2026-06-01",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: Was ist los? 🤔 01.06.2026",
+  "engagement": "Der Schwarzmarkt für Termine zur Regularisierung ist schockierend: 600 Euro für eine cita previa. Was soll die Regierung tun, um die Mafias zu stoppen? 💬",
+  "items": [
+    {
+      "title": "PP fordert Stopp der Regularisierung von Migranten, Schwarzmarkt entsteht",
+      "body": "Die Volkspartei (PP) hat im Kongress einen Antrag eingebracht, die Regularisierung von Migranten auszusetzen. Sie argumentiert, dass ein Schwarzmarkt entstanden sei. Dort würden Termine für bis zu 600 Euro verkauft und Anmeldungen im Melderegister (padrón) für 350 Euro. Die PP sagt, das Verfahren, das Hunderttausende betrifft, sei schlecht gemanagt worden, und „Mafias“ würden es ausnutzen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-06-01/cita-previa-por-regularizacion-mercado-negro-pp_4362341/"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Spanien zieht die meisten EU-Einwanderer an, hält sie aber kaum",
+      "body": "Spanien hat den höchsten Anteil an im Ausland geborenen Einwohnern in der EU, fast 2 von 10. Gleichzeitig bleiben die wenigsten Menschen dauerhaft, weil Wohnungen knapp und der Arbeitsmarkt unsicher ist. Das zeigt die großen Herausforderungen für Auswanderer, die sich langfristig niederlassen wollen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/01/empleo-espana-pais-ue-mas-inmigrantes-atrae-menos-retiene-2025025.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Mehrwertsteuer auf Strom und Gas steigt zurück auf 21 Prozent, Anti-Krisen-Paket läuft aus",
+      "body": "Ab dem 1. Juni hat die Regierung den ermäßigten Mehrwertsteuersatz (IVA) von 10 Prozent auf Strom und Gas gestrichen. Es gilt wieder der Regelsatz von 21 Prozent. Das ist Teil des schrittweisen Endes des Anti-Krisen-Pakets. Die Subventionen für Kraftstoffe bleiben wegen der hohen Inflation bestehen. Unklar ist aber, welche Maßnahmen nach dem 30. Juni gelten. Das belastet die Haushaltskasse.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/31/gobierno-empieza-desactivar-plan-anticrisis-lunes-continuidad-2024985.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Oberstes 1 Prozent besitzt 30 Prozent des Vermögens, Parteien wollen Superreiche stärker besteuern",
+      "body": "Ein neuer Bericht des Instituto de Estudios Fiscales (IEF) zeigt: Das reichste 1 Prozent der Spanier hat seinen Anteil am nationalen Vermögen zwischen 2017 und 2023 von 24 auf 30 Prozent erhöht. Auffällig ist, dass sich PP, PSOE und Sumar parteiübergreifend darauf geeinigt haben, Superreiche stärker zu besteuern. Das könnte einen Kurswechsel in der Steuerpolitik bedeuten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vuelven-agenda-impuestos-grandes-fortunas-1-rico-acumula-30-patrimonio-espana_1_13251554.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Europa kontert mit günstigen Elektroautos unter 25.000 Euro, gebaut in Spanien",
+      "body": "Als Antwort auf die chinesische Konkurrenz bringen europäische Hersteller in den kommenden Monaten ein Dutzend elektrische Stadtautos auf den Markt, die höchstens 25.000 Euro kosten. Einige werden in Fabriken bei Barcelona und Pamplona gebaut. Die Offensive „Made in Europe“ umfasst Modelle von Cupra, Volkswagen und Skoda. Ziel ist, Elektromobilität für mehr Menschen bezahlbar zu machen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ue-contraataca-china-llegan-coches-electricos-baratos-europeos_1_13260092.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Anästhesisten führen landesweite Rebellion der Ärzte an, Krankenhäuser unter Druck",
+      "body": "Anästhesisten lehnen Überstunden und Mehrarbeit ab. Die Proteste haben sich in ganz Spanien ausgebreitet und treffen den Betrieb in Krankenhäusern in Madrid und Katalonien hart. Über 90 Abteilungen in 26 Krankenhäusern beteiligen sich. Hintergrund ist der Unmut über die Gleichgültigkeit des Gesundheitsministeriums und über Reformpläne. Dadurch können sich Behandlungen für Patienten verzögern.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/06/01/6a198498e4d4d891198b45ae.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

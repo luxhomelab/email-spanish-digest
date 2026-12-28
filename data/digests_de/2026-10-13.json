@@ -1,0 +1,136 @@
+{
+  "date": "2026-10-13",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nicht viel passiert. Nur das.",
+  "engagement": "Konsumkredite in Spanien steigen um 12 Prozent. Finanzierst du mehr Käufe? A) Ja B) Nein C) Noch nicht",
+  "items": [
+    {
+      "title": "Neues Dekret schlägt Entschädigung für Mieter vor, wenn Vermieter nicht verlängern",
+      "body": "Das Real Decreto-ley 28/2026 sieht vor, dass Vermieter, die einen Mietvertrag nicht verlängern, Mietern mindestens 12 Monatsmieten zahlen. Nach fünf Jahren (sieben bei juristischen Personen) würde der Vertrag für weitere Zeiträume verlängert, sofern nicht eine Seite kündigt. Die Minderheit der Regierung in der Diputación Permanente gibt der Maßnahme wenig Chancen, berichtet Heraldo.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/13/es-oficial-nuevo-decreto-preve-indemnizaciones-inquilinos-si-casero-no-renueva-alquiler-2057837.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Oberstes Gericht setzt Wahlrecht für 163.020 Eingebürgerte aus",
+      "body": "Das Oberste Gericht hat die Aussetzung des Wahlrechts für mehr als 163.020 Spanier bestätigt, die nach dem Enkelgesetz die Staatsbürgerschaft erhalten haben, für die Wahl am 29. November, laut El Diario. Nur wer eine Konsularbescheinigung besitzt, die das Exil der Vorfahren belegt, darf wählen; wer sich auf die Vermutung von 1936 bis 1955 stützte, ist ausgeschlossen. Die Regierung sagt, die Umsetzung der Anordnung sei „faktisch unmöglich“.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/supremo-ordena-suspender-voto-163-020-espanoles-pese-gobierno-considera-materialmente-imposible_1_13580454.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "IWF hebt Weltwachstumsprognose wegen KI-Boom an",
+      "body": "Der IWF erwartet, dass die Weltwirtschaft 2026 um 3,1 Prozent und 2027 um 3,4 Prozent wächst, angetrieben durch KI-Investitionen, warnt aber vor den Schuldenkosten und Cyberangriffen. Spaniens Prognose verbesserte sich um vier Zehntel auf 2,5 Prozent und bleibt damit die am schnellsten wachsende große Volkswirtschaft Europas. Deutschland verbesserte sich um sechs Zehntel auf 1,3 Prozent; Frankreich wurde für 2026 um zwei Zehntel auf 0,4 Prozent gesenkt und für 2027 auf 0,7 Prozent.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/10/13/6acdbe68fdddffad438b4574.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Neue Renten über 1.700 Euro; ab 2027 38,5 Jahre bis zur Rente",
+      "body": "Neue Altersrenten in Spanien lagen im August erstmals über 1.700 Euro im Monat, im Schnitt bei 1.711,4 Euro. Ab dem 1. Januar 2027 brauchen Beschäftigte 38 Jahre und 6 Monate Beiträge, um mit 65 ohne Abschläge in Rente zu gehen, und 37 Jahre für 100 Prozent der Bemessungsgrundlage. Wer unter dieser Schwelle liegt, muss bis 67 warten.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-12/ignacio-solsona-abogado-laboralista_4439406/"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/12/subida-pensiones-espana-nuevas-jubilaciones-superaran-1700euros-media-mes-2027-2055234.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spannungen zwischen Spanien und Marokko: Marine im Einsatz, König Felipe VI. besucht Ceuta",
+      "body": "Die spanische Marine hat bis zu drei Schiffe eingesetzt, nachdem marokkanische Kriegsschiffe unerlaubt in Ceutas Gewässer eingedrungen waren, berichtete El Diario. Die Eindringungen fielen mit massenhaften Ankünften von Migranten über Tarajal zusammen; Mohamed VI lehnt Zusammenarbeit unter „jeglichem Druck, Drohung oder Erpressung“ ab. König Felipe VI. besucht Ceuta und Melilla, der erste königliche Besuch seit 2007.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/armada-espanola-desplego-fragatas-julio-agosto-despues-buques-guerra-marruecos-entraran-aguas-ceuta-autorizacion_1_13579242.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/10/13/6accd34621efa0ff648b4577.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Konsumkredite wachsen um über 12 Prozent – mitten in Teuerung und Wuchervorwürfen",
+      "body": "Konsumkredite wachsen das ganze Jahr über um mehr als 12 Prozent, getrieben von Käufen von Haushaltsgeräten, Handys, Autos und Urlauben, laut Statistiken der Banco de España. Die Zinsen für revolvierende Kreditkarten liegen über 18 Prozent, und einige Fälle landen wegen Wuchers vor dem Obersten Gericht. Das Wachstum kommt zu einer Zeit, in der die Zinsen steigen und die EZB in Frankfurt weitere Schritte signalisiert.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/creditos-consumo-disparan-medio-subida-precios-acusaciones-usura_1_13576101.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Flex Living expandiert in Madrid von der Nische zur Wachstumsalternative",
+      "body": "Der Bestand an Flex-Living-Betten in Spanien wuchs laut der CBRE-Erhebung 2026 von rund 2.000 Betten im Jahr 2020 auf etwa 16.500 im Jahr 2026 und soll bis 2028 über 40.500 Betten liegen. Das Modell verbindet die Privatsphäre einer Wohnung mit gemeinsamen Dienstleistungen und umfasst möblierte Einheiten, Nebenkosten, WLAN, Reinigung, Rezeption, Coworking und Fitnessraum. Das bietet flexiblere Mietoptionen in Madrid.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-10-13/modelo-nicho-alternativa-flex-living-madrid-bra_4434237/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Beste Einjahres-Festgelder nähern sich im Oktober 3,5 Prozent",
+      "body": "Nachdem die EZB den Einlagesatz im September auf 2,50 Prozent angehoben hat, bieten Banken Einjahres-Festgelder mit Renditen von bis zu 3,45 Prozent TAE an. Die lettische Bank BluOr bietet 3,45 Prozent TAE bei einer Mindesteinlage von 1 Euro und einer Höchsteinlage von 100.000 Euro; eine vorzeitige Kündigung ist nicht erlaubt. Die Einlagen sind durch den Fondo de Garantía de Depósitos bis 100.000 Euro je Inhaber abgesichert.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-mejores-depositos-fijos-un-ano-octubre-sin-invertir-un-pastizal-ya-se-acercan-3-5_7043222_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "EU will soziale Netzwerke für unter 13-Jährige verbieten",
+      "body": "Die EU wird Minderjährigen unter 13 Jahren den Zugang zu sozialen Netzwerken verbieten und für Konten von 13- bis 15-Jährigen elterliche Aufsicht verlangen. Bis zur Volljährigkeit wird der Zugang auf Plattformen eingeschränkt, die mit Algorithmen arbeiten, die auf Sucht ausgelegt sind. Kinderpsychologische Fachleute vergleichen die Regeln mit einer Ampel, damit Eltern die Grenzen erklären können.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/nidos/guia-psicologo-explicar-hijos-restricciones-redes-sociales-xp_1_13573857.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Ärzte, Lehrer und Wohnungsproteste prägen den Wahlkampf",
+      "body": "Ärzte und Lehrer protestieren seit Monaten und werden weitermachen, mit einem Generalstreik wegen des Wohnens am 11. November. Ärzte fordern einen eigenen Rechtsrahmen, getrennt von dem anderer Gesundheitsberufe, während Lehrer mehr Mittel wollen. Das Wohnen ist zum zentralen Thema des Wahlkampfs geworden.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/movilizacion-calle-vivienda-protestas-medicos-docentes-marcan-campana_1_13574607.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

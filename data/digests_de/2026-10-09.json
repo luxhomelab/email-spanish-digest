@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-09",
+  "lang": "de",
+  "headline": "Ruhiger Tag in Spanien. Dann das hier.",
+  "engagement": "Der EZB-Leitzins liegt bei 2,5 Prozent. Wie sieht deine Hypothek aus? A) Festzins B) Variabel C) Keine Hypothek 🤔",
+  "items": [
+    {
+      "title": "⚠️ Wohnungsdekret tritt in Kraft, während das Mietangebot sinkt",
+      "body": "Spaniens wichtigstes Wohnungsdekret ist am 8. Oktober nach der Veröffentlichung im BOE in Kraft getreten. Es muss noch von der Diputación Permanente bestätigt werden, da die Cortes vor den Wahlen am 29. November aufgelöst sind. Langfristige Mietinserate auf Idealista sind laut EsadeEcPol in sechs Tagen in Madrid um 9,2 Prozent, in Valencia um 7,5 Prozent und in Murcia um 12,5 Prozent gesunken.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-decreto-vivienda-vigor-afecta-alquiler-hoy-cambia-inquilinos-propietarios-20261008121036.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-08/oferta-pisos-alquiler-redujo-grandes-ciudades-anuncio-decretos_4441006/"
+        }
+      ],
+      "category": "property",
+      "important": true
+    },
+    {
+      "title": "Neuer Mietabzug von bis zu 1.163 Euro ab 2027",
+      "body": "Die Regierung hat einen staatlichen Mietabzug genehmigt, mit dem Mieter ab 2027 bis zu 1.163 Euro im Jahr über die IRPF zurückholen können. Er gilt für Miete, die 2027 gezahlt wird, nicht für die Steuererklärung 2027 auf Einkommen von 2026. Er wird für Bemessungsgrundlagen über 23.007,20 Euro abgebaut und endet bei 33.007,20 Euro.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nueva-deduccion-hasta-1-163-euros-por-alquiler-quien-puede-aplicarla-cuales-son-los-limites-renta_7046425_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "EZB gibt nach Zinserhöhung keine Signale für künftige Zinsschritte",
+      "body": "Die EZB hat ihren Einlagensatz bei der Sitzung am 9. und 10. September um 25 Basispunkte auf 2,5 Prozent angehoben, gab aber keine Hinweise auf künftige Zinsen. Sie verwies auf den Konflikt im Nahen Osten und einen Energieschock, der sich noch nicht voll entfaltet hat. Die Inflation im August lag bei 3,2 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/actas-bce-evitan-adelantar-movimientos_7046614_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Yolanda Díaz drängt auf Mindestlohnerhöhung über der Inflation",
+      "body": "Yolanda Díaz hat die Expertenkommission zum SMI eröffnet und sie gebeten, eine Erhöhung zu empfehlen, die mindestens die Inflation ausgleicht. Sie verwies auf einen Verbraucherpreisindex von 4,9 Prozent im Jahresvergleich. Der Bericht wird früher als üblich angefordert, damit der Mindestlohn vor der Wahl am 29. November steigen kann.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/yolanda-diaz-defiende-salario-minimo-suba-inflacion-empresas-repartan-riqueza_1_13572547.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "76 Prozent der Spanier befürworten staatliche Eingriffe im Wohnungsmarkt",
+      "body": "Eine Umfrage des CIS mit 6.000 Interviews ergab, dass 76 Prozent staatliche Eingriffe befürworten, um den Zugang zu Wohnraum zu garantieren, und 70 Prozent die zweijährige Einfrierung der Mieten unterstützen. Außerdem machen sich 86 Prozent Sorgen über die Wohnsituation.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espanoles-apoyan-masivamente-decretos-vivienda-76-cree-hay-intervenir-mercado_1_13572002.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Lokführer der Gewerkschaft Semaf rufen sechs Streiktage bei Ouigo aus",
+      "body": "Die Lokführergewerkschaft Semaf hat sechs Streiktage bei Ouigo rund um die Feiertage im November und Dezember ausgerufen, darunter 24-stündige Streiks am 30. Oktober und 2. November. Betroffen sind Hochgeschwindigkeitsreisende in 15 Provinzen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/maquinistas-semaf-convocan-seis-dias-huelga-ouigo-durante-puentes-noviembre-diciembre_1_13571932.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Tagliafico lobt zusammen mit Messi Spaniens WM-Finale",
+      "body": "Argentiniens Verteidiger Nicolás Tagliafico sagte, Spanien habe Argentinien im WM-Finale 2026 überlegen gespielt und sei die klar bessere Mannschaft gewesen. Er verwies auf körperliche und mentale Ermüdung auf argentinischer Seite und folgte damit Lionel Messi, der Verschwörungstheorien zurückwies.",
+      "sources": [
+        {
+          "name": "Marca",
+          "url": "https://www.marca.com/futbol/argentina/2026/10/08/tagliafico-une-messi-espana-paso-encima-jugaron-mejor-nosotros.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Änderungen bei kostenlosen Basiskonten in Spanien",
+      "body": "Ein neues Königliches Dekret ändert, wie Kunden nachweisen, dass sie Anspruch auf ein kostenloses Basiszahlungskonto haben, wenn sie wirtschaftlich verwundbar sind oder von finanzieller Ausgrenzung bedroht sind. Die Einkommensgrenzen bleiben an den IPREM gebunden, und kein Familienmitglied darf Immobilien außer dem Hauptwohnsitz besitzen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cambios-cuentas-basicas-gratuitas-que-son-quienes-pueden-pedirlas_7046626_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien erleichtert Doppelnotierung von Unternehmen an der Wall Street",
+      "body": "Ein im BOE veröffentlichtes Königliches Dekret erlaubt spanischen Unternehmen die Doppelnotierung an Börsen außerhalb der EU, etwa in New York oder London, ohne den Hauptsitz ins Ausland zu verlegen. Damit hätte Ferrovial seinen Firmensitz in Spanien behalten können.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-facilita-empresas-espanolas-coticen-wall-street_7046678_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bizum wird 10: 310.000 Millionen Euro überwiesen",
+      "body": "Bizum wird 10 Jahre alt, mit 32,5 Millionen Nutzern und 40 Zahlungen pro Sekunde in Spanien. Rund 70 Prozent der Erwachsenen nutzen den Dienst, die durchschnittliche Zahlung zwischen Privatpersonen liegt bei 55 Euro.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bizum-cumple-10-anos-40-pagos-segundo-espana-han-transferido-310-000-millones-euros_1_13571317.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zehntausende protestieren in Spanien wegen der Räumung von Maricarmen",
+      "body": "Zehntausende marschierten in Madrid und anderen spanischen Städten zu Ehren von Maricarmen, der 87-jährigen Frau, die am 23. September zwangsgeräumt wurde und am Dienstag starb. In Madrid kamen laut der Delegación del Gobierno 20.000 Menschen zusammen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/fotos-espana-sale-calle-maricarmen-imagenes_3_13573853.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Atemwegsinfektionen zum zweiten Mal in Folge auf epidemischem Niveau",
+      "body": "Atemwegsinfektionen lagen die zweite Woche in Folge über der Epidemieschwelle, bei 493,8 Fällen pro 100.000 Einwohner. Bronchiolitis nimmt bei Kindern unter fünf zu, die Zahl der Krankenhausaufenthalte bleibt dank Impfungen mit 0,2 pro 100.000 gering.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/las-infecciones-respiratorias-encadenan-su-segunda-semana-niveles-epidemicos-sube-bronquiolitis-entre-los-menores-5-anos_7046523_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

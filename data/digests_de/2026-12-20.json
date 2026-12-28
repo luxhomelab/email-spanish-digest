@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-20",
+  "lang": "de",
+  "headline": "Spanien ist weitergezogen. In einer Minute auf dem neuesten Stand.",
+  "subject": "Sturm Diane, Steuerabzug für den Mindestlohn und PP-Vox-Gespräche",
+  "engagement": "Sturm Diane trifft genau zum Beginn der Weihnachtsreisen. Änderst du deine Pläne? A) Ja B) Nein C) Bleibe zu Hause 👇",
+  "items": [
+    {
+      "title": "Sturm Diane bringt rote Warnungen für Wellen bis zu 12 Meter",
+      "body": "Aemet hat für den 20. Dezember rote Warnungen (extremes Risiko) für raue See im Baskenland, in Asturien, Kantabrien und Galicien ausgegeben, mit Wellen von 8 bis 12 Metern. Sturm Diane hält 16 Regionen und Melilla unter Warnung, mit Böen bis 110 km/h und Schnee in den Bergen. Aemet warnt vor schwierigen Fahrbedingungen auf Gebirgspässen, da die Weihnachtsreisen beginnen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/el-tiempo/2026-12-20/la-borrasca-diane-se-aleja-pero-aun-mantiene-bajo-aviso-a-16-comunidades-y-melilla.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Neuer Steuerabzug soll den Mindestlohn steuerfrei machen",
+      "body": "Ab dem 1. Januar 2027 soll ein neuer Abzug bei der Einkommensteuer (IRPF) von bis zu 1.033,58 Euro im Jahr den SMI (Mindestlohn) von 18.004 Euro steuerfrei machen. Er sinkt oberhalb dieses Einkommens und endet bei 23.171,89 Euro. Der Kongress hat das Königliche Gesetzesdekret 38/2026 am 26. November bestätigt. Die Gehaltsabrechnungen im Januar enthalten noch den Einbehalt, der in der Steuererklärung ausgeglichen wird.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-19/irpf-2027-deduccion-smi-salario-minimo-1033-euros-retenciones-nomina-1qrt_4485007/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Verfassung und EU-Recht begrenzen die Einwanderungspläne von Vox",
+      "body": "Die Pläne von Vox für einen „nationalen Vorrang“ stoßen an Grenzen durch Verfassung und EU-Recht. Prüfstein ist das PP-Vox-Gesetz in Valencia, das bis zu 10 Jahre Empadronamiento (Meldung im Gemeinderegister) für öffentlichen Wohnraum oder Hilfen bedeuten kann. Die scheidende Regierung hat es vor das Verfassungsgericht gebracht. EU-Regeln verbieten Wohnsitzpflichten von mehr als fünf Jahren.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP und Vox wollen vor dem 23. Dezember eine Koalitionseinigung",
+      "body": "PP und Vox sagen beide, sie wollen vor dem 23. Dezember eine Koalitionsvereinbarung, wenn die neuen Cortes (Parlament) konstituiert werden. Beide Teams sagen, die Gespräche kommen voran, doch die Koalition ist weiter ungewiss. Die schwierigsten Punkte sind „Remigration“ (Maßnahmen, damit Migranten zurückkehren), der nationale Vorrang und Bündnisse in Europa.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-llega-semana-decisiva-acuerdo-con-vox-con-traspaso-poderes-marcha-coalicion-aire_7074805_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sozialversicherungsbeiträge steigen im Januar erneut",
+      "body": "Die Sozialversicherungsbeiträge steigen 2027 zum dritten Jahr in Folge, mit einer dreifachen Erhöhung. Ab Januar zeigen die Gehaltsabrechnungen einen höheren Abzug. Je höher das Gehalt, desto größer die Anpassung, mit einer zusätzlichen Belastung für Spitzenverdiener. Das Geld soll die Renten der Babyboomer-Generation finanzieren.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/20/nuevo-ano-vuelve-traer-una-triple-subida-cuotas-para-los-que-mas-ganan-2078624.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Nächste Regierung erbt Haushaltslücke von 20 Milliarden Euro",
+      "body": "Die Airef (Finanzaufsicht) schätzt, dass Spanien seinen EU-Finanzplan bis 2028 um rund 20 Milliarden Euro verfehlen wird. Die Ausgaben stiegen zu schnell ohne zusätzliche Einnahmen; Finanzministeriums-Quellen machen auch den Nahost-Konflikt und die Stürme verantwortlich. Die neue Regierung kann bis zum 30. April einen neuen Plan einreichen, was eine Neuberechnung erzwingen würde.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Erste spanische Patienten erhalten neue Alzheimer-Medikamente",
+      "body": "Dutzende Patienten in Spanien haben Donanemab und Lecanemab erhalten, Medikamente, die Beta-Amyloid-Plaques abbauen und den kognitiven Abbau verlangsamen. Die Clínica Universidad de Navarra ist das erste spanische Krankenhaus, das Donanemab gibt, das im frühen Stadium wirkt. Die Medikamente kosten über 60.000 Euro und werden nicht öffentlich finanziert; nur 1 bis 15 Prozent der Patienten kommen infrage.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Bezieher des Mindesteinkommens können günstigeres Telefon und Internet nutzen",
+      "body": "Ab dem 1. Januar 2027 können alle Empfänger des Ingreso Mínimo Vital (Mindesteinkommen) Festnetz- und Internettarife beantragen, die 25 Prozent unter dem Durchschnittspreis liegen. Der Rabatt ist nicht automatisch: Die CNMC (Wettbewerbsbehörde) muss zuerst Referenzpreise festlegen. Im November beschlossene Regeln erhöhen außerdem die Mindestgeschwindigkeit des Internets von 10 auf 100 Mbit/s.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/20/asi-funcionara-enero-cambio-ingreso-minimo-vital-internet-telefono-fijo-descuento-2077383.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Madrid erhöht Bußgelder für Vermieter, die keine Kaution hinterlegen",
+      "body": "Vermieter in der Region Madrid, die die Kaution (fianza) des Mieters nicht hinterlegen, müssen jetzt mit Bußgeldern von bis zu 12.000 Euro rechnen, statt bisher 6.010,12 Euro, eine Obergrenze, die vor fast drei Jahrzehnten festgelegt wurde. Das Regionalgesetz 6/2026 gilt seit dem 10. Oktober. Mieter können bei der Agencia de Vivienda Social einen Nachweis der Kaution verlangen oder Beschwerde einreichen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261219/11712854/madrid-endurece-multas-caseros-depositan-fianza-alquiler.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Madrider Lehrerstreik erreicht 68 Tage",
+      "body": "Madrider Lehrer an öffentlichen Schulen streiken unbefristet seit dem 14. Oktober, dem längsten Streik im Bildungsbereich der Region. Sie fordern weniger Unterrichtsstunden, kleinere Klassen und eine monatliche Gehaltserhöhung von 600 Euro. Die Regionalregierung unter Isabel Díaz Ayuso nennt den Streik „politisch“ und verweigert bisher Verhandlungen mit dem Streikkomitee.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Grippe, Covid und RSV bleiben auf Epidemieniveau",
+      "body": "Spanien liegt seit zwei Monaten bei Atemwegsviren über dem Epidemieniveau, da Grippe, Covid-19 und RSV sich alle ausbreiten. Gewerkschaften warnen vor Überlastung in den Krankenhäusern, und zu Weihnachten ist eine weitere Welle möglich. Die Gesundheitsbehörden rufen zu mehr Vorbeugung auf; auf den Straßen sind mehr Masken zu sehen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/12/20/los-virus-respiratorios-se-mantienen-niveles-epidemia-antes-un-posible-pico-navidad-2078649.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Pasteten, Fertiggerichte und Paprika wegen giftiger Samen zurückgerufen",
+      "body": "Die spanische Lebensmittelbehörde AESAN hat Lebensmittel zurückgerufen, die hochgiftige Samen von Abrus precatorius enthalten. Darunter sind Entenpastete mit vier Paprika von Mitjans, Casa Forner und Ametller Origen, Carrefour-Hähnchen mit fünf Paprika (Chargen bis L26349) und rosa Pfeffer aus Brasilien. Wer Symptome hat, sollte ein Gesundheitszentrum aufsuchen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/todos-los-lotes-productos-retirados-por-aesan-tras-detectar-semillas-toxicas-que-causan-dolor-abdominal-vomitos_7075629_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spanische Forscher helfen zu erklären, wie Pflanzen Zucker wahrnehmen",
+      "body": "Ein internationales Team mit Forschern der Universitat Politècnica de València und des CSIC hat herausgefunden, wie Pflanzen Zucker wahrnehmen, um zu entscheiden, wann sie wachsen. Proteine wirken als Zuckersensoren und schalten das Wachstum ein, wenn die Bedingungen gut sind. Die Studie in Science unter Leitung von Elena Baena-González von der Universität Oxford könnte helfen, Nutzpflanzen an wechselnde Bedingungen anzupassen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/plantas-deben-crecer-estudio-espanol-descubre-mecanismo-molecular-posible-pm_1_13745910.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

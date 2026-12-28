@@ -1,0 +1,108 @@
+{
+  "date": "2026-07-31",
+  "lang": "de",
+  "headline": "Was heute in Spanien wichtig war",
+  "engagement": "Die Hauspreise steigen trotz sinkender Verkäufe weiter um 8,8 Prozent. Rückt der Kauf einer Immobilie in Spanien dadurch weiter in die Ferne? 👇",
+  "items": [
+    {
+      "title": "Immobilienverkäufe sinken um 11,8 Prozent, Preise steigen um 8,8 Prozent",
+      "body": "Immobilienkäufe sind im Mai gegenüber dem Vorjahr um 11,8 Prozent gefallen. Es ist der achte Rückgang in Folge. Der Durchschnittspreis erreichte 2.049 Euro pro Quadratmeter, ein Plus von 8,8 Prozent. Wohnungsverkäufe brachen um 14,1 Prozent ein, Verkäufe von Einfamilienhäusern gingen um 4,7 Prozent zurück.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/fuerte-caida-compraventas-pisos-no-frenar-precios-suben-9_1_13417322.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Inflation erreicht im Juli 3,5 Prozent wegen Kraftstoff und Strom",
+      "body": "Der Verbraucherpreisindex in Spanien ist im Juli auf 3,5 Prozent gestiegen, nach 3,2 Prozent im Juni. Seit fünf Monaten liegt er damit über 3 Prozent. Die Kerninflation, ohne unverarbeitete Lebensmittel und Energie, stieg leicht auf 3 Prozent. Hauptursachen sind die Kosten für Kraftstoff und Strom, die zum Teil durch den Iran-Konflikt getrieben sind.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ipc-escala-julio-3-5-alza-precios-combustibles-electricidad_1_13416789.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Migrantenkrise in Ceuta: 20.000 Menschen kommen an, Armee rückt aus",
+      "body": "Am Donnerstag sind mehr als 20.000 Menschen aus Marokko nach Ceuta gelangt. Es ist die größte irreguläre Einreise seit 2021. An der Küste wurden neun Leichen geborgen. Die Regierung hat Einheiten der Armee entsandt, um die Guardia Civil zu verstärken. Außerdem wurde der Grenzübergang Beni Enzar in Melilla geschlossen. Ministerpräsident Pedro Sánchez wird am Freitag nach Ceuta reisen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/miles-personas-cruzan-ceuta-mayor-entrada-crisis-2021-queremos-ayudar-padres-no-hay_1_13419247.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-despliega-ejercito-ceuta-entrada-miles-personas-marruecos_1_13419220.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spaniens BIP wächst im 2. Quartal um 0,7 Prozent, getragen vom Konsum",
+      "body": "Spaniens Wirtschaft ist im zweiten Quartal um 0,7 Prozent gewachsen, nach 0,6 Prozent im ersten Quartal. Gegenüber dem Vorjahr blieb das Wachstum bei 2,7 Prozent. Der private Konsum stieg um 0,7 Prozent, die Investitionen um 0,4 Prozent und die Exporte um 0,8 Prozent. Die Wirtschaft ist damit im Vergleich zum Vorjahr seit 21 Quartalen in Folge gewachsen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/economia-crece-0-7-segundo-trimestre-decima-consumo-hogares-inversion_1_13416795.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Tankrabatt sinkt auf 10 Cent, Urlaubsreisen im August beginnen",
+      "body": "Der staatliche Tankrabatt sinkt am 1. August von 15 auf 10 Cent pro Liter. Das fällt in die Zeit der Urlaubsreisen im August. Benzin kostet jetzt 1,64 Euro pro Liter, Diesel 1,74 Euro. Seit Anfang Juli ist Benzin um 7,8 Prozent und Diesel um 14,3 Prozent teurer geworden. Eine Tankfüllung von 50 Litern kostet damit etwa 82 bis 87 Euro.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/07/30/6a6b7b6ce85ece51188b45b6.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Meloni schlägt Aussetzung von Schengen wegen Ceuta vor",
+      "body": "Die italienische Ministerpräsidentin Giorgia Meloni hat nach dem Zustrom von Migranten nach Ceuta gefordert, den Schengen-Vertrag mit Spanien auszusetzen. Spaniens Außenminister José Manuel Albares nannte den Vorschlag „unangemessen“ und bestellte den italienischen Botschafter ein. Albares führte die Ereignisse in Ceuta auf ein Gerichtsurteil zurück und wies Zusammenhänge mit der Legalisierung von über 500.000 irregulären Migranten in Spanien zurück.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/meloni-plantea-cierre-espacio-schengen-albares-convoca-embajador-protesta_1_13419361.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Renfe-Streik am Freitag, Mindestdienst ist eingerichtet",
+      "body": "Die Gewerkschaft SF-I hat für den 31. Juli einen landesweiten Streik bei Renfe ausgerufen. Er trifft die Reisenden zu Beginn der Urlaubszeit im August. Der Mindestdienst liegt bei 73 Prozent für Hochgeschwindigkeitszüge, 65 Prozent für Mittelstrecken und 75 Prozent für die Cercanías zu Stoßzeiten. Die Gewerkschaft protestiert gegen den Verkauf von Renfe Mercancías und die Schließung von Wartungsstandorten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/huelga-renfe-plena-operacion-salida-agosto-servicios-minimos-73-alta-velocidad-31-julio_1_13416965.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Waldbrände erzwingen Evakuierungen in Zamora, 1.000 Menschen betroffen",
+      "body": "Nachdem Madrid und Ávila aus dem nationalen Notstand entlassen wurden, hat ein Waldbrand in Fermoselle in Zamora in 24 Stunden rund 11.000 Hektar verbrannt. Vierzehn Dörfer wurden evakuiert, etwa 1.000 Menschen sind betroffen. Ein weiterer Brand in León hat fünf Dörfer zur Flucht gezwungen. 17 Militärangehörige sind im Einsatz.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/madrid-avila-salen-emergencia-nacional-las-llamas-cercan-ahora-zamora_7021119_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

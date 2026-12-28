@@ -1,0 +1,188 @@
+{
+  "date": "2026-10-23",
+  "lang": "de",
+  "headline": "Ruhiger Tag in Spanien. Dann das hier.",
+  "engagement": "Welchen Stromtarif nutzt du? A) Fix B) Variabel C) Unsicher",
+  "items": [
+    {
+      "title": "Reformen zu Behinderung und Pflege treten am 23. Oktober in Kraft",
+      "body": "Die Reform des Gesetzes zu Behinderung und Pflegebedürftigkeit tritt am 23. Oktober in Kraft. Die maximale Wartezeit auf die Anerkennung sinkt von sechs auf drei Monate, Leistungen und Dienste können kombiniert werden, und Telepflege wird zum Rechtsanspruch. Der Staat muss 50 Prozent des Pflegesystems finanzieren, mit 6,2 Milliarden Euro zusätzlich für die Regionen in den Jahren 2026–2027.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/igualdad/noticia-reforma-leyes-discapacidad-dependencia-entrara-manana-vigor-reducir-burocracia-ampliar-derechos-20261022184537.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Angebot an Wohnungen zum Verkauf sinkt um 9 Prozent",
+      "body": "Zum Verkauf angebotene Wohnungen sind im dritten Quartal im Jahresvergleich landesweit um 9 Prozent gesunken, berichtet Idealista. Valencia und Madrid liefen dem Trend entgegen: Dort stieg der Bestand um 15 Prozent beziehungsweise 14 Prozent. Idealista sagt, hohe Preise drängen Käufer aus den Großstadtmärkten, was den Druck auf das verfügbare Angebot lindert.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/10/22/oferta-vivienda-venta-cae-9-baja-sube.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Erneuerbare halten den Strompreis in Spanien unter dem EU-Durchschnitt",
+      "body": "Spanische Haushalte zahlten im ersten Halbjahr 2026 0,2509 Euro/kWh, gegenüber einem EU-Durchschnitt von 0,2832 Euro/kWh, was den erneuerbaren Energien zu verdanken ist. Für einen Haushalt mit 3.750 kWh sind das 121 Euro im Jahr weniger. Iberdrola-Präsident Ignacio Galán sagte am 21. Oktober voraus, dass Preissteigerungen weitergehen und auch Kunden am freien Markt treffen werden, wenn sie ihre Jahresverträge erneuern.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261023/11665866/renovables-dejan-precio-luz-espana-debajo-media-ue.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bürger nach dem Enkelgesetz klagen gegen die Stimmrechtsaussetzung",
+      "body": "Drei nach dem Enkelgesetz eingebürgerte Bürger haben Berufung gegen einen Beschluss des Obersten Gerichts eingelegt, der ihr Wahlrecht am 29. November aussetzt. Der Hauptfall betrifft die vermutete Exilsituation von Menschen, die Spanien in den Jahren 1936 bis 1955 verlassen haben. Wer eine Konsularbescheinigung besitzt, die das Exil der qualifizierenden Familie belegt, ist von der Aussetzung ausgenommen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/tres-nacionalizados-por-ley-nietos-recurren-supremo-suspension-voto-inseguridad-juridica-es-abrumadora_7052012_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Arbeitgeber verzichten auf Klage gegen den Streik am 11. November",
+      "body": "Der Arbeitgeberverband CEOE wird den Generalstreik am 11. November vor dessen Stattfinden nicht anfechten, teilten Quellen der Nachrichtenagentur EFE am 22. Oktober mit. Ihr Präsident Antonio Garamendi hatte einige Tage zuvor angekündigt, dies zu tun. Die Gewerkschaften haben den Streik wegen Wohnen und Löhnen ausgerufen. Sie sagen, große Demonstrationen am Nachmittag werden entscheidend sein.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/22/ceoe-renuncia-recurrir-convocatoria-huelga-general-11noviembrehuelga-general-2062040.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Aufgeschobene Erbschaften lösen trotzdem sofort Einkommensteuer aus",
+      "body": "Das Oberste Gericht hat entschieden, dass Erben Nachlasserträge ab dem Todestag in der Einkommensteuer (IRPF) erklären müssen. Das gilt auch dann, wenn ein Testament die Annahme oder Nutzung der Vermögenswerte um Jahre verzögert. Das Gericht schloss eine doppelte Besteuerung mit der Erbschaftsteuer aus.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/10/22/golpe-supremo-herencias-aplazadas-rendimientos-tributan-inmediato.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Spanien setzt Dezember-Frist für die Freigabe der Kraftstoffreserve",
+      "body": "Spanische Betreiber und Händler müssen 4,4 Millionen Barrel Diesel- und Kerosinreserven bis zum 15. Dezember freigeben. Die Vorgabe setzt Spaniens angekündigten Plan zur Reservefreigabe um, nach einer Vereinbarung der Mitgliedstaaten der Internationalen Energieagentur im März. Sie soll Engpässe lindern, die mit der Krise im Nahen Osten zusammenhängen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/las-operadoras-espanolas-deberan-liberar-4-4-millones-barriles-gasoleo-queroseno-debido-escasez-por-crisis-proximo_7051945_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Wahlrivalen vereinbaren Debatte, streiten um Sender für Vierer-Runde",
+      "body": "Die PSOE hat eine Debatte am 16. November auf einem Privatsender zwischen dem sozialistischen Kanzlerkandidaten Pedro Sánchez und dem Oppositionsführer Alberto Núñez Feijóo akzeptiert. Eine separate Vierer-Debatte ist weiter umstritten: Die PSOE will TVE, während die PP dies ablehnt und Atresmedia vorschlägt.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-acepta-cara-cara-feijoo-quiere-debate-cuatro-26-noviembre-sea-tve-20261022175207.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Studie verknüpft Spaniens Sommerhitze mit über 5.000 Todesfällen",
+      "body": "Eine in Nature veröffentlichte Studie führt mehr als 5.000 Todesfälle in Spanien in diesem Sommer auf extreme Hitze zurück, die durch den Klimawandel verursacht wurde. Für 854 europäische Städte schätzt sie 50.000 hitzebedingte Todesfälle. Barcelona hatte die zweithöchste Todeszahl in Europa, während Madrid den höchsten Anteil an Todesfällen durch hohe Temperaturen aufwies.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/verano-mortifero-calor-extremo-deja-5-000-muertes-espana_1_13607100.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Entwurf für Agrar-Steuersenkungen vor Protest am 28. Oktober",
+      "body": "Ein Entwurf der Agrarsteuerverordnung für 2027, der zur öffentlichen Konsultation offen ist, würde den Nettoertrag bei den IRPF-Modulen um 10 Prozent senken und Anreize für Diesel und Dünger bieten. Landwirte planen weiterhin einen Traktorenprotest in Madrid am 28. Oktober wegen hoher Kosten und niedriger Preise. Agrarverbände nennen den Dieselrabatt von 20 Cent pro Liter völlig unzureichend.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/10/23/guinos-fiscales-campo-mantiene-gran-tractorada-madrid-28-octubre.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Mindeststeuer für Konzerne bringt bis August 46 Millionen Euro",
+      "body": "Spaniens 15-prozentige Mindeststeuer für multinationale Konzerne hat bis August 46 Millionen Euro eingebracht, weit unter den ursprünglichen Prognosen. Die Steuer gilt für Konzerne mit einem Umsatz über 750 Millionen Euro; Zahlungen für 2026 beruhen auf den Ergebnissen von 2024. Ihr geringer Ertrag folgt auf eine Zurückstufung des internationalen Steuerprojekts.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-23/el-nuevo-impuesto-complementario-a-las-multinacionales-solo-recauda-46-millones-en-su-primer-ejercicio.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Madrid beschließt Antwortfristen für Steuerbehörden und Beschwerdestelle",
+      "body": "Die Versammlung Madrids hat ihr Steuerzahlerschutzgesetz am 22. Oktober mit Unterstützung von PP und Vox beschlossen; der linke Block lehnte es ab. Es tritt am Tag nach der Veröffentlichung im regionalen Amtsblatt in Kraft. Für landesweit abgetretene Steuern setzt es eine Antwortfrist von drei Monaten und gibt einer neuen Beschwerdestelle 15 Arbeitstage zur Antwort.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/10/22/luz-verde-ley-ayuso-agiliza-gestiones-tributarias-garantiza-seguridad-juridica.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "EU-Generalanwalt unterstützt spanische Grenzen für Schuldenerlass",
+      "body": "Das Gutachten eines Generalanwalts des EU-Gerichtshofs unterstützt Spaniens Grenzen für Schuldenerlass; es ist kein endgültiges Urteil. Das spanische Recht schließt Personen aus, die in den vorangegangenen 10 Jahren durch endgültige Entscheidung für Steuerschulden haftbar erklärt wurden, sofern sie nicht vollständig gezahlt haben. Der Fall betrifft einen Mann, der für mehr als 40.000 Euro Unternehmenssteuern haftet.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/10/23/ue-avala-espana-endurecer-perdon-deudas-hacienda.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gericht setzt Repsol-Energieabgabe über 272,7 Millionen Euro vorläufig aus",
+      "body": "Spaniens Audiencia Nacional hat Repsols Zahlungen der Energieabgabe vorläufig ausgesetzt, während die Berufung läuft. Die Bescheide der Steuerbehörde belaufen sich auf über 272,7 Millionen Euro: 152,4 Millionen Euro für 2023 und 120,3 Millionen Euro für 2024. Die Abgabe bleibt strittig.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-23/repsol-frena-en-los-tribunales-el-pago-de-mas-de-270-millones-del-gravamen-que-impuso-sanchez-a-las-energeticas.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien beobachtet Shamonda-Virus nach Todesfall in Frankreich",
+      "body": "Spaniens Landwirtschaftsministerium beobachtet das Shamonda-Virus, nachdem Frankreich den Tod einer stark immungeschwächten infizierten Person gemeldet hat. Französische Behörden sehen kein Gesundheitsrisiko für die Allgemeinbevölkerung und ermitteln. In Spanien wurden seit September Rinderausbrüche in sechs Provinzen bestätigt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/agricultura-asegura-que-espana-esta-alerta-por-virus-shamonda-pero-pide-calma_7052212_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

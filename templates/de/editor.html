@@ -1,0 +1,59 @@
+{% extends "de/base.html" %}
+{% set alt_path = "/editor" %}
+{% block body_class %} class="page-editor"{% endblock %}
+{% block title %}Dmytro Shvechikov, Gründer und Redakteur | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Dmytro Shvechikov betreut „Spanien am Morgen“: Er wählt die Meldungen aus, prüft die KI-Zusammenfassungen und vergleicht sie mit den Originalen.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dmytro Shvechikov, Gründer und Redakteur von Spanified">
+<meta property="og:description" content="Softwareentwickler, lebt in Spanien und macht aus der spanischen Presse jeden Tag einen kurzen Überblick.">
+<meta property="og:url" content="{{ site_url }}/de/editor">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dmytro Shvechikov, Gründer und Redakteur von Spanified">
+<meta name="twitter:description" content="Softwareentwickler, lebt in Spanien und macht aus der spanischen Presse jeden Tag einen kurzen Überblick.">
+<meta name="twitter:image" content="{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg">
+<meta name="twitter:image:alt" content="Porträt von Dmytro Shvechikov">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block og_image %}<meta property="og:image" content="{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg">
+ <meta property="og:image:width" content="480">
+ <meta property="og:image:height" content="480">
+ <meta property="og:image:alt" content="Porträt von Dmytro Shvechikov">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/de/editor">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ProfilePage",
+ "name": "Dmytro Shvechikov, Gründer und Redakteur von Spanified",
+ "url": "{{ site_url }}/de/editor",
+ "inLanguage": "de",
+ "isPartOf": {"@id": "{{ site_url }}/de/#website"},
+ "mainEntity": {"@type": "Person", "name": "Dmytro Shvechikov",
+  "jobTitle": "Gründer und Redakteur",
+  "image": "{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg",
+  "description": "Senior Software Engineer mit mehr als 10 Jahren Berufserfahrung. Lebt in Spanien und beschäftigt sich intensiv mit Investitionen in spanische Immobilien. Redakteur von „Spanien am Morgen“ bei Spanified.",
+  "url": "{{ site_url }}/de/editor",
+  "sameAs": ["https://www.linkedin.com/in/dshvechikov"],
+  "worksFor": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/de/"}}}
+</script>
+ <div class="editor">
+  <img class="editor-photo" src="/static/img/editor/dmytro-shvechikov-320.webp?v={{ asset_version }}" srcset="/static/img/editor/dmytro-shvechikov-160.webp?v={{ asset_version }} 160w, /static/img/editor/dmytro-shvechikov-320.webp?v={{ asset_version }} 320w, /static/img/editor/dmytro-shvechikov-480.webp?v={{ asset_version }} 480w" sizes="160px" alt="Porträt von Dmytro Shvechikov" width="160" height="160" fetchpriority="high" decoding="async">
+  <h1>Dmytro Shvechikov</h1>
+  <p class="subtitle">Gründer von Spanified und Redakteur von „Spanien am Morgen“</p>
+
+  <div class="card">
+   <h2>Wer ich bin</h2>
+   <p>Hallo, ich bin Dmytro. Ich lebe in Spanien und entwickle seit mehr als zehn Jahren Software. Was hier im Land passiert, verfolge ich ziemlich genau, den Immobilienmarkt auch als Investor. Die spanischen Zeitungen lese ich also sowieso jeden Tag. Und damit du das nicht auch noch machen musst, habe ich Spanified gestartet: das Wichtigste vom Tag, in fünf Minuten gelesen.</p>
+  </div>
+
+  <div class="card">
+   <h2>Was ich hier mache</h2>
+   <p>Jeden Morgen setze ich mich an <a href="{{ lang_url('/') }}">„Spanien am Morgen“</a>. Ich gehe die ausgewählten Meldungen durch, vergleiche die Zusammenfassungen mit den Originalartikeln und werfe raus, was nicht gut genug ist. Beim Zusammenfassen hilft mir eine KI, und die Übersetzung ins Deutsche macht sie auch. Aber welche Meldungen in die Ausgabe kommen, entscheide am Ende ich. Und ich lebe ja selbst hier: Wenn sich bei den Steuern was ändert oder ein neues Gesetz kommt, betrifft mich das genauso. <a href="{{ lang_url('/about') }}">So entsteht eine Ausgabe</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>So erreichst du mich</h2>
+   <p>Du hast einen Fehler entdeckt? Oder es gibt ein Thema, das hier mal vorkommen sollte? <a href="{{ lang_url('/contact') }}">Schreib mir</a>, ich lese jede Nachricht. Auf <a href="https://www.linkedin.com/in/dshvechikov" target="_blank" rel="noopener">LinkedIn</a> findest du mich auch.</p>
+  </div>
+ </div>
+{% endblock %}

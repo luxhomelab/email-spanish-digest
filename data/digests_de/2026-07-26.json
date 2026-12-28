@@ -1,0 +1,96 @@
+{
+  "date": "2026-07-26",
+  "lang": "de",
+  "headline": "In Spanien ist heute nichts passiert. Außer das hier.",
+  "engagement": "Macht Spaniens neues Mietdekret es dir leichter, ein stabiles Zuhause zu finden, oder finden Vermieter Wege, es zu umgehen? 🤔",
+  "items": [
+    {
+      "title": "Rohöl kostet über 100 Dollar, während der Iran-Konflikt eskaliert",
+      "body": "Brent-Rohöl hat die Marke von 100 Dollar pro Barrel überschritten, weil der Iran-Konflikt sich verschärft und die weltweite Versorgung bedroht. Rund 20 Prozent des weltweiten Öls passieren die Straße von Hormus, die inzwischen stark militarisiert ist. Eine Störung bei Bab el-Mandeb könnte weitere 7 Prozent abschneiden. Der europäische Gaspreis ist über 62 Euro pro Megawattstunde gestiegen. Der Anstieg birgt die Gefahr höherer Inflation und länger anhaltend hoher Zinsen. Das drückt direkt auf dein Haushaltsbudget und auf die Kosten einer Hypothek in ganz Spanien.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/petroleo-120-dolares-inflacion-tipos-altos-tiempo-afectar-escalada-guerra-iran_1_13405256.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Neues Wohnungsdekret weitet Mieterschutz auf Zimmer und Saisonmieten aus",
+      "body": "Das geplante Wohnungsdekret der Regierung würde die Zimmervermietung und Saisonverträge unter das spanische Mietrechtsgesetz (Ley de Arrendamientos Urbanos) stellen. Saisonmietverträge wären auf 12 Monate begrenzt und müssten belegen, dass sie tatsächlich befristet sind. Zimmermieten würden als gewöhnlicher Wohnsitz gelten, mit Verträgen über fünf Jahre. Ist der Vermieter eine Firma, sind es sieben Jahre. Vermieter bräuchten außerdem eine Erlaubnis, vermietete Zimmer zu betreten. Die Maßnahme braucht noch die Zustimmung von Parlamentsfraktionen wie Podemos, PNV und Junts. Mieter von Zimmern oder kurzfristigen Verträgen hätten damit stärkere rechtliche Schutzmechanismen gegen Räumung und willkürliche Bedingungen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevo-decreto-vivienda-pretende-aprobar-gobierno_1_13405484.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Zahl der Todesopfer unter Migranten in Ceuta erreicht in diesem Jahr 24",
+      "body": "Die Guardia Civil hat die Leiche eines jungen Migranten geborgen, der beim Versuch ertrank, Ceuta zu erreichen. Es ist der 24. Tod dieser Art in den Gewässern vor Ceuta im Jahr 2026. Die irregulären Einreisen haben zugenommen, inzwischen warten über 100 Menschen vor dem überfüllten Aufnahmezentrum CETI. Die Tragödie zeigt den humanitären Druck an Spaniens Landgrenze in Nordafrika, wo viele Migranten versuchen, zu schwimmen oder den Grenzzaun zu überklettern.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/07/25/guardia-civil-recupera-ceuta-cadaver-joven-migrante-2040026.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "⚠️ Waldbrände zwingen 115.000 Menschen zur Flucht, Sánchez übernimmt die Führung",
+      "body": "Waldbrände haben 115.000 Menschen in 39 Gemeinden in Madrid, Ávila und Castellón zur Evakuierung gezwungen. Ministerpräsident Pedro Sánchez hat die Situación Operativa 3 ausgerufen und den Löscheinsatz zentral gesteuert. Behörden in Madrid beschreiben den Brand als „ein echtes Monster“, das seine eigene Atmosphäre erzeugt. Die Regionalpräsidentin Isabel Díaz Ayuso nennt ihn „völlig beispiellos“. Über 3.000 Vertriebene sind in Notunterkünften untergebracht. Die Behörden konzentrieren sich darauf, bewohnte Gebiete zu schützen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-07-26/emergencia-incendios-toledo-viento-avila-madrid-evacuaciones_4396051/"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-07-25/sanchez-asume-el-mando-unico-del-incendio-de-madrid-y-avila-y-urge-a-un_4395882/"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "30.601 Euro Strafe für Luxusvilla in Palma wegen illegaler Ganzjahresvermietung",
+      "body": "Das Obergericht der Balearen hat die Luxusvilla DUX Mansion in Palma mit 30.601 Euro bestraft. Sie wurde das ganze Jahr vermietet, obwohl sie nur für zwei Monate lizenziert war. Die Villa wurde für über 18.000 Euro pro Woche angeboten und gehörte zu mehreren Fällen, die vor Kurzem wegen illegaler Ferienvermietung geprüft wurden. Solche Kontrollen sollen den Markt für Langzeitmieten auf den Balearen schützen, wo viele Menschen Mühe haben, eine Wohnung zu finden.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/sociedad/villas-18-000-euros-semana-agroturismos-licencia-cara-judicial-turistificacion-balears_1_13403786.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Militärdienst kann jetzt auf die vorzeitige Rente angerechnet werden",
+      "body": "Spaniens Sozialversicherung hat bestätigt, dass bis zu 12 Monate Wehrpflicht oder Ersatzdienst auf die Mindestbeitragszeit für die vorzeitige Rente angerechnet werden können. Die Maßnahme erhöht die Rentenhöhe nicht und gilt nicht für die reguläre Rente. Wer seinen „mili“ in Spanien abgeleistet hat, kann früher als erwartet in Rente gehen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-07-26/seguridad-social-mili_4395507/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Neues Gesetz verbessert Renten für über 100.000 Freiberufler mit Mutualidad",
+      "body": "Ein neues Gesetz erlaubt es mehr als 100.000 Freiberuflern, etwa Anwälten und Architekten, Beiträge aus alternativen Mutualidades in das staatliche Sozialversicherungssystem zu übertragen. Dadurch verbessern sich die künftigen Renten. Die Reform schließt 47.000 bereits pensionierte Mutualistas aus. Sie gilt für alle, die vor 2013 angefangen haben und bis Ende 2022 eingezahlt haben. Die genaue Regelung für den Austausch der Beiträge steht noch aus. Selbstständige in diesen Berufen können mit höherem Ruhestandseinkommen rechnen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/mutualistas-mejoraran-pension-ley-excluye-pensionistas_7018940_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

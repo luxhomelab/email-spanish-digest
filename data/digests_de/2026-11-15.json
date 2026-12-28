@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-15",
+  "lang": "de",
+  "headline": "Inzwischen in Spanien…",
+  "subject": "Strompreise, Mieten im Dezember und EZB-Nachfolge",
+  "engagement": "Stellst du Geräte auf günstigeren Strom ein? A) Immer B) Manchmal C) Nie",
+  "items": [
+    {
+      "title": "Mietsteuererleichterungen ab 1. Dezember",
+      "body": "Das veröffentlichte Königliche Gesetzesdekret 29/2026 soll ab 1. Dezember gelten, die parlamentarische Bestätigung steht aber noch aus. Vermieter, die die Miete um mehr als 5 Prozent senken, könnten bei den Nettomieteinnahmen eine Einkommensteuer-Ermäßigung von bis zu 100 Prozent erhalten, unter Bedingungen. Berechtigte Mieter könnten Verlängerungen um ein oder zwei Jahre beantragen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/15/ya-es-oficial-propietarios-podran-reducir-hasta-100-irpf-si-bajan-alquiler-mas-5-respecto-contrato-anterior-2067612.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Regulierte Strompreise steigen im Jahresvergleich um 62,2 Prozent",
+      "body": "Die regulierten Strompreise lagen in den ersten 11 Tagen im November im Durchschnitt bei 0,2198 Euro/kWh, 62,2 Prozent über dem Vorjahr. Selectra schätzt, dass eine Stunde Betrieb gängiger Haushaltsgeräte 61,5 Prozent mehr kostet als vor einem Jahr. Experten raten, Geräte zu günstigeren Stunden zu nutzen, normalerweise zwischen 12:00 und 16:00 Uhr.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261115/11684380/factura-luz-encarece-61-ano-electrodomesticos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos führt im Rennen um die EZB-Nachfolge",
+      "body": "Pablo Hernández de Cos, geschäftsführender Direktor der Bank für Internationalen Zahlungsausgleich und früherer Gouverneur der Banco de España, gilt als Favorit für das Amt des EZB-Präsidenten. Bundeskanzler Friedrich Merz sagte am 13. November, eine Einigung sei in Tagen zu erwarten, die Gespräche sind aber noch nicht beendet. Der andere offizielle Kandidat ist der Niederländer Klaas Knot.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-15/politica-y-finanzas-juegan-a-favor-de-hernandez-de-cos-para-la-presidencia-del-bce.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "RTVE legt Wahl-Duell auf den 19. November fest",
+      "body": "RTVE überträgt am 19. November um 22:00 Uhr ein Duell zwischen Ministerpräsident und PSOE-Kandidat Pedro Sánchez und PP-Kandidat Alberto Núñez Feijóo. Am 23. November folgt eine Debatte mit acht Parteien. Beide gehen der Parlamentswahl am 29. November voraus.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-rtve-emitira-cara-cara-sanchez-feijoo-19-noviembre-debate-ocho-formaciones-dia-23-20261114123307.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Regierung billigt Klage gegen Valencias Regeln für Sozialhilfe",
+      "body": "Das Kabinett hat am 10. November eine Klage beim Verfassungsgericht gegen die wohnortbezogenen Sozialhilferegeln Valencias gebilligt. Der Staatsrat hatte am 5. November einstimmig ausreichende rechtliche Gründe festgestellt. Der Fall könnte den Zugang zu Leistungen und die weiteren Pläne von Vox für eine „nationale Priorität“ beeinflussen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-11-15/consejo-estado-prioridad-nacional-valencia-pulso-pp-vox_4464966/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Kanarische Inseln verzeichnen an einem Tag 1.488 Migrantenrettungen",
+      "body": "Seerettungsteams und die Guardia Civil haben am 14. November 1.488 Menschen von 14 Booten gerettet, ein vorläufiger Rekord für die Kanarenroute. Der bisherige Höchstwert lag bei 1.461 im Jahr 2020. El Hierro nahm 1.235 Menschen auf. Achtzehn Menschen, die in Gran Canaria und Teneriffa an Land gingen, benötigten Krankenhausbehandlung.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261115/11684692/canarias-bate-record-rescates-ruta-canaria-1-488-personas-dia.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanischer Chemiker belegt weltweit Platz 35 beim wissenschaftlichen Einfluss",
+      "body": "Avelino Corma liegt in Spanien auf Platz eins und weltweit auf Platz 35 im Ranking „World's Top 2% Scientists“ der Stanford University. Corma forscht an der Universitat Politècnica de València. Corma fordert die nächste Regierung und private Unternehmen auf, mehr in Wissenschaft zu investieren und im Ausland ausgebildete Talente zurückzuholen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/sociedad/avelino-corma-cientifico-espanol-influyente-mundo-le-diria-proximo-presidente-hay-invertir-ciencia_128_13659699.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Rentenabgabe steigt im Januar auf 1 Prozent",
+      "body": "Ab Januar 2027 steigt der MEI-Zuschlag für Renten von 0,90 auf 1 Prozent der Beitragsgrundlage, sagt der Beamte der Sozialversicherung Alfonso Muñoz. Beschäftigte zahlen 0,17 Prozent, Unternehmen 0,83 Prozent. Die Abgabe hilft, die steigenden Rentenausgaben zu finanzieren, während die Babyboomer in Rente gehen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-14/alfonso-munoz-funcionario-de-la-seguridad-social_4462135/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Banken bieten Festgelder über 3 Prozent für mehrere Jahre",
+      "body": "Banken verlängern Festgeldangebote, um Kunden zu halten und günstige Mittel zu sichern. Vierjahresangebote umfassen Klarna mit 3,24 Prozent und EBN mit 3,1 Prozent, während die Bank di Mare 3,4 Prozent für zwei Jahre bietet. Sparer sichern sich ihre Erträge, könnten aber höhere Zinsen verpassen, falls die EZB sie anhebt.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-15/la-banca-alarga-los-plazos-de-los-depositos-hasta-los-cuatro-anos-y-paga-mas-del-3.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Kabinett billigt breiteren Sonderstatus für kinderreiche Familien",
+      "body": "Das Kabinett hat ein Gesetzesdekret gebilligt, mit dem Familien mit vier Kindern automatisch in die Kategorie der Großfamilien mit Sonderstatus wechseln. Auch einige Familien mit drei Kindern fallen darunter, etwa solche, in denen zwei Kinder aus einer Mehrlingsgeburt stammen. Familien mit drei Kindern, die nach dem Einkommen qualifizieren, müssen sich bewerben und ein Einkommen pro Mitglied von höchstens 150 Prozent des IPREM-Referenzwerts nachweisen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/15/cambian-condiciones-familia-numerosa-nuevos-requisitos-categoria-especial-2067935.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Frist für Briefwahl am 19. November für Auslandswähler in Spanien",
+      "body": "Spanier, die als Auslandswähler registriert sind und sich vorübergehend in Spanien aufhalten, müssen bis 19. November eine Briefwahl beantragen und die Wahlunterlagen bis 25. November zurückschicken. Wähler im Ausland können per Konsularpost wählen oder persönlich für die Wahl am 29. November. Wahlunterlagen müssen sie nicht mehr gesondert anfordern.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/como-votar-desde-extranjero-las-elecciones-generales-todo-que-tienes-que-saber-sobre-cera_7061122_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Madrider Familien fordern Gespräche nach einem Monat Lehrerstreik",
+      "body": "Madrider Familienverbände drängen die Regionalbildungsministerin Mercedes Zarzalejo, nach einem Monat Lehrerstreiks zu verhandeln. Sie haben den Bürgerbeauftragten gebeten zu prüfen, ob das Recht der Schüler auf Bildung geschützt ist. Streikende Lehrer planen eine Klage gegen die Regeln für Mindestdienste.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/aumenta-presion-consejera-educacion-ayuso-siente-negociar-profesores-mes-huelga_1_13664365.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien trifft auf England, es geht um die Gruppenführung",
+      "body": "Spanien und England treffen im letzten Spiel des Jahres der Nationalmannschaft aufeinander, bei dem die Gruppenführung auf dem Spiel steht. Spanien führt die FIFA-Weltrangliste an, England liegt auf Rang vier. Trainer Luis de la Fuente nennt es eines der besten Spiele des Weltfußballs.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/11/14/espana-inglaterra-mejor-partido-para-terminar-un-ano-glorioso-para-seleccion-2068687.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

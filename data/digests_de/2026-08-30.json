@@ -1,0 +1,148 @@
+{
+  "date": "2026-08-30",
+  "lang": "de",
+  "headline": "Nichts ist heute in Spanien passiert. Außer das hier.",
+  "engagement": "Autónomos: Zahlst du den Mindestbeitrag, und erwartest du, dass die Rente von 1.256 Euro reicht? 🤔",
+  "items": [
+    {
+      "title": "⚠️ Krise in Ceuta vertieft sich, während die EU Frontex-Unterstützung vorbereitet",
+      "body": "Einen Monat nachdem 72.000 Menschen aus Marokko nach Ceuta kamen, leben noch 5.000 bis 8.000 auf der Straße; Pedro Sánchez ordnete nur drei Wochen nach der Ankunft eine einheitliche Führung an. Die EU bereitet auf Antrag von Fernando Grande-Marlaska Unterstützung durch Frontex, Europol und EUAA vor. Die angekündigte Rückführung unbegleiteter Minderjähriger nach Marokko ist durch die Verurteilung zweier Beamter aus Ceuta von 2021 blockiert, die 55 Minderjährige rechtswidrig zurückgebracht hatten.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/08/29/6a9300df21efa0b7328b4588.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-ue-trabaja-ya-ofrecer-espana-refuerzo-frontex-europol-todavia-compleja-situacion-ceuta-20260829132822.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/retorno-los-menores-marruecos-se-topa-con-fantasma-prevaricacion-que-ya-condeno-ceuta-dos-cargos-pp-psoe_7030224_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Ökonom erwartet Welle von Zwangsräumungen, teils wie 2008",
+      "body": "Der Ökonom Santiago Niño Becerra sagt, Spanien habe keine Immobilienblase, aber außer Kontrolle geratene Preise, weil die Wohnungsnachfrage das Angebot übersteigt. Er sagt eine Welle von Zwangsräumungen voraus, die teilweise der Krise von 2008 ähneln wird. Er führt die hohe Nachfrage auf fehlende Anlagealternativen und überschüssiges Geld in einigen Kreisen zurück.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-29/economista-vivienda-espana-oleada-desahucios-parte_4410045/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Sozialversicherung bestätigt Renten für Selbstständige mit Mindestbeitrag",
+      "body": "Selbstständige (Autónomos), die immer auf der Mindestbeitragsgrundlage eingezahlt haben, erhalten eine niedrigere Rente. Der Mindestzuschlag (complemento a mínimos) kann sie erhöhen, wenn die Voraussetzungen erfüllt sind. Im Jahr 2026 kann ein verrenteter Autónomo mit einem abhängigen Ehepartner 1.256 Euro im Monat in 14 Zahlungen erhalten.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-29/confirmado-seguridad-social-pension-autonomo-cotizar-base-minima_4414186/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Kleine Läden vor dem Aus: Die Hälfte könnte in 10 Jahren verschwinden",
+      "body": "Der kleine Einzelhandel verliert Autónomos, weil die Nachfolge in den Familien fehlt. Die Branche hat 9.201 Autónomos weniger als vor einem Jahr, während die Selbstständigkeit insgesamt 60.000 Beitragszahler gewann. Die Inflation von 4,3 Prozent, der höchste Stand seit drei Jahren, verschärft den Druck.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/crisis-pequeno-comercio-10-anos-habran-desaparecido-mitad-las-tiendas-por-falta-relevo-generacional_7030353_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Murcia wird zu einem weiteren Einfallstor an der Mittelmeerküste",
+      "body": "Ein Boot mit vier Außenbordmotoren landete am 19. August in Cala del Barco in Cartagena mit 62 Menschen an: 45 Männer, zwei Frauen und 15 männliche Minderjährige. Die Schiffsführer flohen zurück aufs Meer, ohne alle Passagiere an Land gehen zu lassen. Die Guardia Civil betreibt das Überwachungssystem SIVE, doch Polizeigewerkschaften kritisieren den Mangel an Ressourcen. Der Regionalpräsident López Miras fordert den Einsatz des Militärs zum Schutz der Küsten Murcias.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/murcia/sociedad/murcia-puerta-entrada-inmigracion-pasando-realmente-costas_1_13473246.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Regierung verbietet Banken, Kreditkarten ohne Zustimmung der Kunden auszugeben",
+      "body": "Banken dürfen laut einem Entwurf des Verbraucherkreditgesetzes keine Kreditkarten mehr ausgeben oder Limits erhöhen, ohne vorherige Zustimmung der Kunden. Bisher konnten sie Karten ausgeben und Limits ohne Genehmigung anheben. Ziel ist es, das Verschuldungsrisiko zu verhindern und Verbrauchern mehr Kontrolle über Finanzprodukte zu geben.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-29/gobierno-restringe-expedicion-tarjetas-credito-banco_4414194/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Migrant ohne Papiere, der am Strand schläft, hilft beim Löschen eines Brandes auf Ibiza",
+      "body": "Modou Ndiaye, 40 Jahre alt, Senegalese ohne Papiere, löschte in Cala de Bou auf Ibiza einen Brand in einem Wohnblock. Er kam 2015 mit einem Fischerboot mit 160 Menschen nach Spanien und arbeitet heute als Straßenhändler. Nachbarn bitten die Behörden, seine Legalisierung zu beschleunigen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/sociedad/modou-migrante-papeles-duerme-playa-apago-incendio-pisos-ibiza_1_13470731.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Immobilienexperte: Mieter nicht verantwortlich für jahrzehntelange Abnutzung",
+      "body": "Sergio Gutiérrez sagt, ein Mieter sei nie für Abnutzung verantwortlich, die sich über Jahrzehnte angesammelt hat, wenn er nur ein paar Jahre dort gewohnt hat. Er rät davon ab, eine Immobilie zu vermieten, wenn der Eigentümer finanziell knapp ist, denn unerwartete Kosten gibt es immer. Der Rat richtet sich an Mieter und Vermieter gleichermaßen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-08-29/experto-inmobiliario-inquilino-responsable-desgaste-decadas_4410054/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "„Sisi“-Jugend lernt und arbeitet, ruht sich aber nie aus, sagt Bericht",
+      "body": "Der Anteil der 16- bis 29-Jährigen, die sowohl lernen als auch arbeiten, ist 2026 auf 33 Prozent gestiegen. Gleichzeitig sank der Anteil der „Ninis“, die weder lernen noch arbeiten, 2025 auf 11,5 Prozent, nach 19,4 Prozent im Jahr 2015. Hohe Wohnkosten und wirtschaftlicher Druck zwingen junge Menschen in einen unerbittlichen Alltag, und ihre Gehälter erlauben ihnen trotzdem nicht, zu Hause auszuziehen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sisi-jovenes-estudian-no-descansan-llevo-cuatro-anos-dias-libres_1_13444653.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Unmut der Lehrkräfte prägt Schulstart, Streiks stehen bevor",
+      "body": "Lehrkräfte kehren am 1. September zurück, Schüler zwischen dem 7. und 15. September, je nach Region und Stufe. Katalonien hat einen Streik für den 8. September angekündigt, am selben Tag, an dem dort der Unterricht beginnt, und Madrider Lehrkräfte streiken am 14. Oktober. Die OECD veröffentlicht die PISA-2026-Ergebnisse am 8. September.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/08/30/malestar-los-profesores-marca-un-inicio-curso-escolar-con-huelgas-horizonte-2048110.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Neue DGT-Radare erkennen Solofahrer auf VAO-Spuren",
+      "body": "Die DGT installiert neue Radare auf Fahrspuren für Fahrzeuge mit mehreren Insassen (VAO), um Fahrzeuge mit weniger Insassen als erlaubt zu erkennen. Fahrern drohen Bußgelder von bis zu 200 Euro. Die Radare sind bereits auf der A-2 in Madrid installiert.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-08-29/nuevos-radares-dgt-controlar-conductores-carril-vao_4414215/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

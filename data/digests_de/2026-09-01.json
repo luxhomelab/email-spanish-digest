@@ -1,0 +1,160 @@
+{
+  "date": "2026-09-01",
+  "lang": "de",
+  "headline": "Nichts ist heute in Spanien passiert. Außer das hier.",
+  "engagement": "Mit steigenden Strom-, Kraftstoff- und Schulkosten: Was hat dein Haushaltsbudget in Spanien diesen September am stärksten getroffen? 💬",
+  "items": [
+    {
+      "title": "Gebrauchte Immobilienpreise um 34.250 Euro im Jahresvergleich gestiegen",
+      "body": "Eine 80 Quadratmeter große Gebrauchtimmobilie in Spanien kostet jetzt im Schnitt 253.270 Euro, 34.250 Euro mehr als vor einem Jahr. Die Preise stiegen im August im Jahresvergleich um 15,6 Prozent, der durchschnittliche Quadratmeterpreis liegt bei 3.166 Euro. Der Markt verzeichnet nun 70 aufeinanderfolgende Monate mit Preissteigerungen. Murcia führt bei den regionalen Anstiegen mit 28,8 Prozent, und 13 Regionen verzeichnen Anstiege von über 10 Prozent.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/09/01/6a9581b4e4d4d8753a8b456f.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Euribor erreicht 2,95 Prozent, höchster Stand seit zwei Jahren",
+      "body": "Der Euribor schloss den August bei 2,95 Prozent, dem höchsten Stand seit August 2024, 11 Basispunkte mehr als im Juli und 84 Basispunkte im Jahresvergleich. Eine variable Hypothek über 150.000 Euro lässt die Monatsrate um 70,25 Euro steigen, also 843 Euro pro Jahr. Die Daten sind vorläufig und stehen unter dem Vorbehalt der Bestätigung durch die Banco de España.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/euribor-cierra-agosto-2-95-nivel-alto-anos-adelanta-subidas-hipotecarias_1_13476629.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Stromrechnungen und Schulkosten belasten Familien",
+      "body": "Die durchschnittliche regulierte Stromrechnung erreichte im August 88,81 Euro, 19 Prozent mehr als im Vorjahr und der höchste August-Wert seit 2022. Die Schulstartkosten liegen jetzt bei 2.484 Euro pro Kind, 4 Prozent mehr als im Vorjahr und 514 Euro mehr als 2019. Kraftstoff und Strom trieben die Inflation auf ein Dreijahreshoch. Madrid und Katalonien bleiben die teuersten Regionen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-31/factura-electrica-luz-dispara-precio-agosto-1tps_4415100/"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-familias-afrontan-cuesta-septiembre-con-luz-las-gasolinas-disparadas-inflacion-maximos-tres-anos_7031112_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Diesel-Tankfüllung kostet 22,70 Euro mehr als im Vorjahr",
+      "body": "Eine Füllung eines 50-Liter-Dieseltanks kostet jetzt 93,05 Euro, 22,70 Euro mehr als vor einem Jahr, während Benzin 86,15 Euro kostet, 12,30 Euro mehr. Der Dieselpreis stieg im Juli um 15,7 Prozent und löst ab September einen automatischen Rabatt von 20 Cent pro Liter aus; Benzin erhält einen Rabatt von 5 Cent. Die Preise steigen nun seit acht Wochen in Folge.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/01/6a95aeb3e4d4d851658b4581.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Plätze für Migranten in Ceuta verdoppelt, Übergriffe gemeldet",
+      "body": "Die Regierung hat die vorübergehenden Unterkünfte für erwachsene Migranten in Ceuta innerhalb einer Woche von 1.800 auf mehr als 3.300 Plätze verdoppelt und strebt 6.000 an. Pedro Sánchez schließt aus, Migranten aufs Festland zu bringen. Behörden wiesen 200 Migranten nach Festnahmen wegen mutmaßlicher Straftaten aus. Die Staatsanwaltschaft verzeichnete im letzten Monat 23 sexuelle Übergriffe in Ceuta, acht Verdächtige wurden identifiziert.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-duplica-plazas-migrantes-ceuta-semana-descarta-traslado-peninsula_1_13477642.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/fiscalia-eleva-23-las-agresiones-sexuales-registradas-ceuta-desde-entrada-masiva-inmigrantes_7031065_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Hitzewellen fordern Rekord von 5.200 Todesopfern",
+      "body": "Die Todesfälle durch hohe Temperaturen erreichten diesen Sommer 5.232, der höchste Stand seit Beginn des Überwachungssystems MoMo 2015. Die bisher tödlichsten Sommer waren 2022 mit 4.789 und 2025 mit 3.832 Todesfällen. Allein im August wurden 2.147 Todesfälle registriert, eine Zahl, die wahrscheinlich die 2.184 des August 2025 übertreffen wird.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/las-olas-calor-dejan-mas-5-200-muertos-este-verano-maximo-historico-espana-son-una-amenaza-creciente-para-salud_7030941_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spanien startet größte Feuchtgebietsrenaturierung der EU-Geschichte",
+      "body": "Spanien wird innerhalb eines Jahrzehnts 26.100 Hektar Feuchtgebiete in allen 17 autonomen Gemeinschaften renaturieren und bis zu 271 Millionen Euro mobilisieren. Es ist das ambitionierteste Projekt in der Geschichte des EU-Programms LIFE. Zehn der 107 Standorte sind bereits bestätigt. Die spanischen Feuchtgebiete sind die vielfältigsten in Europa und die drittgrößten der Welt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/singularidad-humedales-espanoles-activa-proyecto-europeo-life-ambicioso-historia_1_13465877.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Ceuta erhält 168 Millionen Euro für ERTE (Kurzarbeit) und Einstellungsboni",
+      "body": "Die Regierung wird einen Notfallplan über 168 Millionen Euro für Ceuta genehmigen, was 8 Prozent des BIP des Gebiets entspricht. Der verstärkte ERTE gewährt Arbeitslosengeld ohne vorherige Beitragszeit, und die Einstellungsboni steigen von 50 auf 75 Prozent. Unternehmen können Boni von 100 Prozent erhalten. Die Maßnahmen gelten auch in Melilla.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-reforzara-erte-ceuta-derecho-paro-cotizacion-previa-100-bonificados-empresas_1_13475989.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "INSS stellt Anträge auf Erwerbsminderung auf elektronische Mitteilungen um",
+      "body": "Ab dem 1. September ersetzt die Sozialversicherung Briefe auf Papier durch elektronische Mitteilungen für alle Anträge auf vorübergehende oder dauerhafte Erwerbsminderung. Antragsteller können SMS- oder E-Mail-Benachrichtigungen erhalten, rechtsverbindliche Dokumente sind aber über das elektronische Amt abrufbar. Schutzmaßnahmen bleiben für Menschen mit eingeschränktem digitalem Zugang bestehen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/manana-entra-vigor-nuevo-sistema-notificaciones-inss-para-las-incapacidades-temporales-permanentes_7030895_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Madrid verlangt Meldebescheinigung für Jugend-Nahverkehrsticket",
+      "body": "Seit Juni verlangt die Region Madrid von Antragstellern eine Meldebescheinigung (empadronamiento) für persönliche Nahverkehrstickets. Die Änderung betrifft Tausende junge Menschen, darunter Studierende, die zum Studienjahr zuziehen. Ein Student ohne Meldung sieht seine Jahreskosten für den Nahverkehr von 90 auf 500 Euro steigen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/somos/jovenes-pagan-mueven-gobierno-ayuso-exige-padron-abono-si-elijo-uni_1_13476052.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien verlängert Grenzkontrollen zu Italien um 15 Tage",
+      "body": "Spanien hat die Grenzkontrollen für Passagiere, die auf dem Seeweg oder per Flugzeug aus Italien ankommen, um weitere 15 Tage verlängert. Die Maßnahme reagiert auf Italiens Entscheidung, die Aussetzung des Schengen-Abkommens gegenüber Spanien zu verlängern. Reisende zwischen den beiden Ländern müssen mit zusätzlichen Kontrollen und Verzögerungen rechnen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-espana-prorroga-15-dias-controles-pasajeros-italia-respuesta-decision-gobierno-meloni-20260831125959.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Airbus-Beschäftigte stimmen für Fortsetzung des Streiks",
+      "body": "Beschäftigte in den Werken von Airbus in Getafe, San Pablo und Tablada haben für die Fortsetzung ihres unbefristeten Streiks gestimmt. Beschäftigte in Illescas stimmten am vergangenen Freitag für eine Pause der Mobilisierung. Die Entscheidungen fielen in Versammlungen an diesem Montag. Die Auswirkungen beschränken sich auf bestimmte Werke.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-trabajadores-airbus-espana-deciden-mantener-huelga-indefinida-votacion-lunes-20260831143901.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

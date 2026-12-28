@@ -19,7 +19,7 @@ def _env():
     build.register_i18n(env)
     env.globals.update(current_year=2026, asset_version="t", js_version="t", js_importmap="{}",
                        site_url=build.SITE_URL, analytics_enabled=False, site_socials=[],
-                       turnstile_enabled=False, listmonk_form_action="/x", listmonk_list_uuids={"en": "u", "es": "u-es", "ru": "u-ru"})
+                       turnstile_enabled=False, listmonk_form_action="/x", listmonk_list_uuids={"en": "u", "es": "u-es", "ru": "u-ru", "de": "u-de"})
     return env
 
 

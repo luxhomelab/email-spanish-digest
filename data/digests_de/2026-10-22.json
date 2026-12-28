@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-22",
+  "lang": "de",
+  "headline": "Spanien heute. Kurz gefasst.",
+  "engagement": "Wie oft prüfst du deine Kontobewegungen? A) Täglich B) Wöchentlich C) Monatlich",
+  "items": [
+    {
+      "title": "Sozialleistungen seit 21. Oktober erweitert",
+      "body": "Ein königliches Gesetzesdekret zur Erweiterung der Sozialleistungen ist am 21. Oktober in Kraft getreten, einige Regelungen gelten später. Es betrifft Freistellungen wegen Wechseljahrsbeschwerden und Witwenrenten. Unverheiratete Paare mit Kindern, die nicht eingetragene Partner sind, haben Anspruch auf eine Witwenrente, wenn sie vor dem Tod mindestens zwei Jahre ununterbrochen zusammengelebt haben.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/letra-pequena-nuevas-prestaciones-sociales-bajas-menopausia-viudedad-proteccion-victimas-violencia-genero_1_13602065.html"
+        }
+      ],
+      "category": "work",
+      "important": true
+    },
+    {
+      "title": "Oberstes Gericht prüft am 22. Oktober Wahlbeschränkungen",
+      "body": "Das Oberste Gericht tagt am 22. Oktober, um Wahlregeln für 160.000 nach dem Enkelgesetz eingebürgerte Bürger zu prüfen. Betroffene müssen bis zum 23. Oktober Stellungnahmen einreichen. Die Beschränkungen bleiben in Kraft, nachdem das Verfassungsgericht am 21. Oktober eine Berufung als verfrüht abgelehnt hat; das Oberste Gericht muss noch in der Sache entscheiden.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-tc-rechaza-recurso-defensor-pueblo-contra-suspension-voto-ley-nietos-20261021130730.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/supremo-pone-lupa-ahora-documentacion-ordeno-enviar-junta-electoral-votantes-exterior_1_13604780.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Größere Vermieter verlangen höhere Mieten, zeigt Studie",
+      "body": "Vermieter mit fünf oder mehr Mietobjekten verlangen 7 Prozent höhere Mieten, so eine Studie von EsadecPol. Sie führt die meisten aufgelaufenen Mietsteigerungen aber auf einen breiteren Marktdruck zurück, nicht allein auf große Vermieter. Die Studie stützt sich auf rund 790.000 Wohnungsbeobachtungen von 2019 bis 2023.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/10/22/6ad8d32ce85ece21158b45b9.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "PP verspricht Mietabzüge und schnellere Räumung von Hausbesetzern",
+      "body": "Der Vorsitzende der Partido Popular, Alberto Núñez Feijóo, versprach am 21. Oktober, seine Regierung werde im Falle eines Wahlsiegs in den ersten 100 Tagen drei Wohnungsgesetze beschließen. Eines würde Räumungen von Hausbesetzern innerhalb von 48 Stunden ermöglichen. Außerdem versprach er Steuerabzüge für Mieter und Eigentümer sowie eine Million Wohnungen. Dabei handelt es sich um Wahlversprechen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-promete-ley-antiokupas-ley-suelo-primeros-100-dias-deducciones-fiscales-alquileres-20261021114500.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Banken müssen nicht autorisierte Zahlungen innerhalb von 24 Stunden erstatten",
+      "body": "Ein Urteil des Europäischen Gerichtshofs verpflichtet Banken, nicht autorisierte Transaktionen innerhalb von 24 Stunden zu erstatten, auch wenn der Kunde grob fahrlässig gehandelt hat. Banken müssen zuerst erstatten und das Geld später vom Kunden zurückfordern. Branchenquellen sagen, Forderungen für bis zu fünf Jahre zurück könnten spanische Banken knapp 1 Milliarde Euro kosten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-10-22/la-banca-afronta-una-factura-milmillonaria-al-tener-que-devolver-el-dinero-a-sus-clientes-victimas-de-fraude.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Unterhaltsvorschüsse steigen ab November auf 300 Euro",
+      "body": "Seit dem 21. Oktober gilt das Königliche Gesetzesdekret 31/2026, das Vorschüsse für unbezahlten, gerichtlich angeordneten Kindesunterhalt von 100 auf 300 Euro pro Kind und Monat ab dem 1. November erhöht. Die Einkommensgrenzen liegen bei 29.914,50 Euro für ein Kind und 34.188 Euro für zwei. Aktuelle Empfänger müssen sich nicht neu bewerben.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/22/boe-confirma-subida-anticipo-impago-pension-alimentos-300-euros-mes-hijo-desde-1noviembre-2026-2061477.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gasdeckel verschiebt einen Teil der Gasrechnung von Haushalten",
+      "body": "Der genehmigte Deckel begrenzt den Anstieg des regulierten Gastarifs auf rund 15 Prozent statt mehr als 45 Prozent für rund 3,1 Millionen Verbraucher. Die nicht bezahlte Differenz wird für eine spätere Rückzahlung aufgeschoben. Der Deckel reagiert auf höhere Energiekosten, nachdem die US-israelische Offensive gegen den Iran die Straße von Hormus geschlossen hat.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/21/ya-oficial-hogares-tarifa-regulada-gas-deberan-devolver-intereses-parte-ayuda-recibido-marzo-2058156.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Katalanische Sozialisten schlagen weichere Regeln für den Wohnungskauf vor",
+      "body": "Die katalanischen Sozialisten (PSC) haben den Comuns einen überarbeiteten Wohnungsgesetzentwurf angeboten, der Kaufbeschränkungen streichen und sich auf dauerhafte Wohnnutzung in Gebieten mit hohem Druck konzentrieren würde. Der Text ist noch nicht vereinbart. Die Änderungen folgen auf die Warnung einer Rechtsaufsicht, dass der frühere Text Eigentums- und Erbrechte verletze.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-10-21/el-psc-rebaja-la-ley-contra-la-compra-especulativa-de-vivienda-para-evitar-el-freno-del-constitucional.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "EU-Bargeldobergrenze gilt ab Juli 2027",
+      "body": "Die genehmigte EU-Verordnung 2024/1624 tritt am 10. Juli 2027 in Kraft und setzt eine Obergrenze von 10.000 Euro für Barzahlungen von Unternehmen fest, auch bei verbundenen Transaktionen. Die Länder können niedrigere Grenzen beibehalten, sodass Spaniens strengere Regeln bestehen bleiben können. Private Geschäfte zwischen Einzelpersonen außerhalb einer beruflichen Tätigkeit sind ausgenommen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ue-cambia-las-normas-para-pagar-efectivo-2027-nuevo-limite-maximo-que-deberan-respetar-los-paises_7051433_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Deal im Baskenland soll Schutzstatus von 510 Wohnungen sichern",
+      "body": "Die baskische Regierung hat grundsätzlich vereinbart, Nutzungsrechte an 510 geschützten Wohnungen in San Sebastián von der Blackstone-Tochter Testa für 100 Millionen Euro zu kaufen. Der Deal würde ihren Schutzstatus über November 2028 hinaus sichern und Mieter vor Marktmieten bewahren. Die Unterzeichnung ist für Ende 2026 vorgesehen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-10-21/el-gobierno-vasco-compra-510-viviendas-a-blackstone-para-mantenerlos-como-pisos-protegidos.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Universitätsdekret sieht zweiten Prüfungstermin vor",
+      "body": "Ein am 20. Oktober genehmigtes und am 22. Oktober veröffentlichtes Königliches Dekret sieht mindestens zwei Prüfungstermine pro Fach und Jahr vor. Wiederholungsprüfungen sollen Studierenden ermöglichen, wenn möglich die volle Abschlussnote zu erreichen. Der Text verlangt außerdem Flexibilität bei Lernschwierigkeiten, Arbeit und persönlichen Umständen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261022/11664652/universitarios-tendran-derecho-segundo-examen-recuperar-materia.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Aemet prüft möglichen tropischen Wirbelsturm vor Katalonien",
+      "body": "Eine vorläufige Studie von Aemet legt nahe, dass Rekordtemperaturen im Mittelmeer einen Versuch der Bildung eines tropischen Wirbelsturms vor Katalonien am 3. und 4. Oktober ausgelöst haben könnten. Die Forscher haben nicht festgestellt, ob sich tatsächlich ein Wirbelsturm gebildet hat. Der Starkregen trat ohne den üblichen atmosphärischen Auslöser auf, etwa ein isoliertes Höhentief.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-10-21/sufrio-cataluna-el-primer-ciclon-tropical-europeo-el-mediterraneo-empieza-a-comportarse-como-el-caribe.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

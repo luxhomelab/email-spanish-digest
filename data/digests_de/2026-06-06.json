@@ -1,0 +1,128 @@
+{
+  "date": "2026-06-06",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: Was ist los? 🤔 06.06.2026",
+  "engagement": "Wenn die Miete die Hälfte deines Gehalts frisst, wie kommst du in Spanien über die Runden? Erzähl uns deine Geschichte.",
+  "items": [
+    {
+      "title": "Spanier geben Rekordanteil von 50 Prozent des Bruttogehalts für Miete aus",
+      "body": "Im Jahr 2025 verschlang die durchschnittliche Miete 50 Prozent des Bruttogehalts. Das ist der höchste Anteil seit 2019, so eine Studie von InfoJobs und Fotocasa. Die Mieten stiegen um 6,9 Prozent, die Löhne nur um 1 Prozent. Nur in Aragonien ist das Verhältnis von Gehalt zu Miete gesunken.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/05/infojobs-fotocasa-coinciden-aragon-descenso-sueldo-pagar-alquiler-vivienda-2025248.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Spanien verpasst EU-Frist für Gehaltstransparenz, Firmen in Unsicherheit",
+      "body": "Die Regierung hat die EU-Richtlinie zur Lohntransparenz nicht bis zur Frist am 7. Juni umgesetzt. Unternehmen sind damit rechtlich verunsichert. Das Arbeitsministerium hat den Sozialpartnern keinen formellen Vorschlag geschickt. Es drohen hohe Strafen aus Brüssel.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/05/6a22f446e9cf4a65258b4595.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "8.000 Patienten verlassen privates Krankenhaus in Galicien nach Skandalen",
+      "body": "Fast 8.000 Patienten in Vigo wollen vom privaten Krankenhaus Povisa in das öffentliche CHUVI wechseln. Es ist der größte Massenwechsel in der Region. Auslöser sind Kritik an Wartelisten und an der Wiederverwendung von Material in den Krankenhäusern der Gruppe Ribera Salud.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/galicia/huyen-gallegos-ribera-salud-8-000-pacientes-principal-hospital-concertado-piden-traslado-publica_1_13278229.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Bonus für späteren Renteneintritt steigt im Schnitt auf über 20.000 Euro",
+      "body": "Die Einmalzahlung für einen späteren Renteneintritt hat sich seit ihrer Einführung verfünffacht. Sie liegt nun bei über 20.000 Euro. Fast 30.000 Beschäftigte haben sich dafür entschieden. Langfristig könnte aber eine lebenslange Rentenerhöhung von 4 Prozent lohnender sein.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/06/pensiones-cheque-por-retrasar-jubilacion-se-multiplica-por-cinco-desde-su-creacion-sobrepasa-los-20-000-euros-2026646.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Terminkalender von Leire Díez enthält viermal das Kürzel „PS“",
+      "body": "Im Terminkalender der „Klempnerin“ der PSOE, den die UCO beschlagnahmt hat, stehen ein „Treffen mit PS“ und drei weitere Verweise auf das Kürzel. Das wirft Fragen zur Rolle von Pedro Sánchez auf. Die Regierung bestreitet, dass das Kürzel den Ministerpräsidenten meint.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/05/6a2300bae4d4d80e798b458d.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sánchez bestreitet Kenntnis des Komplotts und stützt sich auf Nationalisten, um an der Macht zu bleiben",
+      "body": "Pedro Sánchez sagte, er habe Leire Díez’ Handlungen im Korruptionsfall „weder gekannt noch gebilligt“. Seine Regierung ist auf PNV und Junts angewiesen, die Feijóos Misstrauensantrag abgelehnt haben. Jetzt spricht er über die Haushalte für 2027, um Kontinuität zu signalisieren.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/sanchez-aferra-portazo-pnv-junts-feijoo-salvar-legislatura_1_13277881.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Bruttoinlandsprodukt der Eurozone schrumpft im 1. Quartal um 0,2 Prozent, Kriegsfolgen treffen",
+      "body": "Eurostat hat die Schätzung auf einen Rückgang von 0,2 Prozent nach unten korrigiert. Es ist der erste Rückgang seit dem 4. Quartal 2022. Der Nahost-Krieg belastet die Wirtschaft. Spanien wuchs weiter, Irland dagegen brach um 12,1 Prozent ein.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-05/pib-eurozona-primer-trimestre-golpe-guerra_4367896/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos gilt als Favorit für die EZB-Präsidentschaft",
+      "body": "Alejandra Kindelán, Chefin der AEB, nennt den früheren Gouverneur der Banco de España einen „erstklassigen Kandidaten“ für die Nachfolge von Christine Lagarde. Eine Umfrage von OMFIF sieht ihn knapp vor anderen Bewerbern wie Nagel von der Deutschen Bundesbank.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-05/hernandez-cos-banco-central-europeo-1hms-1svm_4368062/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Krankmeldungen werden ab Juni digital",
+      "body": "Die staatliche Behörde BOE bestätigt: Alle Mitteilungen zur vorübergehenden Arbeitsunfähigkeit werden künftig per SMS oder E-Mail verschickt. Der Zugang erfolgt über die digitale ID. Wer keine digitalen Fähigkeiten hat, kann weiter persönlich in den CAISS-Zentren Hilfe bekommen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/boe-aclara-como-se-comunicaran-las-notificaciones-los-trabajadores-baja-partir-ahora_6979715_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Anwalt: Das Ärztegremium entscheidet nicht über Behinderung, das INSS entscheidet",
+      "body": "Der Anwalt Víctor Arpa stellt klar: Das Equipo de Valoración de Incapacidades (EVI) prüft nur und macht einen Vorschlag. Die endgültige Entscheidung über eine dauerhafte Erwerbsunfähigkeit trifft die Direktion des INSS. Viele Antragsteller verstehen das Verfahren falsch.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-05/victor-arpa-abogado-tribunal-medico_4367681/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

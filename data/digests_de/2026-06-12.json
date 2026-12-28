@@ -1,0 +1,120 @@
+{
+  "date": "2026-06-12",
+  "lang": "de",
+  "headline": "Was heute in Spanien passiert ist",
+  "engagement": "Würdest du es hinnehmen, dass dein Vermieter die Miete wegen einer neuen Klimaanlage erhöht? Teile deine Meinung!",
+  "items": [
+    {
+      "title": "Vermieter dürfen die Miete wegen einer Klimaanlage erhöhen",
+      "body": "Das spanische Mietgesetz (Ley de Arrendamientos Urbanos) erlaubt Vermietern, die Miete nach Modernisierungen wie dem Einbau einer Klimaanlage zu erhöhen. Die Erhöhung ist auf 20 Prozent der aktuellen Miete begrenzt. Sie wird aus der Investition plus drei Punkten über dem gesetzlichen Zinssatz berechnet. Die Arbeiten sind erst nach fünf Jahren Vertragslaufzeit möglich, und die Mieter müssen ordnungsgemäß informiert werden.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-06-11/ley-arrendamientos-urbanos-casero_4370922/"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Hausbesitzer können bis zu 1.356 Euro Versicherung in der Steuererklärung 2026 absetzen",
+      "body": "Die spanische Steuerbehörde bestätigt: Wer seine Immobilie vor Januar 2013 gekauft hat und eine an die Hypothek gebundene Gebäudeversicherung besitzt, kann bis zu 1.356 Euro in der IRPF-Erklärung absetzen. Der Abzug gilt für die laufende Kampagne, die am 8. April begann. Die Hypothek muss noch laufen, und die Versicherung muss an den Kredit gebunden sein.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/11/ya-oficial-hacienda-confirma-quienes-seguro-hogar-deducir-1000euros-declaracion-renta-2026-1894682.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Kongress verbessert Renten für Mutualisten, bestraft aber Frühruheständler",
+      "body": "Der spanische Kongress hat ein Gesetz gebilligt, das die Renten von bis zu 150.000 Angehörigen freier Berufe in Mutualitäten verbessert. Dazu zählen Anwälte, Architekten und Ärzte, die ins RETA-System wechseln. Ein Änderungsantrag, der die Strafe für Frühruheständler mit über 40 Beitragsjahren streichen sollte, wurde jedoch abgelehnt. Grund sind Mehrkosten im Haushalt von 5,2 Milliarden Euro.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/11/6a2aca8721efa0b40d8b45a5.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "EZB erhöht Zinsen und warnt vor 3 Prozent Inflation, Öl kostet wegen des Iran-Kriegs 97 Dollar",
+      "body": "Die Europäische Zentralbank hat den Leitzins um 0,25 Punkte auf 2,25 Prozent erhöht. Es ist die erste Erhöhung seit drei Jahren, um die Inflation durch den Konflikt im Iran zu bekämpfen. Neue Prognosen sehen die Inflation bis zum Jahresende wieder bei 3 Prozent. Der Ölpreis soll 97 Dollar pro Barrel erreichen. Das verschärft die Krise der Lebenshaltungskosten und drückt die Wachstumsaussichten im Euroraum.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/06/11/6a2ac2b4fc6c83d5378b45b9.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-sube-los-tipos-interes-0-25-puntos-hasta-su-nivel-mas-alto-casi-tres-anos-por-guerra-iran_6982102_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "EU-Migrationspakt tritt in Kraft, Spanien und andere Länder aber nicht bereit",
+      "body": "Der neue Migrationspakt der EU verschärft die Asylverfahren und beschleunigt Abschiebungen. Er trat am Freitag in Kraft. Viele Mitgliedsländer, darunter Spanien, haben jedoch noch nicht die nötigen Gesetze verabschiedet. Die spanische Regierung hat nicht angekündigt, wie sie Grenzkontrollen, Haft und schnelle Rückführungen umsetzt. Die EU-Kommission räumt ein, dass wichtige Elemente noch nicht aktiviert sind.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/pacto-europeo-endurece-politica-migratoria-entra-vigor-estados-tengan-listo-sistema-aplicarlo_1_13295439.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Immobilienverkäufe in Spanien im 1. Quartal um 11,2 Prozent gesunken, nach Rekordjahr 2025",
+      "body": "Im 1. Quartal 2026 sanken die Immobilientransaktionen auf 163.322, ein Minus von 11,2 Prozent im Vorjahresvergleich. 2025 hatte es mit über 750.000 Verkäufen ein Rekordhoch gegeben. Experten führen die Abkühlung auf hohe Preise und Hypothekenzinsen zurück. Sie erwarten, dass das Preiswachstum 2027 eher langsamer wird, statt dass die Preise fallen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/compraventa-viviendas-cae-11-2-primer-trimestre-tocar-techo-2025_1_13293939.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Dieselpreis fällt auf 1,61 Euro, niedrigster Stand seit Beginn des Iran-Kriegs",
+      "body": "Der durchschnittliche Dieselpreis in Spanien ist diese Woche um 2 Prozent auf 1,615 Euro pro Liter gefallen. Das ist der niedrigste Stand seit Anfang März, als der Iran-Konflikt begann. Benzin sank um 1,74 Prozent auf 1,52 Euro. Der Rückgang folgt auf frühere Preisspitzen. Staatliche Steuermaßnahmen helfen dabei.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/diesel-se-abarata-un-2-se-situa-los-1-61-euros-su-precio-mas-bajo-desde-inicio-guerra-iran_6982071_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "BBVA, Santander, CaixaBank werben mit neuen Angeboten um junge Kunden gegen Neobanken",
+      "body": "Große spanische Banken bringen neue digitale Produkte für junge Kunden auf den Markt. Damit wollen sie mit Neobanken wie Revolut und N26 konkurrieren, die in Spanien bereits etwa 12 Millionen Kunden haben. Die Manager räumen ein, dass sie ähnliche Werkzeuge bieten müssen, darunter ETFs und reibungslose digitale Abläufe.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bbva-santander-sabadell-caixabank-aceleran-oferta-jovenes-frenar-neobancos-revolut-n26_1_13285324.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof lehnt Begnadigung des früheren Generalstaatsanwalts García Ortiz ab",
+      "body": "Der Oberste Gerichtshof Spaniens hat eine mögliche Begnadigung des früheren Generalstaatsanwalts Álvaro García Ortiz abgelehnt. Er war wegen der Preisgabe von Geheimnissen verurteilt worden. Das Gericht sieht keinen Grund aus Gerechtigkeit, Billigkeit oder öffentlichem Interesse. Die endgültige Entscheidung liegt bei der Regierung, doch die Ablehnung des Gerichts ist ein starkes rechtliches Hindernis.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-opone-indulte-garcia-ortiz-no-ve-razones-justicia-equidad-utilidad-publica-20260611140521.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

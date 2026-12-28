@@ -1,0 +1,128 @@
+{
+  "date": "2026-05-13",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien — 13.05.2026",
+  "engagement": "Reiche Ausländer nutzen ein mittelalterliches Gesetz, um auf Mallorca Erbschaftsteuer zu umgehen, während Einheimische aus dem Markt gedrängt werden. Fair oder zu weit? 🏠💶",
+  "items": [
+    {
+      "title": "Mallorcas „Erbschafts-Paradies“: Wie reiche Ausländer ein mittelalterliches Gesetz für Steuerersparnisse nutzen",
+      "body": "Während Einheimische unter hohen Wohnkosten leiden, bewerben Beratungsfirmen Mallorca bei wohlhabenden Ausländern, vor allem Deutschen, als Ort, an dem sich Erbschafts- und Schenkungsteuer minimieren lassen. Sie werben mit der definición sucesoria, einem alten balearischen Zivilrecht. Damit können Erben Vermögen schon vorab erhalten und das übliche Erbschaftsteuersystem der Region vollständig umgehen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/economia/paraiso-herencias-asesorias-venden-mallorca-extranjeros-pagar-impuestos_1_13201484.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Spanien begrenzt Rezeptkosten: monatliche Obergrenzen für niedrige und mittlere Einkommen",
+      "body": "Die spanische Regierung hat eine Gesundheitsreform beschlossen, die erstmals monatliche Höchstbeträge für Rezepte festlegt. Wer weniger als 9.000 Euro im Jahr verdient, zahlt höchstens 8,23 Euro. Bei mittleren Einkommen bis 35.000 Euro liegt die Obergrenze zwischen 18,52 und 61,75 Euro im Monat. Ziel ist, dass Patienten langfristige Behandlungen nicht wegen der Kosten abbrechen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-reforma-los-copagos-fija-maximos-mensuales-las-rentas-mas-bajas-no-gastaran-mas-8-euros-mes-farmacos_6969356_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Dringende Lebensmittelwarnung: Listerien in frischem Käse der Marke Goya in Spanien gefunden",
+      "body": "Die spanische Lebensmittelbehörde Aesan warnt davor, den frischen Kuhmilchkäse „Queso Latino“ der Marke Goya zu essen. Er ist mit Listeria monocytogenes belastet. Betroffen sind die Chargen 011056 und 021046 mit Haltbarkeitsdatum 30. und 31. Mai 2026. Die Behörden empfehlen, das Produkt in den Laden zurückzubringen oder sofort wegzuwerfen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/alerta-alimentaria-detectan-presencia-listeria-un-queso-fresco-vaca_6969601_0.html"
+        }
+      ],
+      "category": "health",
+      "important": true
+    },
+    {
+      "title": "600 Euro im Monat für Eigentümer, die leerstehende Wohnungen als Sozialmiete vermieten",
+      "body": "Eine neue Maßnahme im staatlichen Wohnungsplan 2026–2030 bietet Eigentümern eine monatliche Förderung von 600 Euro, wenn sie leerstehende Wohnungen sieben Jahre lang über ein Sozial- oder Erschwinglichkeitsmietmodell vermieten. Die Initiative soll das Angebot erhöhen und leerstehende Immobilien vor Hausbesetzung oder Verfall schützen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/05/12/adios-vivienda-vacia-ayuda-600-euros-propietarios-como-solicitar-requisitos-2019169.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Wichtige Steuervorteile für Über-65-Jährige bei der Einkommensteuererklärung (Renta)",
+      "body": "Die Renta-Kampagne läuft bis 30. Juni. Einwohner über 65 sollten die besonderen IRPF-Befreiungen prüfen. Gewinne aus dem Verkauf der Hauptwohnung sind für diese Altersgruppe komplett steuerfrei. Wer nur eine Einkommensquelle unter 22.000 Euro hat, muss keine Erklärung abgeben, es kann sich aber lohnen, wenn eine Erstattung ansteht.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/12/declaracion-renta-mayores-65anos-exenciones-rebajar-irpf-2016883.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Spanien bietet die höchsten Renditen auf kurzfristige Schulden seit über einem Jahr",
+      "body": "Das Tesoro Público hat am Dienstag 2,5 Milliarden Euro in 3- und 9-monatigen letras (Schatzwechseln) versteigert. Die Renditen stiegen auf den höchsten Stand seit über einem Jahr. Die 3-Monats-Rendite kletterte auf 2,163 Prozent, die 9-Monats-Rendite erreichte 2,521 Prozent. Das lockte starke Nachfrage von Investoren an.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-12/el-tesoro-eleva-la-rentabilidad_4353730/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien verlängert Hantavirus-Quarantäne, Besuche für Passagiere mit negativem Test erlaubt",
+      "body": "Die Öffentliche Gesundheitskommission hat ihr Hantavirus-Protokoll aktualisiert. Der „Tag null“ wird auf den 10. Mai gesetzt, als die Passagiere von Bord gingen. Die 42-tägige Quarantäne endet damit am 21. Juni. Das neue Protokoll erlaubt Besuche für Passagiere mit negativem Test. Nur wer direkt vom Schiff geholt wurde, bleibt im Krankenhaus Gómez Ulla isoliert.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sanidad-amplia-cuarentena-hantavirus-permitira-visitas-negativo-partir-proxima-semana_1_13216139.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof stoppt automatische unbefristete Verträge für Beschäftigte im öffentlichen Dienst ohne Prüfung",
+      "body": "Der Oberste Gerichtshof hat entschieden, dass Beschäftigte im öffentlichen Dienst mit missbräuchlich befristeten Stellen nicht automatisch unbefristete Verträge bekommen, außer sie haben eine Auswahlprüfung (oposición) bestanden. Andernfalls wären Grundsätze der Gleichheit, der Leistung und des Zugangs zum öffentlichen Dienst verletzt.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/legal-00345/noticia-supremo-falla-abuso-temporalidad-solo-debe-convertirse-empleo-fijo-si-supera-oposicion-20260512112816.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Richter, der das „gewerkschaftliche Spanien“ im Glovo-Urteil kritisierte, entgeht Disziplinarverfahren",
+      "body": "Der Generalrat der Justiz (CGPJ) hat Beschwerden gegen den Richter Álvaro Lobato eingestellt. Er hatte in einem Urteil zur Lieferplattform Glovo Arbeitsinspektoren kritisiert. In seinem Urteil vom Juli 2025 beschrieb er deren Aussagen als Echo auf „das nostalgische gewerkschaftliche Spanien von gestern“ mit „biologisch-psychologischen Ankern“. Das löste Vorwürfe gewerkschaftsfeindlicher Voreingenommenheit aus.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/judicial-descarta-sancionar-juez-critico-espana-sindicalizada-sentencia-caso-glovo_1_13212183.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof verschiebt Anhörung zur Aussetzung der Migranten-Legalisierung",
+      "body": "Der Oberste Gerichtshof hat die Anhörung auf den 22. Mai verschoben. Dort soll entschieden werden, ob das Dekret zur außerordentlichen Legalisierung undokumentierter Migranten vorübergehend ausgesetzt wird. Den Antrag stellten rechte Gruppen und die Regionalregierung Madrid. Die staatliche Rechtsvertretung argumentiert, ein Stopp würde den betroffenen Migranten und dem öffentlichen Interesse schaden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/supremo-retrasa-22-mayo-vista-sobre-medidas-cautelares-contra-regularizacion-extraordinaria-migrantes_6969511_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    }
+  ]
+}

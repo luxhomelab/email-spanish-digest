@@ -1,0 +1,24 @@
+{% extends "de/base.html" %}
+{% block body_class %} class="page-unsubscribe"{% endblock %}
+{% block title %}Newsletter abbestellen | Spanien am Morgen{% endblock %}
+{% block description %}<meta name="description" content="So bestellst du „Spanien am Morgen“ ab: über den Link am Ende jeder E-Mail.">
+<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+ <div class="subscribe-intro">
+  <p class="subscribe-kicker">Schade, dass du gehst</p>
+  <h1>Newsletter <span class="accent">abbestellen</span></h1>
+  <p>Am Ende jeder E-Mail von „Spanien am Morgen“ steht ein Link zum Abbestellen. Du musst dich nirgends einloggen, und wir nehmen es dir nicht übel. Zurückkommen kannst du jederzeit.</p>
+ </div>
+ {# No form, same as the English page: Listmonk's public API is subscribe-only. #}
+ <div class="unsub-keep">
+  <p class="confirm-kicker">So geht’s</p>
+  <h2>Drei Schritte</h2>
+  <ol class="confirm-steps">
+   <li><div><strong>Öffne eine E-Mail von „Spanien am Morgen“</strong>. Die neueste findest du am schnellsten.</div></li>
+   <li><div><strong>Klick auf den Link zum Abbestellen</strong> ganz unten in der E-Mail.</div></li>
+   <li><div><strong>Bestätige auf der Seite, die sich öffnet</strong>. Das war’s.</div></li>
+  </ol>
+  <p class="confirm-trouble">Du findest keine E-Mail oder hast nie eine bekommen? <a href="{{ lang_url('/contact') }}">Schreib uns</a>, dann tragen wir dich von Hand aus.</p>
+ </div>
+{% endblock %}

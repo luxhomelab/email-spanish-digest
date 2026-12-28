@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-19",
+  "lang": "de",
+  "headline": "Deine Nachbarn in Spanien wissen das schon",
+  "subject": "Spaniens Inflation 4,9 Prozent, Steuerentlastung und TV-Duell",
+  "engagement": "Mit 4,9 Prozent Inflation: Schiebst du große Anschaffungen auf? A) Ja B) Nein C) Manchmal",
+  "items": [
+    {
+      "title": "Beschäftigte mit Mindestlohn bekommen ab Januar Steuerentlastung",
+      "body": "Der Ministerrat hat ab 1. Januar 2027 einen Steuerabzug vom Lohn von null (IRPF-Einbehalt) für Beschäftigte mit dem Mindestlohn (SMI) von 18.004 Euro gebilligt. Arbeitgeber müssen die Lohnabrechnung neu berechnen. Der jährliche Abzug beträgt bis zu 1.033,58 Euro und läuft unter 23.171,89 Euro aus; andere Einkünfte können die endgültige Steuerschuld beeinflussen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-18/hacienda-obliga-a-los-empleadores-a-recalcular-las-nominas-para-dejar-sin-retencion-de-irpf-al-salario-minimo.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Ministerrat billigt Zugang zum Durchschnittsgehalt von Kollegen",
+      "body": "Ein Königliches Gesetzesdekret, das der Ministerrat am 17. November gebilligt hat, würde Beschäftigten erlauben, das Durchschnittsgehalt für gleichwertige Arbeit aufgeschlüsselt nach Geschlecht zu verlangen. Arbeitgeber hätten zwei Monate Zeit zu antworten; Firmen mit 50 oder mehr Beschäftigten müssten ihr Lohngefälle veröffentlichen. Die Höchststrafen würden von 750 auf 7.500 Euro steigen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/18/gobierno-elimina-secreto-salarial-espana-cuanto-cobra-companero-trabajo-2069685.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spaniens Inflation erreicht 4,9 Prozent durch steigende Energiepreise",
+      "body": "Die Inflation in Spanien erreichte im Oktober 4,9 Prozent und lag damit über den 4 Prozent der Eurozone, so Eurostat. Steigende Energiepreise trieben den Anstieg im Euroraum, während frische Lebensmittel um 4,6 Prozent teurer wurden.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-18/inflacion-zona-euro-octubre-1hms_4467378/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Sánchez und Feijóo debattieren am 19. November",
+      "body": "Ministerpräsident Pedro Sánchez und PP-Chef Alberto Núñez Feijóo treffen sich am 19. November im Fernsehduell, zehn Tage vor der Parlamentswahl. Auf der Agenda stehen Wohnen, Steuern, öffentliche Dienste, Korruption und Migration. Feijóo eröffnet, Sánchez hält das Schlusswort.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-llegan-manana-cara-cara-clima-crispacion-enfrentamientos-falta-dialogo-20261118192926.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Kongress billigt ausgeweitete Witwenrente und Freistellung bei Menopause",
+      "body": "Der ständige Ausschuss des Kongresses hat am 18. November ein Königliches Gesetzesdekret gebilligt. Es weitet Witwenrenten auf unverheiratete Paare mit Kindern aus, die zwei Jahre Zusammenleben nachweisen. Außerdem schafft es eine besondere Freistellung bei Menopause und Unterstützung für Eltern schwerkranker Kinder. PP und Vox haben das Dekret kritisiert.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/congreso-amplia-viudedad-parejas-hecho-aprueba-baja-menopausia-prestaciones_1_13673123.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "PP will Mehrwertsteuer auf Grundnahrungsmittel streichen und Selbstständige entlasten",
+      "body": "Das Wahlprogramm der PP sieht während der Inflationskrise 0 Prozent Mehrwertsteuer auf Grundnahrungsmittel vor. Selbstständige (Autónomos) mit einem Umsatz unter 85.000 Euro müssten keine Mehrwertsteuer berechnen oder erklären. Die Mehrwertsteuer auf die erste Wohnung für unter 40-Jährige würde von 10 auf 4 Prozent sinken. Es sind Wahlversprechen, keine Gesetze.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/menos-irpf-iva-0-alimentos-basicos-ventajas-para-autonomos-todas-las-medidas-economicas-pp_7062626_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "EU sieht Wohnungsmangel als größtes Risiko für Spanien",
+      "body": "Die Europäische Kommission nennt den Wohnungsmangel das größte wirtschaftliche Risiko Spaniens, weil er die Mobilität von Arbeitskräften einschränken könnte. Eine Untersuchung der Banco de España zeigt: Haushalte, die mehr als 30 Prozent ihres Einkommens für Miete ausgeben, konsumieren im Schnitt 15 Prozent weniger als vergleichbare Eigentümer mit niedrigen Wohnkosten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-19/menos-consumo-trabas-laborales-y-mas-desigualdad-la-crisis-de-la-vivienda-amenaza-con-enfriar-el-auge-economico-espanol.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Elektroauto-Förderung droht in wenigen Wochen auszulaufen",
+      "body": "Der 350-Millionen-Euro-Fonds Auto+ für private Käufer von Elektro- und Plug-in-Hybridautos dürfte Ende November oder Anfang Dezember erschöpft sein. Zuschüsse von bis zu 4.500 Euro gibt es, und der Steuerabzug von 15 Prozent für Elektroautos läuft zum Jahresende aus. Eine von der Regierung versprochene Verlängerung für 2027 hängt vom Wahlergebnis ab.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261119/11687600/ayudas-compra-coches-electricos-agotaran-15-dias.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos sammelt Unterstützung für den EZB-Spitzenposten",
+      "body": "Der frühere Gouverneur der Banco de España, Pablo Hernández de Cos, sammelt Unterstützung, um die Europäische Zentralbank zu führen. Er braucht noch eine verstärkte qualifizierte Mehrheit der Eurostaaten. Die Aufteilung der Spitzenposten, über die Frankreich und Deutschland verhandeln, muss noch bestätigt werden.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/19/pablo-hernandez-cos-asegura-los-apoyos-para-convertirse-presidente-bce-2069878.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Kongress unterstützt Anerkennung von Alleinerziehenden und Pflegefinanzierung",
+      "body": "Der ständige Ausschuss des Kongresses hat am 18. November ein Königliches Gesetzesdekret gebilligt, das Alleinerziehendenfamilien rechtlich anerkennt und 7,24 Milliarden Euro für die Reform der Pflegeleistungen (Dependencia) bereitstellt. Die Anerkennung soll weitere Regeln zu Leistungen, Ausbildung, Zuschüssen und Fahrpreisermäßigungen anstoßen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/congreso-aprueba-nuevo-titulo-familias-monoparentales-7-240-millones-dependencia_1_13674419.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Über 6.000 Ankünfte auf den Kanaren, Migration prägt den Arbeitsmarkt",
+      "body": "Im November haben bisher mehr als 6.000 Menschen die Kanarischen Inseln erreicht. Im Januar lebten über 10 Millionen im Ausland Geborene in Spanien, 20,2 Prozent der Bevölkerung, und ausländische Beschäftigte machten 14,1 Prozent der Beitragszahler zur Sozialversicherung aus. Die meisten Migranten kommen per Flugzeug; Boote machen kaum 7 Prozent der Ankünfte aus.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-11-19/inmigracion-espana-aviones-empleo-problema-canarias_4459910/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo erwägt vollständige oder teilweise Aufhebung des Sterbehilfegesetzes",
+      "body": "PP-Chef und Kandidat für das Ministerpräsidentenamt Alberto Núñez Feijóo sagte in einem Podcast-Interview, seine Partei lehne das Sterbehilfegesetz ab und würde es in der Regierung ändern, möglicherweise durch vollständige oder teilweise Aufhebung. Er verknüpft jede Änderung mit der Palliativversorgung. Das ist eine Wahlkampfaussage; ein Vorschlag wurde noch nicht eingebracht.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/18/feijoo-plantea-derogacion-total-parcial-ley-eutanasia-2069730.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Vicente Luis Mora gewinnt den National Book Award",
+      "body": "Der Schriftsteller Vicente Luis Mora und der Übersetzer Rahul Bery haben mit „Centroeuropa“ den US-amerikanischen National Book Award für übersetzte Literatur gewonnen. Mora gilt als erster Spanier, der diesen Preis gewinnt. Sein Debütroman erschien 2020 in Spanien.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cultura/literatura/2026/11/19/6afe9199e85ece407a8b45a5.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

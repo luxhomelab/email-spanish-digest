@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-24",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nichts passiert. Außer das hier.",
+  "subject": "Einkommensteuer-Rekord, erste Bußgelder bei der Mietpreisbremse, Termine für die Grippewelle",
+  "engagement": "Heute ist Nochebuena! Was ist der Star deines Heiligabend-Essens? A) Meeresfrüchte B) Braten C) Nur Dessert 👇",
+  "items": [
+    {
+      "title": "Einkommensteuer-Einnahmen steuern auf Rekord von 160 Milliarden Euro zu",
+      "body": "Das Finanzamt nahm von Januar bis November 2026 150,27 Milliarden Euro an IRPF (Einkommensteuer) ein, 12,7 Prozent mehr als ein Jahr zuvor. Mehr Arbeitsplätze und höhere Löhne trieben den Anstieg, aber auch Steuerstufen, die nicht allgemein an die Inflation angepasst sind. Die gesamten Steuereinnahmen erreichten 332,032 Milliarden Euro und liegen damit bereits über dem Gesamtjahr 2025, trotz Energiesteuersenkungen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Katalonien verhängt erste Bußgelder bei der Mietpreisbremse, insgesamt 720.000 Euro",
+      "body": "Bei seiner ersten Mietpreisbremsen-Strafe gegen einen großen Vermieter hat die katalanische Regierung den Eigentümer und seine Leasinggesellschaft mit 720.000 Euro belegt. Zimmer in zwei Wohnungen in der Straße Santa Madrona in Barcelona wurden zu Preisen vermietet, die bis zu 64 Prozent über der gesetzlichen Grenze lagen. Mieter erhielten zudem befristete Verträge für Wohnungen, die ihr Hauptwohnsitz waren.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/catalunya-impone-primera-multa-720-000-euros-gran-tenedor-incumplido-tope-alquileres_1_13755884.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Nächste Regierung erbt Schulden der Sareb von 27,8 Milliarden Euro",
+      "body": "Die Sareb, die 2012 als „Bad Bank“ für giftige Vermögenswerte gegründet wurde, soll 2027 mit rund 27,8 Milliarden Euro staatlich garantierter Schulden in die Liquidation gehen. Die scheidende Regierung von Pedro Sánchez hat beschlossen, 40.000 Wohnungen an die Staatsgesellschaft Casa 47 zu übertragen. Die PP, die die nächste Regierung führen will, hatte 2025 angekündigt, Casa 47 zu schließen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spaniens Wirtschaft wächst im dritten Quartal um 0,7 Prozent und übertrifft Erwartungen",
+      "body": "Das BIP stieg im dritten Quartal 2026 um 0,7 Prozent, eine Zehntel über der früheren Schätzung, teilte das INE (Nationales Statistikinstitut) am 23. Dezember mit. Die Konsumausgaben der Haushalte wuchsen um 0,8 Prozent, gestützt durch einen starken Arbeitsmarkt, und die Exporte übertrafen die Erwartungen. Das Jahreswachstum erreichte 2,7 Prozent, nach 2,6 Prozent im zweiten Quartal.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Banco de España soll Zinsobergrenzen für Verbraucherkredite festlegen",
+      "body": "Der ständige Ausschuss des Kongresses hat am 22. Dezember ein Königliches Gesetzesdekret zu Verbraucherkrediten gebilligt. Es überlässt die Höchstzinsen der Banco de España, die auch Kreditgeber beaufsichtigen wird, die bisher außerhalb ihrer Kontrolle standen. Haushalte sollen klarere Informationen erhalten. Die Regeln kommen, während Banken das Konsumkreditgeschäft vor Weihnachten ausbauen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/banca-sube-apuesta-credito-consumo-plenas-compras-navidenas-ley-limita-intereses_1_13756887.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP ist noch unsicher, ob Vox in die nächste Regierung eintritt",
+      "body": "Die PP weiß noch nicht, ob Vox in eine Regierung unter PP-Chef Alberto Núñez Feijóo eintritt. Eine Einigung auf ein Programm wird nun nach dem 6. Januar erwartet. Vox unterstützt Feijóo als Ministerpräsidenten, eine Abstimmung ist in der Woche des 11. Januar oder später wahrscheinlich. Zunächst empfängt König Felipe VI. am 28. und 29. Dezember Vertreter der Parteien.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Grippefälle steigen, Höhepunkt wird bis 6. Januar erwartet",
+      "body": "Grippeähnliche Erkrankungen haben in der Woche vom 14. bis 20. Dezember erstmals in dieser Saison die Epidemieschwelle überschritten. Die Regionen erwarten eine eher milde Welle, die zwischen Neujahr und dem 6. Januar ihren Höhepunkt erreicht. Impfung wird unter anderem für Menschen über 60, Kinder von 6 bis 59 Monaten, Schwangere, chronisch Kranke und Beschäftigte im Gesundheitswesen empfohlen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-12-24/la-gripe-crece-a-las-puertas-de-las-navidades-y-las-comunidades-esperan-alcanzar-el-pico-de-casos-entre-ano-nuevo-y-reyes.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spanien verzeichnet die höchste Zahl an Geburten pro Monat seit fünf Jahren",
+      "body": "Spanien verzeichnete im Oktober 2026 29.175 Geburten, die höchste Monatszahl seit Oktober 2021, zeigen Schätzungen des INE. Von Januar bis Oktober gab es 270.940 Geburten, 3.896 mehr als ein Jahr zuvor, aber 21,3 Prozent weniger als im gleichen Zeitraum 2016. Die Sterbefälle übersteigen weiterhin die Geburten, doch der Abstand verringerte sich von 98.211 auf 93.346.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261223/11715467/espana-registra-octubre-cifra-mensual-nacimientos-mas-alta-cinco-anos.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Spende bis 31. Dezember, um deine Steuerlast 2026 zu senken",
+      "body": "Spenden an förderungswürdige gemeinnützige Organisationen, die in diesem Jahr getätigt werden, zählen für deine IRPF-Steuererklärung 2026. Die ersten 250 Euro werden zu 80 Prozent abgezogen. Darüber sind es 40 Prozent oder 45 Prozent bei wiederkehrenden Spenden an dieselbe Organisation, wenn die gesetzlichen Regeln erfüllt sind. Eine Spende von 500 Euro ergibt einen Abzug von 300 Euro. Du brauchst eine Bescheinigung der Organisation.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/donar-antes-diciembre-salirte-mas-barato-puedes-ahorrar-declaracion-renta_7076843_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Unternehmen müssen das Kundendienstgesetz bis 28. Dezember erfüllen",
+      "body": "Die Frist für Unternehmen, sich an Spaniens Kundendienstgesetz anzupassen, endet am 28. Dezember. Sie gilt für große Unternehmen und Anbieter grundlegender Dienste. Sie müssen kürzere Antwortzeiten, barrierefreie Kanäle und persönliche Betreuung bieten. Finanz-, Energie- und Telekommunikationsfirmen waren im Allgemeinen besser vorbereitet als Unternehmen mit weniger Ressourcen.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/legal/2026-12-23/ley-de-atencion-a-la-clientela-estan-las-empresas-realmente-preparadas.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Streikende Madrider Lehrer inszenieren Protest als „Der Report der Magd“ im Einkaufszentrum",
+      "body": "Dutzende streikende Lehrer, als Figuren aus „Der Report der Magd“ verkleidet, zogen am 22. Dezember durch ein Einkaufszentrum in der Region Madrid. Ihr Streik, der am 14. Oktober begann, ist der längste im Bildungsbereich der Region. Sie wollen kleinere Klassen und höhere Löhne. Die Regionalregierung plant weiterhin keine Verhandlungen mit dem Streikkomitee.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-12-23/profesores-en-huelga-se-manifiestan-en-un-centro-comercial-de-madrid.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

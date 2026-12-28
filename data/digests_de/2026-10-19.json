@@ -1,0 +1,160 @@
+{
+  "date": "2026-10-19",
+  "lang": "de",
+  "headline": "Hier ist Spanien heute, in unter einer Minute",
+  "engagement": "Würdest du in eine kleinere Stadt mit günstigeren Wohnungen ziehen? A) Ja B) Nein C) Vielleicht",
+  "items": [
+    {
+      "title": "Hochwasser-Notlagen in Valencia und auf den Balearen",
+      "body": "Die Regionalregierung von Valencia hat am 19. Oktober den Notfall Stufe 2 ausgerufen, weil Überschwemmungen La Safor und Marina Alta trafen. Aemet hat für Teile Mallorcas eine rote Unwetterwarnung herausgegeben. Am 19. Oktober fällt der Unterricht auf Mallorca, Eivissa und Formentera aus. Folge den offiziellen Warnungen, meide hochwassergefährdete Gebiete und halte dich von Kellern und Garagen fern.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-10-19/maxima-alerta-en-gandia-y-denia-por-las-lluvias-torrenciales-y-las-inundaciones-que-activa-a-la-ume.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/govern-balear-suspende-clases-mallorca-eivissa-formentera-lunes-pide-ayuda-ume_1_13595662.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Regierung plant Rentenerhöhung nach den Inflationsdaten im November",
+      "body": "Die Regierung plant, die Rentenerhöhung 2027 nach den Inflationsdaten zu beschließen, die ab dem 27. November vorliegen. Der Erste Vizepräsident und Wirtschaftsminister Carlos Cuerpo sagt, das geltende Recht garantiere die Erhöhung. Er hält es für möglich, dass eine geschäftsführende Regierung das königliche Gesetzesdekret noch vor Ende 2026 genehmigt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/cuerpo-asegura-que-subida-las-pensiones-esta-asegurada-por-una-ley-que-pp-rechazo_7050174_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Neue Altersgrenzen für die Rente ab Januar 2027",
+      "body": "Die Regeln für den Renteneintritt ändern sich am 1. Januar 2027. Wer mit 65 mit voller Rente in Ruhestand gehen will, braucht mindestens 38 Jahre und 6 Monate Beiträge; sonst liegt das reguläre Alter bei 67. Ein freiwilliger vorzeitiger Ruhestand bleibt bis zu 24 Monate früher möglich, mit Rentenkürzungen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/19/ya-es-oficial-jubilacion-cambiara-mayor-edad-retiro-nuevos-calculos-subida-mei-2027-2059757.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Kabinett plant Leistungsdekret für den 20. Oktober",
+      "body": "Ein königliches Gesetzesdekret zur Sozialversicherung soll am 20. Oktober vom Kabinett genehmigt werden und mehrere Leistungen verbessern. Opfer geschlechtsspezifischer Gewalt im Krankenstand würden bis zum 20. Tag 60 Prozent des Grundgehalts und danach 75 Prozent erhalten. Der ständige Ausschuss des Parlaments müsste die Regelung innerhalb eines Monats bestätigen; die Regierung braucht dafür die Unterstützung der Linken und der PNV.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-19/el-gobierno-arranca-los-martes-sociales-con-un-decreto-para-mejorar-las-prestaciones-por-viudedad-incapacidad-para-victimas-del-terrorismo-y-de-violencia-de-genero.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Gericht prüft Berufung gegen die Stimmrechtsaussetzung für Nachfahren",
+      "body": "Das Verfassungsgericht prüft ab dem 19. Oktober, ob es die Berufung des Ombudsmanns zulässt, mit der das Stimmrecht für mehr als 160.000 Spanier im Ausland nach dem Enkelgesetz ausgesetzt wurde. Die einstweilige Anordnung des Obersten Gerichts bleibt in Kraft. Das Außenministerium sagt, einige Konsulate könnten vor der Wahl am 29. November nicht alle Daten zusammenstellen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-19/el-constitucional-discute-si-intervenir-ya-en-la-controversia-sobre-la-suspension-del-derecho-al-voto-de-160000-espanoles-por-la-ley-de-nietos.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/10/19/6ad51e63e85eceb80e8b458c.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Dekret zur Mehrwertsteuer auf Ferienwohnungen wartet auf Parlamentsbestätigung",
+      "body": "Ein im BOE (Staatsanzeiger) veröffentlichtes Dekret, das noch auf die parlamentarische Bestätigung wartet, würde ab dem 1. Dezember 2026 auf alle Ferienwohnungen 10 Prozent Mehrwertsteuer erheben. Eigentümer könnten außerdem Mehrwertsteuer auf Kosten wie Reinigung und Reparaturen absetzen. Diese Abzüge könnten die Wirkung der Maßnahme begrenzen, Wohnungen in Langzeitvermietung zu überführen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/10/19/6ad2072c21efa0481e8b457c.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Wohnungsbau bleibt weit hinter dem Zuwachs an Haushalten zurück",
+      "body": "Spanien hat zwischen Juli 2025 und Juni 2026 81.109 Wohnungen fertiggestellt, während 238.585 neue Haushalte entstanden: eine Lücke von 157.476. Nur Cáceres und Soria blieben ohne Defizit. Der Angebotsmangel treibt die Kauf- und Mietpreise vor allem in den bevölkerungsreichsten Gebieten in die Höhe.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-crea-157-500-viviendas-menos-que-hogares-ultimo-ano-con-escasez-general-todas-las-provincias-salvo-dos_7047011_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Umfrage prognostiziert 201 Sitze für PP und Vox",
+      "body": "Eine Umfrage von Sigma Dos für El Mundo prognostiziert für die Parlamentswahl am 29. November zusammen 201 Sitze für PP und Vox. Das wahrscheinlichste Szenario gibt der PP 136 Sitze und Vox 65, gegenüber 117 für PSOE, Frente Amplio und Podemos. Die Umfrage wurde in der ersten Oktoberhälfte durchgeführt.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2026/10/19/6ad4f168e9cf4a2c7a8b458b.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Verspätete Beschäftigungsdaten lassen Lücke in der Arbeitslosenstatistik",
+      "body": "Das Wirtschaftsministerium hat eine Statistik des INE (nationales Statistikinstitut) verschoben, die mehr als ein Jahr verspätet ist. Experten schätzen, dass 800.000 bis 900.000 Beschäftigte mit unbefristeten Verträgen für intermittierende Arbeit inaktiv, aber aus der Arbeitslosenstatistik ausgeschlossen sind. Die breitere Nutzung dieser Verträge seit 2021 macht die Datenlücke bedeutender.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/10/18/6ad24cb721efa0ea438b45ab.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "UGT: Arbeitgeber blockieren Homeoffice für Millionen",
+      "body": "Mehr als 3,4 Millionen Menschen könnten von zu Hause arbeiten, dürfen es aber nicht, weil ihre Arbeitgeber es nicht erlauben, laut einer Studie der UGT. Sie machen 16,1 Prozent der Beschäftigten aus, basierend auf einer Erhebung von 2025. Die Gewerkschaft führt das auf eine Kultur der Präsenz im Büro zurück; mehr als drei Millionen Menschen arbeiten bereits remote.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/3-4-millones-personas-teletrabajar-no-permiten-empresas_1_13590326.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Feijóo sucht Rückhalt in Katalonien für einen Regierungswechsel",
+      "body": "Der PP-Vorsitzende und Spitzenkandidat für das Amt des Regierungschefs, Alberto Núñez Feijóo, hat Katalonien am 18. Oktober aufgefordert, für einen Regierungswechsel eine große Mehrheit zu liefern. Sein Appell kommt vor der Parlamentswahl am 29. November.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-feijoo-pide-catalunya-impulse-gran-mayoria-decencia-si-sanchez-no-20261018125450.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Rufián entschuldigt sich für das Scheitern der Einigung der Linken",
+      "body": "ERC-Spitzenkandidat und Sprecher im Kongress Gabriel Rufián hat sich dafür entschuldigt, dass die Linke vor der Wahl am 29. November nicht zusammengefunden hat. In einem am 17. Oktober ausgestrahlten Interview forderte er enttäuschte Anhänger auf, wählen zu gehen, und sagte, er hätte sich gewünscht, Podemos und Frente Amplio hätten eine Einigung erzielt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/rufian-se-disculpa-por-ridiculo-izquierda-pide-voto-aunque-sea-desilusionado-cabreado-29n_7050101_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

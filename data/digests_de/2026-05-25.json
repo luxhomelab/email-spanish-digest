@@ -1,0 +1,104 @@
+{
+  "date": "2026-05-25",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: 5-Minuten-Überblick ☕ 25.05.2026",
+  "engagement": "Wie viel mehr zahlst du dieses Jahr in Spanien an Steuern auf deine Ersparnisse? Die neuen Stufen gehen bis 30 Prozent! 💬",
+  "items": [
+    {
+      "title": "Neue Steuerstufen auf Sparzinsen: Warum deine Einlagen mehr Steuern kosten",
+      "body": "Die IRPF (Einkommensteuer) auf Sparerträge hat jetzt progressive Stufen: von 19 Prozent auf Gewinne bis 6.000 Euro bis zu 30 Prozent über 300.000 Euro. Das gilt für Zinsen auf Einlagen, Konten und Letras del Tesoro (Schatzwechsel), die getrennt vom Gehalt besteuert werden. Viele Anleger merken erst jetzt, wie hoch die Sätze inzwischen sind.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-irpf-ahorro-por-que-depositos-tributan-mas_6972789_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Andalusien beziffert Schaden von 500 Millionen Euro durch das aufgehobene staatliche Mietregister",
+      "body": "Das aufgehobene staatliche Register für Kurzzeitvermietungen hat Andalusien nach Angaben der Regionalregierung über 500 Millionen Euro an Verwaltungskosten und entgangenen Gewinnen gekostet. Der Oberste Gerichtshof entschied, dem Staat fehle die Zuständigkeit, und stellte sich damit auf die Seite von Andalusien, Valencia, den Kanaren und Murcia.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/andalucia/2026-05-25/andalucia-cifra-en-500-m-el-impacto-del-registro-estatal-tumbado-por-el-supremo_4359958/"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Spanien senkt Medikamenten-Zuzahlungen für Patienten mit mittlerem und niedrigem Einkommen",
+      "body": "Ein neues Königliches Dekret, gültig ab 14. Mai, senkt die Arzneimittel-Zuzahlung für Beschäftigte mit mittlerem und niedrigem Einkommen. Besonders profitieren chronisch Kranke und Patienten mit mehreren Medikamenten. Die Änderung passt den Eigenanteil an Einkommen und Beschäftigungssituation an.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/05/25/gobierno-cambia-precio-algunos-medicamentos-estas-son-las-personas-menos-afectadas-2022296.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spanien verhandelt, um eine Erhöhung der Dieselsteuer wegen des Iran-Kriegs zu vermeiden",
+      "body": "Die Regierung versucht, die EU-Kommission zu überzeugen, 475 Millionen Euro eingefrorener EU-Mittel aus dem Wiederaufbauprogramm freizugeben, indem sie auf die vorgesehene Erhöhung der Dieselsteuer verzichtet. Diese Erhöhung ist wegen der stark steigenden Ölpreise durch den Iran-Konflikt politisch nicht mehr durchsetzbar. Die Steuerreform hatte sie ursprünglich versprochen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-negocia-bruselas-no-subir-impuesto-diesel-plena-guerra-iran-descongelar-fondos-europeos_1_13218944.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Solarboom bringt das Stromnetz aus dem Gleichgewicht, Red Eléctrica fordert 600 Millionen Euro",
+      "body": "Sechs Jahre ungebremster Ausbau von Solarpaneelen haben Spaniens Stromnetz destabilisiert. Der Netzbetreiber Red Eléctrica beantragt deshalb eine Notfall-Investition von 600 Millionen Euro, um starke Schwankungen auszugleichen, vor allem in Andalusien, Extremadura und Kastilien-La Mancha.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/05/25/6a101913fdddff867e8b45ee.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zapatero im Zentrum des Korruptionsnetzes um Plus Ultra, sagt die Polizei",
+      "body": "Der frühere Ministerpräsident Zapatero wird als strategischer Aufseher einer Rettung der Airline Plus Ultra im Wert von 53 Millionen Euro während der Pandemie beschuldigt. Polizeiberichte beschreiben ein Geflecht aus Einflussnahme, Briefkastenfirmen und falschen Rechnungen, mit dem die öffentlichen Hilfen gesichert wurden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asi-operaba-trama-plus-ultra-zapatero-centro-una-red-testaferros-facturas-millonarias-falsas-trafico-influencias_6974380_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Israel bestellt spanische Geschäftsträgerin ein wegen Polizeieinsatz gegen Flottillen-Aktivisten",
+      "body": "Israel hat von Spanien Erklärungen verlangt, nachdem die Ertzaintza (baskische Polizei) in Bilbao gegen Aktivisten vorgegangen war, die von einer Gaza-Flottille zurückkehrten. Israel wirft Spanien Heuchelei vor, weil es Israel verurteile, aber zu dem Vorfall schweige.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-israel-convoca-encargada-negocios-espana-actuacion-ertzaintza-contra-activistas-20260524162006.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "EU und Großbritannien drängen Iran und USA, das Waffenstillstandsabkommen zu formalisieren",
+      "body": "EU-Kommissionspräsidentin von der Leyen und britische Vertreter fordern den Iran und die USA auf, eine Grundsatzvereinbarung zu unterzeichnen, die den Weg für einen unbefristeten Waffenstillstand ebnet. Das folgt auf Vorhersagen von Trump und Rubio, der Deal stehe unmittelbar bevor.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-ue-runido-piden-iran-eeuu-certifiquen-acercamiento-firma-esperado-acuerdo-20260524134053.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

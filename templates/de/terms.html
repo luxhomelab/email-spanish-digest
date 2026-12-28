@@ -1,0 +1,66 @@
+{% extends "de/base.html" %}
+{% set alt_path = "/terms" %}
+{# German translation of templates/terms.html. Keep the two in sync. #}
+{% block body_class %} class="page-legal"{% endblock %}
+{% block title %}Nutzungsbedingungen | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Nutzungsbedingungen von Spanified: kostenloser Newsletter und Website, KI-gestützte Inhalte, keine Fachberatung, zulässige Nutzung.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nutzungsbedingungen | Spanified">
+<meta property="og:description" content="Nutzungsbedingungen für den kostenlosen Newsletter „Spanien am Morgen“ und die Website von Spanified.">
+<meta property="og:url" content="{{ site_url }}/de/terms">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Nutzungsbedingungen | Spanified">
+<meta name="twitter:description" content="Nutzungsbedingungen für den kostenlosen Newsletter „Spanien am Morgen“ und die Website von Spanified.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/de/terms">
+{% include "partials/hreflang.html" %}{% endblock %}
+{% block content %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage",
+ "name": "Nutzungsbedingungen | Spanified",
+ "url": "{{ site_url }}/de/terms",
+ "description": "Nutzungsbedingungen von Spanified: der kostenlose Newsletter „Spanien am Morgen“ und die Website.",
+ "inLanguage": "de",
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/de/"}}
+</script>
+ <div class="legal">
+  <h1>Nutzungs&shy;bedingungen</h1>
+  <p class="subtitle">Gültig ab 14. September 2026. Die Regeln für die Nutzung von Spanified, in klarer Sprache.</p>
+
+  <div class="card">
+   <h2>Was Spanified ist</h2>
+   <p>Spanified gibt <a href="{{ lang_url('/') }}">„Spanien am Morgen“</a> heraus, einen kostenlosen Überblick über die Nachrichten aus Spanien, jeden Morgen auf dieser Website und per E-Mail. Der Dienst bleibt für immer kostenlos, ohne Benutzerkonto und ohne Bezahlschranke.</p>
+  </div>
+
+  <div class="card">
+   <h2>Wie die Inhalte entstehen</h2>
+   <p>Die Zusammenfassungen beruhen auf echten Presseberichten, entstehen mithilfe von KI und werden von einem Redakteur geprüft (<a href="{{ lang_url('/about') }}">so funktioniert es</a>). Jede Meldung verlinkt auf ihre Originalquellen, so kannst du alles mit einem Klick nachprüfen. Wenn du einen Fehler entdeckst, <a href="{{ lang_url('/contact') }}">sag uns Bescheid</a> – wir korrigieren Fehler.</p>
+  </div>
+
+  <div class="card">
+   <h2>Keine Fachberatung</h2>
+   <p>Nachrichten über Visa, Steuern, Immobilien oder Gesundheit sind Information, keine Beratung. Regeln ändern sich, und die Zusammenfassungen sind bewusst kurz. Prüf vor Entscheidungen immer die offiziellen Quellen oder frag jemanden vom Fach.</p>
+  </div>
+
+  <div class="card">
+   <h2>Zulässige Nutzung</h2>
+   <p>Du darfst unsere Texte lesen, teilen und mit Link zitieren, dafür sind sie da. Veröffentliche keine ganzen Ausgaben als deine eigenen, lies die Website nicht aggressiv automatisiert aus (Scraping), missbrauche das Anmeldeformular nicht und nutze unsere Inhalte nicht, um andere in die Irre zu führen. Wir dürfen Missbrauch blockieren, damit der Dienst für alle weiterläuft.</p>
+  </div>
+
+  <div class="card">
+   <h2>Geistiges Eigentum</h2>
+   <p>Unser Design, unser Logo und unsere Auswahl der Meldungen gehören uns. Die Fakten dahinter gehören allen. Die Originalartikel gehören den jeweiligen Medien, die wir in jeder Meldung verlinken.</p>
+  </div>
+
+  <div class="card">
+   <h2>Keine Gewährleistung, beschränkte Haftung</h2>
+   <p>Wir stellen den Dienst so bereit, wie er ist, ohne jede Gewährleistung. Soweit das Gesetz es zulässt, haften wir weder für Entscheidungen, die du auf Grundlage der Ausgaben triffst, noch für vorübergehende Ausfälle. Deine Rechte nach dem anwendbaren Verbraucherrecht bleiben davon unberührt.</p>
+  </div>
+
+  <div class="card">
+   <h2>Änderungen und Kontakt</h2>
+   <p>Wenn Spanified wächst, dürfen wir diese Bedingungen aktualisieren (neue Angebote bekommen bei Bedarf eigene Hinweise). Auf wesentliche Änderungen weisen wir hier hin. Fragen: <a href="mailto:support@spanified.com">support@spanified.com</a>. Für diese Bedingungen gilt spanisches Recht.</p>
+  </div>
+ </div>
+{% endblock %}

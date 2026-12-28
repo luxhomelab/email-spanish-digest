@@ -1,0 +1,128 @@
+{
+  "date": "2026-05-16",
+  "lang": "de",
+  "headline": "🇪🇸 16.05.2026 — Elternspenden steigen, Banken streichen Stellen, EU-Milliarden zurückgegeben",
+  "engagement": "Eltern spenden ihren Kindern rekordhohe Beträge. Ist das für junge Leute in Spanien heute der einzige Weg, sich eine Wohnung leisten zu können?",
+  "items": [
+    {
+      "title": "Schenkungen von Eltern an Kinder erreichen in der Wohnungskrise einen Rekord",
+      "body": "2025 wurden in Spanien 225.662 Schenkungen von Eltern registriert, 13,1 Prozent mehr als 2024 und ein Rekord. Notare heben hervor, dass sich ihre Zahl seit 2013 verdreifacht hat. Familien nutzen die Weitergabe von Vermögen über Generationen zunehmend, um bei den Wohnkosten zu helfen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-donaciones-padres-hijos-alcanzan-maximos-historicos-espana-plena-crisis-vivienda_6970828_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Spaniens Banken streichen 8.200 Stellen und 1.250 Filialen im KI-Boom",
+      "body": "Spaniens sechs größte Banken haben im vergangenen Jahr 8.193 Beschäftigte abgebaut und 1.247 Filialen geschlossen, während sie auf künstliche Intelligenz setzen. Santander hat jetzt 185.243 Beschäftigte statt 196.503 vor einem Jahr. Die Bank hat einen Vertrag mit OpenAI geschlossen, um zu einer „KI-nativen Bank“ zu werden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/gran-banca-espanola-prescinde-casi-8-200-empleados-1-250-oficinas-pleno-auge-ia_6971019_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "EU-Fördergeld-Debakel: 1,4 Milliarden Euro zurückgegeben wegen Bürokratie und Schweigen",
+      "body": "Eine Recherche von EL MUNDO zeigt, dass öffentliche Einrichtungen und Unternehmen mindestens 1,4 Milliarden Euro aus den Mitteln der Next Generation EU nicht abgerufen haben. Das sind 3,5 Prozent der abgerufenen Mittel. Die meisten Ministerien verweigern Details. Das wirft Fragen zur Transparenz auf.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/05/16/6a060de3fc6c83bf678b45ba.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Katalanische Comuns fordern 2-Prozent-„Zucman-Steuer“ für Milliardäre",
+      "body": "Die Partei Comuns schlägt einen Mindeststeuersatz von 2 Prozent auf Vermögen über 100 Millionen Euro vor, angelehnt an Ideen des Ökonomen Gabriel Zucman. Sie wollen die befristete Vermögensteuer Spaniens verschärfen. Über Kataloniens Haushalt laufen dazu noch Verhandlungen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/comuns-negocian-illa-impulsar-impuesto-2-multimillonarios-congreso_1_13224183.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Streit um Mietverlängerung und Steuervorteile: Regierung, Sumar und Junts uneins",
+      "body": "Nachdem PP, Vox und Junts die Verlängerung der Mietverträge blockiert haben, werden die Wohnungsverhandlungen mit unterschiedlichen Prioritäten fortgesetzt. Sumar besteht auf einer Verlängerung der Verträge, Junts fordert Steuerabzüge für Mieter und Hypothekenzahler. Die Regierung will saisonale Vermietungen regulieren.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/vivienda-junts-sumar-toman-posiciones-reimpulsar-negociacion-alquileres-prorroga-aire_1_13222314.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "EU-Haushaltschef: Spaniens Jahr ohne Haushalt ist „inakzeptabel“",
+      "body": "Johan Van Overtveldt, Vorsitzender des Haushaltsausschusses des Europäischen Parlaments, kritisiert, dass Spanien seit 2023 keinen Haushalt verabschiedet hat. Das schürt Misstrauen bei den EU-Partnern. Außerdem fordert er eine Untersuchung des mutmaßlichen Missbrauchs von EU-Mitteln für Renten.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/15/6a07401821efa0e12c8b4582.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Regierung behält Treibstoff- und Transporthilfen, streicht Strom-Mehrwertsteuersenkung",
+      "body": "Die Regierung führt wegen des Iran-Kriegs die Hilfen für Treibstoff, Landwirtschaft und Transport fort. Die ermäßigte Mehrwertsteuer (IVA) auf Strom und Gas läuft jedoch am 1. Juni aus, da sich die Preise normalisieren. Die PP fordert, die Senkung beizubehalten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-mantendra-ayudas-combustibles-agricultura-transportistas-guerra_1_13224507.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zentralbanken vorsichtig, da die Angst vor Stagflation durch den Iran-Krieg wächst",
+      "body": "Die EZB hat den Leitzins bei 2 Prozent belassen, andere Zentralbanken warten ab. Sie fürchten eine Stagflation durch den Iran-Konflikt und die Störung der Straße von Hormus. Sie vermeiden aggressive Schritte und erinnern an die Vorsicht der 1970er-Jahre.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bancos-centrales-lamen-heridas-guerra-abordar-temida-estanflacion_1_13222156.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Jerome Powell gibt den Vorsitz der Fed ab, Vermächtnis und Spannungen mit Trump",
+      "body": "Jerome Powell verlässt am 15. Mai seine zweite Amtszeit als Fed-Vorsitzender, bleibt aber im Gremium. Seine Amtszeit war von Konflikten mit Präsident Trump über die Unabhängigkeit der Notenbank geprägt.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/finanzas-00340/noticia-powell-deja-presidencia-fed-cronologia-batalla-trump-claves-economia-20260515092948.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hantavirus-Patienten dürfen am Montag Familie sehen, wenn der PCR-Test negativ ist",
+      "body": "Gesundheitsministerin Mónica García hat angekündigt, dass 13 in Quarantäne liegende Reisende der MV Hondius am Montag Besuch von der Familie und Aufenthalt in den Gemeinschaftsräumen erhalten, falls sie auf Hantavirus negativ getestet sind. Ein positiv getesteter Patient erholt sich gut.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/monica-garcia-permitira-los-confinados-gomez-ulla-tener-contactos-con-sus-familiares-este-lunes-si-pcr-es-negativa_6970832_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-04",
+  "lang": "de",
+  "headline": "Das war heute in Spanien wichtig",
+  "subject": "Renten könnten 2027 um rund 3,5 Prozent steigen",
+  "engagement": "Ist deine Miete in diesem Jahr gestiegen? A) Ja B) Nein C) Ich besitze meine Wohnung",
+  "items": [
+    {
+      "title": "Renten sollen 2027 um rund 3,5 Prozent steigen",
+      "body": "Die Beitragsrenten könnten im Januar 2027 um rund 3,5 Prozent steigen, ausgehend von 11 der bisher 12 monatlichen Inflationswerte. Die Renten werden anhand des durchschnittlichen Verbraucherpreisindex von Dezember bis November angepasst. Die endgültige Zahl hängt vom November-Wert ab, der am 27. November veröffentlicht wird; die offizielle Bestätigung folgt am 15. Dezember.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-subiran-las-pensiones-2027-prevision-segun-inflacion-octubre_7056531_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Verkehrsminister tritt nach tödlichem Zugunglück bei Urda zurück",
+      "body": "Verkehrsminister Óscar Puente hat am 3. November seinen Rücktritt angekündigt und zieht sich als Kandidat der PSOE zurück, nachdem das Zugunglück bei Urda 69 Menschen getötet hatte. Am selben Tag hatte das Kabinett ein Königliches Dekret mit Entschädigungen von rund 288.000 Euro pro Todesfall, einschließlich ergänzender Hilfen, und rund 84.000 Euro für Verletzte gebilligt.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-puente-avanza-dimision-tragedia-urda-decision-empatia-victimas-20261103211310.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/11/03/gobierno-aprueba-indemnizaciones-afectados-urda-216-000-euros-fallecido-e-incapacidad-temporal-mejorada.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Experten empfehlen Mindestlohnerhöhung um 4,9 Prozent für 2027",
+      "body": "Ein Gremium des Arbeitsministeriums empfiehlt, den SMI (Mindestlohn) um 4,9 Prozent auf 1.281 Euro brutto im Monat, verteilt auf 14 Zahlungen, anzuheben, entsprechend der Inflation. Der Vorschlag setzt voraus, dass der Lohn von der Einkommensteuer (IRPF) befreit bleibt. Die Verhandlungen laufen: Die Gewerkschaften fordern 7 Prozent und strengere Regeln zur Arbeitszeiterfassung, die Arbeitgeber kritisieren den Zeitplan.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-04/los-expertos-de-trabajo-recomiendan-que-el-salario-minimo-suba-un-49-en-2027-hasta-los-1281-euros-al-mes.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Mieten in Spanien steigen im Jahresvergleich um 5,6 Prozent",
+      "body": "Die Mieten in Spanien stiegen im Oktober im Jahresvergleich um 5,6 Prozent auf 15,1 Euro/m², meldet Idealista. Im Quartal fielen sie um 1,1 Prozent, lagen aber gegenüber September leicht um 0,1 Prozent höher. Madrid blieb mit 23,4 Euro/m² die teuerste Hauptstadt, gefolgt von Barcelona mit 20,5 Euro und Palma mit 19,6 Euro.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/11/03/precio-alquiler-crece-5-6-interanual-octubre-capitales-lideran-subidas.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Madrid plant Garantien für Käufer von Wohnungen auf Plan",
+      "body": "Das Regionalkabinett Madrids soll am 4. November Garantien beschließen, mit denen Käufer von Wohnungen auf Plan Vorauszahlungen von bis zu 10 Prozent vermeiden können. Außerdem würde der Haushaltsplan 2027 die Grunderwerbsteuer (ITP) für gebrauchte Wohnungen von 6 auf 4 Prozent und die Stempelsteuer (AJD) für Neubauten von 0,75 auf 0,4 Prozent senken.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/11/04/madrid-lanza-linea-avales-facilitar-compra-casa-sobre-plano.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ombudsmann drängt auf bezahlbare Mieten in leerstehenden Wohnungen",
+      "body": "Der Ombudsmann Ángel Gabilondo hat dem Parlament 35 unverbindliche Empfehlungen zum Wohnen vorgelegt. Er fordert Anreize für bezahlbare Vermietung leerstehender Wohnungen, mehr öffentlichen Wohnungsbau und Grenzen für Ferienwohnungen, wo sie das Wohnungsangebot beeinträchtigen. Sozialmieten machten 2024 3,3 Prozent der Hauptwohnsitze in Spanien aus, im europäischen Durchschnitt sind es 8 Prozent.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/defensor-pueblo-pide-alquiler-asequible-viviendas-vacias-frenar-pisos-turisticos_1_13634692.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Cristina Fernández Cubas erhält den Cervantes-Preis 2026",
+      "body": "Die Schriftstellerin Cristina Fernández Cubas hat den Cervantes-Preis 2026 gewonnen, die höchste literarische Auszeichnung in spanischer Sprache. Die 125.000 Euro würdigen ihre Erneuerung der zeitgenössischen Kurzgeschichte und die Umgestaltung der fantastischen Literatur auf Spanisch.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cultura/cristina-fernandez-cubas-gana-premio-cervantes-2026_1_13634616.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Barcelona plant Änderung des Bebauungsplans und öffnet die Tür zu Mietbeschränkungen",
+      "body": "Der Unterausschuss für Stadtplanung Barcelonas hat eine Änderung des Bebauungsplans gebilligt, die Nachbarschaften erlauben würde, saisonale und touristische Vermietung zu begrenzen. Die Behörden könnten diese Nutzungen dort einschränken, wo Wohnraum knapp ist, statt selbst feste Verbote zu erlassen. Der Anteil der Hauptwohnsitze sank von 86,1 Prozent 1991 auf 83 Prozent 2021.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/barcelona-aprueba-modificacion-urbanistica-permitiria-prohibir-alquiler-temporada-barrios_1_13633390.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spaniens Bevölkerung ab 65 Jahren überschreitet 10 Millionen",
+      "body": "Am 1. Januar 2025 lebten in Spanien 10.178.625 Menschen im Alter von 65 Jahren oder älter, ein Rekordanteil von 20,7 Prozent der Bevölkerung, so ein Bericht des CSIC. Ihr Anteil soll bis 2046 auf 29,6 Prozent steigen. Weniger Erwerbstätige je Rentner verändern das Gleichgewicht des Rentensystems. Zuwanderung hilft, den Anstieg dieses Anteils zu bremsen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/04/6aea1c33e9cf4aba1e8b459e.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien wehrt sich gegen mögliche Streichung aus EU-Migrationshilfe",
+      "body": "Innenminister Fernando Grande-Marlaska hat der Europäischen Kommission mitgeteilt, dass er es ablehnt, Spanien aus ihrer Gruppe für Migrationsdruck zu streichen, und verweist auf die Krise in Ceuta. Die Entscheidung der Kommission steht noch aus. Der Verlust des Status würde weniger finanzielle Unterstützung bedeuten und die Umverteilung von Migranten in andere EU-Staaten erschweren.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/espana-queja-ue-no-considerado-sujeto-presion-migratoria-pese-crisis-ceuta_1_13635335.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Niedrige europäische Gasreserven erhöhen Winterpreisrisiken",
+      "body": "Die Gasreserven der EU sind so niedrig wie seit 2013 nicht mehr, warnt die Internationale Energieagentur. In einem Szenario könnten die Speicher bis Ende März 2027 auf 7 Prozent der Kapazität fallen. Niedrige Vorräte machen Europa anfälliger für einen kalten Winter und Lieferstörungen und könnten die Preisspannungen bis in den nächsten Sommer hinein verlängern.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/04/europa-afronta-invierno-con-gas-un-70-mas-caro-las-menores-reservas-desde-2013-2065423.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof erlaubt Rückforderungen bei nicht begonnenen Bauarbeiten",
+      "body": "Der Oberste Gerichtshof hat entschieden, dass Auftragnehmer vorläufig gezahlte ICIO-Steuern (Baugenehmigungssteuer) zurückfordern können, wenn die Arbeiten nie beginnen und der Vertrag endet, ohne dass die Baugenehmigung erst verfällt. Das Urteil setzt Rechtsprechung. Das Gericht gab einer Berufung von Ferrovial Construcción gegen die Stadt Madrid statt, bei einer Zahlung von 103.617 Euro.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/fiscal/2026/11/04/ladrillos-hay-impuesto-supremo-prohibe-ayuntamientos-cobrar-icio-obras-fantasma.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Kabinett billigt längere Unterstützung für schwerkranke Kinder",
+      "body": "Das Kabinett hat am 3. November ein Königliches Dekret gebilligt, das die Laufzeiten der CUME-Leistung für Eltern verlängert, die ihre Arbeitszeit reduzieren, um Kinder mit Krebs oder anderen schweren Erkrankungen zu pflegen. Ziel ist außerdem, Verlängerungen zu erweitern und medizinische Bescheinigungen und Kontrollen zu ändern.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-reforma-cume-padres-hijos-enfermedad-grave-meses-duracion-nuevas-patologias_1_13633982.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Mutmaßlicher Blocus-Anführer soll einen Minderjährigen angeworben haben",
+      "body": "Der mutmaßliche Anführer von Blocus, der am 30. Oktober in Picanya bei Valencia festgenommen wurde, soll mindestens einen 17-Jährigen für den inneren Kreis der Gruppe ausgewählt haben. Ihm werden Bildung einer kriminellen Vereinigung und schwerer Raub vorgeworfen. Ermittler haben sein Telefon mit Telegram-Gruppen in Verbindung gebracht, über die Krawalle und Plünderungen organisiert worden sein sollen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/lider-blocus-capto-menor-nucleo-cerrado-enfrenta-delitos-organizacion-criminal-robos-fuerza_1_13635153.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

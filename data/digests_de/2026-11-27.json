@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-27",
+  "lang": "de",
+  "headline": "Spanien heute in unter einer Minute",
+  "subject": "Rekordpreise für Wohnungen, Gehälter im öffentlichen Dienst und EZB-Nachfolge",
+  "engagement": "Würdest du in eine günstigere Region ziehen, um dir eine Wohnung leisten zu können? A) Ja B) Nein C) Vielleicht",
+  "items": [
+    {
+      "title": "Wohnungspreise auf Rekordniveau, während die Verkäufe sinken",
+      "body": "Die Wohnungspreise stiegen im Oktober im Jahresvergleich um 15,6 Prozent auf einen Rekord von 2.582 Euro/m², melden die Notare. Die Verkäufe fielen um 15,4 Prozent auf 54.823. Das knappe Angebot und Eigentümer, die auf hohe Preise warten, treiben die Preise hoch und bremsen Käufe, sagt ein Statistikberater des Notarverbands.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261126/11694154/precio-pisos-dispara-15-6-octubre-mayor-crecimiento-burbuja.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Gericht bestätigt Wahlaussetzung für Bürger nach dem Ley de Nietos",
+      "body": "Der Oberste Gerichtshof hat den letzten Einspruch gegen die Aussetzung des Wahlrechts für mehr als 163.000 Bürger nach dem Ley de Nietos bei der Wahl am 29. November zurückgewiesen. Nur die 901 Personen, die konsularisch nachgewiesen haben, dass ein Vorfahre im Krieg oder in der Diktatur verfolgt wurde, dürfen wählen. Die vorläufige Aussetzung bleibt bestehen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/supremo-confirma-tres-dias-elecciones-163-000-nacionalizados-ley-nietos-no-podran-votar_1_13696267.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Kongress billigt Gehaltserhöhung im öffentlichen Dienst und Steuerbefreiung für Mindestlohn",
+      "body": "Der ständige Ausschuss des Kongresses hat am 26. November drei Königliche Gesetzesdekrete einstimmig bestätigt. Sie sehen eine Gehaltserhöhung von 4,5 Prozent im öffentlichen Dienst für 2027, die Befreiung des neuen Mindestlohns (SMI) von der Einkommensteuer (IRPF) und das Ende der Gehaltsgeheimhaltung vor. Die PP kritisierte das beschleunigte Verfahren im Wahlkampf.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-26/congreso-convalida-decretos-salarios-publicos-1tps_4473240/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "EZB-Protokoll zeigt Unterstützung für höhere Zinsen",
+      "body": "Viele Mitglieder des EZB-Rats hätten am 29. Oktober einer Zinserhöhung zustimmen können, weil sich die Inflationsaussichten verschlechtert hatten, zeigt das am 26. November veröffentlichte Protokoll. Die Bank beließ die Zinsen dann bei 2,5 Prozent. Sie hatte die Zinsen im Juni und erneut im September um 25 Basispunkte erhöht.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-26/bce-preve-subida-tipos-inflacion-1hms_4473410/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos als nächster EZB-Präsident vorgesehen",
+      "body": "Die 27 Mitgliedstaaten der EU haben Pablo Hernández de Cos, Präsident der Bank für Internationalen Zahlungsausgleich, als künftigen Chef der EZB ab 7. Februar bestimmt. Er würde Christine Lagarde ablösen und wäre der erste Spanier in dieser Rolle. Es fehlen noch EU-Empfehlungen, Konsultationen und die endgültige Abstimmung im Europäischen Rat.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pablo-hernandez-cos-hace-historia-como-primer-presidente-espanol-que-presidira-banco-central-europeo_7062061_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Vox-Vorschlag zur Steuer auf Überweisungen stößt auf rechtliche Hürden",
+      "body": "Das Wahlprogramm von Vox sieht vor, Geld zu besteuern, das ausländische Beschäftigte in ihre Heimat schicken; es ist weder Gesetz noch im Parlament. Analysten warnen, es könne gegen EU-Regeln zum Kapitalverkehr und spanische Schutzregeln für Auslandsüberweisungen verstoßen. Es würde Kosten für Geld hinzufügen, das bereits versteuert wurde.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-27/trabas-legales-y-dudas-sobre-su-efectividad-se-pueden-gravar-las-remesas-de-los-trabajadores-extranjeros-como-propone-vox.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Vox schlägt Kürzung der öffentlichen Ausgaben um 112 Milliarden Euro vor",
+      "body": "Der Wahlvorschlag von Vox würde 112 Milliarden Euro kürzen, also 50 Prozent der Ausgaben, die die Partei überprüfen will. Die Partei sagt, sie würde Gesundheit, Bildung und andere wichtige Dienste schützen. Ökonomen bezweifeln, ob Kürzungen von über 10 Prozent der gesamten öffentlichen Ausgaben ohne Folgen für diese Dienste bleiben könnten.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261126/11694309/vox-plantea-recorte-moderado-112-000-millones-gasto-publico.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Treibstofftanker kentert vor Ibiza, ein Besatzungsmitglied stirbt",
+      "body": "Die MED EMRE ist am 25. November rund 25 Meilen nördlich von Ibiza gekentert; ein Besatzungsmitglied starb. Das Schiff transportiert 7.000 Tonnen Diesel und Kerosin. Behörden sagen, die Tanks seien intakt und schließen einen Austritt aus, während Umweltgruppen vor Gefahren für das Meeresleben warnen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261126/11693983/gobierno-descarta-vertidos-buque-naufragado-entidades-ecologistas-alertan-riesgo-medioambiental.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Feijóo verspricht Rücktritt, falls er nicht Ministerpräsident wird",
+      "body": "PP-Spitzenkandidat Alberto Núñez Feijóo sagt, er würde zurücktreten und das Parlament verlassen, wenn er nach der Wahl am 29. November keine Regierung bilden kann. Er fordert Ministerpräsident Pedro Sánchez auf, dasselbe zu versprechen, falls dieser sein Amt nicht behält.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/feijoo-se-compromete-a-dimitir-si-no-puede-asumir-la-presidencia-del-gobierno.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Staatliche Stellen: Bewerbungen ab 27. November möglich",
+      "body": "Der Staatsanzeiger (BOE) hat am 26. November eine Ausschreibung für 14.373 Stellen in der Staatsverwaltung veröffentlicht: 6.508 offene und 7.865 interne Beförderungsstellen. Bewerber haben ab 27. November 20 Arbeitstage Zeit, online mit Formular 790 zu bewerben. Die Anforderungen reichen vom Sekundarschulabschluss bis zum Universitätsabschluss.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/boe-publica-convocatoria-14-373-plazas-empleo-publico-administracion-general-estado_7066028_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanien erreicht Davis-Cup-Halbfinale und trifft am Samstag auf Großbritannien",
+      "body": "Spanien hat am 26. November in Bologna Österreich besiegt und das Davis-Cup-Halbfinale erreicht. Die spanischen Spieler Dani Mérida und Rafa Jódar gewannen ihre Einzel; Jódar entschied den entscheidenden Satz mit 6-1. Spanien trifft am Samstag, 28. November, auf Großbritannien.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/tenis/20261126/11694412/son-tiempos-vacas-gordas-espana-semifinal-copa-davis.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

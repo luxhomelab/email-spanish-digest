@@ -1,0 +1,153 @@
+{
+  "date": "2026-11-29",
+  "lang": "de",
+  "headline": "Was in Spanien passiert ist, während du beschäftigt warst",
+  "subject": "Notstand auf El Hierro, Wahltag und Rentenalter",
+  "engagement": "Wo würdest du bei El Hierros Notlage zuerst helfen? A) Krankenhäuser B) Rettungskräfte",
+  "items": [
+    {
+      "title": "Notstand auf El Hierro belastet das Krankenhaus nach Bootstoten",
+      "body": "Ein Boot erreichte am 27. November El Hierro mit 14 Toten und rund 100 Überlebenden; es hatte mindestens fünf Tage ohne Essen und Wasser getrieben, so die Nichtregierungsorganisation Caminando Fronteras. Die Regionalregierung der Kanaren hat den Notfallplan aktiviert, und Militärteams errichteten ein Feldlazarett. Das Hauptkrankenhaus der Insel ist vollständig überlastet.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-29/muertos-sin-nombre-y-sin-sitio-en-el-hierro-36-horas-esperando-el-cayuco-perdido.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Spanien wählt am 29. November das Parlament",
+      "body": "Am Sonntag, 29. November, können mehr als 38,6 Millionen Menschen wählen. Die Wahllokale sind von 9:00 bis 20:00 Uhr Festlandszeit geöffnet. Das Oberste Gericht hat das Wahlrecht neuer Spanier, die nach dem Ley de Nietos die Staatsbürgerschaft erhalten haben, vorsorglich ausgesetzt.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Rente mit 65 erfordert ab 2027 längere Beitragszeiten",
+      "body": "Nach geltendem Recht braucht man ab 1. Januar 2027 für den Renteneintritt mit 65 und voller Rente mindestens 38 Jahre und sechs Monate Beiträge zur Sozialversicherung. Wer weniger hat, muss bis 67 warten. In diesem Alter braucht man für 100 Prozent der Berechnungsgrundlage 37 Beitragsjahre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cambios-para-jubilarse-2027-habra-que-tener-67-anos-una-carrera-laboral-38-anos-medio-para-cobrar-100-pension_7066947_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Steuerabzüge für Elektroautos und energetische Sanierungen laufen bald aus",
+      "body": "Nach geltendem Recht endet am 31. Dezember 2026 die Frist für mehrere Abzüge bei der Einkommensteuer (IRPF) für Elektroautos, Ladepunkte und bestimmte energetische Sanierungen im Haus. Wer solche Ausgaben plant, muss die Frist zum Jahresende einhalten. Es gibt keine Garantie, dass eine Verlängerung nach der Wahl beschlossen wird.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/29/fiscalidad-cuenta-atras-para-beneficiarse-deducciones-fiscales-acaban-este-ano-2072813.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Plan für leerstehende Wohnungen steht rechtlich auf wackligen Füßen",
+      "body": "Das Wohnungsministerium räumt ein, dass Gerichte das geplante nationale Register für leerstehende Wohnungen kippen könnten, weil dem Staat möglicherweise die Befugnis dazu fehlt. Das jüngste Wohnungsdekret erweiterte die Befugnisse der Gemeinden, die Grundsteuer (IBI) auf leerstehende Wohnungen zu erhöhen. Die Gemeinden müssen Leerstand nachweisen und den Eigentümern Gehör gewähren.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-asume-que-no-tiene-competencias-para-crear-un-registro-viviendas-vacias_7067085_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Alleinerziehende erhalten ab Januar Zugang zum Status Großfamilie",
+      "body": "Das Königliche Gesetzesdekret 35/2026 ist in Kraft; die Reform des Familienstatus tritt am 1. Januar 2027 in Kraft. Berechtigte Alleinerziehenden-Haushalte mit zwei Kindern können dann bei ihrer Regionalregierung den Status Großfamilie beantragen. Eine Trennung allein reicht nicht aus, und der Titel garantiert keine Ermäßigungen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/28/ya-es-oficial-espana-cambia-normas-familias-monoparentales-con-dos-hijos-podran-solicitar-titulo-familia-numerosa-partir-1-enero-2027-2072425.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Alle vier Provinzen Galiciens verzeichnen Bevölkerungszuwachs",
+      "body": "Galicien gewann 15.087 Einwohner und kam bei der Jahreszählung am 1. Januar 2026 auf 2.729.828 Einwohner. Alle vier Provinzen wuchsen, getragen von Zuzug aus dem Ausland und zurückkehrenden Auswanderern. Das markiert eine Wende nach 11 aufeinanderfolgenden Jahren des Bevölkerungsrückgangs zwischen 2011 und 2021.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/galicia/2026-11-29/demografia-galicia-gana-poblacion-en-las-4-provincias_4474431/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Nicht zertifizierte E-Scooter stehen vor der Frist am 22. Januar",
+      "body": "Nach bereits geltenden Regeln verlieren nicht zertifizierte E-Scooter am 22. Januar 2027 das Recht, öffentliche Straßen zu befahren, wenn ihre Übergangsfrist endet. Zulassung und Versicherung ersetzen die Zertifizierung nicht. Besitzer sollten die Liste zertifizierter Modelle der Verkehrsbehörde prüfen; Fahren ohne Zertifizierung riskiert ein Bußgeld von 500 Euro und die Beschlagnahme.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/29/es-oficial-partir-22-enero-2027-patinetes-electricos-sin-certificado-circulacion-no-podran-circular-2072432.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Die großen Parteien wollen gegen illegale Ferienwohnungen vorgehen",
+      "body": "PP, PSOE, Vox und Frente Amplio setzen vor der Wahl alle auf den Kampf gegen illegale Ferienwohnungen. Ihre weiteren Tourismuspläne unterscheiden sich: Vox fordert einen Nationalen Plan, um Spanien zur weltweit führenden Tourismusmacht zu machen. Der Tourismus trägt 14 Prozent zum BIP Spaniens bei.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-28/turismo-viviendas-turisticas-ilegales-1hms_4474621/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Neuer Kongress erbt Vorschläge zu Wohnen und Gesundheit",
+      "body": "Der neue Kongress tritt am 23. Dezember zusammen; anhängig sind fünf Regionalgesetze, eine Statutsreform und sieben Bürgerinitiativen. Sie betreffen unter anderem Wohnen, Personalbesetzung in der Pflege und Sozialleistungen. Die Abgeordneten müssen außerdem eine überfällige Ernennung des Bürgerbeauftragten klären, während der Senat vier Sitze im Verfassungsgericht erneuern muss.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/nuevo-congreso-que-se-constituira-23-diciembre-hereda-cinco-leyes-autonomicas-una-reforma-estatutaria-siete-ilp_7067092_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien trifft im Davis-Cup-Finale auf Italien",
+      "body": "Spanien tritt am 29. November um 15:00 Uhr im Davis-Cup-Finale gegen den Titelverteidiger Italien an und strebt den siebten Titel an. Im Halbfinale in Bologna hatte Spanien Großbritannien besiegt: Rafa Jódar gewann 6-2, 7-5, und Carlos Alcaraz gewann 6-2, 6-1.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/tenis/20261128/11695817/espana-arrolla-gran-bretana-septima-tiro-piedra.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Spanier leben überwiegend in Wohnungen, viele frieren trotzdem",
+      "body": "Der Wohnungsbericht von Eurostat zeigt, dass 64,7 Prozent der Spanier in Wohnungen leben, verglichen mit 48 Prozent in der EU. Die Eigentumsquote liegt bei 73,6 Prozent. Dennoch konnten 15,9 Prozent der Menschen ihre Wohnung 2025 nicht ausreichend warm halten, im EU-Durchschnitt waren es 9 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-espanoles-que-viven-pisos-superan-16-puntos-media-europea_7067069_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ]
+}

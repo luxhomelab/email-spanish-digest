@@ -40,7 +40,7 @@ def test_overlay_matches_english_and_has_no_em_dashes(slug, lang):
     assert es["title"] != en["title"] and es["meta_description"]
     if lang == "ru":
         return  # Russian punctuation needs the dash
-    for text in overlay_strings(es_overlay(slug)):
+    for text in overlay_strings(es_overlay(slug, lang)):
         assert "—" not in text, text
 
 

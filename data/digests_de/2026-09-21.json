@@ -1,0 +1,108 @@
+{
+  "date": "2026-09-21",
+  "lang": "de",
+  "headline": "Was in Spanien passiert ist, während du beschäftigt warst",
+  "engagement": "Die Raten für Hypotheken mit variablem Zins steigen mit dem Euribor. Wie sieht es bei dir aus? A) Festzins B) Variabel C) Keine Hypothek 👇",
+  "items": [
+    {
+      "title": "Euribor erreicht 3 Prozent, Inflationsabstand in Spanien wächst",
+      "body": "Der Euribor lag im September in den Tageskursen bei 3 Prozent, nach 2,954 Prozent im August und 2,114 Prozent vor einem Jahr. Dadurch steigen die Raten für Hypotheken mit variablem Zins. Die Inflation in Spanien kletterte im August auf 4,6 Prozent, in der Eurozone lag sie bei 3,2 Prozent. Das ist der größte Abstand seit August 2022, weil der Konflikt mit dem Iran die Energiepreise treibt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/20/euribor-alza-arrastra-las-hipotecas-variables-ya-no-se-libra-nadie-una-subida-2052900.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ola-inflacion-por-iran-llega-antes-espana-abre-una-nueva-brecha-precios-con-resto-ue_7039055_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Selbstständige (autónomos) wissen 2027 nicht, was der Beitrag kostet",
+      "body": "Selbstständige (autónomos) kennen ihre Sozialversicherungsbeiträge für 2027 noch nicht, weil die Reform feststeckt. Zu den offenen Punkten gehören der cese de actividad (Einstellung der Tätigkeit) sowie Korrekturen bei den Strafen für Vaterschafts-, Mutterschafts- und Krankenstand. Gewerkschaften und Verbände drängen das Sozialversicherungsministerium, die Verhandlungen wieder aufzunehmen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/cuenta-cuotas-autonomos-2027-reforma-paralizada-incertidumbre_1_13514168.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Asylverfahren in Ceuta dauern länger, Melilla verstärkt Grenze",
+      "body": "Asylsuchende aus Ländern südlich der Sahara warten in Ceuta mehr als drei Monate, bis sie ihren Antrag förmlich stellen können. Eine Person, die Ende Juli ankam, bekam einen Termin am 2. November. Die Regierung hat außerdem Verstärkung der Guardia Civil nach Melilla geschickt. Zuvor hatte man in sozialen Netzwerken zu neuen Massenübertritten am 20. und 23. September aufgerufen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/09/21/6aafebb8e4d4d869578b4574.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/ceuta-y-melilla/noticia-gobierno-refuerza-guardia-civil-melilla-llamamientos-nuevas-entradas-masivas-20260920173105.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Miete kostet 379 Euro mehr als eine Hypothek, keine Blase in Sicht",
+      "body": "Eine Wohnung zu mieten kostet in Spanien im Schnitt 1.204 Euro im Monat, eine Hypothek 825 Euro. Der Unterschied von 379 Euro macht das Sparen schwerer. Der Ökonom Jordi Llatzer sagt, es gebe keine Immobilienblase, und die Preise werden nicht fallen wie in den Jahren 2009–2015. Neue Haushalte entstehen viel schneller, als Wohnungen gebaut werden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/trampa-ahorro-imposible-para-los-jovenes-alquilar-una-vivienda-es-casi-400-euros-mas-caro-mes-que-pagar-una-hipoteca_7038219_0.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-09-21/jordi-experto-en-economia_4424915/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Sánchez kritisiert Oberstes Gericht wegen Blockade des Enkelgesetzes",
+      "body": "Pedro Sánchez nannte die Aussetzung des Wahlrechts für 400.000 Spanier im Ausland durch das Oberste Gericht auf Grundlage des Enkelgesetzes (ley de nietos) „sehr schwerwiegend“. Er sagte, er werde der PP und Vox nicht verzeihen. PP-Chef Alberto Núñez Feijóo schlug eine „geordnete“ Migrationspolitik vor und eine Überprüfung, wie die Staatsangehörigkeit verliehen, behalten und verloren wird.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-sanchez-considera-muy-grave-supremo-acepte-cautelares-contra-ley-nietos-20260920133319.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/feijoo-asegura-cerrara-cal-canto-espana-vengan-saltarse-ley_1_13524230.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ex-Partner kann dich nicht aus der Mietwohnung werfen",
+      "body": "Nach dem spanischen Mietrecht (Ley de Arrendamientos Urbanos) kann ein getrennter Partner den anderen nicht einseitig aus einer Mietwohnung vertreiben. Gibt es minderjährige Kinder, spricht ein Richter die Wohnung nach Sorgerecht oder wirtschaftlicher Lage zu. Der Partner, der nicht im Mietvertrag steht, kann den Vertrag übernehmen, wenn er den Eigentümer innerhalb von zwei Monaten informiert.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/09/21/oficial-ley-arrendamientos-urbanos-expareja-puede-echarte-piso-alquiler-no-firma-contrato-2052856.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Schüler aus Madrid gewinnt Technik-Olympiade mit Anti-Mobbing-Spiel",
+      "body": "Darius Atanasiu, 15, aus Pinto bei Madrid, hat die nationale Runde der Internationalen Technologie-Olympiade gewonnen. Dafür nutzte er das Videospiel „Máscara“ gegen Mobbing. Im internationalen Finale am 22. und 23. September tritt er für Spanien an. In der nationalen Runde hatte er sich gegen mehr als 5.000 junge Menschen aus neun Ländern durchgesetzt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/madrid/darius-estudiante-madrileno-15-anos-que-sera-olimpico-por-un-videojuego-antibullying-frente-acoso-quien-eres_7037904_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

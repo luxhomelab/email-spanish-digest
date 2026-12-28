@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-24",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nichts passiert. Bis auf das hier.",
+  "subject": "Verbraucherkredite, Puigdemont-Amnestie und Kino",
+  "engagement": "Wie zahlst du große Anschaffungen meist? A) Ersparnisse B) Kredit C) Raten",
+  "items": [
+    {
+      "title": "Oberster Gerichtshof gewährt Puigdemont Amnestie und beendet Unabhängigkeitsverfahren",
+      "body": "Der Oberste Gerichtshof hat dem früheren katalanischen Regierungschef Carles Puigdemont am 23. November Amnestie gewährt, sodass er nach Katalonien zurückkehren kann. Auch die früheren katalanischen Minister Toni Comín und Lluís Puig wurden amnestiert. Das Urteil schließt das Verfahren zur Unabhängigkeit von 2017 ab, nachdem das Verfassungsgericht die frühere Ablehnung des Gerichts korrigiert hatte.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/amnistia-puigdemont-cierra-causa-proces-supremo-llevaba-anos-rebelion-ley_1_13599616.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sánchez schlägt Steuer auf Vermögen über 100 Millionen Euro vor",
+      "body": "Ministerpräsident Pedro Sánchez hat am 23. November einen Wahlkampfvorschlag angekündigt, Vermögen über 100 Millionen Euro zu besteuern. Die PSOE schätzt, dass damit 2 Milliarden Euro im Jahr für geförderten Wohnraum, Renten und eine Familienleistung zusammenkämen. Einen Steuersatz gibt es noch nicht, und eine zweckgebundene Steuer dieser Art würde schlecht ins spanische Recht passen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-23/sanchez-propone-un-impuesto-para-ultrarricos-con-fortunas-superiores-a-100-millones-de-euros.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Ministerrat berät am 24. November über Obergrenzen für Verbraucherkredite",
+      "body": "Ein geplantes Königliches Gesetzesdekret würde Verbraucherkreditzinsen auf den Durchschnitt der Banco de España plus sechs bis 15 Prozentpunkte begrenzen und die Bankensteuer um ein Jahr verlängern. Die Zustimmung des Ministerrats wird am 24. November erwartet, nachdem Spanien eine EU-Frist verpasst hat. Der ständige Ausschuss des Kongresses müsste das Dekret danach bestätigen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-23/el-gobierno-aprobara-la-limitacion-de-los-intereses-del-credito-al-consumo-en-un-paquete-de-medidas-que-afectan-a-la-banca.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gerichtsbeschluss: Stimmen von Ley-de-Nietos-Bürgern vorerst auf Eis",
+      "body": "Ein Beschluss des Obersten Gerichtshofs vom 23. Oktober hat das Wahlrecht für Bürger nach dem Ley de Nietos ausgesetzt, die keine politischen Gründe für die Auswanderung ihrer Familie aus Spanien nachweisen können. Ihre Stimmzettel bleiben bis zu einem endgültigen Urteil in versiegelten, getrennten Urnen. In Argentinien sind 35.000 Wähler betroffen; die konsularische Stimmabgabe läuft bis 26. November.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/23/6b048519e85ece28708b4595.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo verspricht an die Inflation gekoppelte Renten auch in Krisenzeiten",
+      "body": "PP-Chef Alberto Núñez Feijóo verspricht, die Renten im Takt des CPI zu erhöhen, auch wenn die Wirtschaft schwächelt. Das Geld müsse im Falle eines Wahlsiegs aus anderen öffentlichen Ausgaben kommen, sagt er. Dies ist ein Wahlversprechen vor der Parlamentswahl am 29. November.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-directo-ultima-hora-campana-debate-ocho-20261123092751.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Studie stellt Spaniens Abhängigkeit von höheren Rentenbeiträgen infrage",
+      "body": "Spanien würde 2050 17,3 Prozent des BIP für Renten ausgeben, gegenüber einem EU-Durchschnitt von 12,1 Prozent, so EU-Kommissionsprognosen in einer Funcas-Studie. Funcas kritisiert, dass Spanien auf höhere Beiträge und staatliche Zuschüsse setzt statt auf automatische Anpassungsregeln.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/24/6b04613de9cf4ac8208b45a7.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "„La bola negra“ ist der Kinohit des Jahres 2026 in Spanien",
+      "body": "„La bola negra“ ist der bisher umsatzstärkste spanische Film des Jahres 2026 mit über 40,5 Millionen Euro Einnahmen. Er verkaufte mehr als 5,5 Millionen Tickets und liegt unter den umsatzstärksten spanischen Filmen aller Zeiten auf Platz drei. Der Film bereitet außerdem eine Oscar-Kampagne vor.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cultura/cine/bola-negra-pelicula-hecho-taquilla-espana-ano_1_13685417.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "S&P erwartet EZB-Zinserhöhung im Dezember auf 2,75 Prozent",
+      "body": "S&P Global erwartet, dass die EZB im Dezember die Zinsen um 25 Basispunkte auf 2,75 Prozent anhebt. Für 2027 prognostiziert die Agentur eine Inflation im Euroraum nahe 3 Prozent, die erst 2028 wieder auf 2 Prozent sinkt. Höhere Energiekosten trieben die Inflation im Euroraum im Oktober auf 4 Prozent, während ein heißer, trockener Sommer die Lebensmittelpreise steigen lässt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/s-p-global-no-descarta-que-bce-aplique-otras-dos-subidas-tipos-que-inflacion-siga-alta-hasta-2028_7064525_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Fedea schlägt flexible Krankschreibung und Leistungsgrenzen vor",
+      "body": "Der Thinktank Fedea schlägt vor, während einer Krankschreibung medizinisch begleitete Teilzeit, Homeoffice oder eine schrittweise Rückkehr zu ermöglichen. Außerdem sollen Aufstockungen für die ersten 15 Tage verboten werden, die Arbeitgeber zahlen, und die Leistungen ab Tag 16 bis zu einem Jahr auf 85 Prozent der Berechnungsgrundlage gedeckelt werden. Es handelt sich um Vorschläge eines Thinktanks, nicht um Regierungsmaßnahmen.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261123/11691450/fedea-plantea-crear-baja-medica-flexible-reducir-gasto-disparado-16-500-millones.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Plus Ultra streicht letzte Strecke und lässt Passagiere festsitzen",
+      "body": "Plus Ultra hat am 23. November die Verbindung Madrid–Caracas, ihre letzte Strecke, gestrichen und Hunderte Kunden festsitzen lassen. Die Airline nannte höhere Treibstoffkosten während der Umstrukturierung als Grund. Die SEPI, ihr wichtigster Gläubiger mit 53 Millionen Euro öffentlicher Kredite, prüft eine Pause, einen Verkauf oder eine Insolvenz. Die Airline hat 679 Beschäftigte.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-23/plus-ultra-deja-de-vender-billetes-en-la-ruta-madrid-caracas-la-unica-que-mantenia-abierta-tras-un-drastico-recorte-de-operaciones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Fertiggestellte geförderte Wohnungen decken 0,7 Prozent des geschätzten Bedarfs",
+      "body": "Spanien hat im vergangenen Jahr 18.399 geförderte Wohnungen fertiggestellt, doppelt so viele wie 2023, aber nur 0,7 Prozent des geschätzten Bedarfs, so Atlas Real Estate. Sozialer Mietwohnungsbau macht 1,1 Prozent des spanischen Wohnungsbestands aus, gegenüber 8 Prozent im EU-Durchschnitt. Das Defizit scheint nicht zu schrumpfen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/24/vivienda-espana-construye-vivienda-protegida-necesita-2071219.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Plan Auto+ ist ausgeschöpft, Kaufprämien geraten in Gefahr",
+      "body": "Die Mittel des Plan Auto+ für Elektro- und Plug-in-Hybridautos sind aufgebraucht; Prämien von bis zu 4.500 Euro sind für Käufer in Gefahr, die auf die Auslieferung warten. Für den Antrag braucht man eine Kaufrechnung, die Käufer womöglich noch nicht haben. Die Warteliste der Anträge umfasst bereits über 8 Millionen Euro.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/agotamiento-plan-auto-atrapa-limbo-ayudas-compradores-vehiculos-electricos_1_13685122.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Finanzamt gewann 2024 38,2 Prozent der Gerichtsverfahren",
+      "body": "Ein OECD-Bericht sagt, das spanische Finanzamt habe 2024 38,2 Prozent der Gerichtsverfahren gewonnen, eine der niedrigsten Quoten der OECD. Spanien hatte zudem die meisten Streitfälle, die auf eine unabhängige Prüfung warten: 4,5 pro 1.000 Steuerzahler. Die OECD führt das auf die hohe Zahl neuer Einsprüche zurück.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/24/fiscalidad-hacienda-pierde-pleitos-resueltos-tribunales-2071200.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    }
+  ]
+}

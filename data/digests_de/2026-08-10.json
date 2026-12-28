@@ -1,0 +1,156 @@
+{
+  "date": "2026-08-10",
+  "lang": "de",
+  "headline": "Was in Spanien passiert ist, während du beschäftigt warst",
+  "engagement": "Hat schon jemand den TIE-Termin-Albtraum in Spanien erlebt? Hätten automatische Buchungen etwas geändert? 👇",
+  "items": [
+    {
+      "title": "Cantabria stellt TIE-Terminvergabe um, nachdem der Schwarzmarkt aufgeflogen ist",
+      "body": "Die Regierungsvertretung in Cantabria hat auf ein automatisiertes System umgestellt, das TIE-Termine für die Fingerabdruckabnahme direkt an Antragsteller vergibt. Der Wechsel folgt darauf, dass Termine illegal für bis zu 200 Euro verkauft wurden. Dadurch waren Termine kaum noch zu bekommen. Die Rechtsanwaltskammer von Cantabria hatte eine Reform gefordert. Dabei kam heraus, dass einige Gastronomiebetriebe Termine für ihre Beschäftigten auf irregulärem Weg besorgt hatten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cantabria/delegacion-gobierno-cantabria-modifica-sistema-citas-extranjeria-venden-200-euros_1_13427112.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "⚠️ Evakuierung angeordnet, Waldbrand in Tírig verbrennt 684 Hektar in Castellón",
+      "body": "Die Rettungsdienste haben am Sonntag um 16:27 Uhr per ES-Alert die sofortige Evakuierung von Catí in Castellón angeordnet. Der Waldbrand ist auf Notfallstufe 2 aktiv, mit zwei Fronten und einem Umfang von rund 19 Kilometern. Es gibt keine Verletzten, aber Höfe wurden geschützt, während die Einsatzkräfte das Feuer bekämpfen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/comunitat-valenciana/noticia-incendio-tirig-afecta-684-hectareas-perimetro-aproximado-19-kilometros-20260809214942.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Migrationskrise Ceuta: Zahl der Toten steigt auf 83, über 15.000 Menschen fordern Handeln",
+      "body": "Die Leiche eines Mannes, der in den Gewässern von Ceuta gefunden wurde, hat die Zahl der Toten vom Massenübertritt am 30. Juli auf 83 erhöht. Spanien hat 72 Leichen geborgen, Marokko 11. Am selben Tag versammelten sich über 15.000 Einwohner aus den vier Religionsgemeinschaften der Stadt auf der Plaza de la Constitución und forderten dringende Maßnahmen von spanischen und europäischen Behörden. Die Kundgebung wurde vom Präsidenten der Hindu-Gemeinschaft, Ramesh Chandiramani, unterstützt. Politiker der PP, der PSOE und von Ceuta Ya! kamen, die Vox blieb fern.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-08-09/suben-fallecidos-entrada-masiva-ceuta_4403443/"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-mas-15000-ceuties-concentran-pedir-respuestas-espana-europa-crisis-migratoria-20260809223909.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanien hat 7,7 Millionen Zweitwohnungen, fast das Zehnfache des Wohnungsdefizits",
+      "body": "Ein Bericht des Wohnungsministeriums zeigt, dass 28,6 Prozent der spanischen Wohnungen, rund 7,7 Millionen, keine Hauptwohnsitze sind. Ein Hauptwohnsitz ist durch tatsächliche Nutzung und die Anmeldung bei der Gemeinde (empadronamiento) definiert. Eine Person kann nur einen haben. Die Banco de España schätzt das Wohndefizit des Landes auf 750.000 Einheiten. Die Zahlen zeigen die Lücke zwischen der großen Zahl leerstehender und Zweitwohnungen und dem Mangel an bezahlbarem Wohnraum.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espana-8-millones-viviendas-no-principales-30-total_1_13371525.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spanische Hypothekenzinsen nähern sich 3 Prozent, Banken beenden Preiskampf",
+      "body": "Die durchschnittlichen Finanzierungskosten für Hypotheken stiegen im Juni auf 2,89 Prozent, nach 2,67 Prozent zu Jahresbeginn. Das ist der höchste Stand seit Januar 2025. Der Anstieg folgt auf eine früher als erwartete Zinserhöhung der EZB, ausgelöst durch den Nahostkonflikt und dessen Wirkung auf den Euribor. Die sechs größten spanischen Banken werden außerdem von der Wettbewerbsbehörde CNMC auf mögliche wettbewerbswidrige Praktiken untersucht. Die festverzinsten Anteile gemischter Hypotheken wurden nach oben korrigiert.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-espanola-encarece-hipotecas-investigacion-cnmc_7023567_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien führt wieder vorübergehende Grenzkontrollen für Reisende aus Italien ein",
+      "body": "Die Kontrollen an Häfen und Flughäfen für Passagiere aus Italien begannen am Samstag nach der Veröffentlichung im BOE. Sie sind eine Reaktion auf den Migrationsdruck auf der zentralen Mittelmeerroute. Die Dritte Vizepräsidentin Sara Aagesen betonte, dass Schengen nicht verletzt wurde und niemand aus Ceuta auf dem Festland angekommen sei. Eine Verlängerung würde eine neue begründete Entscheidung nach dem Schengener Grenzkodex erfordern.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-espera-italia-reaccione-tenga-claro-espacio-schengen-no-sido-violado-20260809130639.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Barzahlung bei Immobilienkäufen erreicht niedrigsten Anteil seit fünf Jahren",
+      "body": "Zwischen Januar und Mai 2026 wurden 25,8 Prozent der Wohnungen ohne Hypothek gekauft. Vor einem Jahr waren es 32,5 Prozent, 2021 lag der Wert bei 25,5 Prozent. Die Verkäufe insgesamt sanken um 3,4 Prozent auf 288.176 Einheiten, während die Hypothekenabschlüsse um 6,2 Prozent auf 213.777 stiegen. Der Trend spiegelt steigende Preise und weiterhin attraktive Kreditbedingungen wider.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/subida-los-precios-las-hipotecas-atractivas-reducen-compra-viviendas-contado-minimos-cinco-anos_7018094_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Sonnenfinsternis soll 446.000 Touristen anziehen, Hotelsuchen steigen um 522 Prozent",
+      "body": "Die Sonnenfinsternis am 12. August soll schätzungsweise 446.700 zusätzliche Besucher anziehen und einen wirtschaftlichen Nettoeffekt von 347,6 Millionen Euro erzeugen. Internationale Unterkunftssuchen für den 12. und 13. August sind in Soria um 522 Prozent gestiegen. Auch León und Palencia verzeichnen starke Zuwächse. Die DGT hat Straßenbeschränkungen angekündigt, um den Andrang zu steuern.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-09/eclipse-solar-espana-turismo-1tps_4403328/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "US-Zölle auf Quarzoberflächen bis 50 Prozent treffen Cosentino, Unternehmen bereitet Aktionsplan vor",
+      "body": "Neue US-Zölle von 25 bis 50 Prozent auf künstliche Quarzoberflächen gelten ab dem 15. August. Sie treffen das in Almería ansässige Unternehmen Cosentino direkt. Der Konzern erzielt die Hälfte seines Umsatzes in Nordamerika. Die Maßnahme wurde vom US-Konkurrenten Cambria beantragt, dessen Chef ein Unterstützer von Trump ist. Kanada, Mexiko und mehrere andere Länder sind ausgenommen, die EU nicht.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevo-arancel-cuarzo-trump-golpea-cosentino-avisa-empleados-planes-actuacion_1_13434820.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Vom Stacheldraht zu Rückführungszentren: ein Jahrzehnt verschärfter EU-Migrationspolitik",
+      "body": "Gut zehn Jahre nachdem die Europäische Kommission Spanien aufgefordert hat, Alternativen zum Stacheldraht an den Zäunen von Ceuta und Melilla zu finden, debattiert die EU nun Rückführungszentren in Drittstaaten. Die Kommission öffnet die Tür zu einer Verstärkung der Außengrenzen mit mehr physischen, technologischen und personellen Ressourcen. Das ist ein scharfer Wechsel gegenüber früheren Forderungen nach Verhältnismäßigkeit und Grundrechten.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-concertinas-centros-retorno-europa-endurecido-politica-migratoria-ultima-decada-20260809103139.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Waldbrand in Niebla, Huelva, verbrennt 8.000 Hektar, über 600 Einsatzkräfte im Einsatz",
+      "body": "Das Feuer ist seit Donnerstag aktiv und hat inzwischen 605 Einsatzkräfte im Einsatz, laut dem Leiter von Infoca, Antonio Sanz. Die betroffene Fläche umfasst 8.000 Hektar. Die Behörden warnen, dass die Lage unberechenbar bleibt.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/andalucia/huelva-00354/noticia-dispositivo-incendio-niebla-huelva-supera-600-efectivos-cualquier-escenario-imprevisible-20260809232601.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "EU-Verpackungsregeln führen neue Etiketten ein, Hotelkosmetik wird ab 2030 verboten",
+      "body": "Eine EU-weite Verpackungsverordnung tritt am 12. August in Kraft. Zunächst werden bis zu 24 neue Kennzeichnungskombinationen pro Verpackung eingeführt. Ab 2030 dürfen Supermärkte Obst und Gemüse nicht mehr in Plastik verpacken. Einzeldosenverpackungen, leichte Tragetaschen und Hotelkosmetik werden verboten. Behälter erhalten nächstes Jahr außerdem einheitliche Etiketten, damit Verbraucher die Materialien besser trennen können.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ue-pone-marcha-esta-semana-revolucion-envase-que-vetara-bolsas-monodosis-cortesias-hotel_7022923_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

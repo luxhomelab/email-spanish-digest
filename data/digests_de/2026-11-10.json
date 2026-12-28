@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-10",
+  "lang": "de",
+  "headline": "Ein ruhiger Tag in Spanien. Fast.",
+  "subject": "Generalstreik am 11. November, Rentenregeln und Stimmrecht im Ausland",
+  "engagement": "Weißt du, wie viele Jahre du in die Rentenkasse eingezahlt hast? A) Ja B) Ungefähr C) Nein",
+  "items": [
+    {
+      "title": "Generalstreik am 11. November verschärft die Bahnstörungen",
+      "body": "Renfe-Lokführer streiken am 10. und 12. November wegen ungelöster Sicherheitszusagen; ein größerer Bahnstreik ist für den 17. November angedroht. Der Generalstreik am 11. November betrifft auch Flüge und öffentliche Dienste. Mindestdienste sehen 75 Prozent der Cercanías-Züge in der Hauptverkehrszeit, 50 Prozent außerhalb davon und 73 Prozent der Hochgeschwindigkeits- und Fernzüge vor.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-09/estos-son-los-servicios-minimos-de-transporte-y-otras-areas-para-la-huelga-general-del-11-de-noviembre.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/10/tren-afronta-cuatro-dias-huelga-ocho-jornadas-conflicto-seguridad-resolver-2067140.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Gericht belässt Kindern von Eingebürgerten das Wahlrecht",
+      "body": "Der Oberste Gerichtshof hat Anträge abgelehnt, das Wahlrecht für 189.678 Kinder von Empfängern der Staatsbürgerschaft nach dem Ley de Nietos bei der Wahl am 29. November auszusetzen. Eine Änderung des Auslandsregisters würde die Stabilität der Wahl untergraben, so das Gericht. Die Aussetzung für 162.454 Empfänger bleibt bestehen; das Hauptverfahren ist noch anhängig.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-descarta-suspender-voto-hijos-nacionalizados-ley-nietos-20261109135924.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Kathedrale von Toledo richtet Trauerfeier für Opfer von Urda aus",
+      "body": "König Felipe VI. und Königin Letizia nehmen am 10. November um 19:00 Uhr an einer Trauermesse für die 69 Opfer des Zugunglücks bei Urda in der Kathedrale von Toledo teil. Der Feier ging am 31. Oktober eine Trauerfeier in Urda voraus. In der Kathedrale stehen 69 Kerzen für die Getöteten.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/castilla-lamancha/noticia-reyes-asisten-martes-funeral-catedral-toledo-estara-presidido-cristo-urda-20261109190138.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Rente mit 65 erfordert ab Januar längere Beitragszeiten",
+      "body": "Nach der Rentenreform von 2013 erfordert die Rente mit 65 ab 1. Januar 2027 38 Jahre und 6 Monate Beitragszeit; sonst liegt das Rentenalter bei 67. 2026 liegen die Schwellen bei 38 Jahren und 3 Monaten oder einem Alter von 66 Jahren und 10 Monaten. Dieser letzte Schritt reagiert auf eine höhere Lebenserwartung und eine alternde Bevölkerung.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/10/adios-jubilarse-los-66-anos-desde-1-enero-2027-cambia-edad-jubilacion-espana-2063834.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Kanaren suchen zusätzliche Unterstützung bei der Aufnahme von Migranten",
+      "body": "Der Präsident der Kanaren, Fernando Clavijo, fordert die Zustimmung der Zentralregierung für einen Notfallplan zur Migration, nachdem im November mehr als 7.000 irreguläre Ankünfte registriert wurden. Der Plan würde Rettung, Aufnahme und Verlegungen ausbauen. Die Inseln betreuen 2.950 unbegleitete Minderjährige bei 737 Plätzen; alle Parlamentsfraktionen außer Vox unterstützen den Plan.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261110/11680263/canarias-exige-plan-contingencia-repunte-migratorio-cesa.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sánchez plant weitere Kabinettssitzung vor der Wahl",
+      "body": "Ministerpräsident Pedro Sánchez hat mindestens eine außerordentliche Kabinettssitzung vor der Wahl am 29. November angekündigt. Dort sollen ausstehende soziale Maßnahmen behandelt werden; Details nannte er nicht. Er bekräftigte außerdem seine Absicht, eine Begnadigung für den früheren Generalstaatsanwalt Álvaro García Ortiz zu genehmigen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-avanza-habra-consejos-ministros-extraordinarios-aprobar-medidas-sociales-antes-generales-20261110001609.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Erster Lyme-Impfstoff wird in Europa geprüft",
+      "body": "Die Europäische Arzneimittelagentur prüft den Lyme-Impfstoff von Pfizer und Valneva, der in Studien eine Wirksamkeit von über 70 Prozent zeigte. Die Zulassung steht noch aus, und die Ergebnisse warten auf eine Veröffentlichung in einer von Fachkollegen begutachteten Zeitschrift. Der Impfstoff könnte Menschen schützen, die sich bei Outdoor-Aktivitäten Zecken aussetzen, besonders im Norden Spaniens.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/salud-y-bienestar/2026-11-10/revolucion-frente-a-la-enfermedad-de-lyme-una-vacuna-mata-las-bacterias-en-el-estomago-de-las-garrapatas.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Steuerlast erreicht 38,1 Prozent des BIP in Spanien",
+      "body": "Spaniens Steuern und Sozialbeiträge erreichten 2025 laut Eurostat 38,1 Prozent des BIP, ein Plus von 0,9 Punkten. Die Einnahmen wuchsen schneller als die Wirtschaft, während der starke Arbeitsmarkt die Sozialbeiträge erhöhte. Die Belastung blieb unter den 40,7 Prozent der EU und den 41,2 Prozent der Eurozone; einige Daten sind vorläufig.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-10/espana-registra-una-de-las-mayores-subidas-de-la-presion-fiscal-en-la-ue-pero-sigue-por-debajo-de-la-media.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Elektroauto-Prämien könnten im November auslaufen",
+      "body": "Spaniens Auto+-Förderung gilt bis 31. Dezember, doch Branchenkreise erwarten, dass die Mittel rund um die Wahl am 29. November aufgebraucht sind. Anträge von Privatpersonen erreichten 305,6 Millionen Euro bei einem Budget von 350 Millionen Euro. Die Förderung für 2027 ist noch offen, was künftige Käufer verunsichert.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-11-10/las-ayudas-al-coche-electrico-se-agotan-en-medio-de-la-incertidumbre-electoral-queda-dinero-para-menos-de-14000-solicitudes.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "CaixaBank erwartet langsameres Wachstum und sinkende Inflation",
+      "body": "CaixaBank Research prognostiziert für Spanien 2027 ein Wachstum von 2 Prozent, nach 2,6 Prozent 2026, aber über den 1,4 Prozent der Eurozone. Die Inflation soll von 3,4 Prozent Ende 2026 auf 2,5 Prozent 2027 sinken. Das Bevölkerungswachstum stützt den Aufschwung, während schwache Produktivität und Wohnungsmangel Sorgen bereiten.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-09/caixabank-preve-que-el-pib-espanol-crezca-un-2-en-2027-por-encima-de-la-zona-euro.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP schlägt Senkung der Stromsteuern und einen Sozialtarif vor",
+      "body": "Das Wahlprogramm der Partido Popular unter Alberto Núñez Feijóo sieht vor, die Stromerzeugungssteuer von 7 Prozent abzuschaffen und die Steuern auf den Stromverbrauch zu senken. Ein einheitlicher Sozialtarif würde Strom- und Heizkostenzuschüsse ersetzen und auch Verträge im freien Markt umfassen. Die Zusagen hängen davon ab, ob die PP die Wahl am 29. November gewinnt.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261110/11680282/feijoo-rebajara-impuestos-luz-creara-tarifa-social-unica.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

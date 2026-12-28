@@ -31,6 +31,13 @@ export const MESSAGES = {
     network: 'Ошибка сети: проверьте соединение и попробуйте ещё раз.',
     busy: 'Подписываем…',
   },
+  de: {
+    fallback: 'Da ist etwas schiefgegangen. Versuch es bitte noch einmal.',
+    captchaFailed: 'Das Captcha konnte nicht geprüft werden. Versuch es bitte noch einmal.',
+    captchaMissing: 'Bitte löse zuerst das Captcha.',
+    network: 'Netzwerkfehler: Prüf deine Verbindung und versuch es noch einmal.',
+    busy: 'Wird angemeldet …',
+  },
 }
 
 export function messagesFor(lang) {

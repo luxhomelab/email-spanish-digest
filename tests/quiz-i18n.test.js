@@ -24,10 +24,12 @@ describe('quizStrings', () => {
     }
   })
 
-  it('Russian strings carry the same placeholders', () => {
+  it('every language carries the same placeholders', () => {
     const vars = s => (s.match(/\{\w+\}/g) || []).sort()
-    for (const [key, text] of Object.entries(QUIZ_STRINGS.ru)) {
-      if (text) assert.deepEqual(vars(text), vars(QUIZ_STRINGS.en[key]), key)
+    for (const [lang, strings] of Object.entries(QUIZ_STRINGS)) {
+      for (const [key, text] of Object.entries(strings)) {
+        if (text) assert.deepEqual(vars(text), vars(QUIZ_STRINGS.en[key]), `${lang} ${key}`)
+      }
     }
   })
 

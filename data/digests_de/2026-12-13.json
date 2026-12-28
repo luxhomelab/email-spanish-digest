@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-13",
+  "lang": "de",
+  "headline": "Ruhiger Tag in Spanien. Zumindest auf dem Papier.",
+  "subject": "Gewinne von Ferienwohnungen, PP-Migrationspläne und ausländische Käufer",
+  "engagement": "Ferienwohnungen bringen mehr als Langzeitvermietung. Zu viele in deiner Straße? A) Ja B) Nein C) Unsicher 👇",
+  "items": [
+    {
+      "title": "PP prüft juristischen Weg für Migrationsideen von Vox",
+      "body": "Die PP prüft, wie sich die Ideen von Vox zur „Remigration“ in eine neue EU-Rückführungsregel einpassen lassen. Optionen, die noch nicht beschlossen sind, umfassen mehr Ausweisungen von Ausländern, die Straftaten begehen, strengere Aufenthaltsregeln und Aufnahmezentren im Ausland. Die EU-Regel verbietet willkürliche Abschiebungen. PP-Chef Alberto Núñez Feijóo erwartet die Regierung innerhalb weniger Wochen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-avanza-gobierno-centroderecha-reformista-defienda-politica-europea-comun-fronteras-seguras-20261212125001.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ferienwohnungen bringen immer noch mehr als langfristige Vermietungen",
+      "body": "In allen untersuchten Städten außer Madrid bringt die Kurzzeitvermietung mehr als die Langzeitmiete, obwohl die Inserate im Jahresvergleich um 9,1 Prozent auf 78.100 gesunken sind. Eine Ferienwohnung bringt im Schnitt 28.560 Euro brutto im Jahr, gegenüber 19.116 Euro für eine 100 m² große Wohnung mit langfristigem Mietvertrag. Kurzzeitvermietungen unterliegen seit dem 1. Dezember einer Mehrwertsteuer von 10 Prozent.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Käufe von Immobilien durch Nichtresidenten um 18 Prozent gesunken",
+      "body": "Immobilienkäufe durch Nichtresidenten sanken im ersten Halbjahr um 18 Prozent, mehr als doppelt so stark wie der Rückgang der Käufe insgesamt von 7,7 Prozent. Nur 22.940 Käufe durch Nichtresidenten wurden registriert, der niedrigste Stand seit der Pandemie. Heraldo führt das auf beispiellose Preissteigerungen und immer teurere Kredite zurück.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/vivienda-extranjeros-tambien-pisan-freno-compra-vivienda-espana-boom-precios-2076690.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spanien verzichtet auf 62 Milliarden Euro an EU-Krediten",
+      "body": "Spanien hat 62 Milliarden Euro an EU-Aufbaukrediten aufgegeben, während die Mittel von Next Generation EU auslaufen. Die Mittel haben Investitionen und Wachstum mit Rekordausgaben angekurbelt. Sie brachten aber auch Verzögerungen, Planänderungen, verfehlte Ziele und Probleme, das Geld tatsächlich einzusetzen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/economia-mana-europeo-llega-fin-espana-renuncia-62-000-millones-prestamos-pierde-825-millones-por-incumplimientos-2076681.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spaniens Wirtschaft wird nach fünf starken Jahren langsamer",
+      "body": "Spaniens Wirtschaft wird in den kommenden Jahren weiter wachsen, aber langsamer als jetzt. Sie ist seit fünf Jahren in Folge schneller gewachsen als der EU-Durchschnitt, während große Volkswirtschaften wie Deutschland schlechter abschnitten. Offen ist, ob dieser Vorsprung eine dauerhafte Verbesserung widerspiegelt oder auf vorübergehende Faktoren zurückgeht, die nachlassen könnten.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/economia-pierde-impulso-hasta-cuando-podra-seguir-creciendo-por-encima-europa-2076692.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Studie: Menschen sind gesund genug zum längeren Arbeiten, aber nicht alle",
+      "body": "Ein 30 Jahre umfassendes Forschungsprojekt, das Fedea veröffentlicht hat, zeigt: Im Schnitt sind Menschen in Spanien gesund genug, um länger zu arbeiten. Ärmere Menschen und solche mit harten Jobs stehen schlechter da, und die Forscher warnen, die Politik dürfe diese Kluft nicht vergrößern. Eine verwandte Studie verbindet späteres Rentenalter mit einem höheren Sterberisiko zwischen 60 und 69.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/trabajar-anos-estudio-concluye-hay-salud-diferencias-renta-oficios_1_13729419.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Spanien führt zum dritten Mal die Rangliste für digitale Nomaden an",
+      "body": "Spanien belegt im Global Digital Nomad Report 2026 zum dritten Mal in Folge Platz eins, mit 85,36 Punkten, vor Neuseeland und Uruguay. Genehmigungen nach dem Unternehmergesetz überschritten 2026 die Marke von 200.000, darunter rund 36.800 digitale Nomaden und 31.270 Angehörige. Die Besteuerung ist Spaniens schwächster Bereich, dort liegt es auf Platz 22.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/dinero/20261213/11706280/nomadas-digitales-eligen-espana.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Betriebsrenten bleiben eine Aufgabe der nächsten Regierung",
+      "body": "Betriebsrenten sind in Spanien weiterhin selten. Die Branchenverbände Inverco und BME wollen, dass Beschäftigte automatisch eingeschrieben werden, mit der Möglichkeit auszutreten. Inverco fordert außerdem die Steuervergünstigung für private Pläne zurück, die von 8.000 auf 1.500 Euro im Jahr gesenkt wurde. Beschlossen ist noch nichts. Das Programm der PP verspricht eine gleiche steuerliche Behandlung aller Sparformen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/impulsar-ahorro-colectivo-para-jubilacion-uno-los-retos-pendientes-nuevo-gobierno_7072588_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ausländerbehörde in Saragossa öffnet jetzt auch samstags",
+      "body": "Die Ausländerbehörde der Nationalpolizei in Saragossa hat jetzt sechs Tage pro Woche geöffnet, mit zusätzlichem Personal, um die Anträge aus der außerordentlichen Regularisierung zu bearbeiten, einem Sonderverfahren zur Legalisierung des Aufenthalts. Die Antragsfrist endete am 30. Juni, doch seit Oktober stehen jeden Tag Dutzende Migranten vor der Tür an.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/12/13/filas-migrantes-las-puertas-extranjeria-zaragoza-para-completar-su-regularizacion-2076730.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Patientendaten von HM Hospitales im Internet veröffentlicht",
+      "body": "Die Klinikgruppe HM Hospitales teilt mit, dass Namen, Ausweisnummern, Behandlungsdaten, Telefonnummern, E-Mail-Adressen und Anschriften von Patienten abgegriffen und im Internet veröffentlicht wurden. Sie hat dies am 4. Dezember bemerkt und die Datenschutzbehörde sowie die Polizei informiert. Patienten sollten keine Passwörter, Codes oder Bankdaten weitergeben und nicht zahlen, falls sie bedroht werden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/hm-hospitales-comunica-sus-pacientes-una-filtracion-sus-datos-personales-salud-pide-extremar-precauciones_7072657_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

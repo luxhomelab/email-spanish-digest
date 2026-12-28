@@ -1,0 +1,182 @@
+{
+ "ratings": {
+  "A": {
+   "label": "Realistisch",
+   "short": "Realistisch",
+   "desc": "Verträgt sich mit der Verfassung und dem EU-Recht. Ein gewöhnliches Gesetz, ein Beschluss der Regierung oder ein bezahlbarer Betrag genügt."
+  },
+  "B": {
+   "label": "Realistisch, aber schwieriger",
+   "short": "Schwieriger",
+   "desc": "Machbar, braucht aber mehr: ein Organgesetz (176 Stimmen), die Zustimmung der Regionen, viel Geld oder mehrere Jahre."
+  },
+  "C": {
+   "label": "Unwahrscheinlich",
+   "short": "Unwahrscheinlich",
+   "desc": "Große Hindernisse: die Gerichte, das EU-Recht, die Zuständigkeiten der Regionen, Kosten, die der Haushalt nicht hergibt, oder keine Mehrheit im Parlament."
+  },
+  "D": {
+   "label": "Nach heutigem Stand nicht möglich",
+   "short": "Nicht möglich",
+   "desc": "Verstößt gegen die Verfassung oder das EU-Recht oder braucht eine Verfassungsänderung, und die nötige Mehrheit von drei Fünfteln oder zwei Dritteln ist dafür nicht zu bekommen."
+  },
+  "V": {
+   "label": "Vage",
+   "short": "Vage",
+   "desc": "Ohne Zahlen, Termine oder Plan. Ob es umgesetzt wurde, kann also niemand nachprüfen."
+  }
+ },
+ "chances": {
+  "y": "Ja",
+  "p": "Teilweise",
+  "n": "Nein"
+ },
+ "needs": {
+  "law": "gewöhnliches Gesetz",
+  "lo": "Organgesetz (176 Stimmen)",
+  "const": "Verfassungsänderung",
+  "decree": "Beschluss der Regierung",
+  "budget": "Geld",
+  "ccaa": "die Regionen",
+  "eu": "EU-Recht",
+  "courts": "Risiko vor Gericht",
+  "social": "Gewerkschaften und Arbeitgeber",
+  "intl": "andere Länder",
+  "time": "viele Jahre"
+ },
+ "topics": {
+  "housing": "Wohnen und Miete",
+  "taxes": "Steuern",
+  "pensions": "Renten",
+  "labour": "Arbeit und Löhne",
+  "immigration": "Einwanderung",
+  "health": "Gesundheit",
+  "territorial": "Regionen und Katalonien",
+  "energy": "Energie",
+  "defence": "Verteidigung"
+ },
+ "approaches": {
+  "housing": [
+   "Mehr Wohnungen und öffentlicher Wohnungsbau",
+   "Hilfe beim Kauf",
+   "Mietregeln: Mietendeckel, Verlängerung, Abschaffung des Gesetzes",
+   "Steuervorteile für Vermieter statt Mietendeckel",
+   "Ferienwohnungen und befristete Vermietung",
+   "Steuern oder Grenzen für Großeigentümer und Investoren",
+   "Begrenzen, wer Wohnungen kaufen oder bekommen darf",
+   "Hausbesetzungen"
+  ],
+  "taxes": [
+   "Einkommensteuer: Senkungen, Stufen nach Inflation und höhere Spitzensätze",
+   "Das Beckham-Gesetz",
+   "Steuern auf Kapital, Vermögen und große Unternehmen",
+   "Mehrwertsteuer und Stromsteuer",
+   "Steuersysteme einzelner Regionen",
+   "Beiträge der Selbstständigen und Auslandsüberweisungen"
+  ],
+  "pensions": [
+   "Renten, die mit den Preisen steigen, und Mindestrenten",
+   "Rentenalter und früherer Renteneintritt",
+   "Finanzierung"
+  ],
+  "labour": [
+   "Kürzere Arbeitswoche",
+   "Mindestlohn",
+   "Beiträge der Selbstständigen",
+   "Arbeitsrecht und Behördengänge"
+  ],
+  "immigration": [
+   "Regularisierung und *Arraigo*",
+   "Grenzen und Rückführungen",
+   "Hilfe für Neuankömmlinge und wer sie leistet",
+   "Integration und Staatsangehörigkeit"
+  ],
+  "health": [
+   "Personal und Geld",
+   "Wer versorgt wird und wie"
+  ],
+  "territorial": [
+   "Geld und Schulden der Regionen",
+   "Abstimmungen über die Unabhängigkeit und Anerkennung als Nation",
+   "Amnestie"
+  ],
+  "energy": [
+   "Atomkraft",
+   "Stromrechnung"
+  ]
+ },
+ "parties": {
+  "pp": {
+   "bloc": "Mitte-rechts",
+   "summary": "Für sich genommen ist fast jedes Versprechen realistisch, das Programm als Ganzes geht aber nicht auf. Es senkt Steuern und Abgaben: Einkommensteuer nach Inflation, 4 % Mehrwertsteuer, kein Sozialversicherungsbeitrag für neue Selbstständige und ein Ende der Steuer von 7 % auf die Stromerzeugung. Gleichzeitig verspricht es 4.500 zusätzliche Ärzte, 50 % staatliches Geld für die Pflege, 40 Mrd. € für Wasser und weniger Staatsschulden.",
+   "doable": "Für die meisten Maßnahmen genügt ein gewöhnliches Gesetz oder ein Beschluss der Regierung. Viele erweitern, was es schon gibt, etwa die ICO-Bürgschaft für das Eigenkapital.",
+   "limits": "Am schwächsten sind die Million Wohnungen (in Spanien werden derzeit rund 100.000 im Jahr fertig), ein Plan über 300 Mrd. € für Straßen, Bahn und andere Infrastruktur und die Abschaffung der Amnestie. Wo die Amnestie schon angewandt wurde, lässt sie sich nicht zurücknehmen (Art. 9.3 der Verfassung)."
+  },
+  "psoe": {
+   "bloc": "Mitte-links",
+   "summary": "Viele Versprechen führen Maßnahmen weiter, die es schon gibt, deshalb sind die Bewertungen gut. Was die PSOE der ERC und Junts in Sachen Katalonien antworten würde, steht nicht im Programm.",
+   "doable": "Beispiele sind der Mindestlohn bei 60 % des Durchschnittslohns, Sozialversicherungsbeiträge für Selbstständige nach tatsächlichem Einkommen und die staatliche Wohnungsgesellschaft CASA 47.",
+   "limits": "Änderungen der Verfassung (zu Wohnen, Renten, Senat und *aforamientos*, den besonderen Gerichtsregeln für Politiker) sind ohne die PP nicht möglich. Die 37,5-Stunden-Woche ist im Kongress schon einmal gescheitert. Der Erlass von 83 Mrd. € Schulden der Regionen braucht ein Organgesetz, und die 176 Stimmen sind nicht sicher. Für „1 % des BIP für Wohnen“ und 21 Mrd. € mehr für die Regionen nennt das Programm keine Geldquelle."
+  },
+  "vox": {
+   "bloc": "Rechts",
+   "summary": "Im Mittelpunkt des Programms steht die „nationale Priorität“ (*prioridad nacional*): spanische Staatsangehörige zuerst bei Wohnungen, Mindestsicherung, Schulen und Sozialleistungen. Dazu kommen eine Steuer auf Geldüberweisungen ins Ausland, „Remigration“, der Ausstieg aus den EU-Klimaregeln und Gibraltar. Fast ein Viertel der Versprechen enthält keine Zahlen.",
+   "doable": "Realistisch sind Versprechen, für die ein gewöhnliches Gesetz oder ein Organgesetz und eine Mehrheit genügen: Richter wählen den Generalrat der Justiz (CGPJ), Wohnungsgesetz und Gesetz zur demokratischen Erinnerung werden abgeschafft, das Strafgesetzbuch wird geändert.",
+   "limits": "Die meisten Hauptversprechen verstoßen gegen Art. 14 der Verfassung und das EU-Recht. An Gibraltar lässt sich ohne Zustimmung Großbritanniens nichts ändern."
+  },
+  "sumar": {
+   "bloc": "Links (Bündnis Frente Amplio)",
+   "summary": "Eines der teuersten Programme. Es verspricht 1 % des BIP für Wohnen, 2,3 % des BIP für die Regionen, 3,5 % für das Klima, 7 % für Bildung, 8 % für Gesundheit und 200 € pro Kind. Nach unserer Schätzung sind das über 100 Mrd. € im Jahr und damit mehr, als die neuen Steuern einbringen würden.",
+   "doable": "Steueränderungen per gewöhnlichem Gesetz, etwa eine Mindeststeuer von 20 % für Unternehmen und eine breitere Vermögensteuer. Außerdem praktische Schritte für Migranten wie die einfachere Anmeldung bei der Gemeinde und ein Basiskonto.",
+   "limits": "Großeigentümern Wohnungen zu entziehen und Käufe zu verbieten, wenn man nicht selbst einzieht, verstößt gegen Art. 33 der Verfassung und das EU-Recht. Der Rückkauf der Stromnetze ist rechtlich nicht verboten, würde nach unserer Schätzung aber zweistellige Milliardenbeträge kosten, deshalb bewerten wir ihn als unwahrscheinlich."
+  },
+  "podemos": {
+   "bloc": "Links",
+   "summary": "14 Versprechen haben ein D bekommen, so viele wie bei Vox und mehr als bei jeder anderen Partei: 40 % niedrigere Mieten, ein Kaufverbot für Wohnungen, in denen man nicht selbst wohnt, eine Republik, das Ende der Immunität des Königs und Neutralität. NATO-Austritt, Grundeinkommen für alle, Rente mit 63 und die 30-Stunden-Woche scheitern am Geld und an fehlenden Stimmen (C), nicht am Recht.",
+   "doable": "Konkrete Maßnahmen: befristete Vermietung unter das normale Mietrecht stellen, das Beckham-Gesetz abschaffen, weniger Mehrwertsteuer auf Dienstleistungen und bezahlte Praktika.",
+   "limits": "Die wichtigsten Versprechen zum Wohnen verstoßen gegen das Eigentumsrecht (Art. 33) und den freien Kapitalverkehr der EU."
+  },
+  "erc": {
+   "bloc": "Links, für die Unabhängigkeit Kataloniens",
+   "summary": "Am realistischsten sind die Versprechen, die die ERC im Kongress aushandeln könnte: der Erlass der *FLA*-Schulden, die Rodalies-Nahverkehrszüge und das „Knebelgesetz“ (*ley mordaza*).",
+   "doable": "Was sich im Kongress aushandeln lässt: Schuldenerlass, Übergabe der Nahverkehrszüge an Katalonien und Steueränderungen bei Kapitaleinkünften und Ferienvermietung.",
+   "limits": "Ein Unabhängigkeitsreferendum verstößt gegen die Verfassung. Eine Finanzierung nach baskischem Vorbild, ein katalanischer Mindestlohn und die Übertragung von Einwanderung und Mietrecht an Katalonien stoßen auf Art. 149 der Verfassung und Urteile des Verfassungsgerichts."
+  },
+  "junts": {
+   "bloc": "Mitte-rechts, für die Unabhängigkeit Kataloniens",
+   "summary": "In der Wirtschaft steht Junts Mitte-rechts: kein Mietendeckel, mehr Steuerabzüge und Steuervorteile. Die Hauptversprechen betreffen aber die Zuständigkeiten Kataloniens: ein eigenes Steuerabkommen, eine eigene Sozialversicherung, die Kontrolle der Schengen-Grenze und das Oberste Gericht Kataloniens als letzte Instanz.",
+   "doable": "Steuersenkungen und Anreize für Vermieter, per gewöhnlichem Gesetz.",
+   "limits": "Die Pläne für Kataloniens Zuständigkeiten lässt die Verfassung größtenteils nicht zu (Urteil des Verfassungsgerichts von 2010 zum Statut)."
+  },
+  "bildu": {
+   "bloc": "Links, für die Unabhängigkeit des Baskenlands",
+   "summary": "Das Programm mischt realistische soziale Maßnahmen, etwa stabile Mieten und ein Vorgehen gegen Ferienwohnungen, mit weitergehenden Versprechen: Anerkennung von Nationen, ein Recht auf Entscheidung über die Unabhängigkeit, NATO-Austritt und ein Ende der EU-Haushaltsregeln.",
+   "doable": "Mietregeln per gewöhnlichem Gesetz, etwa die automatische Verlängerung von Verträgen und Grenzen für jährliche Erhöhungen.",
+   "limits": "Nationen anzuerkennen und ein Recht auf Entscheidung über die Unabhängigkeit erfordern eine Verfassungsänderung. Für ein Ende der EU-Haushaltsregeln müssen die anderen EU-Länder zustimmen, und auch die Streichung von Art. 135 erfordert eine Verfassungsänderung. Für einen regionalen Mindestlohn müsste der Staat das Arbeitsrecht ändern (das Arbeitnehmerstatut)."
+  },
+  "pnv": {
+   "bloc": "Mitte, baskisch-nationalistisch",
+   "summary": "Viele Versprechen setzen das baskische Statut von Gernika und den *concierto* um, das baskische Steuerabkommen. Ein Teil dieser Arbeit läuft bereits in gemischten Kommissionen.",
+   "doable": "Kleine Steueränderungen im Rahmen der EU-Regeln, Rentenmaßnahmen und Zuständigkeiten, die über gemischte Kommissionen ans Baskenland gehen.",
+   "limits": "Die Anerkennung als „Nation“ und ein eigener baskischer Mindestlohn sind nicht realistisch."
+  },
+  "bng": {
+   "bloc": "Links, galicisch-nationalistisch",
+   "summary": "Ein kurzes Programm mit 10 Zusagen und wenigen Zahlen. Es mischt realistische soziale Maßnahmen mit der Anerkennung Galiciens als Nation, dem NATO-Austritt und einem regionalen Mindestlohn.",
+   "doable": "Schutz für Mieter und Grenzen für touristische und kurzfristige Vermietung.",
+   "limits": "Die Anerkennung als Nation und ein Recht auf Entscheidung über die Unabhängigkeit erfordern eine Verfassungsänderung. Den Versprechen zu Rente und Arbeitswoche fehlen Geld oder Stimmen."
+  },
+  "cc": {
+   "bloc": "Mitte, kanarisch-nationalistisch",
+   "summary": "Fast alle Versprechen drehen sich um Geld und um die Umsetzung des Autonomiestatuts der Kanaren und ihres besonderen Steuersystems (*REF*). Für die meisten bräuchte es eine Vereinbarung im Kongress, und dort haben PP und Vox inzwischen auch ohne die CC eine Mehrheit.",
+   "doable": "Steuervorteile für die Inseln, der Reiserabatt von 75 % für Residenten und Regeln für die Ferienvermietung. Das meiste davon erweitert, was es schon gibt.",
+   "limits": "Ein Punkt ist umstritten: Wohnungskäufe durch Ausländer zu begrenzen. Bei EU-Bürgern lässt das EU-Recht das nicht zu."
+  },
+  "adelante": {
+   "bloc": "Links, Andalusien",
+   "summary": "Ein Programm mit 29 Hauptmaßnahmen und 719 Vorschlägen, inhaltlich nah an Podemos und Sumar, dazu kommen andalusische Forderungen: eine Finanzierung der Regionen ohne *ordinalidad*, die „historische Schuld“, staatliche Investitionen nach Einwohnerzahl und die Übergabe der Cercanías-Nahverkehrszüge an Andalusien. Bei der Hälfte der Versprechen fehlen Geld und Stimmen (C): 32-Stunden-Woche, Rente mit 64, 1,5 % des BIP im Jahr für Wohnen, 8 % des BIP für Gesundheit, ein Grundeinkommen und der Rückkauf der Stromnetze. Neun haben ein D.",
+   "doable": "Konkrete Maßnahmen: alle SAREB-Wohnungen in die öffentliche Vermietung, 21 % Mehrwertsteuer auf Ferienvermietung, Beiträge für Selbstständige nach tatsächlichem Einkommen, eine unabhängige Sicherheitsprüfung der Hochgeschwindigkeitszüge und ein einheitliches Ticket für alle Verkehrsmittel.",
+   "limits": "Ein D haben unter anderem Wohnen als Grundrecht, Abtreibung in der Verfassung, der Entzug von Wohnungen bei Banken und Fonds, ein Wohnungskaufverbot für Unternehmen, die Weigerung, „illegitime“ Schulden zu bezahlen, das Ende der Liberalisierung der Bahn, die alleinige Zuständigkeit für den Guadalquivir (dieselbe Regel kippte das Verfassungsgericht 2011), die Direktwahl des Generalrats der Justiz (CGPJ) und eine Konföderation. Viele Forderungen an den Staat, etwa eine andalusische Polizei, die Cercanías und eine Tourismusabgabe, müsste die andalusische Regierung beantragen, und die stellt die PP."
+  }
+ }
+}

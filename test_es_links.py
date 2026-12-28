@@ -236,13 +236,14 @@ CHROME_RE = re.compile(r"<header\b.*?</header>|<footer\b.*?</footer>|<script\b.*
 LINK_KIND_RE = re.compile(r"""<a\b[^>]*\shref="(?:https://spanified\.com)?(/[^"#?]*)""", re.I)
 
 
-def link_profile(f):
-    """Block counts plus body links by section (language prefix dropped)."""
+def link_profile(f, skip=()):
+    """Block counts plus body links by section (language prefix dropped).
+    Links to the paths in skip are not counted."""
     text = f.read_text(encoding="utf-8")
     prof = Counter({k: text.count(v) for k, v in BLOCKS.items()})
     for path in LINK_KIND_RE.findall(CHROME_RE.sub("", text)):
         path = re.sub(rf"^/(?:{'|'.join(build.TWIN_LANGS)})(?=/|$)", "", path) or "/"
-        if not ASSET_RE.search(path) and not path.startswith(("/static/", "/og/")):
+        if path not in skip and not ASSET_RE.search(path) and not path.startswith(("/static/", "/og/")):
             prof["links to /" + (path.split("/")[1] or "")] += 1
     return prof
 
@@ -264,11 +265,16 @@ SKIP = {"links to /podcast"}
 
 @by_lang
 def test_linking_parity_sample(dist, lang):
+    # The translation of an edition comes after the English one, so until then a
+    # category page has fewer stories. That is not a missing link.
+    untranslated = {f"/archive/{f.stem}" for f in (dist / "archive").glob("20*.html")
+                    if not (dist / lang / "archive" / f.name).is_file()}
     bad = []
     for rel in SAMPLE:
         en, es = dist / f"{rel}.html", dist / lang / f"{rel}.html"
         assert en.is_file() and es.is_file(), rel
-        a, b = link_profile(en), link_profile(es)
+        a = link_profile(en, untranslated if rel.startswith("category/") else ())
+        b = link_profile(es)
         digest = rel.startswith("archive/20")
         for k in sorted(set(a) | set(b)):
             if k in SKIP:
@@ -307,8 +313,8 @@ FOOTER_SOC_RE = re.compile(r"""<a class="soc"[^>]*\shref="([^"]+)\"""")
 
 def test_spanish_header_and_socials(dist):
     """Spanish pages carry the full header nav (every item an /es/ link, no
-    English-only search) and the Spanish edition's own social accounts,
-    without Facebook; English pages keep the English accounts."""
+    English-only search) and the Spanish edition's own social accounts;
+    English pages keep the English accounts."""
     en_page = (dist / "archive" / "index.html").read_text(encoding="utf-8")
     en_nav = HREF_RE.findall(SITE_NAV_RE.search(en_page).group(0))
     for f in [dist / "es" / "index.html", dist / "es" / "archive" / "index.html",
@@ -318,7 +324,8 @@ def test_spanish_header_and_socials(dist):
         assert all(in_lang(h, "es") for h in nav), (f, nav)
         assert len(nav) == len(en_nav) - 1, (f, nav)  # all but /search
         assert FOOTER_SOC_RE.findall(text) == [
-            "https://www.threads.com/@spaindailyes", "https://www.reddit.com/r/EspanaAlDia/"], f
+            "https://www.threads.com/@spaindailyes", "https://www.reddit.com/r/EspanaAlDia/",
+            "https://www.facebook.com/spaindailyes"], f
     assert FOOTER_SOC_RE.findall(en_page) == [
         "https://www.threads.com/@spaindaily", "https://www.reddit.com/r/SpainDaily/",
         "https://www.facebook.com/spanified"]

@@ -72,6 +72,27 @@ export const QUIZ_STRINGS = {
     pageShare: '{title} | Spanified',
     defaultShare: 'Тест «Правда или ИИ?»: отличаю настоящие новости Испании от выдумок ИИ — Spanified',
   },
+  de: {
+    realLabel: 'Echt: ist passiert',
+    fakeLabel: 'Fake: von der KI',
+    lastTime: 'Letztes Mal: <strong>{score}/{total}</strong>, {title}',
+    playAgain: 'Noch mal spielen',
+    hint: 'Entscheide dich. Auflösung und Quelle stehen dann hier.',
+    stampReal: 'Echt',
+    stampFake: 'Fake',
+    right: 'Richtig.',
+    wrongReal: 'Leider nein. Das ist echt.',
+    wrongFake: 'Leider nein. Das ist ein Fake.',
+    source: 'Quelle: ',
+    invented: 'Von Spanified erfunden. Quelle: unsere Fantasie.',
+    next: 'Nächste Frage',
+    seeResult: 'Mein Ergebnis',
+    step: 'Frage {n} von {total}',
+    scoreLine: 'Dein Ergebnis: {score} von {total}',
+    copied: 'Kopiert!',
+    pageShare: '{title} | Spanified',
+    defaultShare: 'Ich hab das Quiz „Echt oder KI?“ gemacht: echte Nachrichten aus Spanien von KI-Fakes unterscheiden | Spanified',
+  },
 }
 
 // Strings for a page language ("es", "es-ES", "en"...): unknown languages

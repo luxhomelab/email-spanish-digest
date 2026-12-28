@@ -1,0 +1,104 @@
+{
+  "date": "2026-05-10",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien — 10.05.2026",
+  "engagement": "Zimmer kosten in manchen Städten bis zu 1.900 Euro. Ist es mit einem typischen Gehalt in Spanien überhaupt noch möglich zu leben? Erzähl von deinen Erfahrungen.",
+  "items": [
+    {
+      "title": "Zimmermiete: ein Rechtsdschungel mit Zimmern für bis zu 1.900 Euro",
+      "body": "Vermieter nutzen eine Lücke aus, indem sie einzelne Zimmer vermieten und so das Wohnungsgesetz umgehen. Viele Mieter über 40 müssen sich eine Wohnung teilen, manche Zimmer kosten 1.900 Euro. Ein 60-jähriger Arbeiter mit zwei Jobs sagt: „Mit meinem Gehalt, wohin soll ich denn noch gehen?“",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/alquiler-habitaciones-jungla-legal-precariedad-40-adonde-sueldo_1_13203249.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Öl bleibt bei 100 Dollar, selbst wenn im Nahen Osten Frieden einkehrt",
+      "body": "Trotz diplomatischer Fortschritte kostet das Brent-Öl weiterhin 100 Dollar pro Barrel, 80 Prozent mehr als zu Jahresbeginn. Die IEA rechnet mit einer Nachfrage von 102,1 Millionen Barrel pro Tag, und die Knappheit hält an. Einige Analysten warnen, dass Krisenszenarien den Ölpreis über 200 Dollar treiben könnten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/paz-oriente-proximo-ya-no-garantizaria-un-petroleo-lejos-los-100-dolares_6968078_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Sánchez überrascht mit Strom-Steuer, nachdem er sie abgestritten hatte",
+      "body": "Die PSOE bestätigt, dass ihre neue Sondersteuer für alle Energieunternehmen gilt, nicht nur für Öl- und Gasfirmen, wie vor 20 Tagen auf der WindEurope gesagt. Der Schritt widerspricht der früheren Zusicherung von Ministerpräsident Sánchez und soll Kosten des Iran-Kriegs finanzieren.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/09/69ff1979e4d4d8334d8b45bf.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Neue digitale Zeiterfassung „wird Kleinstunternehmen zerstören“, warnt Cepyme",
+      "body": "Die Präsidentin des Verbands Cepyme, Ángela de Miguel, sagt, die strikte digitale Arbeitszeiterfassung sei eine Politik, die Kleinstunternehmen zerstöre, vor allem auf dem Land ohne Internet. Die Regierung will sie per Königlichem Dekret einführen und das Parlament umgehen.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-09/registro-jornada-microempresas-zonas-rurales-1svm_4352632/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Feijóo will Migrationsdaten freigeben und fordert Rücktritt des Ministers",
+      "body": "PP-Chef Feijóo nennt die Behauptung der Regierung, die Legalisierung von rund einer Million irregulärer Migranten sei geheim, „eine Verhöhnung“. Er verspricht, innerhalb einer Woche nach Amtsantritt alle Dokumente zu veröffentlichen, und fordert den Rücktritt von Innenminister Marlaska.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-promete-desclasificar-regularizacion-migrantes-si-gobierna-pide-dimision-marlaska-tras-muerte-agentes-huelva_6968382_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "WHO bestätigt 6 Hantavirus-Fälle auf Kreuzfahrtschiff: „Kein neues Corona“",
+      "body": "Die WHO meldet drei Tote und vier Krankenhauseinweisungen durch den Hantavirus-Ausbruch auf der MV Hondius. Der Andes-Stamm, der von Mensch zu Mensch übertragbar ist, wurde bestätigt. Experten sind an Bord, der WHO-Direktor ruft zur Ruhe auf.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/05/09/oms-eleva-seis-los-casos-confirmados-hantavirus-positivo-un-contagio-sospechoso-2018887.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spanien kündigt baldige Freilassung des Aktivisten Saif Abukeshek an",
+      "body": "Außenminister Albares sagt, die israelischen Behörden werden den spanischen Aktivisten innerhalb weniger Stunden freilassen. Abukeshek war bei einer Hilfsflottille für Gaza festgenommen worden. Israel will ihn über Ägypten abschieben, Spanien arbeitet an seiner schnellen Rückkehr.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-albares-anuncia-israel-liberara-activista-espanol-saif-abukeshek-proximas-horas-20260509125833.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Prozess gegen Ábalos, Koldo und Aldama endet, dem Ex-Minister droht Haft",
+      "body": "Der Prozess vor dem Obersten Gerichtshof gegen den Ex-Minister Ábalos und zwei weitere Angeklagte endete nach 14 Verhandlungstagen. Viele Zeugen schwiegen, weil gegen sie selbst Korruptionsvorwürfe bestehen. Das Urteil steht noch aus.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-juicio-abalos-koldo-aldama-visto-sentencia-exministro-preso-testigos-callados-mas-mascarillas-20260509091450.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-04",
+  "lang": "de",
+  "headline": "Spanien heute in unter einer Minute",
+  "subject": "Gespräche PP–Vox, Immobilienpreise und vorläufige Rentenerhöhung um 3,5 Prozent",
+  "engagement": "Die Banco de España sieht trotz steigender Preise keine Immobilienblase. Stimmst du zu? A) Ja B) Nein C) Unsicher 👇",
+  "items": [
+    {
+      "title": "PP und Vox beginnen schnelle, geheime Gespräche über die Regierungsbildung",
+      "body": "PP-Chef Alberto Núñez Feijóo und Vox-Chef Santiago Abascal haben sich am 2. Dezember auf geheime, schnelle Gespräche geeinigt, mit dem Ziel eines Abkommens im Dezember. Die PP braucht Vox für eine Mehrheit im Kongress, der ab 23. Dezember tagt. Senatspräsident Pedro Rollán erwartet Feijóos Amtseinsetzung zwischen 15. und 20. Januar 2027 und nennt den Zeitplan „ehrgeizig“.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-presidente-senado-espera-investidura-feijoo-sea-15-20-enero-timing-ambicioso-20261203191235.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Denkfabrik für Remigration schlägt Ausweisung auch in Spanien geborener Menschen vor",
+      "body": "El Diario berichtet, die Denkfabrik Institut für Remigration habe einen Plan für die nächste Regierung entworfen. Er schlägt ein Ministerium, leichtere Entzüge von Aufenthaltstiteln und Ausweisungen auch von in Spanien geborenen Menschen vor, denen eine „dauerhafte Identifikation mit der nationalen Gemeinschaft“ fehlt. 2025 sprach der Vox-Abgeordnete Rocío de Meer von acht Millionen Migranten, die ausgewiesen werden könnten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/plan-remigracion-vox-quiere-aplicar-gobierno-contempla-deportacion-espanoles-nacionalizados_1_13714278.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Arbeitgeber kritisieren Vox-Plan zur Abschaffung des Arraigo",
+      "body": "Der Arbeitgeberverband CEOE sagt, Spanien brauche ausländische Arbeitskräfte, und lehnt den Vox-Plan ab, den Arraigo abzuschaffen, einen Weg zur Aufenthaltsgenehmigung durch Niederlassung. CEOE-Präsident Antonio Garamendi forderte Vox am 3. Dezember auf, seinen „Populismus“ aufzugeben. Ende Juni waren 346.374 Menschen mit Arraigo bei der Sozialversicherung registriert. Die endgültige Politik hängt von den Gesprächen zwischen PP und Vox ab.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/12/03/6b11722a21efa0d4138b45c0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Banco de España sieht schnelle Preisanstiege, aber keine Immobilienblase",
+      "body": "Die Immobilienpreise sind in 38 Prozent der Gemeinden mit über 25.000 Einwohnern in zwei Jahren um mehr als 10 Prozent gestiegen, teilte die Banco de España am 3. Dezember mit. Sie führt das auf starke Nachfrage und zu wenig Neubau zurück, einschließlich zu wenig geförderten Wohnraums. Eine Blase sieht sie nicht und plant vorerst keine Begrenzung von Hypotheken, bereitet aber ein Weißbuch vor, falls Maßnahmen nötig werden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bde-alerta-incremento-generalizado-precio-vivienda_7069242_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Renten sollen vorläufig um 3,5 Prozent im Januar steigen",
+      "body": "Die beitragsbezogenen Renten sollen ab Januar 2027 vorläufig um 3,5 Prozent steigen; die endgültige Zahl liegt am 15. Dezember vor. Fast 9,6 Millionen Menschen würden profitieren. Eine monatliche Rente von 2.000 Euro stiege auf 2.070 Euro, gezahlt 14 Mal im Jahr. Die Erhöhung gilt für Renten, die bis 31. Dezember bewilligt sind, weshalb viele im Dezember in Rente gehen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/04/ignacio-solsona-abogado-laboralista-subida-aplica-pensiones-causadas-diciembre-muchos-prefieren-jubilarse-mes-2074337.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Anklagebehörde will Cerdán befragt sehen, bevor über Sánchez entschieden wird",
+      "body": "Die Antikorruptionsstaatsanwaltschaft hat Richter Santiago Pedraz gebeten, drei Beschuldigte im „Fall Leire Díez“ zu befragen: den früheren Organisationssekretär der PSOE Santos Cerdán, Leire Díez, ein ehemaliges PSOE-Mitglied, und den Geschäftsmann Javier Pérez Dolset. Das soll geschehen, bevor entschieden wird, ob gegen den geschäftsführenden Ministerpräsidenten Pedro Sánchez ermittelt wird.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-pide-juez-tome-declaracion-cerdan-leire-diez-perez-dolset-antes-decidir-sanchez-20261203134742.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Granada wird Europäische Kulturhauptstadt 2031",
+      "body": "Granada wird 2031 Europäische Kulturhauptstadt und setzte sich gegen die spanischen Finalisten Las Palmas de Gran Canaria und Oviedo durch. Ein Expertengremium gab das Ergebnis am 3. Dezember bekannt; Spanien teilt sich den Titel 2031 mit Malta. Das Rathaus von Granada (Marifrán Carazo) sagte, „der Duende ist aktiviert“, eine Anspielung auf den Dichter Federico García Lorca.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/andalucia/granada/granada-impone-sera-capital-cultura-europea-2031_1_13714089.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Finanzamt darf volle Guthaben pfänden, wenn sie aus Einkommen über dem Mindestlohn stammen",
+      "body": "Das Finanzamt darf das gesamte Kontoguthaben eines Schuldners pfänden, wenn das Geld nur aus Einkommen über dem Mindestlohn (SMI) stammt; so entschied das Steuergericht TEAC verbindlich. Bis zum Mindestlohn ist nichts pfändbar; darüber steigen die Sätze von 30 auf bis zu 90 Prozent. Der Mindestlohn soll am 1. Januar 2027 von 1.221 Euro auf 1.286 Euro brutto im Monat steigen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/04/hacienda-retirara-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "So funktionieren die neuen Regeln für den aufgeschobenen Renteneintritt",
+      "body": "Das Königliche Dekret 416/2026, veröffentlicht im Staatsanzeiger (BOE) am 28. Mai 2026, hat den aufgeschobenen Renteneintritt geändert. Wer nach dem gesetzlichen Alter weiterarbeitet, kann pro Jahr 4 Prozent mehr Rente, eine Einmalzahlung oder beides erhalten. Die gemischte Option verlangt jetzt mindestens zwei volle Jahre Aufschub; die Hälfte des Zeitraums wird als Zusatzrente gezahlt, die andere Hälfte als Einmalzahlung.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-03/alfonso-funcionario-retrasar-jubilacion-pago-porcentaje-adicional-pension-1qrt_4477474/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Banken dürfen ab 25. Januar keine ungewollten Kredite mehr vergeben",
+      "body": "Ab 25. Januar 2027 dürfen Banken Verbraucherkredite nur noch vergeben, wenn der Kunde sie ausdrücklich angefordert und akzeptiert hat, nach dem Königlichen Gesetzesdekret 44/2026. Sie dürfen auch keine unverlangten Karten verschicken oder Kartenlimits eigenständig erhöhen. Ein separater Gesetzentwurf, der noch nicht beschlossen ist, würde Zinssätze begrenzen und vorläufig einen effektiven Jahreszins (APR) von 22 Prozent festlegen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/03/gobierno-cambia-normas-bancos-solo-podran-conceder-prestamos-gastos-personales-si-cliente-pide-acepta-expresamente-2068540.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Weihnachtliche Frischwaren 8,6 Prozent teurer, so stark wie seit 2018 nicht",
+      "body": "Frische Weihnachtsprodukte kosteten im Schnitt 8,6 Prozent mehr als im Dezember 2025, der größte Anstieg seit 2018, so die Verbraucherorganisation OCU. Poularden verteuerten sich um 72 Prozent, Muscheln um 27 Prozent. Die OCU führt das auf teureren Treibstoff und Dünger sowie saisonale Nachfrage zurück. Sie fordert eine Senkung der Mehrwertsteuer auf Lebensmittel; PP und Vox schlagen beide vor, sie vorübergehend zu streichen, doch eine Senkung ist noch nicht in Kraft.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-los-alimentos-navidenos-sufre-su-mayor-subida-desde-2018-se-disparan-hasta-un-8-6-un-ano_7069085_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Regulierer schlägt 3,7 Prozent Senkung der Netzentgelte für 2027 vor",
+      "body": "Der Energieregulierer CNMC schlägt vor, überschüssige Mittel von 3,7735 Milliarden Euro bis 2031 zu verteilen, um die Netzentgelte stabil zu halten. Der Plan, nun in öffentlicher Konsultation, würde die durchschnittlichen Netzentgelte 2027 um 3,7 Prozent senken und für Haushalte im Tarif 2.0 TD um 2,7 Prozent. Würde das gesamte Geld schon 2027 verbraucht, käme 2028 ein Anstieg um rund 30 Prozent.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/04/cambios-factura-luz-debes-conocer-que-propone-cnmc-2027-2074417.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "EU einigt sich auf kleineren Solidaritätsfonds für Migranten 2027",
+      "body": "Die EU-Innenminister haben am 3. Dezember den Solidaritätsfonds Migration für 2027 vereinbart; die formelle Zustimmung steht bald aus. Nur fünf Länder boten an, 10.732 Migranten aufzunehmen, statt der ursprünglich geplanten 30.000. Die Entschädigungen belaufen sich auf 138,78 Millionen Euro, statt ursprünglich 600 Millionen Euro. EU-Migrationskommissar Magnus Brunner sagte, das Gleichgewicht „funktioniert gut“.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/12/03/los-27-pactan-reubicar-30-000-migrantes-espana-3-paises-compensar-hasta-600-millones-ayudas-2074421.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

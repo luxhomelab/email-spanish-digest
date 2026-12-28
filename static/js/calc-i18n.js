@@ -10,9 +10,9 @@
 const NBSP = String.fromCharCode(0xa0) // no-break space
 
 // Number format per language; one that is not listed uses its own code.
-const LOCALES = { en: 'en-US', es: 'es-ES', ru: 'ru-RU' }
+const LOCALES = { en: 'en-US', es: 'es-ES', ru: 'ru-RU', de: 'de-DE' }
 // Languages that put a (no-break) space before "%".
-const PERCENT_SPACE = ['es']
+const PERCENT_SPACE = ['es', 'de']
 
 /** Language code of the document: 'es' for <html lang="es-ES">; 'en' by default. */
 export function pageLang(doc = globalThis.document) {
@@ -42,7 +42,8 @@ export async function loadDict(lang, loader) {
  * the ones in PERCENT_SPACE (`pctGap`).
  *
  * A dictionary value may be an object of plural forms picked by vars.n, with
- * the category names of Intl.PluralRules: { one, few, many } in Russian.
+ * the category names of Intl.PluralRules: { one, few, many } in Russian,
+ * { one, other } in German.
  */
 export function createI18n(lang = 'en', dict = {}) {
   const en = lang === 'en'
@@ -55,7 +56,7 @@ export function createI18n(lang = 'en', dict = {}) {
 
   function t(key, vars) {
     let s = Object.prototype.hasOwnProperty.call(dict, key) ? dict[key] : ''
-    if (s && typeof s === 'object') s = s[plurals.select(Number(vars && vars.n))] || s.many
+    if (s && typeof s === 'object') s = s[plurals.select(Number(vars && vars.n))] || s.many || s.other
     if (!s) s = key
     if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m))
     return s

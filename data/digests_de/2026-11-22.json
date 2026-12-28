@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-22",
+  "lang": "de",
+  "headline": "Spanien heute, vor der Sobremesa (dem Plausch nach dem Essen)",
+  "subject": "Verlängerung der Bankensteuer, Rentenversprechen und das EZB-Rennen",
+  "engagement": "Wohin sollten die Wohnungsgelder zuerst fließen? A) Bau B) Mietentlastung C) Sanierung",
+  "items": [
+    {
+      "title": "Sánchez kündigt Verlängerung der Bankensteuer zur Wohnungsfinanzierung an",
+      "body": "Ministerpräsident Pedro Sánchez hat eine Verlängerung der Bankensteuer bis 2027 angekündigt. Der Ministerrat soll am Dienstag, 24. November, zustimmen. Die Einnahmen würden geförderten Wohnraum, Mietsteuerrückerstattungen und Sanierungen finanzieren. Die Steuer sollte Ende 2026 auslaufen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/sanchez-anuncia-prorroga-impuesto-banca-2027-politicas-vivienda_1_13682337.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Rentenversprechen im Wahlkampf reichen von Erhöhungen bis zum Rentenalter",
+      "body": "Vor der Wahl am 29. November schlagen PSOE und PP Rentenerhöhungen im Takt des CPI vor. Frente Amplio will das Rentenalter auf 65 zurücksetzen, bei harten Berufen auf 60. Podemos will die Mindestrenten auf den Mindestlohn (SMI) anheben. Vox knüpft die Nachhaltigkeit an eine produktivere Wirtschaft.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/elecciones-generales-2026-que-propone-cada-partido-sobre-subida-pensiones-edad-jubilacion-financiacion_7064074_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Spanischer Kandidat führt im Rennen um die EZB-Präsidentschaft",
+      "body": "Pablo Hernández de Cos, Präsident der Bank für Internationalen Zahlungsausgleich, gilt Berichten zufolge als Favorit für die Führung der Europäischen Zentralbank. Sein niederländischer Rivale Klaas Knot gilt Berichten zufolge als geschlagen. Eine formelle Entscheidung wird in der Woche ab 23. November erwartet. Hernández de Cos wäre der erste spanische Präsident der EZB.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-22/tenemos-el-mejor-candidato-asi-lanzo-espana-la-carrera-por-la-presidencia-del-bce.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Konsularische Stimmabgabe in Großbritannien bis 26. November",
+      "body": "Spanische Staatsbürger im Auslandswählerverzeichnis können bis Donnerstag, 26. November, persönlich für die Parlamentswahl am 29. November stimmen. Nur die Generalkonsulate in London, Manchester und Edinburgh dienen als Wahllokale, jeweils für ihr eigenes Gebiet. Dort gibt es Stimmzettel und Hilfe beim Ausdrucken von Dokumenten.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-11-21/los-espanoles-en-reino-unido-ya-pueden-votar-en-urna-en-los-consulados-hasta-el-26-de-noviembre_4469977/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Costa schlägt Kürzung des EU-Haushalts um 10,2 Prozent vor",
+      "body": "EU-Ratspräsident António Costa hat am 21. November vorgeschlagen, den Haushaltsentwurf der EU für 2028 bis 2034 um 10,2 Prozent oder 180 Milliarden Euro zu kürzen. Die Kürzung bezieht sich auf den ursprünglichen Vorschlag der Europäischen Kommission zu konstanten Preisen von 2025.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/finanzas-00340/noticia-costa-plantea-recorte-10-proximo-presupuesto-europeo-20261121112253.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Arbeitslosenhilfe von 570 Euro nach 90 Tagen Beitragszeit",
+      "body": "Wer 90 Tage Beitragszeit hat, kann drei Monate lang monatlich 570 Euro Arbeitslosenhilfe beantragen, sofern die Voraussetzungen erfüllt sind. Mit 180 Tagen und Familienpflichten kann die Unterstützung bis zu 21 Monate dauern und sinkt ab Tag 181 auf 540 Euro und ab Tag 361 auf 480 Euro. Antragsteller müssen sich als Arbeitssuchende registrieren und vierteljährliche Verlängerungen beantragen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ayuda-casi-600-euros-que-puedes-solicitar-si-has-trabajado-90-dias_7060753_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Italienisches Gericht stellt Revolut unter gerichtliche Verwaltung",
+      "body": "Ein italienisches Gericht hat die Tätigkeit von Revolut für ein Jahr unter gerichtliche Verwaltung gestellt, wegen schwacher Kontrollen zur Geldwäschebekämpfung. Das ist keine Verurteilung. Die Behörden werfen dem Unternehmen vor, zwischen 2021 und 2026 Bewegungen über 41,9 Millionen Euro nicht gemeldet zu haben, die mit 24 Personen zusammenhängen, die wegen Straftaten untersucht oder verurteilt wurden.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-22/los-fallos-en-los-sistemas-antiblanqueo-ponen-a-revolut-y-otros-neobancos-en-el-punto-de-mira.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Die meisten Betriebsrentensparer haben nicht eingezahlt",
+      "body": "Ein OECD-Bericht zeigt, dass 54 Prozent der Beschäftigten in spanischen betrieblichen Rentenplänen 2024 nichts eingezahlt haben. Rund 70 Prozent zahlten im Jahr weniger als 900 Euro ein. Das gilt trotz der Reformen von 2022.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/22/mas-mitad-los-planes-pensiones-empleo-espana-no-recibe-aportaciones-2070752.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Teatro Real gewinnt Preis als bestes Opernhaus",
+      "body": "Madrids Teatro Real wurde am 21. November bei den International Opera Awards in Wien als bestes Opernhaus ausgezeichnet. Es ist der zweite Sieg in der Hauptkategorie, nach 2021. Der künstlerische Leiter Joan Matabosch nahm den Preis entgegen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cultura/musica/2026/11/21/6b019003fdddff36768b456d.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Bildungsgewerkschaften in Katalonien planen Streik am 26. November",
+      "body": "Die Bildungsgewerkschaften planen einen Streik in Katalonien am Donnerstag, 26. November, und fordern mehr Personal und Ressourcen mit einem finanzierten Stundenplan. Am 21. November demonstrierten Tausende in Barcelona: Die Stadtpolizei (Guardia Urbana) zählte 3.000 Menschen, die Veranstalter nannten 5.000. Die Gewerkschaften sagen, bisherige Verbesserungen seien nicht überall angekommen und reichten nicht aus.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-11-21/miles-de-personas-marchan-en-barcelona-por-la-educacion-publica-en-visperas-a-una-nueva-huelga.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ]
+}

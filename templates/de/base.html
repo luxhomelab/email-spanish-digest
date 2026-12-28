@@ -1,0 +1,8 @@
+{# German layout for the German-only /de/ templates (subscribe flow, legal).
+   Sets page_lang = "de" for <html lang>, the cookie banner and any partial
+   that branches on it, and swaps in the German footer. Shared templates
+   rendered in German (digest, archive, category) get page_lang from
+   build.py instead. #}
+{% extends "base.html" %}
+{% set page_lang = "de" %}
+{% block site_footer %}{% include "partials/de/footer.html" %}{% endblock %}

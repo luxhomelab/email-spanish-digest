@@ -11,7 +11,7 @@ def _render(**params):
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(build.TEMPLATES_DIR), autoescape=True)
     build.register_i18n(env)
     env.globals.update(site_url=build.SITE_URL, turnstile_enabled=False,
-                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u", "es": "u-es", "ru": "u-ru"})
+                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u", "es": "u-es", "ru": "u-ru", "de": "u-de"})
     return env.get_template("partials/subscribe-form.html").render(**params)
 
 

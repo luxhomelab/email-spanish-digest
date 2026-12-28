@@ -1,0 +1,80 @@
+{% extends "de/base.html" %}
+{% set alt_path = "/about" %}
+{% block body_class %} class="page-about"{% endblock %}
+{% block title %}Über Spanien am Morgen | Spanified{% endblock %}
+{% block description %}<meta name="description" content="So wird aus spanischen Zeitungen ein Überblick in 5 Minuten: Quellen, Prüfung durch einen Menschen und Regeln für den Einsatz von KI.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Über Spanien am Morgen | Spanified">
+<meta property="og:description" content="So wird aus spanischen Zeitungen ein Überblick in 5 Minuten: Quellen, Prüfung durch einen Menschen und Regeln für den Einsatz von KI.">
+<meta property="og:url" content="{{ site_url }}/de/about">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Über Spanien am Morgen | Spanified">
+<meta name="twitter:description" content="So wird aus spanischen Zeitungen ein Überblick in 5 Minuten: Quellen, Prüfung durch einen Menschen und Regeln für den Einsatz von KI.">
+<meta name="twitter:image" content="https://spanified.com/logo.jpg">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/de/about">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "AboutPage",
+ "name": "Über Spanien am Morgen | Spanified",
+ "url": "{{ site_url }}/de/about",
+ "description": "So wird aus spanischen Zeitungen ein Überblick in 5 Minuten: Quellen, Prüfung durch einen Menschen und Regeln für den Einsatz von KI.",
+ "inLanguage": "de",
+ "isPartOf": {"@id": "{{ site_url }}/de/#website"},
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/de/",
+  "contactPoint": {"@type": "ContactPoint", "email": "support@spanified.com",
+   "contactType": "customer support", "availableLanguage": ["German", "English"]}}}
+</script>
+ <div class="about">
+  <h1>Über Spanified</h1>
+  <p class="subtitle">Was in Spanien passiert, auf Deutsch und in fünf Minuten am Tag</p>
+
+  <div class="card">
+   <h2>Wer wir sind</h2>
+   <p>Spanified ist ein unabhängiges Medium für alle, die in Spanien leben, bald hierherziehen oder das Land aus der Ferne verfolgen und lieber auf Deutsch darüber lesen. Mieten, Steuern, Visa, Arbeit: In Spanien ändert sich vieles schnell. Wir fassen das Wichtigste kurz und verständlich zusammen, ohne Clickbait.</p>
+  </div>
+
+  <div class="card" id="products">
+   <h2>Was wir machen</h2>
+   <p><strong><a href="{{ lang_url('/') }}">„Spanien am Morgen“</a></strong> ist unser Hauptangebot: jeden Tag die wichtigsten Nachrichten aus Spanien, kostenlos und auf Deutsch zusammengefasst. Die neue Ausgabe erscheint gegen 08:00 Uhr Madrider Zeit hier auf der Website. Wenn du sie <a href="{{ lang_url('/subscribe') }}">abonnierst</a>, bekommst du sie auch per E-Mail. Ältere Ausgaben findest du im <a href="{{ lang_url('/archive/') }}">Archiv</a>.</p>
+   <p><strong><a href="{{ lang_url('/calculators/autonomo-tax') }}">Autónomo-Rechner</a></strong>: Er schätzt, was Selbstständige (autónomos) in Spanien an Sozialversicherung (Seguridad Social) und Einkommensteuer (IRPF) zahlen, je nach Region, Einkommen und Familiensituation. Kostenlos, auf Deutsch und ohne Anmeldung.</p>
+   <p>Weitere praktische Werkzeuge und Ratgeber für das Leben in Spanien sind in Arbeit.</p>
+  </div>
+
+  <div class="card">
+   <h2>So arbeiten wir</h2>
+   <ol class="steps">
+    <li><strong>Lesen.</strong> Jeden Morgen wertet unser System die wichtigsten spanischen Medien aus: überregionale Zeitungen, Nachrichtenagenturen und die Regionalpresse.</li>
+    <li><strong>Auswählen.</strong> In die Ausgabe kommen die wichtigsten Themen des Tages aus Politik, Wirtschaft, Migration, Kultur und Sport.</li>
+    <li><strong>Zusammenfassen.</strong> Mithilfe von KI wird aus jedem Thema eine kurze Meldung auf Deutsch. Nur die Fakten, kein Kommentar.</li>
+    <li><strong>Quellen verlinken.</strong> Bei jeder Meldung steht der Link zum Originalbericht. So kannst du alles mit einem Klick selbst nachprüfen.</li>
+    <li><strong>Prüfen.</strong> <a href="{{ lang_url('/editor') }}">Der Redakteur</a> liest jede Ausgabe, bevor sie erscheint. Er kontrolliert Meldungen, Zusammenfassungen und Quellen und streicht, was nicht gut genug ist.</li>
+   </ol>
+  </div>
+
+  <div class="card pipeline-card">
+   <h2>Von der Zeitung zur Ausgabe</h2>
+   <div class="flow">
+    <div class="flow-node"><span class="flow-ico">📰</span><strong>Quellen</strong><span>20 Minutos, elDiario.es, El Confidencial, Europa Press, El Mundo und weitere</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node"><span class="flow-ico">🤖</span><strong>KI</strong><span>Wählt aus und fasst auf Deutsch zusammen</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node"><span class="flow-ico">🧑‍💻</span><strong>Ein Mensch prüft</strong><span><a href="{{ lang_url('/editor') }}">Der Redakteur</a> kontrolliert jede Meldung</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node flow-node-last"><span class="flow-ico">📢</span><strong>Ausgabe</strong><span>Website und E-Mail</span></div>
+   </div>
+  </div>
+
+  <div class="card">
+   <h2>Wie wir KI einsetzen</h2>
+   <p>In jeder Ausgabe steht es offen dabei: Die Zusammenfassungen beruhen auf echten Nachrichten, entstehen mithilfe von KI und werden von einem Menschen geprüft. Auch die Übersetzung ins Deutsche macht die KI. Wir erfinden keine Ereignisse, Zitate oder Zahlen, und über die verlinkten Quellen kannst du das jederzeit nachprüfen. Wenn dir ein Fehler auffällt, <a href="{{ lang_url('/contact') }}">sag uns Bescheid</a>. Wir korrigieren ihn.</p>
+  </div>
+
+  <div class="card">
+   <h2>Kostenlos und ohne Konto</h2>
+   <p>Website und Archiv kannst du kostenlos lesen. Auch die Ausgabe per E-Mail kostet nichts: Du kannst sie in einem Schritt <a href="{{ lang_url('/subscribe') }}">abonnieren</a> und jederzeit wieder <a href="{{ lang_url('/unsubscribe') }}">abbestellen</a>.</p>
+  </div>
+ </div>
+{% endblock %}

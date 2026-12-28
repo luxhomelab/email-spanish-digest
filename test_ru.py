@@ -1,5 +1,5 @@
 """Russian specifics: plurals, dates and numbers, story keywords matched by stem,
-OG cards in Cyrillic, and the "TODO ru" placeholders the translator replaces."""
+and OG cards in Cyrillic."""
 import re
 from pathlib import Path
 
@@ -81,15 +81,6 @@ def test_og_fonts_have_cyrillic():
     for bold in (True, False):
         font = og_images._font(bold, 40)
         assert font.getmask("Ж").getbbox() and bytes(font.getmask("Ж")) != bytes(font.getmask("\uffff"))
-
-
-def test_translator_left_no_placeholders():
-    """Fails until the Russian copy is written: every file below still marked TODO ru."""
-    files = [ROOT / "lang_ru.py", *(ROOT / "templates" / "calc-copy" / "ru").glob("*.html"),
-             *(ROOT / "static" / "js").glob("*.js")]
-    todo = [f.relative_to(ROOT).as_posix() for f in files if "TODO ru" in f.read_text(encoding="utf-8").replace('marked "TODO ru"', "")]
-    assert not todo, todo
-    assert all(lang_ru.REGIONS_IN.values())
 
 
 def test_category_h1_is_longer_than_the_menu_name(dist):

@@ -1,0 +1,120 @@
+{
+  "date": "2026-08-28",
+  "lang": "de",
+  "headline": "Nichts ist heute in Spanien passiert. Außer das hier.",
+  "engagement": "Wer hat Cl@ve für die Sozialversicherung schon eingerichtet? Die 10-Tage-Frist beginnt am 1. September.",
+  "items": [
+    {
+      "title": "⚠️ Krise in Ceuta eskaliert, Soldaten fordern Einsatzbefugnis",
+      "body": "Zwischen 8.000 und 10.000 Migranten leben auf den Straßen Ceutas, nachdem Anwohner Lager angezündet und Fahrzeuge des Roten Kreuzes blockiert haben. Die Polizei ging gegen Demonstranten vor. Vier Soldaten wurden verletzt, als etwa 30 Migranten sie in Benzú mit Steinen bewarfen; 12 marokkanische Staatsangehörige wurden festgenommen. Der Militärverband AUME fordert von der Regierung die Genehmigung für „verhältnismäßige“ Gewalt, über 400 Polizisten und Beamte der Guardia Civil sind im Einsatz.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/polvorin-ceuta-se-inflama-los-militares-piden-gobierno-poder-hacer-uso-fuerza-guardia-civil-exige-mano-dura_7029987_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-policia-carga-contra-manifestantes-ceuta-quemar-asentamientos-migrantes-playa-20260827200007.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Sozialversicherung wird ab 1. September für einige Mitteilungen rein digital",
+      "body": "Ab dem 1. September verschickt die Sozialversicherung für vorübergehende und dauerhafte Erwerbsminderung, Krankschreibung und Familienleistungen keine Briefe mehr. Mitteilungen gibt es nur noch über die Sede Electrónica, mit SMS- oder E-Mail-Benachrichtigung. Empfänger haben 10 Kalendertage, um Dokumente mit Cl@ve, digitalem Zertifikat oder elektronischem DNI zu öffnen. Papier bleibt nur für dringende Fälle, persönliche Zustellung oder Menschen ohne Telefon oder E-Mail.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-27/cambio-seguridad-social-1-septiembre-personas-baja-laboral-incapacidad-1qrt_4413116/"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/27/adios-correo-postal-seguridad-social-notificara-electronicamente-trabajadores-septiembre-2047537.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Neue flexible Rentenregeln gelten ab Freitag",
+      "body": "Das neue Modell der flexiblen Rente beginnt am Freitag und erlaubt Rentnern, Teilzeitarbeit mit ihrer Rente zu kombinieren, ohne zu warten. Autónomos (Selbstständige) sind nun eingeschlossen. Teilzeitverträge können zwischen 33 und 80 Prozent einer Vollzeitstelle liegen, zuvor waren es 25 bis 75 Prozent. Wer 55 bis 80 Prozent arbeitet und mindestens sechs Monate nach dem Ruhestand beginnt, kann einen Rentenzuschlag von 25 Prozent erhalten; sonst wird die Rente anteilig gekürzt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-es-nueva-jubilacion-flexible-que-entra-vigor-este-viernes-mas-incentivos-economicos-podran-pedirla-tambien-los-autonomos_7030124_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Eine Immobilie über die Firma zu kaufen ist eine Steuerfalle",
+      "body": "Der Steuerberater Luis Miguel Larriba warnt, dass der Kauf einer Immobilie über eine spanische Firma sie zum Firmenvermögen macht, nicht zum persönlichen Eigentum. Eine spätere Übertragung an den Eigentümer löst Steuern aus, meist durch Verkauf oder Gewinnausschüttung. Wohnen in der Immobilie gilt als private Nutzung von Firmenvermögen. Viele Unternehmer holen sich erst Jahre später Hilfe, wenn die Korrektur teuer geworden ist.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-08-27/experto-abogado-fiscalista-luis-miguel-larriba-fiscalidad-vivienda-ley-vivienda-declaracion-de-la-renta_4403859/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Regierung und Regionen streiten über Verteilung minderjähriger Migranten aus Ceuta",
+      "body": "Die Regierung und 14 autonome Gemeinschaften haben 25 Millionen Euro für die Betreuung migrantischer Kinder in Ceuta genehmigt, während Aragón, Extremadura und Castilla y León sich geweigert haben teilzunehmen. Die Regierung schlug vier rechtliche Mechanismen vor, um rund 1.500 unbegleitete Minderjährige aufs Festland zu bringen; von der PP regierte Regionen lehnen jede Verteilung ab. Territorialminister Ángel Víctor Torres sagte, die von Ceuta angebotenen Einrichtungen bräuchten Monate, um bewohnbar zu werden.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/migracion/noticia-gobierno-ccaa-aprueban-ayuda-25-millones-atencion-menores-migrantes-ceuta-20260827122652.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/que-hacer-con-los-1-500-menores-ceuta-estas-son-las-cuatro-opciones-que-propone-gobierno-para-trasladarlos-peninsula_7030058_0.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/torres-advierte-que-los-espacios-ofrecidos-por-ceuta-para-acoger-migrantes-tardarian-meses-ser-habitables_7030147_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Impfungen für Migranten in Ceuta beginnen nächste Woche",
+      "body": "Gesundheitsministerin Mónica García sagte, die Impfung der Migranten in Ceuta beginne nächste Woche mit 45.000 Dosen, darunter 15.000 gegen MMR und je 10.000 gegen Diphtherie/Tetanus, Windpocken und Polio. Migranten brächten keine Krankheiten mit, und das Risiko für die Bevölkerung sei gering; zugleich sieht sie ein mäßiges Übertragungsrisiko unter Migranten wegen Überbelegung und schlechter Hygiene. Sie kritisierte den Vorschlag von PP-Chef Feijóo, Migranten einzusperren.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/monica-garcia-anuncia-que-vacunacion-los-migrantes-ceuta-arrancara-proxima-semana_7029998_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Verbraucherschutz eröffnet ersten Fall wegen versteckter Verwaltungsgebühren",
+      "body": "Das Verbraucherministerium hat einen ersten Sanktionsfall gegen einen Verkäufer von Fahrkarten eröffnet, weil dieser Verwaltungsgebühren nicht im Anfangspreis angegeben hat. Die Praxis ist seit Dezember verboten. Dem Unternehmen droht eine Geldbuße von bis zu 100.000 Euro oder das Sechs- bis Achtfache des unrechtmäßigen Gewinns. Der Fall befindet sich im Anfangsstadium nach dem geänderten Verbraucherdienstleistungsgesetz.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-27/consumo-primer-expediente-ocultar-gastos-gestion_4413015/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "DGT: Theorieprüfung ändert sich am 1. Oktober nicht",
+      "body": "Die DGT erklärt, virale Behauptungen über eine neue Fahrschulprüfung am 1. Oktober seien falsch. Die Prüfung bleibt bei 30 Multiple-Choice-Fragen mit höchstens drei Fehlern in 30 Minuten. Die Vorschriftenänderung zum 1. Oktober betrifft die Verkehrsregeln, nicht die Prüfung. Videos zur Gefahrenwahrnehmung werden geprüft, doch ein Verfahren wurde noch nicht gestartet.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/08/27/6a9049e4fc6c83bb1e8b45c1.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

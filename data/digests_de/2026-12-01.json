@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-01",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nichts passiert. Bis auf das hier.",
+  "subject": "Mehrwertsteuer auf Ferienvermietung, Rücktritt Sánchez und Euribor bei 3,314 Prozent",
+  "engagement": "Ferienwohnungen kosten bei kurzen Aufenthalten jetzt 10 Prozent Mehrwertsteuer. Buchst du trotzdem eine? A) Ja B) Nein C) Vielleicht 👇",
+  "items": [
+    {
+      "title": "10 Prozent Mehrwertsteuer auf Ferienvermietungen ab 1. Dezember",
+      "body": "Nach dem Königlichen Gesetzesdekret 29/2026, das der Kongress am 12. November gebilligt hat, fallen ab 1. Dezember 2026 für jeden Ferienaufenthalt von höchstens 30 Nächten 10 Prozent Mehrwertsteuer an, unabhängig von den angebotenen Leistungen. Längere Aufenthalte und Zimmer im eigenen Hauptwohnsitz sind befreit. Vermieter müssen sich über das Formular 036 registrieren, die Steuer ausweisen und das Formular 303 vierteljährlich einreichen.",
+      "sources": [
+        {
+          "name": "Sur",
+          "url": "https://www.diariosur.es/turismo/iva-aterriza-hoy-viviendas-turisticas-radiografia-cambio-20261130054521-nt.html"
+        }
+      ],
+      "category": "taxes",
+      "important": true
+    },
+    {
+      "title": "Sánchez tritt als PSOE-Chef nach Wahlniederlage zurück",
+      "body": "Der geschäftsführende Ministerpräsident Pedro Sánchez ist am 30. November 2026 als Generalsekretär der PSOE zurückgetreten. Am Tag zuvor hatten die Sozialisten fünf Sitze verloren und bei der Parlamentswahl den zweiten Platz belegt. Ein Übergangskomitee führt die Partei. Sánchez wird sein Mandat im Kongress nicht antreten und nannte die Mehrheit von 186 Sitzen für PP und Vox ein „eindeutiges“ Ergebnis.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-dimite-psoe-estara-dirigido-comision-gestora-20261130114053.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP und Vox beginnen Regierungsgespräche, Abstimmung im Januar angepeilt",
+      "body": "PP-Chef Alberto Núñez Feijóo und Vox-Chef Santiago Abascal beginnen die Gespräche bei null, nachdem sie 186 Sitze gewonnen haben, zehn mehr als zur Mehrheit nötig. Die PP strebt eine Amtseinsetzung im Januar an und ist offen für eine Koalition. Abascal fordert „nationalen Vorrang“ für Spanier, Steuersenkungen, Deregulierung und Massenabschiebungen. Das Parlament tritt am 23. Dezember zusammen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/pp-apunta-gobierno-coalicion-vox-abascal-marca-lineas-rojas-feijoo_1_13706423.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Euribor steigt auf 3,314 Prozent, höchster Stand seit Juli 2024",
+      "body": "Der Euribor schloss den November bei 3,314 Prozent, nach 2,217 Prozent ein Jahr zuvor. Die Inflation im Euroraum erreichte im Oktober 4 Prozent durch höhere Energiepreise infolge des Krieges im Iran, und die Märkte erwarten im Dezember eine EZB-Zinserhöhung. Eine durchschnittliche Hypothek von 150.000 Euro, die jährlich angepasst wird, würde etwa 86 bis 90 Euro mehr im Monat kosten.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-11-30/el-euribor-toca-maximos-de-2024-tras-subir-al-3314-en-noviembre.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP und Vox wollen das Mieterschutzdekret kippen",
+      "body": "PP und Vox wollen das Wohnungsdekret vom Oktober aufheben, das Mietern erlaubt, Verträge zu verlängern, und Menschen vor Räumung schützt. Rund 1,8 Millionen Verträge und 5 Millionen Mieter könnten die Verlängerung nutzen. Anwälte raten Mietern, Verlängerungen und Räumungsaufschübe jetzt zu beantragen, bevor es zu einer Aufhebung kommt. Mieterverbände haben in ganz Katalonien protestiert.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/afectaria-derogacion-decreto-vivienda-pp-vox-prorrogas-alquiler-escudo-antidesahucios_1_13706250.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Zinsobergrenze von 22 Prozent für Verbraucherkredite ab Februar 2027",
+      "body": "Das Königliche Gesetzesdekret 44/2026, veröffentlicht im Staatsanzeiger (BOE), setzt eine Obergrenze von 22 Prozent effektivem Jahreszins (APR) für Verbraucherkredite. Die Kostenbegrenzungen gelten ab 25. Februar 2027. Kreditgeber dürfen Revolving-Kartenzahlungen nicht mehr ohne ausdrückliche Zustimmung des Kunden aktivieren. Die Banco de España wird später Obergrenzen je Kreditart festlegen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/boe-limita-interes-prestamos-consumo-tarjetas-revolving-que-cambia-consumidores_7065813_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ana Peyró wird erste spanische Richterin am Internationalen Strafgerichtshof",
+      "body": "Die Juristin Ana Peyró Llopis, leitende Rechtsberaterin im Rechtsbüro der UN, wurde am 30. November 2026 als erste spanische Richterin des Internationalen Strafgerichtshofs gewählt. Sie erhielt im ersten Wahlgang 93 von 125 Stimmen der Mitgliedstaaten. Ihre Amtszeit von neun Jahren läuft von 2027 bis 2036, während der Gerichtshof unter US-Sanktionen gegen seine Richter und Ankläger steht.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/internacional/2026-11-30/ana-peyro-llopis-primera-espanola-en-ser-nombrada-jueza-del-tribunal-penal-internacional.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Ältester Sohn von Jordi Pujol zu 16 Jahren Haft wegen Steuerdelikten verurteilt",
+      "body": "Der Nationale Gerichtshof hat Jordi Pujol Ferrusola, den ältesten Sohn des früheren katalanischen Präsidenten Jordi Pujol, zu 16 Jahren für acht Straftaten verurteilt, darunter Steuerbetrug und Geldwäsche. Das Gericht stellte keinen Beleg dafür fest, dass Korruption das Vermögen der Familie in Andorra erklärt. Keine einzelne Strafe übersteigt zwei Jahre, daher muss er möglicherweise nicht ins Gefängnis. Die Verteidigung wird Berufung einlegen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Verbot von Aromen bei E-Zigaretten und Warnhinweise ab 1. Dezember",
+      "body": "Ein Königliches Dekret, das ab 1. Dezember 2026 gilt, beschränkt E-Zigaretten und Nachfüllungen auf Tabakaromen und schreibt auf 30 Prozent der beiden größten Packungsseiten einen Gesundheitshinweis vor, auch bei nikotinfreien Produkten. Nikotinbeutel sind auf vier Milligramm begrenzt. Geschäfte dürfen nicht konforme Produkte noch eineinhalb Jahre verkaufen. Ein geplantes Verbot von Einweg-E-Zigaretten wurde gestrichen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-11-30/los-vapeadores-incluiran-advertencias-sanitarias-igual-que-el-tabaco-claves-de-la-nueva-legislacion-que-entra-el-martes-en-vigor.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Spanien will Gel gegen Schmetterlingskrankheit landesweit finanzieren",
+      "body": "Die Preiskommission des Gesundheitsministeriums hat im November vorgeschlagen, Vyjuvek in das staatliche Gesundheitssystem aufzunehmen. Das Gel behandelt die schwere dystrophe Epidermolysis bullosa, auch Schmetterlingskrankheit genannt, heilt Wunden, die auf andere Behandlungen nicht mehr ansprechen, und lindert Schmerzen. Mehr als 30 Patienten haben es bereits in Andalusien, Aragonien und auf den Kanaren angewendet.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261130/11697362/sanidad-aprueba-financiar-toda-espana-primera-terapia-piel-mariposa.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ]
+}

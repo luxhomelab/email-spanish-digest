@@ -74,6 +74,24 @@ describe('createI18n Russian', () => {
   })
 })
 
+describe('createI18n German', () => {
+  const I = createI18n('de', { '{n} children': { one: '{n} Kind', other: '{n} Kinder' } })
+  it('groups thousands with a dot, from 1.000', () => {
+    assert.equal(I.num(300000), '300.000')
+    assert.equal(I.num(1500), '1.500')
+    assert.equal(I.num(1234.5, 2), '1.234,50')
+    assert.equal(I.gap, NBSP)
+  })
+  it('puts a no-break space before %', () => {
+    assert.equal(I.pct(0.077, 1), `7,7${NBSP}%`)
+    assert.equal(I.rawPct(7.5), `7,5${NBSP}%`)
+  })
+  it('picks the plural form by n, "other" without one', () => {
+    assert.deepEqual([0, 1, 2, 21].map(n => I.t('{n} children', { n })), ['0 Kinder', '1 Kind', '2 Kinder', '21 Kinder'])
+    assert.equal(I.t('{n} children', { n: 'x' }), 'x Kinder')
+  })
+})
+
 describe('pageLang / loadDict', () => {
   it('reads <html lang>', () => {
     assert.equal(pageLang({ documentElement: { lang: 'es' } }), 'es')
@@ -154,17 +172,18 @@ describe('Spanish calculator dictionaries', () => {
   })
 })
 
-// Russian dictionaries: the Spanish keys, '' until translated. A value may be
-// { one, few, many }; every form keeps the placeholders of the key.
-describe('Russian calculator dictionaries', () => {
+// Other dictionaries: the Spanish keys. A value may be an object of the
+// language's plural forms; every form keeps the placeholders of the key.
+const PLURAL_FORMS = { ru: ['few', 'many', 'one'], de: ['one', 'other'] }
+for (const [lang, forms] of Object.entries(PLURAL_FORMS)) describe(`Calculator dictionaries: ${lang}`, () => {
   for (const calc of ['electricity', 'net-salary', 'autonomo', 'property-buying-cost', 'rental-yield']) {
-    it(`${calc}-ru.js has the keys of ${calc}-es.js and keeps placeholders`, async () => {
-      const ru = (await import(`../static/js/${calc}-ru.js`)).default
+    it(`${calc}-${lang}.js has the keys of ${calc}-es.js and keeps placeholders`, async () => {
+      const own = (await import(`../static/js/${calc}-${lang}.js`)).default
       const es = (await import(`../static/js/${calc}-es.js`)).default
-      assert.deepEqual(Object.keys(ru).sort(), Object.keys(es).sort())
+      assert.deepEqual(Object.keys(own).sort(), Object.keys(es).sort())
       const vars = s => (s.match(/\{\w+\}/g) || []).sort()
-      for (const [en, value] of Object.entries(ru)) {
-        if (typeof value === 'object') assert.deepEqual(Object.keys(value).sort(), ['few', 'many', 'one'], en)
+      for (const [en, value] of Object.entries(own)) {
+        if (typeof value === 'object') assert.deepEqual(Object.keys(value).sort(), forms, en)
         for (const s of typeof value === 'object' ? Object.values(value) : [value]) {
           if (s) assert.deepEqual(vars(s), vars(en), en)
         }

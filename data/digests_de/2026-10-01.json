@@ -1,0 +1,188 @@
+{
+  "date": "2026-10-01",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nichts passiert. Außer das hier.",
+  "engagement": "Ferienwohnungen müssen ab Dezember 10 Prozent Mehrwertsteuer zahlen. Würdest du trotzdem eine buchen? A) Ja B) Nein C) Seltener",
+  "items": [
+    {
+      "title": "Mietverträge werden faktisch unbefristet, Vermieter müssen bis zu 12 Monatsmieten zahlen",
+      "body": "Das zweite Königliche Gesetzesdekret der Regierung macht Mietverträge faktisch unbefristet. Vermieter, die einen Vertrag nicht verlängern, müssten Mietern bis zu 12 Monatsmieten als Entschädigung zahlen. Der Text wurde an die Fraktionen geschickt, war aber am Mittwoch nicht im BOE veröffentlicht, und die Unterstützung durch Junts bleibt unsicher.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/sera-prorroga-automatica-alquileres-propietario-tendra-indemnizar-inquilino-ano-renta-si-incumple_1_13548989.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Ferienwohnungen mit 10 Prozent Mehrwertsteuer belegt, Gemeinden dürfen Grundsteuer verdoppeln",
+      "body": "Ferienvermietungen unter 30 Tagen müssen ab dem 1. Dezember 10 Prozent Mehrwertsteuer zahlen. Damit gelten sie erstmals als gewerbliche Tätigkeit. Gemeinden dürfen außerdem die Grundsteuer (IBI) für Ferienwohnungen verdoppeln. Der ermäßigte Satz gilt nur, wenn Vermieter keine Hotelleistungen wie Restaurantservice oder Reinigung anbieten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-impone-10-iva-pisos-turisticos-permitira-ayuntamientos-dupliquen-ibi_1_13549266.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Regierung: 100 Prozent Abzug für Vermieter und zinslose Darlehen bis 50.000 Euro",
+      "body": "Das Wohnungsdekret erhöht den Abzug auf 100 Prozent für Vermieter, die die Miete senken, und führt für bestimmte Mieter einen IRPF-Abzug von 10 Prozent ein. Zudem startet der Mechanismus „Tu Casa“ mit Darlehen bis 50.000 Euro zu 0 Prozent Zins für die erste Wohnung.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-gobierno-eleva-100-deducciones-bajar-alquiler-ofrece-50000-euros-primera-vivienda-20260930115456.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Mieten in ganz Spanien seit 2015 um 43 Prozent gestiegen",
+      "body": "Die durchschnittlichen Mieten in Spanien sind zwischen 2015 und 2024 um 43 Prozent gestiegen, fast doppelt so stark wie die Gehälter im selben Zeitraum. Eine Wohnung, die vor neun Jahren für 800 Euro vermietet wurde, kostet heute mindestens 1.144 Euro. Mieter zahlen jetzt 5 Prozent mehr als vor einem Jahr, 10 Prozent mehr als 2022 und 15 Prozent mehr als 2021.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/mapa-han-disparado-precios-alquiler-espana-calle-calle_1_13549815.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Euribor schließt September bei 3,24 Prozent, variable Hypotheken werden teurer",
+      "body": "Der Euribor lag im September im Schnitt bei 3,24 Prozent, so hoch wie seit Juli 2024 nicht mehr. Haushalte mit einer durchschnittlichen Hypothek von 180.785 Euro, die jährlich angepasst wird, zahlen 105 Euro mehr im Monat, also 1.260 Euro im Jahr. Bei einer Hypothek über 300.000 Euro steigt die Rate um fast 172 Euro im Monat und rund 2.074 Euro im Jahr.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-cierra-septiembre-maximos-dos-anos_7043191_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Geierfonds dürfen Wohnungen nicht unter 70 Prozent des Werts kaufen",
+      "body": "Bis zum 31. Dezember 2028 dürfen Unternehmen, deren Geschäftszweck den Erwerb von Immobilien umfasst, keine Wohnungen unter 70 Prozent ihres marktüblichen Schätzwerts kaufen. Die Beschränkung richtet sich gegen spekulative Sammelkäufe von Wohnimmobilien.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-gobierno-prohibe-fondos-buitre-comprar-viviendas-debajo-70-valor-2028-20260930105558.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Chinesische Batteriehersteller investieren 8.365 Millionen Euro in Spanien",
+      "body": "Chinesische Projekte für Elektroauto-Batterien in Spanien umfassen 8.365 Millionen Euro und 7.490 Arbeitsplätze. Gotion High-Tech zahlt 1.100 Millionen Euro für 49 Prozent der Gigafactory in Sagunto, die Volkswagens PowerCo gehört. Die Anlage soll Anfang 2027 mit anfänglich 1.500 Beschäftigten den Betrieb aufnehmen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/millones-empleos-chinos-baterias-coches-espana-hub-electrico_7043181_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Stromrechnung steigt um 28 Prozent, teuerster September seit 2022",
+      "body": "Der durchschnittliche Verbraucher im regulierten PVPC-Tarif zahlte im September 104,31 Euro, 28 Prozent mehr als im Vorjahr und der höchste Wert für diesen Monat seit 2022. Facua schätzt, dass die gerade beschlossene Steuersenkung die Rechnung um 13,65 Euro auf 90,66 Euro gesenkt hätte. Das Profil geht von 4,4 kW vertraglich vereinbarter Leistung und 366 kWh Monatsverbrauch aus.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/recibo-luz-dispara-28-septiembre-caro-2022-supera-104-euros_1_13549865.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Benzin bleibt vor dem Rabatt von 20 Cent auf Jahreshoch",
+      "body": "Benzin kostete am Dienstag im Schnitt 1,934 Euro pro Liter, 11,6 Prozent mehr als am 31. August. Von Oktober bis Jahresende gilt ein Spritrabatt: 20 Cent pro Liter im Oktober, 13 Cent im November und 6 Cent im Dezember. Diesel hat sich bei rund 1,93 Euro pro Liter eingependelt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/30/gasolina-sigue-maximos-ano-antes-que-entre-vigor-rebaja-20-centimos-2055822.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Madrid soll ab 2027 Sitz der europäischen Bizum-Gesellschaft werden",
+      "body": "Bizum und andere europäische Netzwerke für Sofortüberweisungen haben Madrid als Sitz einer neuen Gesellschaft gewählt, der European Network for Payments. Zur Allianz gehören Bancomat, SIBS-MB Way, EPI und Vipps MobilePay. Die gemeinsame Infrastruktur soll nächstes Jahr einsatzbereit sein.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bizum-europeos-eligen-madrid-sede-hub-gestionara-nueva-red-pagos-comun_1_13549618.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Italien verlängert Grenzkontrollen für Einreisen aus Spanien um 15 Tage",
+      "body": "Italien verlängert die Grenzkontrollen für Passagiere, die aus Spanien per Schiff oder Flugzeug ankommen, um weitere 15 Tage. Begründet wird das mit anhaltenden Umständen nach dem Massenübertritt von Migranten in Ceuta Ende Juli. Reisende auf Strecken nach Italien müssen mit zusätzlichen Kontrollen rechnen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-italia-prorroga-otros-15-dias-controles-pasajeros-espana-20260930205734.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Fußgänger haben ab 1. Oktober Vorrang auf Straßen ohne Trennung von Gehweg und Fahrbahn",
+      "body": "Ab dem 1. Oktober müssen Autofahrende Fußgängern auch dann Vorrang gewähren, wenn es keinen Zebrastreifen gibt, auf Straßen ohne Trennung von Gehweg und Fahrbahn. Die Änderung nach dem Königlichen Dekret 518/2026 soll ältere Menschen und Menschen mit Behinderungen schützen. Außerdem gibt es mehr Schutz für Radfahrende, Motorradfahrende und E-Scooter-Nutzer.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/01/ya-es-oficial-gobierno-cambia-normas-desde-hoy-conductores-deberan-ceder-paso-peatones-aunque-no-paso-cebra-1octubre-2026-2054062.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Moncloa (Regierungssitz) widerspricht Vivas zu Anrufen bei Sánchez",
+      "body": "Die Regierung bestreitet die Aussage des Präsidenten von Ceuta, Juan Jesús Vivas, er habe zehnmal versucht, das Büro von Sánchez zu erreichen, bevor Ende Juli große Zahlen von Migranten nach Ceuta kamen. Regierungskreise sagen, es gebe Telefonprotokolle, und warnen, Vivas spiele ein sehr gefährliches Spiel.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/moncloa-contradice-vivas-sobre-las-llamadas-sanchez-le-avisa-que-hay-un-registro-esta-jugando-algo-muy-peligroso_7043280_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "AEMET warnt vor sehr starken Regenfällen im Osten Spaniens",
+      "body": "Die staatliche Wetterbehörde AEMET warnt vor sehr starkem und anhaltendem Regen von Donnerstag bis mindestens Montag im östlichen Drittel der Halbinsel. Eine Front zieht von Westen nach Osten über die Halbinsel, danach folgen Kaltluft und mediterrane Feuchtigkeit.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-aemet-avisa-chubascos-muy-fuertes-persistentes-manana-lunes-tercio-oriental-peninsular-20260930143456.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "„La bola negra“ bricht Dienstags-Kinorekord",
+      "body": "Der Film „La bola negra“ hat den besten Dienstags-Kinoumsatz aller Zeiten für einen spanischen Film erzielt. Dazu trug das Angebot „martes sénior“ bei, bei dem Menschen ab 65 Jahren nur 2 Euro zahlen. Am Dienstag spielte er mehr als eine Million Euro ein, und am Mittwoch wird erwartet, dass er die Marke von einer Million Zuschauern überschreitet.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cultura/cine/bola-negra-mejor-martes-historia-pelicula-espanola_1_13549864.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

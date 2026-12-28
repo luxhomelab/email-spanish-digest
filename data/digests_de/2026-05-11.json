@@ -1,0 +1,128 @@
+{
+  "date": "2026-05-11",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien — 11.05.2026",
+  "engagement": "Spanien hat die höchste Kinderarmut in der EU. Was ist deiner Meinung nach die Hauptursache?",
+  "items": [
+    {
+      "title": "Spanien führt in der EU beim Armutsrisiko für Familien",
+      "body": "Spanien liegt jetzt an der Spitze der Europäischen Union: 29,9 Prozent der Menschen in Haushalten mit unterhaltsberechtigten Kindern sind von Armut oder sozialer Ausgrenzung bedroht (AROPE-Indikator). Damit hat Spanien Rumänien und Bulgarien überholt. Die Eurostat-Zahl verbindet Einkommensarmut, schwere materielle Entbehrung und geringe Erwerbsbeteiligung. In Spanien trifft das etwa jeden dritten solchen Haushalt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-es-pais-ue-con-mas-riesgo-pobreza-familias-con-hijos-dependientes_6968590_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hausbesetzungen sinken um 10 Prozent, Katalonien bleibt Spitzenreiter",
+      "body": "Die Anzeigen wegen okupación (Hausbesetzung) sind 2025 auf 14.875 gesunken, knapp 10 Prozent weniger als 2024. Sie liegen aber immer noch fünfmal so hoch wie die 2.702 Fälle von 2010. Allein Katalonien stellte 40 Prozent der Anzeigen (5.913), verzeichnete aber auch den stärksten Rückgang.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asi-ha-evolucionado-okupacion-espana-los-ultimos-15-anos-cataluna-acumulo-cuatro-cada-diez-denuncias-2025_6968243_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Oberster Gerichtshof prüft, ob die Legalisierung von Migranten ausgesetzt wird",
+      "body": "Der Oberste Gerichtshof verhandelt am Mittwoch über Anträge von Vox, Hazte Oír und anderen, das außerordentliche Legalisierungsdekret der Regierung für Migranten sofort auszusetzen. Die Regierung wird die Maßnahme verteidigen. Gegner werfen ihr vor, die rechtlichen Grenzen zu überschreiten und die Migrationspolitik grundlegend zu ändern.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-analiza-miercoles-varias-peticiones-suspender-regularizacion-extraordinaria-migrantes-20260510104459.html"
+        }
+      ],
+      "category": "migration",
+      "important": true
+    },
+    {
+      "title": "Regierung räumt ein: EU-Wohnungsbaupläne werden womöglich nicht erfüllt",
+      "body": "Spanien hat der Europäischen Kommission mitgeteilt, dass es zwei Programme für sozialen Wohnungsbau, die aus EU-Wiederaufbaumitteln finanziert werden, nicht vollständig umsetzen kann. Gleichzeitig wurden dieselben Mittel genutzt, um Renten zu zahlen. Der Plan für soziale Mietwohnungen und der Plan zur Sanierung von Wohnraum gelten nun als „nicht vollständig erreichbar“. Das verschärft die Wohnungskrise.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/10/6a00778921efa07d5e8b457e.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "EU und Regulierungsbehörde könnten Stromrechnungen in Spanien erhöhen",
+      "body": "Brüssel drängt Spanien, den regulierten Stromtarif (PVPC) zu reformieren. Die CNMC prüft zwei Änderungen bei den Entgelten, die die Kosten steigern könnten: mehrere vereinbarte Leistungsstufen innerhalb eines Tages und eine gleichmäßigere Verteilung der Kosten für den Systembetrieb auf alle Verbraucher.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/tarifa-regulada-operacion-reforzada-potencias-para-distintos-usos-los-factores-que-podrian-sacudir-alza-factura-luz_6968049_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renfe: Werkstätten an Iryo abzugeben könnte 60 Millionen Euro kosten und Verbindungen streichen",
+      "body": "Renfe rechnet mit jährlichen Verlusten von 60 Millionen Euro, falls die CNMC das Unternehmen zwingt, seine großen Wartungswerkstätten an den privaten Betreiber Iryo abzugeben. Wichtige Strecken wie Madrid–Barcelona würden dann weniger Verbindungen haben. Das Unternehmen warnt, dass sowohl kommerzielle Züge als auch Verpflichtungen im öffentlichen Dienst betroffen wären, etwa die Atlantikachse und der Avant nach Valladolid.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/renfe-calcula-ceder-talleres-iryo-costara-60-millones-exigira-quitar-trenes-rutas-clave-madrid-barcelona_1_13208342.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Andalusien: PP laut Umfrage auf Kurs zur absoluten Mehrheit",
+      "body": "Eine Umfrage von Sigma Dos für El Mundo sieht die Volkspartei (PP) bei 44,7 Prozent der Stimmen und 55 bis 58 der 109 Sitze im andalusischen Parlament. Das reicht für die absolute Mehrheit, die sie 2022 gewonnen hat. PSOE und Vox stagnieren oder verlieren, während 2,7 Millionen Wähler eine Woche vor der Wahl am 17. Mai noch unentschlossen sind.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-andalucia/2026/05/10/6a0095f021efa0da448b4583.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Rückholung von Kreuzfahrtpassagieren gelungen, Spanier in Quarantäne",
+      "body": "Die Regierung lobt die „beispiellose“ Aktion, bei der Passagiere der MV Hondius von Bord gebracht wurden. Der Hantavirus-Ausbruch hat drei Menschen getötet. Spanische Staatsbürger sind nun im Militärkrankenhaus Gómez Ulla in Madrid in Quarantäne. Die WHO erwartet, dass die Rückführungen von den Kanaren am Montag abgeschlossen werden, und lobt Spaniens Krisenmanagement.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sanidad-encara-final-operacion-precedentes-frente-hantavirus-pasajeros-espanoles-cuarentena_1_13209696.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Gericht bestätigt erstmals schmutzigen Krieg der Polizei gegen Podemos",
+      "body": "Die Audiencia Nacional hat den früheren Kommissar José Manuel Villarejo zu 3,5 Jahren verurteilt. Er hatte eine gestohlene Telefonkarte an zwei Medien weitergegeben, um Podemos und ihren Chef Pablo Iglesias zu diskreditieren. Das Urteil ist die erste gerichtliche Anerkennung einer Polizeioperation, die eine politische Partei untergraben sollte. Sie ist Teil des „schmutzigen Krieges“ aus der Zeit der PP-Regierung.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/sentencia-caso-dina-certifica-primera-vez-operacion-policial-desprestigio_1_13206211.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Iran droht Frankreich und Großbritannien wegen Marineeinsatz in Hormus",
+      "body": "Der Iran warnt vor einer „festen und unmittelbaren Antwort“ auf französische und britische Kriegsschiffe nahe der Straße von Hormus. Beide Länder hatten eine gemeinsame Marinemission zum Schutz der Schifffahrt angekündigt. Der stellvertretende iranische Außenminister sagt, nur der Iran könne die Meerenge sichern, und wirft äußeren Kräften vor, die Wasserstraße zu militarisieren.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/05/10/iran-francia-reino-unido-buques-militares-ormuz-2019053.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

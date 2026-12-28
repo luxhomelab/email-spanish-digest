@@ -31,7 +31,7 @@ def site(tmp_path_factory):
     build.register_i18n(env)
     env.globals.update(site_url=SITE, pub_date=build.pub_date, video_embed=build.video_embed, asset_version="1",
                        js_importmap="{}", turnstile_enabled=False, analytics_enabled=False, site_socials=[],
-                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u", "es": "ues", "ru": "u-ru"}, current_year=2026)
+                       listmonk_form_action="/x", listmonk_list_uuids={"en": "u", "es": "ues", "ru": "u-ru", "de": "u-de"}, current_year=2026)
     build._untranslated.clear()
     build.render_calculators(env)
     ns = build.render_net_salary_pages(env)

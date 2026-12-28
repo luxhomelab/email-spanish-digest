@@ -1,0 +1,120 @@
+{
+  "date": "2026-05-20",
+  "lang": "de",
+  "headline": "🇪🇸 Spanien: 5-Minuten-Überblick ☕ 20.05.2026",
+  "engagement": "Die Schenkungen sind um 134 Prozent gestiegen. Hat deine Familie dir beim Wohnungskauf in Spanien geholfen? Erzähl deine Geschichte. 👇",
+  "items": [
+    {
+      "title": "Ex-Ministerpräsident Zapatero soll ein Korruptionsnetzwerk geleitet haben",
+      "body": "Ein Richter der Audiencia Nacional hat den früheren Ministerpräsidenten José Luis Rodríguez Zapatero an die Spitze einer mutmaßlich festen, hierarchischen Struktur des Einflusshandels gestellt. Es ist das erste Mal in der Demokratie, dass ein früherer Regierungschef wegen Korruption untersucht wird. Der Fall dreht sich um die Rettungsaktion für Plus Ultra.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/20/6a0c97f121efa03a598b456e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Schenkungen steigen um 134 Prozent, während sieben Regionen Steuern senken und die Wohnungskrise wächst",
+      "body": "Spanien verzeichnete 2025 225.662 Schenkungen, ein Anstieg um 134 Prozent in einem Jahrzehnt. Treiber sind Steuersenkungen in sieben autonomen Gemeinschaften, die Abzüge von 99 Prozent und mehr für direkte Schenkungen an Familienangehörige einführten. Besonders stark ist der Anstieg in Andalusien (+884 Prozent), wo Familien jüngeren Angehörigen beim Kauf einer Immobilie helfen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-rebajas-fiscales-disparan-las-donaciones-plena-crisis-vivienda-7-comunidades-han-vaciado-impuesto-desde-2013_6972479_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Gespaltener Oberster Gerichtshof erlaubt nahen Angehörigen, Sterbehilfe anzufechten",
+      "body": "Mit 23 zu 9 Stimmen hat der Oberste Gerichtshof entschieden, dass Familienangehörige mit besonders enger Bindung eine medizinisch genehmigte Sterbehilfe vor Gericht anfechten können. Ultrakatholische Gruppen haben diesen Weg bereits genutzt, um Todesfälle zu verzögern. Die Entscheidung fiel gespalten aus.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/supremo-dividido-abre-puerta-familiares-vinculacion-estrecha-impugnen-eutanasias-avaladas-medicos_1_13229450.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Listerien-Warnung ausgeweitet: weitere Marken von frischem Käse betroffen",
+      "body": "Die spanische Lebensmittelbehörde hat die Listerien-Warnung für frischen Kuhkäse ausgeweitet, nachdem weitere Vertriebspartner identifiziert wurden. Die betroffenen Chargen, darunter die Marke Goya, sind in den meisten Teilen Spaniens verteilt. Verbraucher sollen das Produkt nicht essen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/consumoclaro/ampliada-alerta-sanitaria-presencia-listeria-queso-fresco-vaca-procedente-espana_1_13231637.html"
+        }
+      ],
+      "category": "health",
+      "important": true
+    },
+    {
+      "title": "EU schließt Handelsabkommen mit den USA, während spanische Lebensmittelexporte dorthin um 9,6 Prozent fallen",
+      "body": "Die EU hat am frühen Mittwoch ein Handelsabkommen mit den USA abgeschlossen. Es verlängert den Schutz bis 2029 mit neuen Sicherungen, nachdem Trump 25 Prozent Zölle auf europäische Autos angedroht hatte. Die Folgen früherer Zollunsicherheit sind bereits sichtbar: Spanische Lebensmittel- und Getränkeexporte in die USA fielen um 9,6 Prozent auf 3.041,7 Millionen Euro, obwohl die Lebensmittelexporte insgesamt mit 52.565 Millionen Euro einen Rekord erreichten.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ue-cerrar-acuerdo-comercial-eeuu-amenazas-trump_1_13234749.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aranceles-trump-golpean-campo-espanol-hunden-9-6-exportaciones-alimentarias-ano_6972158_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Legalisierung von Migranten nach einem Monat: 120.000 Anträge, doch der Oberste Gerichtshof könnte sie stoppen",
+      "body": "Das außerordentliche Verfahren für undokumentierte Migranten hat in der ersten Woche des auf einen Monat angelegten Prozesses 120.000 Anträge erhalten. Es endet am 30. Juni. Der Oberste Gerichtshof prüft am Freitag einen Antrag der Region Madrid, das Dekret auszusetzen. Begründung: Die öffentlichen Dienste würden überlastet.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/regularizacion-migrantes-cumple-mes-cientos-miles-peticiones-temor-vista-supremo_1_13234409.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Mietzuschuss 2026: bis zu 350 Euro im Monat für Mieter in angespannten Gebieten",
+      "body": "Der Bono Joven (Mietzuschuss für junge Menschen) bleibt bei 250 Euro im Monat für zwei Jahre, mit aktualisierten Einkommensgrenzen (höchstens 25.200 Euro, in manchen Regionen bis 33.600 Euro). Neu ist ein Zuschlag von bis zu 100 Euro, wenn die Miete in einem angespannten Gebiet mehr als 30 Prozent des Durchschnittsgehalts ausmacht. Mehrere autonome Gemeinschaften haben diesen Zuschlag bereits aktiviert.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/guia-ayudas-alquiler-2026-como-aprovechar-nuevos-incentivos-zona-tensionada_6966471_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Erstes Protokoll für Unternehmen zur Unterstützung von Beschäftigten mit Krebs",
+      "body": "Die spanische Krebsgesellschaft AECC hat das erste Protokoll vorgestellt, das Arbeitgeber dabei anleitet, Beschäftigte von der Diagnose bis zur Rückkehr an den Arbeitsplatz zu begleiten. Betroffene berichten von den versteckten Schwierigkeiten bei der Rückkehr: „Sie denken, du bist derselbe, aber du bist es nicht.“",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/primer-protocolo-empresas-trabajadores-cancer-crece-pelo-creen-no_1_13233351.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Baukosten steigen wegen des Nahost-Konflikts um 15 Prozent",
+      "body": "Neun von zehn befragten Bauunternehmen sagen, der Krieg im Nahen Osten habe ihr Geschäft stark beeinflusst. Bei 60 Prozent der Firmen sind die Treibstoffpreise um mehr als 20 Prozent gestiegen, die Energiekosten um bis zu 20 Prozent. Die Branche warnt, dass die Wirtschaftlichkeit gefährdet ist, falls die Lage andauert.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/constructoras-espanolas-calculan-mas-costes-guerra-oriente-proximo_6972297_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

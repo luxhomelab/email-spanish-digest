@@ -92,16 +92,21 @@ To add a language `xx`:
 2. One `Language("xx", ...)` entry in `LANGS` and its import. `noindex=DIGEST_PAGES`
    keeps editions, archive lists and categories out of search engines;
    `english_media=False` leaves out the videos and the podcast. `SOCIALS` only
-   needs an entry if the language has its own accounts.
+   needs an entry if the language has its own accounts; without one no social
+   block is rendered (put `{% if socials() %}` around it in `templates/xx/` and
+   the footer).
 3. A Listmonk list: the two UUID constants (or `LISTMONK_XX_LIST_UUID`). The build
    warns when one is missing; it never falls back to another language's list.
 4. Pages: `templates/xx/`, `templates/partials/xx/footer.html`,
    `templates/calc-copy/xx/` (one file per `calculator-*.html`).
 5. Browser strings: `static/js/<calculator>-xx.js`, and the `xx` entries in
-   `quiz-logic.js`, `subscribe-form.js` and `tooltips.js`.
+   `quiz-logic.js`, `subscribe-form.js`, `tooltips.js` and `calc-i18n.js`
+   (number locale, space before %).
 6. Content: `data/digests_xx/`, `data/articles_xx/`, `data/quizzes/xx/`,
    `data/election-2026/xx/`, `templates/partials/article-graphics/<slug>/xx/`.
 7. `/xx/` in `.gitignore`.
+8. Tests: `test_translations.py` runs for every registered language and fails
+   while a "TODO xx" mark is left; `test_xx.py` holds what only that language has.
 
 The build ends with a WARN listing the strings that still fall back to English;
 `test_translations.py` checks every registered language.

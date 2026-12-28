@@ -89,8 +89,9 @@ def test_noindex_pages_are_named_nowhere_but_the_switcher(pages, sitemap, lang):
         assert url[len(SITE):] in switcher(pages["en"][en]) and en[len(SITE):] in switcher(html), url
 
 
-def test_russian_digest_pages_are_the_noindex_ones(pages):
-    kept = [english_path(u) for u in pages["ru"] if kept_out("ru", u)]
+@pytest.mark.parametrize("lang", [lang for lang in build.TWIN_LANGS if build.LANGS[lang].noindex])
+def test_digest_pages_are_the_noindex_ones(pages, lang):
+    kept = [english_path(u) for u in pages[lang] if kept_out(lang, u)]
     assert {"/" + p.split("/")[1] for p in kept} == {"/archive", "/category"}
     assert any(re.fullmatch(r"/archive/\d{4}-\d\d-\d\d", p) for p in kept)
     assert "/archive/" in kept and "/category/economy" in kept
@@ -128,7 +129,7 @@ MEDIA_RE = re.compile(r"""podcast\.xml|podcast-player|class="pp-|og:audio|AudioO
 
 def test_no_english_media_or_social_links_where_the_language_opts_out(pages):
     langs = [lang for lang in build.TWIN_LANGS if not build.LANGS[lang].english_media]
-    assert "ru" in langs
+    assert {"ru", "de"} <= set(langs)
     for lang in langs:
         own = build.SOCIALS.get(lang, {}).values()
         accounts = [url for by_name in build.SOCIALS.values() for url in by_name.values() if url not in own]
@@ -199,6 +200,16 @@ def test_no_untranslated_ui_strings(dist, lang):
     assert not empty, (len(empty), empty[:10])
 
 
+@pytest.mark.parametrize("lang", [lang for lang in build.TWIN_LANGS if lang != "es"])
+def test_translator_left_no_placeholders(lang):
+    """Fails while a file of the language still has a "TODO <lang>" mark (English source text)."""
+    root = Path(build.SCRIPT_DIR)
+    files = [root / f"lang_{lang}.py", *(CALC_COPY / lang).glob("*.html"), *(root / "static" / "js").glob("*.js")]
+    todo = [f.relative_to(root).as_posix() for f in files if f"TODO {lang}" in f.read_text(encoding="utf-8")]
+    assert not todo, todo
+    assert all(build.LANGS[lang].copy.REGIONS_IN.values())
+
+
 @by_lang
 def test_ui_strings_keep_placeholders_and_markup(lang):
     def shape(s):
@@ -220,13 +231,22 @@ def test_home_organization_names_only_accounts_the_language_has(pages):
         assert org["contactPoint"]["availableLanguage"] == ("English" if lang == "en" else [la.english_name, "English"])
 
 
-def test_new_russian_list_claims_no_audience(pages):
-    """The Russian newsletter starts from zero: no subscriber counts, no "as readers got it"."""
-    for url, html in pages["ru"].items():
-        if kept_out("ru", url):
+# Subscriber and reader counts and "as our readers got it", per language that has none.
+AUDIENCE_RE = {
+    "ru": r"\d[\d ]*\+? (?:подписчик|читател)|получили (?:наши )?читатели|нас читают",
+    "de": r"\d[\d.]*\+? (?:\w+ )?(?:Abonnent|Leser|Follower|(?:Newsletter-)?Empfänger|subscriber|reader|follower)"
+          r"|bei unseren (?:Lesern|Abonnenten)|readers' inboxes",
+}
+
+
+@pytest.mark.parametrize("lang", list(AUDIENCE_RE))
+def test_new_lists_claim_no_audience(pages, lang):
+    """These newsletters start from zero: no subscriber counts, no "as readers got it"."""
+    for url, html in pages[lang].items():
+        if kept_out(lang, url):
             continue  # news stories may count anyone's subscribers
-        text = re.sub(r"<[^>]+>", " ", html).replace("\u00a0", " ")
-        found = re.search(r"\d[\d ]*\+? (?:подписчик|читател)|получили (?:наши )?читатели|нас читают", text)
+        text = unescape(re.sub(r"<[^>]+>", " ", html)).replace("\u00a0", " ")
+        found = re.search(AUDIENCE_RE[lang], text)
         assert not found, (url, found.group(0))
 
 
@@ -265,14 +285,15 @@ def test_search_is_noindex_and_crawlable(pages, sitemap):
     assert "Disallow" not in (Path(build.SCRIPT_DIR) / "robots.txt").read_text(encoding="utf-8")
 
 
-def test_calculator_lastmod_follows_the_language_copy(monkeypatch):
-    """Editing the Russian copy dates the Russian page, not the others."""
+@pytest.mark.parametrize("lang", [lang for lang in build.TWIN_LANGS if lang != "es"])
+def test_calculator_lastmod_follows_the_language_copy(monkeypatch, lang):
+    """Editing one language's copy dates that language's page, not the others."""
     monkeypatch.setattr(build, "git_lastmod", lambda *paths: paths)
     for calc in build.CALC_SOURCES:
-        ru, en = build.calc_lastmod(calc, lang="ru"), build.calc_lastmod(calc)
-        extra = set(ru) - set(en)
-        assert len(extra) == 1 and extra.pop().startswith("templates/calc-copy/ru/calculator-"), calc
+        own, en = build.calc_lastmod(calc, lang=lang), build.calc_lastmod(calc)
+        extra = set(own) - set(en)
+        assert len(extra) == 1 and extra.pop().startswith(f"templates/calc-copy/{lang}/calculator-"), calc
         assert build.calc_lastmod(calc, lang="es") == en
     for calc in build.CALC_AMOUNT_SOURCES:
-        assert any(p.startswith("templates/calc-copy/ru/") and p.endswith("-amount.html")
-                   for p in build.calc_lastmod(calc, amount_page=True, lang="ru")), calc
+        assert any(p.startswith(f"templates/calc-copy/{lang}/") and p.endswith("-amount.html")
+                   for p in build.calc_lastmod(calc, amount_page=True, lang=lang)), calc

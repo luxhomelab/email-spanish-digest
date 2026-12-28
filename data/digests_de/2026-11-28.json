@@ -1,0 +1,153 @@
+{
+  "date": "2026-11-28",
+  "lang": "de",
+  "headline": "Das Spanien-Update, das du wirklich brauchst",
+  "subject": "Novemberinflation, Rentenpläne und die Wahl am 29. November",
+  "engagement": "Wo bemerkst du Preiserhöhungen am meisten? A) Lebensmittel B) Sprit C) Rechnungen",
+  "items": [
+    {
+      "title": "Rentenerhöhungen 2027 warten auf die offizielle Genehmigung der Regierung",
+      "body": "Nach den Regierungsplänen sollen die beitragsbezogenen Renten 2027 um 3,5 Prozent steigen, basierend auf der durchschnittlichen Inflation. Mindest- und beitragsunabhängige Renten würden zwischen 8,8 und 14,2 Prozent steigen, das Mindesteinkommen (Ingreso Mínimo Vital) um 14,1 Prozent. Die Regierung plant, ein Königliches Gesetzesdekret nach den endgültigen CPI-Daten für November am 15. Dezember 2026 zu genehmigen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-pensiones-contributivas-subiran-35-2027-minimas-no-contributivas-88-142-20261127090041.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spanien wählt am 29. November: die Wahlzeiten im Überblick",
+      "body": "Spanien wählt sein Parlament am Sonntag, 29. November; die Wahllokale sind von 9:00 bis 20:00 Uhr geöffnet. Die Wähler benutzen einen weißen Stimmzettel für den Kongress und einen sepiafarbenen für den Senat. Laut INE (nationales Statistikinstitut) sind 38.728.356 Personen wahlberechtigt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/28/que-hora-abren-colegios-electorales-hasta-que-hora-se-puede-votar-horarios-elecciones-generales-2026-2072406.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Niedrigere Spritpreise drücken die Novemberinflation auf 4,1 Prozent",
+      "body": "Die jährliche Inflation in Spanien ist im November laut Schnellschätzung des INE (nationales Statistikinstitut) um 0,8 Punkte auf 4,1 Prozent gesunken. Niedrigere Treibstoffpreise sorgten für einen monatlichen Preisrückgang um 0,6 Prozent. Die Kerninflation ohne Energie und frische Lebensmittel sank auf 2,6 Prozent.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-27/inflacion-modera-casi-un-punto-noviembre-4-1-bajada-carburantes_4473856/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gekenterter Dieseltanker: Streit ums Abschleppen nach Cartagena",
+      "body": "Die Seebehörden haben angeordnet, dass der gekenterte Tanker Med Emre kopfüber nach Cartagena geschleppt wird; die Ankunft wird für Montag, 30. November, erwartet. Die Regionalregierung von Murcia lehnt den Plan wegen Umweltrisiken ab. Am 27. November wurde ein sehr geringer Ölfilm entdeckt; die Behörden halten es für nicht durchführbar, den Diesel auf See umzupumpen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/buque-naufragado-med-emre-sera-remolcado-boca-abajo-forma-inminente-hasta-puerto-cartagena_7066876_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Lehrkräfte in Madrid demonstrieren für bessere Bezahlung und Schulbedingungen",
+      "body": "Tausende marschierten am 27. November in Madrid, anderthalb Monate nach Beginn des unbefristeten Lehrerstreiks. Sie fordern kleinere Klassen, bessere Bezahlung und ein gutes Schulklima. Sie wenden sich außerdem gegen regionale Anweisungen, Streikplakate in Schulen zu verbieten. Die Zentralregierung hat Madrid aufgefordert, die Anweisungen zurückzunehmen.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/educacion/2026-11-27/los-profesores-de-madrid-vuelven-a-llenar-las-calles-contra-la-mano-dura-de-ayuso-no-nos-callaran.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Selbstständige haben eine deutlich niedrigere Rente",
+      "body": "Die durchschnittliche Altersrente eines Selbstständigen (Autónomo) liegt bei 1.063,5 Euro im Monat, gegenüber 1.735,9 Euro bei Angestellten. Verbände führen die Lücke auf niedrige Beitragsgrundlagen zurück, die oft aus Geldmangel entstehen. Selbstständige gehen außerdem im Schnitt 1,2 Jahre später in Rente, mit durchschnittlich 66,6 Jahren.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vivo/longevity/20261128/11692172/jubilacion-autonomo-63-inferior-asalariados-espana-necesito-actividad-compatible-mi-pension.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Mindestens 15 Tote bei Überfahrt nach El Hierro",
+      "body": "Mindestens 15 Menschen starben bei einer Bootsüberfahrt von Gambia, bevor Retter das Boot am 27. November vor El Hierro erreichten. Erste Ermittlungen deuten darauf hin, dass der Motor drei Tage zuvor ausfiel und das Boot ohne Vorräte trieb. Ein Hubschrauber brachte sechs schwer kranke Überlebende ins Krankenhaus.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-27/varios-muertos-en-el-rescate-de-un-cayuco-en-el-hierro.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Plan-Vive-Mieter in Madrid wehren sich gegen 4,9 Prozent Mieterhöhung",
+      "body": "Mieter in den Plan-Vive-Mietwohnungen in Madrid haben Mitteilungen über Mieterhöhungen von 4,9 Prozent erhalten, die auf dem Oktober-CPI beruhen. Der Kongress hat eine Deckelung von 2 Prozent im Rahmen des Decreto Maricarmen gebilligt, doch die Verwaltungsgesellschaften wenden die CPI-basierten Erhöhungen an. Laut dem Artikel stellt sich die Regionalregierung hinter sie. Mehrere Mieter wollen Klage einreichen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/somos/gestoras-alquileres-asequibles-plan-vive-saltan-decreto-maricarmen-suben-4-9-apoyo-ayuso_1_13684982.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Mehr junge Menschen weder in Arbeit noch in Ausbildung",
+      "body": "Im dritten Quartal waren in Spanien 753.200 Menschen zwischen 16 und 24 Jahren weder in Ausbildung noch in Arbeit, 98.400 mehr als ein Jahr zuvor. Ihr Anteil erreichte 15,2 Prozent, den höchsten Wert seit 2020, laut einer Auswertung der Arbeitskräfteerhebung durch Asempleo. Der Anstieg konzentrierte sich auf 16- bis 19-Jährige.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/sociedad/2026-11-27/espana-aumentan-jovenes-ninis-1hms-1svm_4474287/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Masern breiten sich weiter aus, während die Impfquote sinkt",
+      "body": "Spanien hat bis 22. November 165 bestätigte Masernfälle registriert, 89,7 Prozent davon im Land erworben. Das Land hat seinen Masern-Eliminierungsstatus zu Beginn des Jahres 2026 verloren, nachdem die Übertragung über ein Jahr lang wieder aufgenommen wurde. Die Impfquote für die zweite Dosis fiel 2025 auf 91 Prozent. Ein Fachmann fordert Gesundheitspersonal auf, nicht geimpfte Menschen aufzuspüren.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/salud/2026/11/27/6b09a3b5fdddff4f258b45a1.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Marc Márquez kündigt Rücktritt nach zehntem Weltmeistertitel an",
+      "body": "MotoGP-Fahrer Marc Márquez, 33, hat am 27. November angekündigt, dass er am Ende der Saison 2026 zurücktritt. Sein letztes Rennen findet in Cheste bei Valencia statt, eine Woche nachdem er in Portugal seinen zehnten Weltmeistertitel gewonnen hat. Acht seiner Titel gewann er in der Königsklasse.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/deportes/2026/11/27/marc-marquez-anuncia-sorpresa-retirada-moto-gp-2072371.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Kostenloser Katalog erfasst 6.361 Seen und Teiche in den Pyrenäen",
+      "body": "Wissenschaftler haben LacusPyr erstellt, den ersten gemeinsamen Katalog von 6.361 Seen und Teichen in den spanischen, französischen und andorranischen Pyrenäen. Er ist kostenlos bei Dryad erhältlich und enthält für jedes Gewässer kartierte Koordinaten und eine Kennung. Die Autoren hoffen, dass er Forschung und Naturschutz unterstützt.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-11-28/miles-de-lagos-y-charcas-emergen-en-el-mapa-de-los-pirineos-siempre-nos-habiamos-preguntado-cuantos-habria-en-total.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

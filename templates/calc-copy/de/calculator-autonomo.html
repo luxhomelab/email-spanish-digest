@@ -1,0 +1,44 @@
+{# Long copy of calculator-autonomo.html for /de/ (short UI strings live in lang_de.py).
+   Same variables and macros in every templates/calc-copy/<lang>/; context: calc_year, t(), lang_url(). #}
+{% set page_title = "Autónomo-Rechner Spanien: Steuern für Selbstständige" %}
+{% set page_desc = "Was zahlst du als Selbstständiger in Spanien? Autónomo-Beitrag und IRPF nach Region, Gewinn und Familie berechnen. Kostenlos." %}
+{% set og_desc = "Rechner für Selbstständige in Spanien: Autónomo-Beitrag und Einkommensteuer (IRPF) nach Region, Gewinn und Familie." %}
+{% set faqs = [
+ ("Wie wird der Autónomo-Beitrag berechnet?", "Seit 2023 richtet sich der Beitrag zur Sozialversicherung (Seguridad Social) nach dem tatsächlichen Gewinn, also Einnahmen minus Betriebsausgaben. Es gibt 15 Stufen. Wie viel du im Monat zahlst, hängt davon ab, in welche Stufe dein voraussichtlicher Jahresgewinn fällt. Die Beiträge für 2026 stehen in der Orden PJC/297/2026."),
+ ("Was ist die Tarifa plana?", "Wer sich neu als Autónomo anmeldet, zahlt in den ersten 12 Monaten einen ermäßigten Beitrag (tarifa plana) von 80 € im Monat. Dazu kommt der MEI-Zuschlag von etwa 8,65 €, 2026 werden also rund 88,65 € im Monat abgebucht. Das macht den Start leichter. Nach dem ersten Jahr zahlst du den regulären Beitrag deiner Stufe."),
+ ("Welche Abzüge haben Autónomos?", "Für die Sozialversicherung ziehen normale Autónomos pauschal 7 % vom Gewinn ab (ohne Obergrenze), Autónomos mit eigener Firma 3 %. Das Ergebnis bestimmt die Stufe. Bei der Einkommensteuer (IRPF) ziehen alle zuerst ihre Sozialversicherungsbeiträge des Jahres ab. Vom Gewinn, der danach bleibt, gehen pauschal 10 % für schwer nachweisbare Ausgaben ab, 2026 höchstens 3.000 € im Jahr."),
+ ("Wie wird die IRPF für Autónomos berechnet?", "IRPF ist die spanische Einkommensteuer. Die Bemessungsgrundlage ist bei Autónomos der Gewinn minus Sozialversicherungsbeiträge und minus 10 % vom Rest als Pauschale für allgemeine Ausgaben (2026 höchstens 3.000 €). Dein persönlicher Freibetrag senkt die Steuer zusätzlich. Der Steuersatz steigt in Stufen und besteht aus zwei Teilen: einem staatlichen und einem regionalen, den jede autonome Gemeinschaft selbst festlegt."),
+ ("Senken Eltern im Haushalt oder eine Behinderung die IRPF?", "Ja. Für jeden Elternteil über 65, der bei dir lebt, steigt dein persönlicher Freibetrag um 1.150 €, bei einer Behinderung unabhängig vom Alter. Ist er über 75, kommen weitere 1.400 € dazu. Bedingung ist, dass die Eltern bei dir wohnen und weniger als 8.000 € im Jahr verdienen. Eine Behinderung bringt 3.000 € ab einem Grad von 33 % (6.000 € bei eingeschränkter Mobilität) und 12.000 € ab 65 %. Wer in Ceuta oder Melilla wohnt, zahlt nur 40 % der vollen IRPF (60 % Ermäßigung, Art. 68.4 LIRPF)."),
+] %}
+{% macro irpf_explainer() %}      <h4>Was ist die IRPF?</h4>
+      <p>Die IRPF (Impuesto sobre la Renta de las Personas Físicas) ist die spanische Einkommensteuer. Autónomos zahlen sie auf ihren Gewinn: Von den Einnahmen gehen allgemeine Ausgaben und Sozialversicherungsbeiträge ab, der Rest ist die Bemessungsgrundlage (base imponible).</p>
+      <h4>Staatlicher und regionaler Teil</h4>
+      <p>Die IRPF geht ungefähr je zur Hälfte an den Staat und an deine autonome Gemeinschaft (Region). Beide haben ihre eigenen Stufen und Steuersätze, deshalb kann ein Umzug in eine andere Region deine Steuer deutlich verändern. Am niedrigsten sind die regionalen Sätze in Madrid, mit am höchsten in Valencia, Katalonien und Asturien.</p>
+      <h4>Stufen</h4>
+      <p>Der Satz einer Stufe gilt nur für den Teil des Einkommens, der in diese Stufe fällt. Wenn du 1 € mehr verdienst, rutscht also nie dein ganzes Einkommen in einen höheren Satz. Die staatlichen Sätze reichen von 9,5 % auf die ersten 12.450 € bis 24,5 % ab 300.000 €. Die regionalen Sätze legt jede Region selbst fest.</p>
+      <h4>Persönlicher Freibetrag (mínimo personal y familiar)</h4>
+      <p>Allen Steuerpflichtigen in Spanien steht ein persönlicher Freibetrag zu, ein Teil des Einkommens, der praktisch steuerfrei bleibt. Er senkt nicht die Bemessungsgrundlage: Die Steuer auf den Freibetrag wird berechnet und von deiner Steuer abgezogen. Der staatliche Freibetrag liegt bei 5.550 €. Er steigt mit dem Alter (65+, 75+), mit Kindern, die du versorgst, mit Eltern ab 65 oder 75 im Haushalt und bei einer Behinderung (auch bei eingeschränkter Mobilität). Für die regionale Hälfte der IRPF gelten die Freibeträge deiner Region: Madrid (5.956,65 €), Valencia und Asturien (6.105 €), Andalusien, Galicien, die Kanaren und die Balearen liegen über dem Staat. Katalonien und die übrigen Regionen übernehmen die staatlichen Beträge.</p>
+      <p class="save" id="irpf-saving" hidden></p>
+      <h4>Abzüge für Autónomos</h4>
+      <p>Bevor die IRPF berechnet wird, gehen von der Bemessungsgrundlage ab:</p>
+      <ul>
+       <li>Pauschale für allgemeine Ausgaben: Für die Sozialversicherung sind es 7 % vom Gewinn (ohne Obergrenze) bei normalen Autónomos und 3 % bei Autónomos mit eigener Firma. Danach richtet sich deine Stufe. Für die IRPF gilt eine eigene Pauschale, und zwar für alle dieselbe: 10 % vom Gewinn nach Sozialversicherung (höchstens 3.000 €; für 2026 nach dem Real Decreto-ley 43/2026).</li>
+       <li>Sozialversicherungsbeiträge: Die Beiträge des ganzen Jahres ziehst du für die IRPF zu 100 % ab.</li>
+      </ul>
+      <p class="curbase" id="irpf-base" hidden></p>
+      <p class="note">Hinweis: Der Rechner nutzt die vereinfachte direkte Gewinnermittlung (estimación directa simplificada). Die Ergebnisse sind Schätzungen zur Orientierung. Für deine echte Steuererklärung wende dich an eine Gestoría oder ein Steuerbüro.</p>
+{% endmacro %}
+{% macro explainer() %}   <h2>So funktionieren die Steuern für Autónomos in Spanien</h2>
+   <p>Seit 2023 zahlen Selbstständige in Spanien (autónomos) ihre Sozialversicherungsbeiträge nach dem tatsächlichen Gewinn, eingeteilt in 15 Stufen. Auf das, was danach übrig bleibt, kommt die Einkommensteuer (IRPF). Der Rechner schätzt beides, für jede Region in Spanien.</p>
+   <p>Alle Schritte im Detail, mit Abzügen, IVA, den Formularen 130 und 303, der Nachberechnung der Beiträge und dem Steuerkalender, findest du im <a href="{{ lang_url('/articles/autonomo-taxes-spain') }}">kompletten Ratgeber zu Steuern für Autónomos in Spanien</a>. Das steckt hinter den Zahlen oben:</p>
+   <ul class="related-calcs">
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#wie-hoch-ist-der-autonomo-beitrag') }}">Die 15 Beitragsstufen der Sozialversicherung</a>, von 205,88 € bis 607,35 € im Monat, und wie die Pauschale von 7 % deine Stufe bestimmt.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#die-jahrliche-nachberechnung-regularizacion') }}">Die jährliche Nachberechnung (regularización)</a>: Erstattung oder Nachzahlung, ein Jahr später.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#einkommensteuer-vom-gewinn-zur-bemessungsgrundlage') }}">Vom Gewinn zur Bemessungsgrundlage</a>: die Pauschale von 10 % für 2026 und der Abzug von 20 % für Neugründer, den dieser Rechner nicht berücksichtigt.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#warum-deine-region-wichtig-ist') }}">Warum die IRPF von der Region abhängt</a>, dazu Baskenland, Navarra, Ceuta, Melilla und die Kanaren.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#was-kannst-du-als-autonomo-absetzen') }}">Was du absetzen kannst</a>: Arbeitszimmer, Verpflegung, Auto, Ausstattung.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#vorauszahlungen-im-jahr-einbehalt-und-formular-130') }}">IRPF-Einbehalt und Formular 130</a> sowie <a href="{{ lang_url('/articles/autonomo-taxes-spain#iva-wer-sie-wirklich-zahlt') }}">IVA mit Formular 303</a>.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#tarifa-plana-der-ermassigte-beitrag-fur-neue-autonomos') }}">Die Tarifa plana für neue Autónomos</a> und welche Regionen sie erstatten.</li>
+   </ul>
+   <p class="src">Quelle für die Beiträge: <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296" target="_blank" rel="noopener">Orden PJC/297/2026 (BOE-A-2026-7296)</a>. IRPF-Pauschale von 10 %: <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" target="_blank" rel="noopener">Real Decreto-ley 43/2026 (BOE-A-2026-24701)</a></p>
+{% endmacro %}

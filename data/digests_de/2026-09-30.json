@@ -1,0 +1,168 @@
+{
+  "date": "2026-09-30",
+  "lang": "de",
+  "headline": "Heute ist in Spanien nichts passiert. Außer das hier.",
+  "engagement": "Würdest du in Teilzeit zurück zur Arbeit gehen, wenn du einen Teil deiner spanischen Rente behalten könntest? A) Ja B) Nein C) Arbeite schon",
+  "items": [
+    {
+      "title": "Wohnungsdekrete frieren Mieten ein und verlängern Räumungsschutz bis 2030",
+      "body": "Mieten über dem Referenzindex werden bis 2028 eingefroren, alle anderen Mieten dürfen nur um 2 Prozent steigen. Die beiden Dekrete verlängern den Räumungsschutz bis 2030, verbieten Investmentfonds (fondos buitre) den Kauf von Wohnungen bis 2028 und führen eine Mehrwertsteuer von 10 Prozent auf Touristenwohnungen ein. Außerdem regeln sie Saison- und Zimmervermietungen. Für Verträge, die vor dem 31. Dezember 2028 auslaufen, gibt es eine Verlängerung um zwei Jahre. Der Kongress stimmt am Freitag ab.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-gobierno-aprueba-dos-decretos-vivienda-confia-sean-ratificados-viernes-congreso-20260929143958.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/alquileres-caros-media-quedaran-congelados-no-podran-subir-2028_1_13548416.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Inflation erreicht im September 4,9 Prozent, höchster Stand seit Februar 2023",
+      "body": "Die Inflation in Spanien stieg im September im Jahresvergleich um 4,9 Prozent, so hoch wie seit Februar 2023 nicht mehr. Treiber waren die Spritpreise nach einem Sommer mit Energiedruck aus dem Nahen Osten. Die Kerninflation kletterte auf 3,1 Prozent, den höchsten Wert seit April 2024. Die Preise für Pauschalreisen fielen weniger stark als vor einem Jahr. Detaillierte Produktdaten folgen in zwei Wochen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-se-calienta-aun-mas-se-dispara-4-9-septiembre-por-las-gasolinas_7042505_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Migrationskrise in Ceuta: Zwei Monate später noch Tausende auf der Straße",
+      "body": "Zwei Monate nachdem mehr als 70.000 Migranten am 30. Juli nach Ceuta gelangt sind, leben Tausende noch in improvisierten Lagern und auf der Straße. Nur zwei Amtsträger sind zurückgetreten: der Regierungsdelegierte Miguel Ángel Pérez Triano und sein Stabschef Gonzalo Sanz. Ein Gerichtsverfahren zu den Ereignissen vom 30. und 31. Juli läuft, nachdem freigegebene Dokumente vor Massenübertritten gewarnt hatten.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/crisis-ceuta-cumple-dos-meses-con-miles-inmigrantes-todavia-las-calles-solo-dos-dimisiones_7042863_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Wohnungen mit ICO-Krediten dürfen dauerhaft nur begrenzt teurer verkauft werden",
+      "body": "Wer eine Wohnung mit dem neuen zinslosen ICO-Kredit „TU CASA“ kauft, unterliegt einer dauerhaften Preisobergrenze beim Weiterverkauf. Beim späteren Verkauf darf der Preis den Kaufpreis nicht übersteigen, der mit dem Verbraucherpreisindex (IPC) angepasst wird, plus Kosten für Sanierung oder Verbesserung. TU CASA bietet zinslose, provisionsfreie Kredite für 20 Prozent der Immobilie, bis zu 50.000 Euro.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/09/29/6abc0963e85ece58558b4579.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spritrabatt bis Jahresende verlängert, im Oktober 20 Cent",
+      "body": "Die Regierung hat den Spritrabatt bis zum Jahresende verlängert. Diesel bleibt bei 20 Cent pro Liter, ab dem 1. Oktober kommt Benzin hinzu. Die Hilfe sinkt im November auf 13 Cent und im Dezember auf 6 Cent. Steigt der Spritpreis-Index (IPC) um mehr als 15 Prozent, gelten wieder 20 Cent. Bei voller Anwendung der Steuersenkungen würde Benzin von 1,954 auf 1,80 Euro pro Liter fallen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-prorroga-descuento-las-gasolinas-hasta-final-ano-eleva-20-centimos-octubre_7042543_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Rentenformel mit 304 Beitragsgrundlagen startet 2027",
+      "body": "Ab dem 1. Januar 2027 werden Renten anhand der 304 höchsten Beitragsgrundlagen der 308 Monate vor dem Ruhestand berechnet, die vier niedrigsten fallen weg. Die ausgewählten Grundlagen werden durch 354,67 geteilt, um die Bemessungsgrundlage festzulegen. Eine Übergangsfrist schützt Beschäftigte, falls die neue Formel eine niedrigere Rente ergibt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/30/oficial-confirmado-nueva-formula-seguridad-social-calcular-pension-bases-cotizacion-entra-vigor-2027-2054529.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Rentner können wieder arbeiten und einen Teil ihrer Rente behalten",
+      "body": "Seit dem 28. August dürfen Rentner als Angestellte oder Selbstständige (autónomos) wieder arbeiten, ohne ihre Rente aufzugeben. Bei Angestellten sind Arbeitszeiten von 33 bis 80 Prozent einer Vollzeitstelle erlaubt. Je nach Stundenzahl gibt es einen Rentenzuschlag von 15 oder 25 Prozent. Die Rentenhöhe richtet sich nach den geleisteten Stunden.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/29/ya-esta-vigor-espana-cambia-normas-jubilados-podran-cobrar-pension-aunque-vuelvan-trabajar-2055337.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Feijóo will Mutuas Gesundschreibungen ausstellen lassen",
+      "body": "PP-Chef Alberto Núñez Feijóo sagte, er werde, falls er an die Macht kommt, Mutuas (Arbeitsunfall-Versicherer) erlauben, bei manchen Krankschreibungen Gesundschreibungen auszustellen. Er behauptete erneut, es gebe Betrug bei Krankschreibungen durch staatliche Ärzte, und nannte Fehlzeiten ein ernstes Problem. Der Vorschlag ist ein Versprechen der Opposition und keine beschlossene Politik.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/feijoo-anuncia-permitira-mutuas-den-alta-bajas-medicas_1_13546247.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Nach Ceuta: Felipe VI. bittet die EU um mehr Hilfe an der Grenze",
+      "body": "König Felipe VI. nannte den Massenübertritt von Zehntausenden Menschen nach Ceuta „inakzeptabel“ und forderte die EU-Staaten auf, gemeinsam Verantwortung für die Außengrenze der Union zu tragen. Länder mit größerem Grenzdruck könnten eine Verantwortung, die allen gehört, nicht allein tragen. Er sprach bei einem Abendessen für den französischen Präsidenten Emmanuel Macron.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/felipe-vi-pide-ante-macron-mas-colaboracion-ue-tras-entrada-masiva-ceuta-es-una-frontera-todos_7042971_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Maricarmen akzeptiert Einigung und kehrt in ihre Madrider Wohnung zurück",
+      "body": "Maricarmen, 87, hat einer Vereinbarung zugestimmt, in die Madrider Wohnung zurückzukehren, in der sie seit 1956 lebte. Sie war letzte Woche zwangsgeräumt worden. Die Einigung gibt ihr einen achtjährigen Mietvertrag, bei dem die Miete auf 30 Prozent ihres Nettoeinkommens gedeckelt ist. Der Eigentümer bekommt eine Versicherung, und die Stadt stellt rechtliche, finanzielle und steuerliche Beratung bereit.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/maricarmen-acepta-acuerdo-para-volver-su-casa-regresara-cuando-reciba-alta-hospitalaria_7042807_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spanien schlägt Kroatien 4:1 und bleibt seit 40 Spielen ungeschlagen",
+      "body": "Spanien hat in der Nations League Kroatien in Sevilla 4:1 geschlagen und seine Serie von 40 Spielen ohne Niederlage fortgesetzt. Lamine Yamal traf zweimal, außerdem trafen Marc Pubill und Nico Williams. Es war Spaniens erstes Heimspiel als doppelter Weltmeister.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/09/29/partido-espana-croacia-nations-league-lamine-yamal-cronica-2055751.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Drei spanische Forschende nehmen die tödlichsten Kinderkrebsarten ins Visier",
+      "body": "Drei Forschende am CIMA der Universität Navarra in Pamplona arbeiten an den aggressivsten Kinderkrebsarten, vor allem Hirntumoren und Sarkomen. Solide Tumoren im Kindesalter sind die häufigste Todesursache bei Kindern unter 15 Jahren und bekommen zu wenig Forschungsgelder. Ihre Arbeit wird von der Fundación CRIS Contra el Cáncer unterstützt.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/salud/2026/09/30/6ab6b26ee85ece98278b4596.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "DGT verbietet E-Scooter für unter 15-Jährige ab 1. Oktober",
+      "body": "Ab dem 1. Oktober dürfen Menschen unter 15 Jahren keine E-Scooter mehr fahren. Eltern von Minderjährigen, die weiterhin fahren, droht ein Bußgeld von 100 Euro. Helme, Reflektorwesten und Elemente für die Sichtbarkeit bei Nacht werden Pflicht. Die DGT hat außerdem Änderungen für Motorräder und Fahrräder eingeführt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/09/29/dgt-cambia-normas-desde-1-octubre-conducir-patinete-electrico-menos-15-anos-multa-100-euros-2054248.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ]
+}

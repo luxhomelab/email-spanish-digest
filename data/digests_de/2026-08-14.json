@@ -1,0 +1,132 @@
+{
+  "date": "2026-08-14",
+  "lang": "de",
+  "headline": "In Spanien ist heute nichts passiert. Außer das hier.",
+  "engagement": "Siehst du schon Mietsteigerungen durch den Tourismus, dort wo du in Spanien lebst? 👇",
+  "items": [
+    {
+      "title": "Flughafenausbau könnte Mieten treiben, warnt Studie",
+      "body": "Der Ausbau der Flughäfen durch Aena mit 13 Milliarden Euro könnte die durchschnittlichen Mieten in fünf Jahren um 217 Euro pro Jahr erhöhen, laut Transport & Environment. Das sind etwa 18 Euro im Monat. Die Studie erwartet deutlich größere Anstiege in den Gebieten mit den meisten Touristen. Sie stützt sich auf bestehende Literatur, darunter einen Bericht der Banco de España, wonach Mieten 70–80 Prozent der Preissteigerungen bei Immobilienkäufen auffangen. Aena investiert 13 Milliarden Euro in den Ausbau spanischer Flughäfen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ampliaciones-aeropuertos-amenazan-mayores-subidas-alquiler-vivienda-espana_1_13431917.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Spanien steht unter Migrationsdruck, Marokko droht mit Auslieferungsstopp",
+      "body": "Das Kinderschutzsystem in Spanien steht unter Druck: Am 30. Juli waren in Ceuta noch 1.898 unbegleitete minderjährige Migranten. Die reguläre Kapazität liegt bei 17.081 Plätzen. Die Minderjährigen müssen in spanische Obhut, sofern die gesetzlichen Voraussetzungen für eine Rückkehr zu ihren Familien nicht erfüllt sind. Marokkos Justizminister Abdellatif Ouahbi drohte, das Auslieferungsabkommen mit Spanien auszusetzen, und kritisierte die von der Regierung von Pedro Sánchez genehmigte Massenregularisierung. Innenminister Fernando Grande-Marlaska wies die Drohung zurück: Die Zusammenarbeit mit Marokko bei Auslieferungen sei schon immer außergewöhnlich gewesen.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/08/14/6a7e08c621efa0d00a8b45c0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-marlaska-descarta-marruecos-vaya-suspender-extradiciones-espana-pese-amenaza-ministro-justicia-20260813153236.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Dieselpreis steigt stark und erhöht den Steuerrabatt",
+      "body": "Die Inflation lag im Juli bei 3,6 Prozent, weil der Dieselpreis im Jahresvergleich um 15,7 Prozent stieg. Damit wurde die 15-Prozent-Schwelle aus dem Real Decreto-ley 18/2026 überschritten. Die Schutzklausel des Plan de Respuesta hebt den Steuerrabatt auf Diesel im September automatisch auf 20 Cent pro Liter an, statt der ursprünglich geplanten 5 Cent. Benzin stieg im Jahresvergleich um 7,3 Prozent und fällt weiterhin unter den regulären schrittweisen Abbau, mit 5 Cent Rabatt im September. Strom verzeichnete eine Jahresrate von 8,4 Prozent.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/precio-gasoleo-dispara-15-julio-obliga-gobierno-reactivar-rebaja-fiscal_1_13444345.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Gewerkschaften fordern rasche Anhebung des Mindestlohns nach Inflation",
+      "body": "CCOO und UGT fordern ein dringendes Treffen im Sozialdialog, um den Mindestlohn (SMI) anzupassen, nachdem die Inflation im Juli 3,6 Prozent erreichte. Der SMI stieg in diesem Jahr um 3,1 Prozent auf 1.221 Euro brutto im Monat, doch die Preise sind schneller gestiegen. Rund 2,5 Millionen Beschäftigte erhalten den Mindestlohn.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/sindicatos-exigen-gobierno-subir-urgencia-salario-minimo-aumento-inflacion-3-6_1_13445204.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Italien hält die Schengen-Aussetzung mit Spanien vorerst aufrecht",
+      "body": "Italien wird seine Aussetzung der Schengen-Regeln gegenüber Spanien beibehalten, bis das Risiko massenhafter irregulärer Einreisen vollständig verschwunden ist, sagte Innenminister Matteo Piantedosi. Die Sorge gilt einer möglichen neuen massenhaften irregulären Einreise auf spanisches Gebiet um den 15. August. Vorübergehende Grenzkontrollen zwischen beiden Ländern könnten die Reisen über den Feiertag stören.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-italia-insiste-mantener-suspension-schengen-espana-riesgos-disminuyan-completo-20260813164132.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Shein könnte Preise in Europa nach der EU-Paketsteuer anheben",
+      "body": "Shein kündigte an, die Preise in Europa anzuheben, um die seit 1. Juli geltende EU-Abgabe von 3 Euro auf Pakete aus Drittstaaten unter 150 Euro teilweise auszugleichen. Das Unternehmen nannte den Plan in einer Unterlage für sein Börsendebüt in Hongkong. Temu und AliExpress haben sich noch nicht geäußert und keine Strategie angekündigt. Spanien erhält jährlich mehr als 180 Millionen solcher Pakete, und 59 Prozent der EU-Pakete stammen aus China.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/shein-adelanta-temu-aliexpress-explora-subida-precios-europa-tasa-paquetes-menos-150-euros_7025424_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Vueling nimmt Flüge Madrid–Barcelona im Oktober wieder auf",
+      "body": "Vueling fliegt ab dem 5. Oktober 2026 wieder zwischen Madrid und Barcelona, nachdem die Strecke im April 2025 eingestellt worden war. Zunächst gibt es 10 Flüge pro Woche, ab dem 11. Oktober, wenn die Samstagsflüge hinzukommen, sind es 11. Tickets sind bereits bis zum 29. März 2027 buchbar. Die Airline begründet die Strecke mit höherer Nachfrage, vor allem von Geschäftsreisenden.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vueling-volvera-madrid-barcelona-octubre_7025392_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "⚠️ Brand bei Riglos bedroht die Klöster von San Juan de la Peña",
+      "body": "Ein Waldbrand bei Riglos in Aragón bedroht das Alte und das Neue Kloster von San Juan de la Peña ernsthaft und hat in 12 bewohnten Gebieten Evakuierungen erzwungen. Die Flammen erreichten den oberen Teil des Alten Klosters, beschädigten aber nicht dessen Bausubstanz. Einsatzkräfte legten auf der Wiese des Neuen Klosters ein Gegenfeuer an, um das Gebäude zu schützen. Die UME barg die Überreste der Könige von Aragón. Der Brand hat einen Umfang von 58 Kilometern und breitet sich weiter aus.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/aragon/sociedad/incendio-riglos-amenaza-cuna-reino-aragon-san-juan-pena-riesgo-avance-fuego_1_13445154.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Über 530 nach Sonnenfinsternis behandelt, meist wegen Augenproblemen",
+      "body": "Mehr als 530 Menschen in elf autonomen Gemeinschaften wurden nach der totalen Sonnenfinsternis medizinisch versorgt, meist wegen leichter Augenreizungen, Schwindel und Hitzschlägen. Der Gesundheitsdienst Madrids zählte bis 9 Uhr am Donnerstag 101 finsternisbedingte Fälle, Osakidetza im Baskenland behandelte 58 Personen. Die Zahl der Kanarischen Inseln war noch nicht eingerechnet.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/servicios-salud-atienden-300-personas-eclipse-mayoria-problema-oculares-leves_1_13445672.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Ferrovial verlässt die Amsterdamer Börse, US-Handel überholt Spanien",
+      "body": "Ferrovial beendet die Notierung an der Euronext Amsterdam nach dem letzten Handelstag am 10. September 2026. Die Streichung wird am 11. September wirksam. Das Unternehmen bleibt an der Nasdaq und an den spanischen Börsen handelbar, wo das durchschnittliche Handelsvolumen 59,21 Prozent beziehungsweise 40,63 Prozent erreichte. Das Unternehmen hatte seinen Hauptsitz 2023 in die Niederlande verlegt, um seine US-Notierung zu unterstützen. Ferrovial, geführt von Rafael del Pino, informierte die CNMV und erklärte, der Schritt vereinfache die Börsenstruktur.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-13/ferrovial-bolsa-amsterdam-negociar-acciones-eeuu_4405727/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{# Long copy of calculator-rental-yield-amount.html for /de/ (short UI strings live in lang_de.py).
+   Same variables and macros in every templates/calc-copy/<lang>/; context: calc_year, p (formatted figures), t(), lang_url(). #}
+{% macro assumptions() %}  <p class="field-note ns-seo-assume">Gerechnet für {{ p.calc_year }}: Bestandswohnung in Madrid ohne Hypothek, {{ p.ibi }} Grundsteuer (IBI) im Jahr, {{ p.community }} Hausgeld im Monat, 5 % Leerstand, 5 % Instandhaltung, 2 % Kaufnebenkosten zusätzlich zur Steuer. Der Vermieter ist Resident und zahlt auf die Miete, nach dem Abzug von 50 %, 30 % Steuer. Im Rechner kannst du alles ändern.</p>
+{% endmacro %}

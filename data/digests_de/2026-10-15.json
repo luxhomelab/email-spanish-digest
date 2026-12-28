@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-15",
+  "lang": "de",
+  "headline": "In Spanien ist heute nichts passiert. Außer das.",
+  "engagement": "Der Tankrabatt bleibt bis November bei 20 Cent. Fährst du weniger Auto? A) Ja B) Nein C) Kein Auto",
+  "items": [
+    {
+      "title": "Regierung sagt, Überprüfung des Enkelgesetzes ist nicht möglich",
+      "body": "Die Regierung erklärt, sie könne einer Anordnung des Obersten Gerichts nicht nachkommen, mehr als 160.000 Einbürgerungsakten nach dem Enkelgesetz vor der bevorstehenden Wahl zu prüfen. 76.000 Akten sind digital, während 80.000 physische Akten bei den Konsulaten manuell geprüft werden müssen, was eine rechtzeitige Prüfung unmöglich macht, laut El Diario. Wer eine noch ungeprüfte Akte hat, könnte das Wahlrecht verlieren.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-ve-imposible-cumplir-auto-supremo-revisar-mano-80-000-expedientes-ley-nietos_1_13584531.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Rekord: 3.635.979 ausländische Beitragszahler in der Sozialversicherung",
+      "body": "Die Zahl der ausländischen Mitglieder der Sozialversicherung erreichte im September einen Rekord von 3.635.979 Beitragszahlern, 84.220 mehr als im August und 17,7 Prozent mehr als im Vorjahr. Ausländische Beschäftigte machen inzwischen 16,2 Prozent aller Beitragszahler aus. Insgesamt 421.306 waren durch das außerordentliche Regularisierungsverfahren erfasst, darunter 326.256 im Régimen General und 22.681 Selbstständige (Autónomos).",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/regularizacion-conduce-empleo-extranjero-un-nuevo-record-septiembre-tras-sumar-84-200-cotizantes_7048590_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Vermieter ziehen 4.235 Wohnungen zurück; Steuererleichterungen würden 1.200 Millionen Euro kosten",
+      "body": "Die Regierung schätzt, dass geplante Einkommensteuererleichterungen für Vermieter, die unter dem Marktpreis vermieten, und für Mieter mit einem Einkommen unter 33.000 Euro 1.200 Millionen Euro kosten würden. Teilweise gegenfinanziert würde das durch 230 Millionen Euro aus der Erhöhung der Mehrwertsteuer auf Ferienwohnungen auf 10 Prozent. Innerhalb von zehn Tagen haben Vermieter 4.235 Wohnungen vom Mietmarkt genommen und 1.523 Geschäfte blockiert, unter Verweis auf rechtliche Unsicherheit.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-preve-coste-1-200-millones-bonificaciones-caseros-e-inquilinos-recaudar-200-iva-pisos-turisticos_1_13576221.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/15/los-pequenos-propietarios-reaccionan-los-decretos-retiran-mas-4-200-pisos-mercado-alquiler-2059467.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Wohnungskäufe durch Ausländer ohne Wohnsitz sinken um 18 Prozent, Preise bleiben hoch",
+      "body": "Ausländische Nicht-Residenten kauften in der ersten Jahreshälfte 2026 22.940 Wohnungen in Spanien, 18 Prozent weniger als ein Jahr zuvor und der niedrigste Wert seit der Pandemie. Sie zahlten im Schnitt 77 Prozent mehr als spanische Käufer. Die Comunidad Valenciana kam auf 40,3 Prozent der Geschäfte, gefolgt von Andalusien und den Kanaren.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/compra-vivienda-por-extranjeros-que-viven-fuera-pais-cae-un-18-aunque-pagan-precios-un-77-mas-alto-que-los-espanoles_7048693_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "IPC bei 4,9 Prozent bestätigt; Tankrabatt bleibt bis November",
+      "body": "Das INE bestätigte, dass der Verbraucherpreisindex (IPC) im September bei 4,9 Prozent lag, sechs Zehntel Prozentpunkte über dem August, vor allem wegen höherer Benzinpreise. Die Regierung behält den Steuerrabatt von 20 Cent pro Liter bis November bei, statt ihn wie geplant auf 13 Cent zu senken.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ine-confirma-ipc-cerro-4-9-septiembre-mantiene-rebaja-20-centimos-gasolina-diesel-noviembre_1_13583669.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "USA schlagen Gebühr von 180.000 Euro pro spanischem Schiff vor",
+      "body": "Die US-Seeaufsichtsbehörde Federal Maritime Commission kam zu dem Schluss, dass Spanien restriktive Hafenpraktiken gegenüber Schiffen unter US-Flagge anwendet, und schlägt eine Gebühr von 200.000 Dollar (180.000 Euro) pro Reise für spanische Schiffe vor. Außerdem werden Beschränkungen für Importe spanischer Waren vorgeschlagen. Der Vorschlag geht nun an die Trump-Regierung.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-eeuu-acusa-espana-danar-comercio-maritimo-propone-tasa-180000-euros-todo-barco-espanol-20261014190034.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Carrefour spendet Cruz Roja Schulmaterial im Wert von 297.482 Euro",
+      "body": "Carrefour und seine Solidaritätsstiftung haben im Rahmen der Kampagne „Vuelta al Cole Solidaria“ Schulmaterial im Wert von 297.482 Euro an das Cruz Roja Española übergeben. Die Hilfe kommt in diesem Schuljahr mehr als 10.000 Kindern in schwierigen Lebenslagen in 47 Provinzen und zwei autonomen Städten zugute.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/sociedad/2026-10-14/carrefour-cruz-roja-material-escolar-1hms-1svm_4444742/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Kunden mit geregeltem Gastarif müssen Rückzahlung mit Zinsen leisten",
+      "body": "Die Regierung hat den Anstieg des regulierten Gastarifs (TUR) auf rund 15 Prozent begrenzt und damit einen Anstieg von mehr als 45 Prozent für rund 3,1 Millionen Verbraucher vermieden. Die Differenz zwischen tatsächlichen und angewandten Kosten bleibt offen und muss später mit Zinsen zurückgezahlt werden.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/14/ya-oficial-hogares-tarifa-regulada-gas-tendran-devolver-intereses-parte-ayuda-recibido-marzo-2058156.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Fünf Fehler, die Selbstständige mehr Steuern zahlen lassen können",
+      "body": "Steuerberater José Manuel Orta warnt, dass Selbstständige (Autónomos) vor dem 31. Dezember Einnahmen, Ausgaben, Rechnungen, Abschreibungen und Lagerbestand prüfen sollten, um Überzahlungen zu vermeiden. Nicht abgestimmte Konten, verpasste absetzbare Verluste oder eine schlechte Inventur können die Steuerlast 2026 erhöhen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/errores-pueden-hacer-autonomo-pague-mas-impuestos_7048595_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Plan Estatal: Mietzuschuss deckt bis zu 50 Prozent für Familien",
+      "body": "Regionale Programme im Rahmen des Plan Estatal de Vivienda (staatlicher Wohnungsplan) können bis zu 50 Prozent der monatlichen Miete für Haushalte mit Kindern oder Angehörigen bezuschussen, statt der üblichen 40 Prozent. Die Hilfe liegt in der Regel zwischen 300 und 450 Euro im Monat, und die monatliche Miete darf meist 600 bis 900 Euro nicht übersteigen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hasta-50-alquiler-jovenes-hijos-solicitar-ayuda-plan-estatal-vivienda_7045867_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Rentner mit 40 Beitragsjahren fordern vor der Wahl ein Gesetz",
+      "body": "Rentner mit mehr als 40 Beitragsjahren, deren Renten wegen der Abschlagskoeffizienten bei vorzeitigem Ruhestand gekürzt sind, drängen auf ein Gesetz, das diese Kürzungen vor der Wahl abschafft. Ein Rentner aus Barcelona ging mit 61 in den Ruhestand und hat dafür eine Kürzung von 27 Prozent. Die Forderung bleibt offen.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-jubilados-con-40-anos-cotizados-pension-reducida-quieren-que-su-ley-se-apruebe-antes-las-elecciones-podria-vivir-mas-holgada_7047190_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Private Krankenversicherung nähert sich 14,6 Millionen Kunden",
+      "body": "Die private Krankenversicherung schloss das erste Halbjahr 2026 mit 14,62 Millionen Versicherten ab, rund 300.000 mehr als ein Jahr zuvor. Das Prämienvolumen erreichte 7.200 Millionen Euro, plus 7,4 Prozent. Die Preise sind seit 2020 um mehr als 67 Prozent gestiegen, und die Versicherer passen die Prämien ab 1. Januar an.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/seguro-salud-polizas_7048776_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Bis zu 10.000 Euro Steuerersparnis für die Erklärung 2027",
+      "body": "TaxDown und Roams listen 20 Maßnahmen auf, mit denen sich die Einkommensteuer für 2027 senken lässt, mit potenziellen Einsparungen von bis zu 10.000 Euro. Dazu gehören flexible Arbeitgeberleistungen, Spenden mit 80 Prozent Absetzbarkeit, Rentenbeiträge bis zu 1.500 Euro und Abzüge für Elektroautos.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trucos-ahorrar-euros-proxima-declaracion-renta_7048738_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Audioaufnahmen: Soldaten prahlen in Ceuta mit Schlägen gegen Migranten",
+      "body": "El Diario hat Audioaufnahmen veröffentlicht, in denen mindestens drei spanische Soldaten im Dienst in Ceuta Übergriffe auf Migranten beschreiben und über die erniedrigende Behandlung lachen. Das Gespräch fand in der Nacht vom 21. auf den 22. September statt. Amnesty International hat Folter durch Angehörige der spanischen Streitkräfte gemeldet.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/audios-militares-presumen-risas-palizas-migrantes-ceuta-guantes-mola_1_13586164.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ]
+}

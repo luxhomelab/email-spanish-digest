@@ -1,5 +1,7 @@
 {# Follower counts of this edition's social accounts (/subscribe, every language).
-   Takes social_title, social_lede and social_cards: (network, count, label, link text). #}
+   Takes social_title, social_lede and social_cards: (network, count, label, link text).
+   A language without accounts prints nothing. #}
+{% if socials() -%}
 <section class="sub-social" aria-labelledby="sub-social-title">
  <h2 id="sub-social-title">{{ social_title }}</h2>
  <p class="sub-social-lede">{{ social_lede }}</p>
@@ -14,3 +16,4 @@
 {% endfor %}
  </div>
 </section>
+{%- endif %}

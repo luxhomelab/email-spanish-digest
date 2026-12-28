@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-08",
+  "lang": "de",
+  "headline": "Spanien heute. Kurz gefasst.",
+  "subject": "Generalstreik am 11. November, Bahnsperrung und Förderung für Wärmepumpen",
+  "engagement": "Kannst du von zu Hause arbeiten, wenn die Anreise gestört ist? A) Ja B) Nein",
+  "items": [
+    {
+      "title": "Generalstreik für den 11. November ausgerufen",
+      "body": "CCOO und UGT haben einen 24-stündigen Generalstreik für Mittwoch, 11. November, ausgerufen, nachdem eine Mieterbewegung Maßnahmen gegen die Wohnungsnot verlangt hatte. Große Fabriken und Lieferketten könnten gestört werden. Vier andere repräsentative Gewerkschaften lehnen eine Teilnahme ab und nennen den Streik politisch.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261108/11678819/espana-11-n-incognitas-huelga-general-inedita.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Bahnsperrung Madrid–Andalusien verteuert Reisen",
+      "body": "Die Hochgeschwindigkeitsstrecke zwischen Madrid und Andalusien bleibt nach dem Unglück bei Urda mit 69 Toten gesperrt. Täglich fallen rund 28.500 Bahnfahrten aus. Alternativen kosten mehr: Ein Busticket Madrid–Sevilla kostet 85 Euro, ein Flug mit Air Europa im Schnitt 125 Euro.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/08/transportes-viajar-por-espana-se-paga-caro-mapa-movilidad-se-reconfigura-tras-accidente-2066632.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Inflation und Hypothekenkosten warten auf die nächste Regierung",
+      "body": "Spaniens nächste Regierung erbt eine Inflation von 4,9 Prozent (VPI) und einen Euribor im Oktober von 3,2 Prozent. Das hält den Druck auf Haushaltsbudgets und Hypotheken hoch. Konflikte und Drohungen gegen die Schifffahrt halten die Energiepreise hoch. Die Beschäftigung hat mit 22,8 Millionen einen Rekord erreicht, doch Experten erwarten eine Verlangsamung des Wachstums.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/negocios/2026-11-07/los-deberes-economicos-tras-el-29-n-vivienda-infraestructuras-presupuestos-y-pensiones-entre-los-mas-urgentes.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Feijóo verspricht vor der Wahl die Aufhebung der Wohnungsdekrete",
+      "body": "PP-Kandidat Alberto Núñez Feijóo hat versprochen, die Wohnungsdekrete aufzuheben, und sagte, eine Koalition mit Vox „hängt nicht von mir ab“. Die Dekrete gelten bis zur parlamentarischen Bestätigung weiter. Wohnen, Bahnsicherheit und Korruption dominieren die Botschaften der Parteien vor der Wahl am 29. November.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-08/alberto-nunez-feijoo-hacer-una-coalicion-de-gobierno-con-vox-no-depende-de-mi.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-feijoo-muestran-sus-cartas_7058537_3.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "El Hierro ruft soziale Notlage wegen Ankünften aus",
+      "body": "Der Inselrat von El Hierro hat eine soziale Notlage ausgerufen, weil die Zahl der Migranten die Aufnahmedienste belastet. Im November sind bisher rund 4.000 Menschen auf dem Seeweg auf die Kanaren gelangt. Der Rat will mehr Personal und schnellere Verlegungen; die Zentralregierung hat für den 10. November ein Treffen angesetzt.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-07/el-hierro-pide-mas-ayuda-al-estado-ante-la-llegada-de-mas-cayucos-a-canarias.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Katalanische Polizei nimmt 50 Menschen wegen gefälschter Arbeitsverträge fest",
+      "body": "Die katalanische Polizei hat 50 Menschen festgenommen, darunter 43 Geschäftsinhaber, wegen eines mutmaßlichen Netzwerks gefälschter Arbeitsverträge. Die Ermittler sagen, Migranten seien bis zu 30.000 Euro berechnet worden, um Einreise oder legalen Aufenthalt in Spanien zu sichern. Der Fall zeigt Betrugsrisiken bei Aufenthaltsanträgen, die auf Arbeit beruhen.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/50-detenidos-barcelona-43-empresarios-lucrarse-entrada-migrantes_1_13646835.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Beschluss vom 7. November erhöht die Förderung für Wärmepumpen",
+      "body": "Ein am 7. November veröffentlichter Beschluss erhöht die Anreize über Energieeinsparzertifikate für den Austausch von Heizkesseln gegen Wärmepumpen. Die Multiplikatoren betragen x2 für Häuser, x2,5 für Einzelwohnungssysteme, x3 für Zentralanlagen und x4 für den Wechsel von Einzelanlagen auf eine Zentralheizung. Schutzbedürftige Haushalte erhalten zusätzlich 50 Prozent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-incentiva-cambio-calderas-por-bombas-calor-las-comunidades-propietarios_7058474_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Mieter in Barcelona gewinnen Urteile gegen Ferienlizenzen",
+      "body": "Zwei katalanische Obergerichte bestätigen Barcelonas Entzug der Ferienwohnungslizenzen in einem Mietshaus mit 120 Wohnungen. Das Gericht befand, dass Wohnungen mit laufenden Mietverträgen nicht sofort für Touristen verfügbar sind, wie das Gesetz verlangt. Die Urteile könnten andere Mieter schützen, eine Berufung beim Obersten Gerichtshof bleibt aber möglich.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-11-08/la-victoria-judicial-de-los-inquilinos-de-la-calle-tarragona-mi-casa-no-sera-un-piso-turistico.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Zufriedenheit mit dem öffentlichen Gesundheitswesen sinkt, Wartezeiten bleiben",
+      "body": "Die Zufriedenheit mit Spaniens öffentlichem Gesundheitssystem ist auf 6,19 von 10 Punkten gefallen, einen halben Punkt weniger als 2018. Im Dezember warteten 4.072.139 Menschen auf einen Facharzttermin, die durchschnittliche Wartezeit überstieg 102 Tage. Die Primärversorgung erhält nur 13–14 Prozent der öffentlichen Gesundheitsausgaben, die Fachkräfte fordern 25 Prozent.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/11/07/6aef0a5ae9cf4a4e038b45ab.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Modestudent aus Murcia gewinnt Bronze bei den World Skills",
+      "body": "Juan García Ortiz, 20, gewann in Shanghai mit 729 Punkten Bronze in Mode bei den World Skills und holte damit Spaniens einzige Medaille bei dieser Ausgabe. Die frühere Schule in Lorca hat nun eine Warteliste. Murcia hat die Plätze in der Berufsbildung um 45 Prozent erweitert und liegt bei der Vermittlung in Arbeit für die mittlere Berufsausbildung in Spanien vorn.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/11/08/6ac77cf2fdddfff5068b45bc.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Wohnungskäufer haften für Hausgeld-Schulden aus der Vergangenheit",
+      "body": "Nach geltendem Recht sichert eine gekaufte Wohnung unbezahltes Hausgeld (comunidad) für das laufende Jahr und drei vorangegangene Kalenderjahre ab. Käufer sollten vor der Unterschrift die Schuldenbescheinigung der Eigentümergemeinschaft einholen. Sonderumlagen trägt, wer zum Zeitpunkt der Fälligkeit Eigentümer ist; deshalb lohnt sich auch ein Blick in die Protokolle der Eigentümerversammlungen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/08/si-compras-piso-respondes-deudas-comunidad-ultimos-anos-ley-propiedad-horizontal-2059698.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Busunternehmen droht Sanktionsverfahren wegen Buchungsgebühren",
+      "body": "Das Verbraucherschutzministerium hat ein Sanktionsverfahren gegen ein Busunternehmen eröffnet, wegen angeblich versteckter Buchungsgebühren und unfairer Rückerstattungsbedingungen. Die Verwaltungsgebühren erscheinen laut Ministerium erst im letzten Buchungsschritt. Eine Strafe könnte bis zu 1 Million Euro betragen oder das Sechs- bis Achtfache des unrechtmäßigen Gewinns.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/consumo-abre-expediente-empresa-autobuses-practicas-enganosas-precio-clausulas-abusivas_1_13646041.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ]
+}
