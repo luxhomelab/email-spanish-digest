@@ -313,8 +313,8 @@ FOOTER_SOC_RE = re.compile(r"""<a class="soc"[^>]*\shref="([^"]+)\"""")
 
 def test_spanish_header_and_socials(dist):
     """Spanish pages carry the full header nav (every item an /es/ link, no
-    English-only search) and the Spanish edition's own social accounts,
-    without Facebook; English pages keep the English accounts."""
+    English-only search) and the Spanish edition's own social accounts;
+    English pages keep the English accounts."""
     en_page = (dist / "archive" / "index.html").read_text(encoding="utf-8")
     en_nav = HREF_RE.findall(SITE_NAV_RE.search(en_page).group(0))
     for f in [dist / "es" / "index.html", dist / "es" / "archive" / "index.html",
@@ -324,7 +324,8 @@ def test_spanish_header_and_socials(dist):
         assert all(in_lang(h, "es") for h in nav), (f, nav)
         assert len(nav) == len(en_nav) - 1, (f, nav)  # all but /search
         assert FOOTER_SOC_RE.findall(text) == [
-            "https://www.threads.com/@spaindailyes", "https://www.reddit.com/r/EspanaAlDia/"], f
+            "https://www.threads.com/@spaindailyes", "https://www.reddit.com/r/EspanaAlDia/",
+            "https://www.facebook.com/spaindailyes"], f
     assert FOOTER_SOC_RE.findall(en_page) == [
         "https://www.threads.com/@spaindaily", "https://www.reddit.com/r/SpainDaily/",
         "https://www.facebook.com/spanified"]

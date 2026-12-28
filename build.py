@@ -429,6 +429,7 @@ SOCIALS = {
     "es": {
         "threads": "https://www.threads.com/@spaindailyes",
         "reddit": "https://www.reddit.com/r/EspanaAlDia/",
+        "facebook": "https://www.facebook.com/spaindailyes",
     },
     "ru": {
         "threads": "https://www.threads.com/@glavnoe_es",
