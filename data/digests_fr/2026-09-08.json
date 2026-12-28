@@ -1,0 +1,152 @@
+{
+  "items": [
+    {
+      "title": "Le portail de logements publics exclut les grandes villes espagnoles",
+      "body": "Le nouveau portail de logements publics du gouvernement, Casa 47, a été lancé avec environ 800 logements de la Sareb proposés en location pouvant aller jusqu’à 75 ans. Mais les premiers appels d’offres excluent Madrid, Barcelone, Séville et toutes les villes de plus de 270 000 habitants. La plus grande commune disposant de logements dans ce lot est Gijón, avec seulement 18 unités. Les candidats doivent remplir plusieurs conditions, dont un plafond de revenus de 16 800 euros. Le ministère du Logement promet 1 500 logements supplémentaires d’ici la fin de l’année, notamment les programmes Artillería et Campamento à Madrid. Pour l’instant, le portail offre peu de solutions à ceux qui cherchent un logement abordable dans les grands bassins d’emploi espagnols.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/09/07/6a9ec00afc6c8334508b45a6.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Prix immobiliers en Espagne : hausse de 12,2 % au deuxième trimestre",
+      "body": "Les prix immobiliers en Espagne ont augmenté de 12,2 % sur un an au deuxième trimestre 2026, selon l’INE, soit le sixième trimestre consécutif de hausse supérieure à 12 %. Les prix sont désormais en hausse depuis 45 trimestres consécutifs. Les logements anciens ont progressé de 12,9 %, tandis que les logements neufs ont ralenti à 7,4 %, leur rythme le plus faible depuis le premier trimestre 2023. Sur un trimestre, les prix ont progressé de 3,4 %. L’INE attribue cette tendance à une offre insuffisante face à une demande croissante, ce qui rend l’accès au logement plus difficile pour les jeunes et les ménages à faibles revenus.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vivienda-encarece-12-2-segundo-trimestre-lleva-seis-subiendo-12_1_13491460.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Plus d’un million de personnes vivent en location temporaire ou en chambre",
+      "body": "Le ministère de la Consommation estime que 1,15 million de personnes vivent en location temporaire ou en chambre louée, dont plus de 422 000 préféreraient un logement classique mais acceptent ces formules faute de moyens ou d’offre. Environ 779 000 personnes vivent en location temporaire et 370 000 en chambre. Ces chiffres proviennent de l’enquête 2025 sur les conditions de vie, d’une enquête de l’Ateneo del Dato et de Fotocasa Research 2025. Les personnes concernées vivent pour la plupart en ville et seraient couvertes par le nouveau décret sur le logement, dont l’adoption au Parlement est bloquée.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/millon-personas-viven-pisos-alquiler-temporal-habitaciones-estima-ministerio-consumo_1_13492819.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême examine un recours contre les électeurs de la « loi des petits-enfants »",
+      "body": "Le parquet et l’Avocature de l’État s’opposent à la suspension des nouvelles inscriptions CERA liées à la « loi des petits-enfants », estimant que cela reviendrait à réexaminer des attributions de nationalité. Le Tribunal suprême a entendu les demandes de Vox et d’Iustitia Europa de mesures conservatoires contre l’accord de la JEC du 16 juillet sur l’application de la loi. Jorge Buxadé, de Vox, a dénoncé une « fraude massive » et cité 29 000 nouveaux électeurs en deux mois, et 403 466 depuis 2023. Luis María Pardo, d’Iustitia Europa, a affirmé que l’objectif était de contester les effets électoraux et du recensement, et non de retirer la nationalité à quiconque.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/09/07/fiscalia-abogacia-oponen-suspender-aumento-censo-ley-nietos-2050094.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "CCOO réclame une hausse du SMI supérieure à 5 %",
+      "body": "Le dirigeant de CCOO, Unai Sordo, a déclaré lundi que le salaire minimum devait augmenter « de plus de 5 % » en 2027, et qu’il ne signerait pas d’accord tant que le gouvernement ne réformerait pas la manière dont les entreprises absorbent la hausse par les compléments de salaire. Le SMI actuel est de 1 221 euros bruts par mois, et l’inflation d’août était de 4,3 %. CCOO et l’UGT présenteront une proposition commune et concrète. Sordo conditionne l’accord à une réforme de l’absorption et de la compensation des compléments salariaux, afin que les entreprises ne puissent plus compenser la hausse du SMI. Sans cette réforme, a-t-il dit, il n’y a « pas » d’accord possible sur le SMI.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/lider-ccoo-defiende-salario-minimo-subir-5_1_13491691.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les contrats de travail devront comporter davantage de mentions écrites",
+      "body": "Une règle que le Conseil des ministres doit approuver mardi, transposant une directive européenne, obligera les employeurs espagnols à mettre par écrit les heures supplémentaires, les congés, les changements d’équipe et d’autres conditions, et à justifier les licenciements pendant la période d’essai. Les contrats devront comporter, avant le début du travail, des précisions écrites sur les heures supplémentaires, les congés et les changements d’horaires. Les licenciements pendant la période d’essai devront être justifiés, même s’ils peuvent rester sans coût pour l’employeur. Les salariés étrangers disposeront de meilleurs arguments juridiques pour exiger des précisions sur leurs horaires et leurs compléments.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/08/cambios-los-contratos-trabajo-horas-extras-vacaciones-variables-cambios-turno-deberan-constar-2050147.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La révision du PIB espagnol pourrait confirmer une croissance proche de celle des États-Unis",
+      "body": "La prochaine révision du PIB par l’INE, prévue le 18 septembre, devrait relever la croissance de 2024 d’un à deux points, soit entre 15 et 30 milliards d’euros de plus, et pourrait confirmer que le PIB par habitant espagnol a presque progressé aussi vite qu’aux États-Unis depuis 2019. Elle appuierait les estimations selon lesquelles le PIB par habitant espagnol a augmenté de 9,4 % depuis 2019, contre 11,3 % aux États-Unis. Selon l’analyse, cela compliquerait le récit d’un écart croissant entre l’Europe et les États-Unis, et montrerait qu’une politique favorable à l’immigration n’est pas incompatible avec un revenu par habitant plus élevé.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espana-creciendo-estados-unidos-proxima-revision-pib-confirmarlo_129_13492894.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Audience nationale : l’entrée à Ceuta est une atteinte à l’intégrité de l’Espagne",
+      "body": "La juge d’instruction María Tardón a repris l’enquête sur l’entrée massive à Ceuta fin juillet, qualifiant les faits de grave atteinte à l’intégrité territoriale de l’Espagne et évoquant une facilitation par le Maroc. La décision parle de « grave atteinte à l’intégrité territoriale de l’Espagne » et affirme que les forces de sécurité marocaines ont fait preuve de « complaisance ». Selon la juge, les faits pourraient constituer des délits contre la paix ou l’indépendance de l’État, contre les droits des ressortissants étrangers, un homicide par imprudence et une organisation criminelle. Le rapport du CENIF de la police nationale avait averti, le 29 juillet, d’un « risque extrême » d’entrée massive.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/audiencia-nacional-asume-causa-crisis-ceuta-se-ha-atacado-gravemente-integridad-territorial-espana_7033560_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Décès sur les routes : hausse de 4 % en été, une limite d’alcoolémie plus basse envisagée",
+      "body": "Les décès sur les routes espagnoles ont augmenté de 4 % en juillet et en août, à 240, malgré un record de 102 millions de déplacements longue distance. Août a enregistré 130 décès, soit 15 de plus qu’un an plus tôt ; juillet en comptait 110, soit cinq de moins. Le nombre de blessés hospitalisés a baissé de 10 %, à 926. Les motocyclistes tués sont tombés à 54, soit 18 de moins que l’an dernier, premier été depuis 2014 avec moins d’un décès de motocycliste par jour. Fernando Grande-Marlaska, ministre de l’Intérieur, affirme qu’il proposera à nouveau d’abaisser le taux légal d’alcool au volant à 0,2 gramme par litre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/verano-deja-un-4-mas-muertos-las-carreteras-marlaska-anuncia-que-impulsara-endurecer-los-limites-alcohol-volante_7033617_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Renfe pourrait réduire sa capacité faute de pièces détachées Talgo",
+      "body": "Renfe continuera de retirer de la circulation les bogies Talgo lorsque des alarmes de sécurité se déclenchent, même sans fissure détectée, mais les pièces de rechange sont épuisées et Talgo n’a pas fourni de remplacements. L’opérateur pourrait donc finir par réduire son offre de trains. La capacité à grande vitesse n’est pas touchée pour l’instant, car les bogies retirés ont été remplacés, mais Renfe n’a plus de pièces de rechange disponibles. Depuis l’été 2025, huit bogies ont été retirés de la ligne Madrid-Barcelone ; 19 autres cas ont été identifiés sur la ligne Madrid-Valence. Parmi ces 19, trois bogies ont été retirés après des constats d’inspection et 16 l’ont été à titre préventif.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/retirada-circulacion-trenes-talgo-llevar-renfe-reducir-oferta_1_13492892.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les usines Airbus suspendent la grève, Getafe la maintient",
+      "body": "Les salariés d’Airbus à Cadix, Tablada (Séville) et Illescas (Tolède) ont voté la suspension provisoire de leur grève illimitée, tandis que l’usine de Getafe a voté sa poursuite, après la conclusion d’un pré-accord avec l’entreprise grâce à la médiation du ministère de l’Industrie. La grève avait commencé le 25 août. Le pré-accord sera soumis à un référendum contraignant ce mois-ci.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-plantilla-airbus-cadiz-tablada-sevilla-illescas-toledo-decide-suspender-huelga-20260907161959.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les syndicats proposent un partenaire chinois pour sauver Seat",
+      "body": "L’UGT et CCOO appellent à un « front commun » avec les administrations publiques pour garantir la survie de Seat. Ils disent vouloir rechercher des alliances avec d’autres constructeurs, éventuellement chinois, si Volkswagen refuse de financer l’électrification. Volkswagen et Seat ont reconnu la semaine dernière que la marque pourrait disparaître après 2030. Les syndicats avertissent que l’arrêt de Seat nuirait aux ventes et à l’emploi. Ils qualifient l’engagement envers Seat et Cupra de « pari pour le pays ».",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/sindicatos-plantean-buscar-socio-chino-salvar-marca-seat_1_13492339.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui, en bref",
+  "engagement": "Utiliseriez-vous un portail de logements publics qui exclut Madrid et Barcelone ?",
+  "date": "2026-09-08"
+}

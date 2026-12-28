@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "⚠️ La crise de Ceuta s’aggrave, les militaires demandent l’autorisation d’user de la force",
+      "body": "Entre 8 000 et 10 000 migrants vivent dans les rues de Ceuta, tandis que des habitants ont incendié des campements et bloqué des véhicules de la Croix-Rouge. La police a chargé des manifestants ; quatre militaires ont été blessés lorsqu’une trentaine de migrants leur ont jeté des pierres à Benzú, et 12 ressortissants marocains ont été arrêtés. L’association militaire AUME demande au gouvernement d’autoriser une force « proportionnée », alors que plus de 400 policiers et gardes civils sont déployés.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/polvorin-ceuta-se-inflama-los-militares-piden-gobierno-poder-hacer-uso-fuerza-guardia-civil-exige-mano-dura_7029987_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-policia-carga-contra-manifestantes-ceuta-quemar-asentamientos-migrantes-playa-20260827200007.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "La Sécurité sociale passe au tout-numérique pour certaines notifications dès le 1er septembre",
+      "body": "À partir du 1er septembre, la Sécurité sociale cesse d’envoyer par voie postale les notifications relatives à l’invalidité temporaire et permanente, aux arrêts maladie et aux prestations familiales. Ces notifications ne seront disponibles que via la Sede Electrónica, avec une alerte par SMS ou par courriel. Les destinataires ont 10 jours calendaires pour ouvrir les documents avec Cl@ve, un certificat numérique ou le DNI électronique. Le papier ne subsistera que pour les cas urgents, les remises en main propre ou les personnes sans téléphone ni courriel.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-27/cambio-seguridad-social-1-septiembre-personas-baja-laboral-incapacidad-1qrt_4413116/"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/27/adios-correo-postal-seguridad-social-notificara-electronicamente-trabajadores-septiembre-2047537.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les nouvelles règles de retraite flexible entrent en vigueur vendredi",
+      "body": "Le nouveau dispositif de retraite flexible entre en vigueur vendredi et permet aux retraités de cumuler un travail à temps partiel avec leur pension, sans attendre. Les indépendants (autónomos) sont désormais inclus. Les contrats à temps partiel peuvent représenter de 33 % à 80 % d’un temps plein, contre 25 à 75 % auparavant. Ceux qui travaillent entre 55 et 80 % et commencent au moins six mois après leur départ à la retraite peuvent obtenir une hausse de 25 % de leur pension ; sinon, la pension est réduite proportionnellement.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-es-nueva-jubilacion-flexible-que-entra-vigor-este-viernes-mas-incentivos-economicos-podran-pedirla-tambien-los-autonomos_7030124_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Acheter un logement par l’intermédiaire de votre société est un piège fiscal",
+      "body": "L’avocat fiscaliste Luis Miguel Larriba met en garde : acheter un logement via une société espagnole en fait un actif de l’entreprise, et non un bien personnel. Transférer le bien plus tard à son propriétaire déclenche des impôts, généralement lors d’une vente ou d’une distribution de dividendes. Y habiter compte comme un usage privé d’un actif de société. Beaucoup d’entrepreneurs ne demandent de l’aide que des années plus tard, lorsque la correction devient coûteuse.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-08-27/experto-abogado-fiscalista-luis-miguel-larriba-fiscalidad-vivienda-ley-vivienda-declaracion-de-la-renta_4403859/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement et les régions s’opposent sur la répartition des migrants de Ceuta",
+      "body": "Le gouvernement et 14 communautés autonomes ont approuvé 25 millions d’euros pour la prise en charge des enfants migrants à Ceuta, tandis que l’Aragon, l’Estrémadure et la Castille-et-León ont refusé de participer. Le gouvernement propose quatre mécanismes juridiques pour transférer environ 1 500 mineurs non accompagnés vers le continent ; les régions dirigées par le PP rejettent toute répartition. Le ministre de la Politique territoriale, Ángel Víctor Torres, a indiqué que les installations proposées par Ceuta mettraient des mois avant d’être habitables.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/migracion/noticia-gobierno-ccaa-aprueban-ayuda-25-millones-atencion-menores-migrantes-ceuta-20260827122652.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/que-hacer-con-los-1-500-menores-ceuta-estas-son-las-cuatro-opciones-que-propone-gobierno-para-trasladarlos-peninsula_7030058_0.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/torres-advierte-que-los-espacios-ofrecidos-por-ceuta-para-acoger-migrantes-tardarian-meses-ser-habitables_7030147_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La vaccination des migrants de Ceuta commence la semaine prochaine",
+      "body": "La ministre de la Santé, Mónica García, a annoncé que la vaccination des migrants à Ceuta débutera la semaine prochaine avec 45 000 doses, dont 15 000 pour la rougeole, les oreillons et la rubéole, et 10 000 chacune pour la diphtérie et le tétanos, la varicelle et la poliomyélite. Elle affirme que les migrants n’apportent pas de maladies et que le risque pour les habitants est faible, tout en évoquant un risque de transmission modéré parmi les migrants en raison de la surpopulation et de conditions d’hygiène précaires. Elle a critiqué la proposition du dirigeant du PP, Alberto Núñez Feijóo, de confiner les migrants.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/monica-garcia-anuncia-que-vacunacion-los-migrantes-ceuta-arrancara-proxima-semana_7029998_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "L’autorité de consommation ouvre son premier dossier sur des frais de gestion cachés",
+      "body": "Le ministère de la Consommation a ouvert son premier dossier de sanction contre un vendeur de billets de transport pour ne pas avoir inclus les frais de gestion dans le prix initial, une pratique interdite depuis décembre. L’entreprise pourrait écoper d’une amende pouvant atteindre 100 000 euros, ou de six à huit fois le bénéfice illicite. Le dossier en est à sa phase d’ouverture, au titre de la loi modifiée sur le service clientèle.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-27/consumo-primer-expediente-ocultar-gastos-gestion_4413015/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La DGT dément que l’examen théorique du permis change le 1er octobre",
+      "body": "La DGT affirme que les informations virales sur un nouvel examen théorique du permis le 1er octobre sont fausses. L’épreuve reste composée de 30 questions à choix multiple, avec un maximum de trois erreurs en 30 minutes. Le changement de réglementation du 1er octobre concerne les règles de circulation, et non l’examen. Des vidéos de perception des risques sont à l’étude, mais aucune procédure n’a été engagée.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/08/27/6a9049e4fc6c83bb1e8b45c1.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Rien d’important en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "Qui a déjà activé Cl@ve pour la Sécurité sociale ? Le délai de 10 jours commence le 1er septembre.",
+  "date": "2026-08-28"
+}

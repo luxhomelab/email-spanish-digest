@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "title": "⚠️ L’Espagne et le Maroc renforcent la frontière de Ceuta face à une possible entrée massive",
+      "body": "L’Espagne et le Maroc ont déployé 880 policiers et 714 agents de la Garde civile à Ceuta, alors que des appels sur les réseaux sociaux évoquent une nouvelle tentative d’entrée massive le 15 août. Plus de 80 000 personnes ont franchi la frontière depuis le Maroc le 30 juillet, et des centaines dorment encore dans la rue, sans papiers ni soins. Des ministres du PSOE ont promis d’expulser toutes les personnes entrées irrégulièrement, y compris les mineurs, alors que la loi espagnole interdit les renvois collectifs. Le ministre de l’Intérieur, Fernando Grande-Marlaska, a qualifié le Maroc de partenaire proche et fiable, assurant que la collaboration est totale.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-endurece-discurso-inmigracion-asediado-crisis-ceuta_1_13447409.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-marruecos-blindan-frontera-ceuta-ante-temor-una-nueva-entrada-masiva-880-policias-714-guardias-civiles_7025750_0.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/internacional/ceuta-semanas-desbordada-cientos-personas-duermen-calle-sensacion_1_13447024.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Record de 3,5 millions de travailleurs étrangers en Espagne",
+      "body": "L’Espagne a enregistré un record de 3 512 223 affiliés étrangers moyens à la Sécurité sociale en juillet, soit 66 046 de plus qu’en juin et 420 875 de plus sur un an. L’affiliation étrangère a progressé de 13,6 %, contre 2,9 % pour l’ensemble du système, et les travailleurs étrangers représentent désormais 15,6 % de tous les affiliés. L’hôtellerie, l’agriculture, les emplois domestiques et le bâtiment tirent cette hausse : 33 % des salariés de l’hôtellerie sont étrangers, presque 40 % dans l’agriculture et 47 % dans l’emploi domestique. Le nombre total d’affiliés atteint 22,5 millions, tandis que le chômage enregistré a augmenté de 19 500 personnes, une hausse liée au processus de régularisation extraordinaire.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/sectores-lideran-record-3-5-millones-trabajadores-extranjeros-hosteleria-campo-hogar-construccion_1_13447779.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le tribunal fiscal limite l’exonération d’IRPF sur le réinvestissement lors de la vente d’un logement",
+      "body": "Le Tribunal économico-administratif central (TEAC) a unifié ses critères sur l’exonération d’impôt sur le revenu (IRPF) pour le réinvestissement lors de la vente de la résidence habituelle. Si vous vendez votre logement et en achetez un nouveau avec une autre personne, vous ne pouvez exonérer que la part du prix de vente réinvestie dans la quote-part de propriété réellement acquise. L’exonération dépend donc du montant effectivement réinvesti, et non du maintien du même pourcentage de propriété. Pour un bien acquis en communauté conjugale (gananciales) sans parts précisées, la part de chaque conjoint est de 50 %.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/hacienda-limita-exencion-irpf-vender-piso-soltero-cuota-propiedad-nueva-casa-pareja_1_13447432.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La centrale nucléaire d’Almaraz prolongée jusqu’en 2030",
+      "body": "Le gouvernement espagnol a prolongé la durée d’exploitation de la centrale nucléaire d’Almaraz jusqu’au 8 juin 2030, en invoquant le conflit au Moyen-Orient. L’arrêté a été publié au Journal officiel. Le PP s’est saisi de cette décision pour demander une révision du calendrier convenu de sortie du nucléaire. La centrale appartient à Iberdrola, Endesa et Naturgy, et la présidente de la Junta d’Estrémadure, María Guardiola, a fait de sa poursuite une priorité stratégique partagée avec Vox.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/extremadura/politica/batalla-central-nuclear-almaraz-trinchera-politica-junta-gobierno-tregua-2030_1_13447341.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les cas de fièvre hémorragique de Crimée-Congo inquiètent en Espagne",
+      "body": "L’Espagne a recensé quatre cas de fièvre hémorragique de Crimée-Congo en 2026, dont un mortel en juin. Un homme de 71 ans ayant séjourné dans la province de Salamanque a été testé positif et reste isolé à l’hôpital Gómez Ulla de Madrid. La direction générale de la santé publique de Castille-et-León a signalé jeudi le troisième cas de 2026 et activé les protocoles de flambée épidémique. Le porte-parole de la SEIMC, José Miguel Cisneros, a indiqué que ce virus est endémique et doit être envisagé dans le diagnostic différentiel pendant les mois chauds. Les patients doivent être admis dans des unités d’isolement de haut niveau, car les liquides biologiques sont très contagieux.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/salud/2026/08/15/6a7f4f52e9cf4ac8658b45a4.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Séisme de magnitude 5 dans la région de Grenade",
+      "body": "Un séisme de magnitude 5, dont l’épicentre se situait à Alhendín, a secoué la région de Grenade samedi à 1 h 04, à une profondeur de 2 kilomètres. Il a causé des dégâts matériels dans l’agglomération, notamment à Armilla, mais aucun blessé n’a été signalé. Plus de 40 répliques ont suivi pendant la nuit, et le gouvernement andalou a activé la phase d’urgence 1 du plan de risque sismique. Les services d’urgence ont reçu plus de 200 appels.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/andalucia/terremoto-magnitud-5-epicentro-alhendin-sacude-granada_1_13448797.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Un énorme incendie à Huesca ravage plus de 15 000 hectares",
+      "body": "Un incendie de forêt déclenché lundi près de Riglos, à Huesca, a brûlé plus de 15 000 hectares et contraint plus de 1 000 personnes à évacuer. Plus de 600 intervenants et entre 30 et 35 moyens aériens sont mobilisés dans le dispositif de plus haut niveau. Les flammes ont atteint les abords de Santa María de la Peña, Triste et Yeste, mais ont été stoppées avant d’affecter les zones urbaines. Les équipes ont protégé les monastères de San Juan de la Peña et défendu Centenero.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-08-15/incendio-forestal-huesca-extincion-1tps_4406471/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Si vous vivez en Espagne, lisez ceci",
+  "engagement": "Les résidents étrangers représentent désormais 15,6 % des affiliés à la Sécurité sociale. Dans quel secteur avez-vous décroché votre premier contrat en Espagne ? 💬",
+  "date": "2026-08-15"
+}

@@ -44,6 +44,7 @@ from markupsafe import Markup
 
 import lang_de
 import lang_es
+import lang_fr
 import lang_ru
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -82,6 +83,9 @@ LISTMONK_LOCAL_RU_LIST_UUID = ""  # dev list not created yet; empty = WARN, neve
 # German forms (lang=de, the /de/ pages).
 LISTMONK_PROD_DE_LIST_UUID = "2ee2e322-2229-4622-b45e-adf41fd623fb"
 LISTMONK_LOCAL_DE_LIST_UUID = ""  # dev list not created yet
+# French forms (lang=fr, the /fr/ pages).
+LISTMONK_PROD_FR_LIST_UUID = ""  # TODO: UUID of the "L’Espagne au quotidien" list
+LISTMONK_LOCAL_FR_LIST_UUID = ""  # dev list not created yet
 
 # Static pages rendered 1:1 from templates.
 # Pages listed here are rendered to dist root. NOINDEX_PAGES are still
@@ -135,6 +139,7 @@ STATIC_COPY = [
     "es/t.html",  # Spanish twin of /t: Threads -> /es/subscribe
     "ru/t.html",  # Russian twin of /t: Threads -> /ru/subscribe
     "de/t.html",  # German twin of /t: Threads -> /de/subscribe
+    "fr/t.html",  # French twin of /t: Threads -> /fr/subscribe
     "yt.html",
     "wa.html",
     "mail.html",
@@ -242,6 +247,8 @@ class Language:
     english_media: bool = True
     long_date: str = "{month} {d}, {y}"
     short_day: str = "{month} {d}"
+    first_day: str = "1"  # the day number of the 1st: French "1er mars"
+    semicolon: str = "; "  # between stories in a description: French puts a space before
     thousands: str = ","
     decimal: str = "."
     money: str = "€{n}"
@@ -303,6 +310,15 @@ LANGS = {lang.code: lang for lang in (
              thousands=".", decimal=",", money="{n}" + NBSP + "€", percent="{n}" + NBSP + "%",
              points="{n}" + NBSP + "%-Punkte", per_month="{amount}/Monat",
              list_uuids=(LISTMONK_PROD_DE_LIST_UUID, LISTMONK_LOCAL_DE_LIST_UUID)),
+    Language("fr", "Français", "French", "fr_FR", copy=lang_fr,
+             # Editions and archive lists stay out of the index for now; categories are open.
+             noindex=("/archive/",),
+             english_media=False,
+             long_date="{d} {month} {y}", short_day="{d} {month}", first_day="1er",
+             semicolon=NBSP + "; ",
+             thousands=NBSP, decimal=",", money="{n}" + NBSP + "€", percent="{n}" + NBSP + "%",
+             points="{n}" + NBSP + "pt", per_month="{amount}/mois",
+             list_uuids=(LISTMONK_PROD_FR_LIST_UUID, LISTMONK_LOCAL_FR_LIST_UUID)),
 )}
 # Every language but English, the source.
 TWIN_LANGS = [code for code in LANGS if code != "en"]
@@ -476,20 +492,20 @@ def register_i18n(env):
 
 def display_date(date_str, lang="en"):
     """Long date in the page language: 'September 10, 2026' / '10 de septiembre de 2026'."""
-    return _format_day(date_str, LANGS[lang].long_date, LANGS[lang].months)
+    return _format_day(date_str, LANGS[lang].long_date, LANGS[lang].months, LANGS[lang].first_day)
 
 
 def short_day(date_str, lang="en"):
     """'2026-09-10' -> 'Sep 10' / '10 sept'."""
-    return _format_day(date_str, LANGS[lang].short_day, LANGS[lang].months_short)
+    return _format_day(date_str, LANGS[lang].short_day, LANGS[lang].months_short, LANGS[lang].first_day)
 
 
-def _format_day(date_str, pattern, months):
+def _format_day(date_str, pattern, months, first_day="1"):
     try:
         dt = datetime.strptime(date_str, "%Y-%m-%d")
     except (ValueError, TypeError):
         return date_str
-    return pattern.format(d=dt.day, month=months[dt.month - 1], y=dt.year)
+    return pattern.format(d=first_day if dt.day == 1 else dt.day, month=months[dt.month - 1], y=dt.year)
 
 
 def number(x, digits=0, lang="en"):
@@ -657,9 +673,10 @@ def digest_meta_description(date, headline, items, lang="en"):
         return tr(lang, "Spain Daily Digest for {date} — the day's top news from Spain, summarized in English.", date=date)
     desc = tr(lang, "Spain news, {date}: {title}", date=display_date(date, lang), title=titles[0])
     used = 1
+    sep = LANGS[lang].semicolon
     for t in titles[1:]:
-        if len(desc) + len(t) + 2 <= 157:
-            desc += f"; {t}"
+        if len(desc) + len(t) + len(sep) <= 157:
+            desc += sep + t
             used += 1
     rest = len(titles) - used
     more = tr(lang, "; plus {n} more stories", n=rest) if rest > 1 else ""

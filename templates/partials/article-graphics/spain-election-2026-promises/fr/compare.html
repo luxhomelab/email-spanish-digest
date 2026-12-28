@@ -1,0 +1,42 @@
+{# French copy of ../compare.html (same markup); `d` = load_election_2026("fr").
+   data-sub-chosen gives election-compare.js its French wording. #}
+<div class="el-compare" id="compare-app" data-pagefind-ignore data-sub-chosen="{shown} promesses sur {total}, seulement les partis choisis. Chaque ligne va de la promesse la plus réaliste à la moins réaliste.">
+ <div class="el-cmp-controls" hidden>
+  <div class="el-cmp-tabs" role="tablist" aria-label="Thème">
+{% for c in d.compare %}
+   <button type="button" role="tab" class="el-cmp-tab" id="cmp-tab-{{ c.topic.key }}" aria-controls="cmp-{{ c.topic.key }}" aria-selected="{{ 'true' if loop.first else 'false' }}" data-topic="{{ c.topic.key }}">{{ c.topic.label }}</button>
+{% endfor %}
+  </div>
+  <fieldset class="el-cmp-parties">
+   <legend>Comparer les partis <span class="el-cmp-hint">(un ou plusieurs au choix)</span></legend>
+{% for p in d.parties %}
+   <button type="button" class="el-pty" data-party="{{ p.key }}" aria-pressed="false" style="--pc: {{ p.color }}"><i class="el-dot"></i>{{ p.name }}</button>
+{% endfor %}
+   <button type="button" class="el-clear el-pty-all" hidden>Afficher tous les partis</button>
+  </fieldset>
+ </div>
+{% for c in d.compare %}
+ <section class="el-board" id="cmp-{{ c.topic.key }}" role="tabpanel" aria-labelledby="cmp-tab-{{ c.topic.key }}" data-count="{{ c.count }}" style="--cols: {{ c.ratings|length }}">
+  <h3 class="el-board-title">{{ c.topic.label }}</h3>
+  <p class="el-board-sub">{{ c.count }} promesses de {{ c.parties }} partis. Chaque ligne va de la promesse la plus réaliste à la moins réaliste.</p>
+  <p class="el-board-none" hidden>Dans notre sélection, aucun des partis choisis ne fait de promesse sur ce thème. Choisissez un autre parti ou <a href="#explorer-app">parcourez toutes les promesses</a>.</p>
+  <div class="el-board-grid">
+   <div class="el-board-row el-board-head" aria-hidden="true">
+    <span class="el-board-approach"></span>
+{% for r in c.ratings %}
+    <span class="el-board-col"><span class="el-badge el-badge-sm el-r-{{ r }}">{{ r }}</span>{{ d.ratings_by_key[r].short }}</span>
+{% endfor %}
+   </div>
+{% for row in c.rows %}
+   <div class="el-board-row">
+    <p class="el-board-approach">{{ row.label|md }}</p>
+{% for r, cell in row.cells %}
+    <div class="el-board-cell el-r-{{ r }}">{% for it in cell %}<a class="el-chip" href="#p-{{ it.id }}" data-open="p-{{ it.id }}" data-party="{{ it.party }}" style="--pc: {{ it.party_color }}"><span class="el-badge el-badge-sm el-r-{{ it.f }}" aria-hidden="true">{{ it.f }}</span><span class="el-chip-text"><b><i class="el-dot"></i>{{ it.party_name }}</b> {{ it.title|md }}<span class="el-vh">, note : {{ d.ratings_by_key[it.f].label }}</span></span></a>{% endfor %}</div>
+{% endfor %}
+   </div>
+{% endfor %}
+  </div>
+ </section>
+{% endfor %}
+</div>
+<script type="module" src="/static/js/election-compare.js?v={{ js_version }}"></script>

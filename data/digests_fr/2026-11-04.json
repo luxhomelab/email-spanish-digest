@@ -1,0 +1,181 @@
+{
+  "items": [
+    {
+      "title": "Les retraites devraient augmenter d’environ 3,5 % en 2027",
+      "body": "Les retraites contributives pourraient augmenter d’environ 3,5 % en janvier 2027, sur la base de 11 des 12 relevés mensuels d’inflation publiés jusqu’ici. Les retraites sont revalorisées selon l’IPC moyen de décembre à novembre. Le chiffre définitif dépend de l’IPC de novembre, attendu le 27 novembre, la confirmation officielle étant prévue le 15 décembre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-subiran-las-pensiones-2027-prevision-segun-inflacion-octubre_7056531_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le ministre des Transports démissionne après l’accident mortel d’Urda",
+      "body": "Le ministre des Transports Óscar Puente a annoncé le 3 novembre qu’il démissionnait et retirait sa candidature sous l’étiquette du PSOE, après l’accident ferroviaire d’Urda qui a fait 69 morts. Plus tôt dans la journée, le Conseil des ministres a approuvé un décret royal prévoyant une indemnisation d’environ 288 000 euros par décès, aide complémentaire comprise, et d’environ 84 000 euros pour les blessés.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-puente-avanza-dimision-tragedia-urda-decision-empatia-victimas-20261103211310.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/11/03/gobierno-aprueba-indemnizaciones-afectados-urda-216-000-euros-fallecido-e-incapacidad-temporal-mejorada.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les experts recommandent une hausse du salaire minimum de 4,9 % pour 2027",
+      "body": "Un groupe de travail du ministère du Travail recommande de relever le salaire minimum (SMI) de 4,9 %, à 1 281 euros bruts par mois sur 14 mensualités, pour suivre l’inflation. La proposition suppose qu’il reste exonéré de l’impôt sur le revenu (IRPF). Les négociations sont en cours : les syndicats réclament 7 % et des règles plus strictes sur le décompte du temps de travail, tandis que le patronat critique le calendrier.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-04/los-expertos-de-trabajo-recomiendan-que-el-salario-minimo-suba-un-49-en-2027-hasta-los-1281-euros-al-mes.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les loyers espagnols augmentent de 5,6 % sur un an",
+      "body": "Selon Idealista, les loyers en Espagne ont progressé de 5,6 % en octobre sur un an, pour atteindre 15,1 euros/m². Ils ont baissé de 1,1 % sur le trimestre, mais ont légèrement augmenté de 0,1 % par rapport à septembre. Madrid reste la capitale la plus chère, à 23,4 euros/m², devant Barcelone à 20,5 euros et Palma à 19,6 euros.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/11/03/precio-alquiler-crece-5-6-interanual-octubre-capitales-lideran-subidas.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Madrid prévoit des garanties pour les acheteurs de logements sur plans",
+      "body": "Le gouvernement régional de Madrid doit approuver le 4 novembre des garanties permettant aux acheteurs de logements sur plans d’éviter des versements anticipés pouvant aller jusqu’à 10 %. Par ailleurs, son projet de budget 2027 prévoit de baisser les droits de mutation sur les logements anciens, de 6 % à 4 %, et la taxe sur les logements neufs, de 0,75 % à 0,4 %.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/11/04/madrid-lanza-linea-avales-facilitar-compra-casa-sobre-plano.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le Défenseur du peuple demande des loyers abordables dans les logements vides",
+      "body": "Le Défenseur du peuple, Ángel Gabilondo, a soumis au Parlement 35 recommandations non contraignantes sur le logement. Il appelle à encourager les loyers abordables dans les logements vacants, à construire davantage de logements publics et à limiter les appartements touristiques lorsqu’ils nuisent à l’offre résidentielle. Les loyers sociaux représentaient 3,3 % des résidences principales en Espagne en 2024, contre 8 % en moyenne en Europe.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/defensor-pueblo-pide-alquiler-asequible-viviendas-vacias-frenar-pisos-turisticos_1_13634692.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Cristina Fernández Cubas remporte le prix Cervantes 2026",
+      "body": "L’écrivaine Cristina Fernández Cubas a remporté le prix Cervantes 2026, la plus haute distinction littéraire en langue espagnole. Doté de 125 000 euros, ce prix salue le renouveau qu’elle a apporté à la nouvelle contemporaine et la façon dont elle a transformé la littérature fantastique en espagnol.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cultura/cristina-fernandez-cubas-gana-premio-cervantes-2026_1_13634616.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Barcelone ouvre la voie à des limites aux locations",
+      "body": "La sous-commission d’urbanisme de Barcelone a approuvé une modification du plan d’urbanisme qui permettrait de limiter, par quartier, les locations saisonnières et touristiques. Les autorités pourraient restreindre ces usages là où le logement manque, au lieu d’imposer elles-mêmes des interdictions précises. La part des résidences principales est passée de 86,1 % en 1991 à 83 % en 2021.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/barcelona-aprueba-modificacion-urbanistica-permitiria-prohibir-alquiler-temporada-barrios_1_13633390.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les personnes de 65 ans et plus dépassent les 10 millions en Espagne",
+      "body": "L’Espagne comptait 10 178 625 personnes âgées de 65 ans et plus au 1er janvier 2025, soit un record de 20,7 % de la population, selon un rapport du CSIC. Leur part devrait atteindre 29,6 % en 2046. Avec moins de travailleurs par retraité, l’équilibre du système de retraite se modifie. L’immigration contribue à ralentir cette hausse.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/04/6aea1c33e9cf4aba1e8b459e.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne conteste une possible perte du soutien européen en matière migratoire",
+      "body": "Le ministre de l’Intérieur, Fernando Grande-Marlaska, a indiqué à la Commission européenne qu’il n’était pas d’accord pour exclure l’Espagne du groupe de pays soumis à une forte pression migratoire, en invoquant la crise de Ceuta. La décision de la Commission est en attente. Perdre ce statut signifierait moins d’aide financière et une relocalisation plus difficile des migrants vers d’autres pays de l’UE.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/espana-queja-ue-no-considerado-sujeto-presion-migratoria-pese-crisis-ceuta_1_13635335.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les faibles réserves de gaz européennes font craindre des prix élevés cet hiver",
+      "body": "Les réserves de gaz de l’UE sont au plus bas depuis 2013, alerte l’Agence internationale de l’énergie. Dans un scénario, les stocks pourraient tomber à 7 % de leur capacité d’ici fin mars 2027. Des stocks faibles rendent l’Europe plus vulnérable à un hiver froid et à des perturbations d’approvisionnement, et pourraient prolonger les tensions sur les prix jusqu’à l’été prochain.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/04/europa-afronta-invierno-con-gas-un-70-mas-caro-las-menores-reservas-desde-2013-2065423.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême autorise le remboursement pour des travaux jamais commencés",
+      "body": "Le Tribunal suprême a jugé que les entrepreneurs peuvent réclamer les paiements provisoires de l’ICIO (taxe sur les constructions) lorsque les travaux ne commencent jamais et que le contrat prend fin, sans attendre l’expiration du permis. Cette décision fait jurisprudence. Elle fait droit à un recours de Ferrovial Construcción contre la mairie de Madrid, au sujet d’un montant de 103 617 euros.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/fiscal/2026/11/04/ladrillos-hay-impuesto-supremo-prohibe-ayuntamientos-cobrar-icio-obras-fantasma.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement prolonge l’aide aux enfants gravement malades",
+      "body": "Le Conseil des ministres a approuvé le 3 novembre un décret royal allongeant la durée de versement de la prestation CUME aux parents qui réduisent leur temps de travail pour s’occuper d’enfants atteints d’un cancer ou d’une autre maladie grave. Le texte vise aussi à allonger les prolongations et à modifier les certificats médicaux et les contrôles.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-reforma-cume-padres-hijos-enfermedad-grave-meses-duracion-nuevas-patologias_1_13633982.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Un présumé chef du mouvement Blocus accusé d’avoir recruté un mineur",
+      "body": "Le présumé chef du mouvement Blocus, arrêté à Picanya, près de Valence, le 30 octobre, aurait choisi au moins un jeune de 17 ans pour le cercle restreint du groupe. Il est poursuivi pour appartenance à une organisation criminelle et vol avec violence. Les enquêteurs ont relié son téléphone à des groupes Telegram qui auraient servi à organiser des émeutes et des pillages.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/lider-blocus-capto-menor-nucleo-cerrado-enfrenta-delitos-organizacion-criminal-robos-fuerza_1_13635153.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce qui a compté en Espagne aujourd’hui",
+  "engagement": "Votre loyer a-t-il augmenté cette année ? A) Oui B) Non C) Je suis propriétaire",
+  "date": "2026-11-04",
+  "subject": "Les retraites pourraient augmenter d’environ 3,5 % en 2027"
+}

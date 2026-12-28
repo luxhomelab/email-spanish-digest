@@ -1,0 +1,25 @@
+{% extends "fr/base.html" %}
+{% set switch_path = "/success" %}
+{% block body_class %} class="page-success"{% endblock %}
+{% block title %}Inscription confirmée | L’Espagne au quotidien{% endblock %}
+{% block description %}<meta name="description" content="Votre inscription à la newsletter « L’Espagne au quotidien » est confirmée : chaque matin, l’essentiel de l’actualité espagnole en français.">
+<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+ <div class="centered-page">
+  <div class="card confirm-card">
+  <p class="confirm-kicker">Bienvenue</p>
+  <h1>Inscription confirmée</h1>
+  <p class="confirm-lead">Votre première édition arrive demain matin. Et si vous n’avez pas envie d’attendre jusque-là :</p>
+  <ol class="confirm-steps">
+   <li><div><strong>Lisez l’édition du jour</strong> : <a href="{{ lang_url('/') }}">voilà ce que vous avez failli rater</a></div></li>
+   <li><div><strong>Faites un tour dans les archives</strong> : <a href="{{ lang_url('/archive/') }}">toutes les éditions y sont</a></div></li>
+   <li><div><strong>Ajoutez l’expéditeur à vos contacts</strong>, pour que « L’Espagne au quotidien » ne finisse pas dans les spams</div></li>
+   {% if socials() %}
+   <li><div><strong>Suivez-nous</strong> : {% for network, name in [("threads", "Threads"), ("reddit", "Reddit"), ("telegram", "Telegram"), ("facebook", "Facebook")] if socials()[network] %}<a href="{{ socials()[network] }}" target="_blank" rel="me noopener">{{ name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</div></li>
+   {% endif %}
+  </ol>
+  <p class="confirm-note">Finalement, ce n’est pas pour vous ? <a href="{{ lang_url('/unsubscribe') }}">Désinscrivez-vous en un clic</a>, je ne vous demanderai pas pourquoi.</p>
+ </div>
+ </div>
+{% endblock %}

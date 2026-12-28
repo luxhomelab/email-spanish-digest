@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "title": "La guerre en Iran fait grimper l’inflation à 3,8 %, la BCE s’apprête à relever ses taux",
+      "body": "Les Gardiens de la révolution iraniens ont lancé des frappes de drones contre des bases américaines à Bahreïn, après des attaques américaines, ce qui fait monter la tension au Moyen-Orient. BBVA Research prévoit désormais une inflation de 3,8 % en Espagne en 2026, en raison de l’impact « intense et durable » de la guerre. La BCE devrait relever ses taux pour la première fois depuis trois ans, alors que l’Euribor atteint déjà 2,8 %, ce qui renchérira les prêts immobiliers.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-guerra-estados-unidos-israel-contra-iran-directo-ultima-hora-estado-negociaciones-paz-20260610074451.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bbva-dispara-3-8-prevision-inflacion-2026-golpe-intenso-persistente-guerra-iran_1_13289856.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/mercados-y-bolsa/bce-prepara-primera-subida-tipos-interes_6981657_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne perd un investissement d’un milliard d’euros dans l’hydrogène vert au profit du Portugal",
+      "body": "L’entreprise suédoise Stegra a choisi le Portugal pour une usine d’hydrogène vert d’un milliard d’euros, qui créera 500 emplois, parce que Red Eléctrica ne pouvait pas garantir le raccordement au réseau en Espagne. Cela montre la saturation du réseau électrique espagnol, qui perd de grands investissements industriels.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-pierde-ante-portugal-una-inversion-mil-millones-500-empleos-para-generar-hidrogeno-verde-por-falta-capacidad-red_6981578_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les immigrés régularisés représentent un tiers des nouvelles déclarations d’emploi",
+      "body": "En mai, 25 000 des plus de 60 000 nouveaux affiliés à la Sécurité sociale en Espagne étaient des immigrés issus du processus de régularisation extraordinaire, selon le ministre de l’Économie Carlos Cuerpo. Cela montre l’effet direct de la régularisation sur le marché du travail.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/06/11/un-tercio-los-nuevos-afiliados-son-inmigrantes-acogidos-regularizacion-extraordinaria-2028025.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Grève des médecins lundi, faute d’accord avec le gouvernement",
+      "body": "Le ministère de la Santé et les gouvernements régionaux n’ont pas trouvé d’accord avec les médecins, ce qui entraîne la cinquième grève de l’année, prévue lundi. La ministre Mónica García a accusé les régions de bloquer les solutions.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanidad-comunidades-fracasan-conflicto-medicos-antes-huelga-proximo-lunes_6981594_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La DGT renforce les contrôles de conduite pour les seniors nés entre 1956 et 1961",
+      "body": "À partir de 65 ans, la durée de validité du permis de conduire est réduite, ce qui impose des examens médicaux plus fréquents. La DGT a intensifié les contrôles visant spécifiquement les conducteurs nés entre 1956 et 1961, afin d’améliorer la sécurité routière.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/motor/2026/06/10/cambios-permiso-conducir-norma-afecta-conductores-nacieron-entre-1956-1961-2026-2019250.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Un avocat révèle une faille juridique permettant de quitter son emploi tout en gardant les allocations chômage",
+      "body": "L’avocat spécialisé en droit du travail Víctor Salazar explique qu’un accord transactionnel privé négocié entre le salarié et l’employeur peut permettre de quitter l’entreprise sans que cela soit considéré comme une démission volontaire, ce qui préserve le droit aux allocations chômage. Les deux parties doivent faire des concessions sur les conditions.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-11/victor-salazar-abogado-laborista-irte-empresa_4370270/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le parquet a dissimulé des rencontres avec des suspects dans l’affaire de corruption du PSOE",
+      "body": "Diego Villafañe, ancien numéro deux du parquet général de l’État, a eu au moins deux rencontres avec Leire Díez et Jacobo Teijelo, personnes visées par l’enquête sur les « cloaques de Ferraz ». Aucune trace écrite de ces rencontres n’a été conservée.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/10/6a29ab2ae9cf4a4c1a8b4597.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Quinze ans après son rétablissement, l’impôt sur la fortune rapporte peu",
+      "body": "Quinze ans après son rétablissement, l’impôt sur la fortune (Impuesto sobre el Patrimonio) ne rapporte toujours qu’environ 0,15 % du PIB, ce qui souligne son faible impact économique malgré la polémique qu’il suscite.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/triste-aniversario-impuesto-patrimonio_129_13292017.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne, expliquée",
+  "engagement": "L’inflation devrait grimper à 3,8 % cette année : comment ajustez-vous votre budget et vos dépenses ? 🤔",
+  "date": "2026-06-11"
+}

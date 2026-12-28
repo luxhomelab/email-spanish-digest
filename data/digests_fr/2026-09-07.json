@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "title": "Prix immobiliers en Espagne : hausse de 12,2 %, mais la croissance ralentit",
+      "body": "Les prix immobiliers sur le marché libre en Espagne ont progressé de 12,2 % sur un an au deuxième trimestre, soit sept dixièmes de point de moins que le trimestre précédent. Les prix sont désormais en hausse depuis 49 trimestres consécutifs, soit un peu plus de 12 ans. Les prix des logements neufs ont augmenté de 7,4 %, le rythme le plus lent depuis le premier trimestre 2023, tandis que ceux des logements anciens ont progressé de 12,9 %. Toutes les régions affichent des hausses annuelles : Ceuta est en tête avec 15,2 %, et la Navarre a la plus faible hausse, à 9,5 %.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-vivienda-modera-ascenso-122-segundo-trimestre-suma-49-trimestres-alzas-20260907090029.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La BCE devrait relever ses taux à 2,5 % cette semaine",
+      "body": "Les marchés anticipent une hausse de 25 points de base de la BCE cette semaine, qui porterait le taux de la facilité de dépôt à 2,5 %, son niveau le plus élevé depuis mars 2025. L’inflation dans la zone euro a atteint 3,3 % en août, sous l’effet des prix de l’énergie dans le sillage du conflit entre les États-Unis et l’Iran. JP Morgan et BNP Paribas prévoient une nouvelle hausse avant la fin de l’année, probablement en décembre. Une hausse des taux de la BCE fait souvent monter l’Euribor et les prêts immobiliers à taux variable en Espagne.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hipotecados-miran-diciembre_7033015_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne puise dans ses réserves de gaz en été, les arrivées de GNL reculent de 23 %",
+      "body": "L’Espagne a prélevé plus de gaz dans ses stocks qu’elle n’en a injecté en juillet et en août, avec un solde net de 161,2 GWh, ce qui rompt avec le cycle habituel de remplissage estival. Les arrivées de GNL ont reculé de près de 23 %, les méthaniers se tournant vers des acheteurs plus offrants dans le contexte du blocage du détroit d’Ormuz, tandis que la consommation de gaz pour la production d’électricité a bondi de 31 %. Les stocks ont terminé août à 74 % de leur capacité, au-dessus de la moyenne européenne de 65 %, si bien que les acteurs du secteur écartent toute pénurie cet hiver.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/09/06/6a97ea5ffdddff4e568b4579.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La crise migratoire de Ceuta approche les 500 millions d’euros de coût, risque de faillite",
+      "body": "Le coût de la crise migratoire de Ceuta approche les 500 millions d’euros pour les contribuables, et la ville met en garde contre un risque de faillite. Plus de 70 000 personnes sont entrées pendant la crise ; environ 7 000 sont restées. Le gouvernement a annoncé un plan d’urgence de 309 millions d’euros, mais Kissy Chandiramani, responsable des finances de la ville, affirme que 208 millions couvrent la sécurité et l’accueil, des compétences principalement de l’État ; l’aide ne court que jusqu’en décembre.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/07/6a9d5dade85ece331e8b457e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Bars et supermarchés factureront une consigne sur les bouteilles, selon les nouvelles règles de l’UE",
+      "body": "Un nouveau règlement européen sur les emballages, en vigueur depuis le 12 août, oblige l’Espagne à mettre en place un système de consigne pour les bouteilles et les canettes. Les supermarchés, bars et restaurants factureront une consigne remboursable d’environ 10 centimes, restituée à la remise du contenant vide. L’UE exige un taux de collecte de 70 % ; l’Espagne n’a collecté que 41,3 % des bouteilles plastiques à usage unique en 2023.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/gastronomia/2026/09/06/ya-oficial-bares-restaurantes-cobraran-suplemento-extra-botellas-virtud-nueva-normativa-gobierno-espana-2021183.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "ERC change de position sur l’immigration, l’effet Orriols grandit en Catalogne",
+      "body": "ERC abandonne sa position traditionnellement ouverte sur l’immigration : Oriol Junqueras affirme que la Catalogne ne peut pas accueillir des migrants « à l’infini ». Ce changement intervient dans le contexte de la crise de Ceuta et après la proposition du gouvernement espagnol de répartir les mineurs non accompagnés entre les régions. JxCat s’est également rapproché d’un contrôle de l’immigration, tandis qu’Aliança Catalana, dirigée par Sílvia Orriols, progresse dans les sondages.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/cataluna/2026-09-07/el-efecto-orriols-erc-ya-mira-con-recelo-la-inmigracion-y-el_4418132/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Plus de 80 % de la population espagnole respire un air pollué",
+      "body": "Plus de 80 % des habitants de l’Espagne respirent un air pollué, selon Greenpeace. Un rapport d’Ecologistas en Acción révèle que près de 33 millions de personnes ont été exposées en 2025 à une pollution dépassant les nouvelles limites européennes. Le trafic routier en est la principale source, mais l’industrie, les ports, les navires de croisière et les aéroports affectent aussi les riverains. L’Espagne impose des zones à faibles émissions dans les communes de plus de 50 000 habitants.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/mas-80-poblacion-espanola-respira-aire-contaminado_7033371_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Musique trop forte : jusqu’à trois ans d’interdiction d’utiliser son logement",
+      "body": "La loi espagnole sur la propriété horizontale permet à la communauté de propriétaires d’agir contre un voisin qui écoute la musique trop fort. Selon l’article 7, les propriétaires et les occupants ne peuvent pas exercer d’activités interdites, dommageables ou nuisibles. Les sanctions peuvent aller jusqu’à interdire au voisin fautif d’utiliser son logement pendant trois ans au maximum.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-09-06/ley-propiedad-horizontal-vecino-escucha-musica-demasaido-alto_4418371/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce qui s’est passé en Espagne pendant que vous étiez occupé",
+  "engagement": "Titulaires d’un prêt immobilier en Espagne : passez-vous à un taux fixe alors que l’Euribor grimpe ?",
+  "date": "2026-09-07"
+}

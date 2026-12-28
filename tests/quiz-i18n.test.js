@@ -9,7 +9,8 @@ import {
   personalLongShareText,
 } from '../static/js/quiz-logic.js'
 
-const esQuiz = slug => JSON.parse(readFileSync(new URL(`../data/quizzes/es/${slug}.json`, import.meta.url), 'utf8'))
+const quizIn = (lang, slug) => JSON.parse(readFileSync(new URL(`../data/quizzes/${lang}/${slug}.json`, import.meta.url), 'utf8'))
+const esQuiz = slug => quizIn('es', slug)
 
 describe('quizStrings', () => {
   it('has every English key in every language', () => {
@@ -40,7 +41,7 @@ describe('quizStrings', () => {
   })
 
   it('falls back to English for other, empty or missing languages', () => {
-    for (const lang of ['en', 'en-GB', 'fr', '', undefined, null]) {
+    for (const lang of ['en', 'en-GB', 'it', '', undefined, null]) {
       assert.equal(quizStrings(lang).next, 'Next question', String(lang))
     }
   })
@@ -89,6 +90,22 @@ describe('personalShareText in Spanish', () => {
       for (const [persona, res] of Object.entries(esQuiz(slug).results)) {
         const out = personalShareText(res, 6, 10, quizStrings('es'))
         assert.ok(/He sacado 6\/10 /.test(out), `${slug}/${persona}: ${out}`)
+      }
+    }
+  })
+})
+
+describe('French quizzes', () => {
+  it('picks French for fr and region variants', () => {
+    assert.equal(quizStrings('fr').next, 'Question suivante')
+    assert.equal(quizStrings('fr-FR').next, 'Question suivante')
+  })
+
+  it('every French persona share line gets the exact score', () => {
+    for (const slug of ['ai-or-real', 'spanish-law-or-myth']) {
+      for (const [persona, res] of Object.entries(quizIn('fr', slug).results)) {
+        const out = personalShareText(res, 6, 10, quizStrings('fr'))
+        assert.ok(/J’ai fait 6\/10\u00a0: /.test(out), `${slug}/${persona}: ${out}`)
       }
     }
   })

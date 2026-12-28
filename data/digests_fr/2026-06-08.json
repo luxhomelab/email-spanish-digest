@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "title": "Contraints de partir en retraite anticipée, des travailleurs ayant cotisé plus de 40 ans touchent des pensions réduites",
+      "body": "Trois personnes qui ont commencé à travailler à 14 ans et ont cotisé plus de 40 ans touchent aujourd’hui des pensions amputées de 24 à 26 %, car elles ont été forcées de partir en retraite anticipée. Elles demandent la suppression des coefficients de pénalisation pour les personnes ayant cotisé 40 ans ou plus.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/cotizar-mas-40-anos-para-cobrar-una-pension-reducida-nos-obligaron-jubilarnos-anticipadamente-sin-pedirlo_6978013_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les entreprises ont vendu 45 000 logements de plus qu’elles n’en ont achetés en 2025, sur fond de sorties et de changements réglementaires",
+      "body": "En 2025, une maison sur dix vendue en Espagne a été achetée par une entreprise, mais les sociétés sont désormais vendeuses nettes : elles ont vendu 123 777 biens et n’en ont acheté que 78 669, soit un écart de 45 108. Les experts l’attribuent au départ des fonds d’investissement et à l’incertitude réglementaire, la hausse des prix ne jouant qu’un rôle secondaire.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/salida-fondos-regulacion-alza-precios-animan-las-empresas-soltar-pisos-2025-vendieron-45-000-mas-que-compraron_6979742_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Un avocat spécialisé en droit du travail alerte : des entreprises useraient leurs salariés pour les pousser à démissionner sans indemnités",
+      "body": "Juanma Lorente décrit comment certains employeurs espagnols rendent peu à peu l’environnement de travail hostile, en augmentant la pression et en confiant des tâches désagréables, afin que les salariés finissent par partir d’eux-mêmes. Cette tactique du « licenciement silencieux » prive les travailleurs d’indemnités de départ comme d’allocations chômage.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-07/lorente-abogado-laborista-empresas-desgastan_4365664/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La consommation par habitant en Espagne ralentit à 0,8 % de croissance annuelle depuis la COVID, contre 2,3 % avant la pandémie",
+      "body": "Selon CaixaBank Research, la consommation réelle par personne stagne depuis la pandémie : elle n’a progressé que de 0,8 % par an en moyenne entre 2019 et 2025, contre 2,3 % entre 2013 et 2019. Le bien-être ne s’améliore donc plus, malgré une croissance du PIB plus forte.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/06/08/6a22ae6721efa036628b45a0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les nouveaux médecins de famille défient la crise des soins primaires : « On m’a dit de ne pas gâcher ma place d’internat »",
+      "body": "María Ochoa, médecin de 24 ans, a choisi la médecine de famille alors que d’autres lui conseillaient une spécialité plus recherchée. Si la dermatologie et la chirurgie plastique se remplissent très vite lors de la sélection MIR, les postes en médecine de famille restent disponibles jusqu’à la fin. Ces jeunes médecins refusent pourtant le discours selon lequel personne ne veut des soins primaires.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/nuevos-medicos-familia-desafian-crisis-atencion-primaria-mir-decian-no-desaprovechara-plaza_1_13277682.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Israël ignore l’appel de Trump et frappe l’Iran alors que le cessez-le-feu vacille",
+      "body": "Malgré une demande américaine d’éviter l’escalade, Israël a attaqué des cibles militaires iraniennes après que l’Iran a tiré des missiles sur le nord d’Israël. Le cessez-le-feu renouvelé n’a jamais été aussi fragile, et les tensions montent après la mort de deux personnes dans le sud de Beyrouth.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/internacional/israel-activa-alertas-zonas-pais-lanzamiento-misiles-iran_1_13282902.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le retard d’un juge freine l’enquête sur le compagnon de la présidente de Madrid, soupçonné de corruption",
+      "body": "La UCO (unité de la police judiciaire) attend depuis six mois que le juge Antonio Viejo l’autorise à accéder aux comptes bancaires et aux données des sociétés d’Alberto González Amador, compagnon d’Isabel Díaz Ayuso. Malgré une réunion en avril, au cours de laquelle le juge avait promis d’émettre les ordonnances dans la semaine, il ne l’a toujours pas fait, et l’enquête « Opération Cirbelia » reste en suspens.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/operacion-cirbelia-investigacion-uco-pareja-ayuso-no-arranca-falta-autorizacion-juez_1_13278471.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’OPEP+ approuve une quatrième hausse consécutive de la production, de 188 000 barils par jour pour juillet",
+      "body": "Malgré la fermeture du détroit d’Ormuz, qui freine les exportations à cause de la guerre entre les États-Unis, Israël et l’Iran, sept membres de l’OPEP+ ont accepté d’augmenter leur production en juillet. Cette hausse s’inscrit dans un plan visant à annuler progressivement les réductions volontaires décidées en 2023.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/opep-aprueba-un-nuevo-incremento-188-000-barriles-diarios-su-cuota-produccion_6980323_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : ce que vous avez manqué 👀 08.06.2026",
+  "engagement": "Est-il juste que les travailleurs ayant cotisé plus de 40 ans soient quand même pénalisés en cas de départ anticipé à la retraite ? Racontez-nous votre histoire.",
+  "date": "2026-06-08"
+}

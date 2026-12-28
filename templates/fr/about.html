@@ -1,0 +1,80 @@
+{% extends "fr/base.html" %}
+{% set alt_path = "/about" %}
+{% block body_class %} class="page-about"{% endblock %}
+{% block title %}À propos de L’Espagne au quotidien | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Comment la presse espagnole devient un résumé de 5 minutes : nos sources, la relecture par un humain et nos règles sur l’usage de l’IA.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="À propos de L’Espagne au quotidien | Spanified">
+<meta property="og:description" content="Comment la presse espagnole devient un résumé de 5 minutes : nos sources, la relecture par un humain et nos règles sur l’usage de l’IA.">
+<meta property="og:url" content="{{ site_url }}/fr/about">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="À propos de L’Espagne au quotidien | Spanified">
+<meta name="twitter:description" content="Comment la presse espagnole devient un résumé de 5 minutes : nos sources, la relecture par un humain et nos règles sur l’usage de l’IA.">
+<meta name="twitter:image" content="https://spanified.com/logo.jpg">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/fr/about">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "AboutPage",
+ "name": "À propos de L’Espagne au quotidien | Spanified",
+ "url": "{{ site_url }}/fr/about",
+ "description": "Comment la presse espagnole devient un résumé de 5 minutes : nos sources, la relecture par un humain et nos règles sur l’usage de l’IA.",
+ "inLanguage": "fr",
+ "isPartOf": {"@id": "{{ site_url }}/fr/#website"},
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/fr/",
+  "contactPoint": {"@type": "ContactPoint", "email": "support@spanified.com",
+   "contactType": "customer support", "availableLanguage": ["French", "English"]}}}
+</script>
+ <div class="about">
+  <h1>À propos de Spanified</h1>
+  <p class="subtitle">Ce qui se passe en Espagne, en français et en cinq minutes par jour</p>
+
+  <div class="card">
+   <h2>Spanified en deux mots</h2>
+   <p>Bonjour, je m’appelle Dmytro et j’ai créé Spanified. C’est un média indépendant pour les gens qui vivent en Espagne, qui vont s’y installer ou qui gardent un œil sur le pays, et qui préfèrent lire tout ça en français. Les loyers, les impôts, les visas, le travail : en Espagne, ça bouge vite. Alors ici, on raconte l’essentiel en quelques lignes, avec des mots simples et sans titres racoleurs.</p>
+  </div>
+
+  <div class="card" id="products">
+   <h2>Ce que vous trouverez ici</h2>
+   <p>D’abord, <strong><a href="{{ lang_url('/') }}">« L’Espagne au quotidien »</a></strong>. Ce sont les infos les plus importantes du jour en Espagne, résumées en français, et c’est gratuit. L’édition sort tous les jours vers 8 h, heure de Madrid. Vous pouvez la lire sur le site ou <a href="{{ lang_url('/subscribe') }}">la recevoir par e-mail</a>. Et si vous en avez raté une, elle est dans les <a href="{{ lang_url('/archive/') }}">archives</a>.</p>
+   <p>Il y a aussi un <strong><a href="{{ lang_url('/calculators/autonomo-tax') }}">simulateur autónomo</a></strong>. Il vous donne une idée de ce que paie un travailleur indépendant (autónomo) en Espagne, entre les cotisations à la Sécurité sociale (Seguridad Social) et l’impôt sur le revenu (IRPF), selon la région, le bénéfice et la situation familiale. C’est gratuit, en français et sans inscription.</p>
+   <p>Je prépare d’autres outils et d’autres guides pour la vie en Espagne.</p>
+  </div>
+
+  <div class="card">
+   <h2>Comment on travaille</h2>
+   <ol class="steps">
+    <li><strong>On lit.</strong> Chaque matin, notre système parcourt les grands médias espagnols : journaux nationaux, agences de presse et presse régionale.</li>
+    <li><strong>On choisit.</strong> On garde les sujets les plus importants du jour en politique, économie, immigration, culture et sport.</li>
+    <li><strong>On résume.</strong> Avec l’aide de l’IA, chaque sujet devient un court résumé en français. Les faits, sans commentaire.</li>
+    <li><strong>On donne les sources.</strong> Avec chaque info, il y a le lien vers l’article d’origine. Vous pouvez tout vérifier vous-même en un clic.</li>
+    <li><strong>Je vérifie.</strong> Je lis chaque édition avant sa sortie : les infos, les résumés, les sources. Ce qui n’est pas au niveau, je l’enlève. Et si vous voulez savoir qui je suis, <a href="{{ lang_url('/editor') }}">c’est par ici</a>.</li>
+   </ol>
+  </div>
+
+  <div class="card pipeline-card">
+   <h2>Du journal à l’édition</h2>
+   <div class="flow">
+    <div class="flow-node"><span class="flow-ico">📰</span><strong>Sources</strong><span>20 Minutos, elDiario.es, El Confidencial, Europa Press, El Mundo et d’autres</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node"><span class="flow-ico">🤖</span><strong>IA</strong><span>Elle trie et résume en français</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node"><span class="flow-ico">🧑‍💻</span><strong>Un humain</strong><span><a href="{{ lang_url('/editor') }}">Dmytro</a> vérifie chaque info</span></div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-node flow-node-last"><span class="flow-ico">📢</span><strong>Édition</strong><span>Site et e-mail</span></div>
+   </div>
+  </div>
+
+  <div class="card">
+   <h2>Et l’IA dans tout ça</h2>
+   <p>On ne s’en cache pas, c’est écrit dans chaque édition : les résumés partent de vraies infos, ils sont faits avec l’aide de l’IA et vérifiés par un humain. La traduction en français, c’est l’IA aussi. On n’invente jamais un fait, une citation ou un chiffre, et les liens vers les sources sont là pour que vous puissiez contrôler. Si vous voyez une erreur, <a href="{{ lang_url('/contact') }}">dites-le-moi</a> et je la corrige.</p>
+  </div>
+
+  <div class="card">
+   <h2>Gratuit et sans compte</h2>
+   <p>Le site et les archives sont en accès libre. Par e-mail, c’est gratuit aussi : vous <a href="{{ lang_url('/subscribe') }}">vous inscrivez</a> en une étape et vous <a href="{{ lang_url('/unsubscribe') }}">vous désinscrivez</a> quand vous voulez.</p>
+  </div>
+ </div>
+{% endblock %}

@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "title": "Le décret sur le logement face à un vote décisif le 12 novembre",
+      "body": "La commission parlementaire permanente de l’Espagne se prononcera le 12 novembre sur le décret-loi royal 29/2026, en vigueur depuis le 6 octobre. Son adoption est attendue à une voix près. Le ministère de la Consommation estime les économies médianes à 4 341 euros par foyer si tous les locataires éligibles demandent la prolongation de deux ans pour les baux arrivant à échéance avant le 31 décembre 2028.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/diputacion-permanente-pone-colofon-huelga-aprobacion-decreto-ley-vivienda_1_13655575.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-12/consumo-calcula-que-la-prorroga-de-los-alquileres-ahorraria-4341-euros-por-hogar-y-beneficiaria-a-casi-cinco-millones-de-personas.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les logements vides pourraient être taxés jusqu’à 150 % de plus",
+      "body": "Le décret-loi royal 29/2026 permet aux communes d’ajouter jusqu’à 150 % à l’IBI (impôt foncier local) à partir de 2027, selon la durée de vacance du logement et le statut de son propriétaire. Chaque commune doit fixer ses propres règles et prouver qu’un logement est vide sans justification. Les résidences secondaires sont exonérées pendant quatre années consécutives au maximum. Le décret doit être soumis au vote le 12 novembre.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/12/espana-modifica-normas-propietarios-mas-una-vivienda-sin-uso-habitual-podran-recibir-recargo-hasta-150-ibi-2067619.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La grève pour le logement se termine par des affrontements et des arrestations",
+      "body": "Au moins 100 personnes ont été arrêtées dans toute l’Espagne lors de la grève pour le logement du 11 novembre. À Barcelone, il y a eu des pillages et des barricades incendiées, tandis que la police a chargé des manifestants à Madrid. Le ministère de l’Intérieur a recensé 919 incidents, et des piquets ont bloqué de grands axes routiers dans les deux régions.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/11/11/6af4d97dfc6c83e1258b459e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le calcul des indemnités journalières maladie change à partir du 1er décembre",
+      "body": "Le décret-loi royal 31/2026 modifie le calcul des indemnités maladie pour les arrêts commençant à partir du 1er décembre 2026. La Sécurité sociale utilisera la base de cotisation de deux mois auparavant, et non d’un seul. Les taux restent de 0 % pour les jours 1 à 3, 60 % pour les jours 4 à 20, puis 75 % à partir du 21e jour. Le montant peut augmenter ou diminuer selon les cotisations de chaque salarié.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/11/seguridad-social-cambia-calculo-bajas-laborales-partir-diciembre-retrocedera-dos-meses-2026-2063410.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Un juge prolonge de six mois l’enquête pour trafic d’influence visant Zapatero",
+      "body": "Le juge de l’Audience nationale José Luis Calama a prolongé de six mois l’enquête sur l’ancien président du gouvernement José Luis Rodríguez Zapatero, pour un présumé trafic d’influence. Les enquêteurs examinent si ses honoraires de consultant dissimulaient une commission de 500 000 euros sur le sauvetage de Plus Ultra, d’un montant de 53 millions d’euros. Les témoignages et l’analyse policière sont attendus.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261111/11681907/juez-prorroga-seis-meses-causa-rodriguez-zapatero.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sabadell condamnée à une amende de 16,5 millions d’euros pour une assurance de prêt immobilier",
+      "body": "La Banque d’Espagne a infligé à Sabadell une amende de 16,5 millions d’euros pour avoir conditionné l’octroi de prêts immobiliers à l’achat de produits d’assurance entre janvier 2022 et mars 2023. La banque a fait appel devant la justice. La loi espagnole interdit les ventes liées obligatoires, mais autorise les offres groupées qui profitent au client.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261111/11681834/banco-espana-multa-sabadell-venta-vinculada-productos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un projet de préservation dans les Pyrénées reçoit une subvention de 100 000 euros",
+      "body": "La Fondation Kilian Jornet a obtenu une subvention d’impact de 100 000 euros de la fondation ISPO Impact. Elle financera trois ans de restauration de sentiers et de recherche dans la région de Cerdagne, dans les Pyrénées. Le projet restaurera plus de 15 kilomètres de sentiers, construira des passerelles surélevées au-dessus des zones humides et suivra des espèces vulnérables.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/lugaresdeaventura/20261112/11681821/efecto-kilian-jornet-salvara-16-000-hectareas-pirineo-catalan.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Le parquet ouvre une enquête sur des contenus pédocriminels sur TikTok",
+      "body": "La procureure générale Teresa Peramato a ordonné l’ouverture d’une enquête sur des contenus d’abus sexuels sur mineurs diffusés sur TikTok, à la suite d’une plainte du site de vérification des faits Maldita. Maldita a recensé plus de 1 000 vidéos totalisant plus de 48 millions de vues. L’agence espagnole de protection des données interrogera TikTok sur ses efforts de suppression avant d’ordonner un blocage de l’accès.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/11/11/fiscalia-abre-investigacion-presuntos-casos-abuso-sexual-infantil-tiktok-2067780.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le PP propose des aides conditionnées à la recherche d’emploi",
+      "body": "Le chef du PP et candidat à la présidence du gouvernement, Alberto Núñez Feijóo, propose de fusionner le revenu minimum et les allocations en un « revenu d’activation » compatible avec le travail. Les bénéficiaires signeraient des accords de formation et de recherche d’emploi. Le refus répété d’emplois adaptés, sans justification, entraînerait une réduction progressive de l’aide. Il s’agit d’une proposition électorale.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/11/feijoo-unificara-ingreso-minimo-vital-subsidios-renta-activacion-perdera-si-rechazan-empleos-sin-causa-justificada-2067773.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les aides à l’énergie prévoient des remises sur l’électricité et des versements pour le chauffage",
+      "body": "Le bonus social électrique reste en vigueur en Espagne. Il accorde aux foyers éligibles des remises de 42,5 % ou de 57,5 %, dans la limite de certains niveaux de consommation. Il suppose un contrat au tarif réglementé PVPC et une puissance souscrite de 10 kW ou moins. Les foyers qui en bénéficient au 31 décembre reçoivent automatiquement, l’année suivante, une aide au chauffage de 50 à 373 euros.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/descuentos-hasta-57-5-luz-hasta-373-euros-calefaccion-asi-funcionan-bono-social-electrico-termico_7058075_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Peu de choses se sont passées en Espagne aujourd’hui. Seulement ceci.",
+  "engagement": "Utiliseriez-vous une prolongation de bail de deux ans ? A) Oui B) Non C) Je ne loue pas",
+  "date": "2026-11-12",
+  "subject": "Vote sur le logement, arrêts maladie et aide aux Pyrénées"
+}

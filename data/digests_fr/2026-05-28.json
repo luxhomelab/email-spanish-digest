@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "title": "Un juge accuse le PSOE d’avoir financé un réseau criminel pour saboter les enquêtes sur la corruption",
+      "body": "Un juge de l’Audience nationale accuse le Parti socialiste ouvrier espagnol (PSOE), au pouvoir, d’avoir employé un réseau criminel dirigé par l’ancien secrétaire à l’organisation Santos Cerdán, pour faire échouer les enquêtes visant le parti et la famille du président du gouvernement Pedro Sánchez, agissant « sur ordre du Numéro un », en référence à Sánchez. Mercredi, l’UCO de la Garde civile a perquisitionné le siège du PSOE à Madrid.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/27/6a17267c21efa01a188b45be.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La justice estime que les patients ne doivent pas payer les soins que leur assurance refuse de rembourser",
+      "body": "Un tribunal espagnol a créé un précédent en jugeant qu’un patient facturé 1 221 euros pour de l’acide hyaluronique pendant une opération, sans son consentement, n’a pas à payer, car il était inconscient et n’avait pas été informé. Le Défenseur du patient affirme que cette décision remet en cause les clauses courantes des formulaires d’admission des cliniques privées, qui rendent le patient responsable des frais non couverts. L’affaire impliquait l’assureur Caser et l’hôpital Quirón.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/05/28/juez-sentencia-ya-no-tendra-abonar-clinica-privada-no-cubre-seguro-2024057.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Les signatures de prêts immobiliers bondissent de 9 % en mars, malgré la baisse des ventes de logements",
+      "body": "Les nouveaux prêts immobiliers pour l’achat d’un logement ont augmenté de 9 % sur un an, pour atteindre 46 661 en mars, alors que les ventes de logements ont reculé de 2,2 % pour le troisième trimestre consécutif. Le montant moyen des prêts a progressé de 10,1 %, à 174 132 euros, et les prêts à taux fixe représentent 63,8 % des nouveaux contrats, tandis que le taux d’intérêt moyen reste stable à 2,8 %. Le rebond de l’euríbor devrait faire monter les taux dans les prochains mois.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/hipotecas-vivienda-encadenan-21-meses-subidas-pese-freno-compraventas_1_13253089.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Trump frappe à nouveau l’Iran et menace de « faire sauter » Oman alors que la guerre s’intensifie",
+      "body": "Le président américain Trump a ordonné de nouvelles frappes aériennes contre l’Iran et a menacé Oman au sujet du détroit d’Ormuz, tandis que l’Iran a riposté en attaquant avec des missiles et des drones une base américaine au Koweït. Israël a déclaré le sud du Liban « zone de combat », ce qui accélère le conflit. Le fragile cessez-le-feu d’avril s’effrite, malgré les affirmations d’un accord imminent.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/internacional/trump-ataca-nuevo-iran-plenas-negociaciones-amenaza-volar-oman-e-israel-acelera-libano_1_13255881.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les propriétaires peuvent déduire jusqu’à 1 356 euros d’assurance habitation dans leur déclaration de cette année",
+      "body": "Le fisc espagnol confirme que les propriétaires ayant acheté avant janvier 2013 et qui ont encore un prêt immobilier peuvent déduire jusqu’à 1 356 euros de frais d’assurance habitation dans leur déclaration d’impôt sur le revenu (IRPF) pour l’exercice 2025. La période de dépôt a commencé le 8 avril ; les contribuables dont le revenu dépasse 22 000 euros (ou 15 876 euros pour plusieurs payeurs) doivent déposer leur déclaration avant le 30 juin. Cette déduction s’inscrit dans le cadre de l’avantage fiscal permanent lié à l’investissement dans le logement.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/27/ya-oficial-hacienda-confirma-que-personas-seguro-hogar-deducir-mas-1000-euros-declaracion-renta-1894682.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Étude : la régularisation des migrants n’aura guère d’effet sur le PIB espagnol",
+      "body": "Un rapport de la Fondation d’études en économie appliquée (Fedea) conclut que la régularisation extraordinaire des migrants sans papiers par le gouvernement n’aura pas d’impact significatif sur la croissance économique espagnole. Ce constat figure dans le dernier Observatoire du marché du travail publié mercredi.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/05/28/regularizacion-inmigrantes-apenas-tendra-impacto-economia-espanola-2024048.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "La BCE juge que la guerre en Iran et la crise énergétique sont les principaux risques pour la stabilité de la zone euro",
+      "body": "Le rapport sur la stabilité financière de la Banque centrale européenne désigne le conflit en Iran et la crise de l’approvisionnement en énergie comme les principales menaces pour la stabilité de la zone euro, et met en garde contre une inflation plus forte et une croissance plus faible. Le vice-président de la BCE, Luis de Guindos, a averti que ce choc pourrait accroître la volatilité des marchés et peser sur le remboursement des dettes. La Commission européenne a récemment abaissé sa prévision de croissance de la zone euro à 0,9 % pour 2026.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-ve-guerra-iran-crisis-energetica-mayor-riesgo-para-estabilidad-euro_6975691_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’économie espagnole fait preuve d’une « remarquable résilience », mais le coût du logement pèse",
+      "body": "Le rapport annuel du Conseil économique et social (CES) souligne que l’économie espagnole a créé 45 % de tous les emplois créés dans l’UE en 2025, qualifiant cette performance de test de résistance réussi haut la main. Il met toutefois en garde : les citoyens restent pessimistes en raison du coût élevé du logement et de la vie, et la croissance de l’emploi n’a pas suffisamment réduit la pauvreté et les inégalités.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ces-subraya-notable-resiliencia-economia-espanola-pese-lastre-vivienda-coste-vida_1_13254570.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : ce que vous avez manqué 👀 28.05.2026",
+  "engagement": "Vous est-il déjà arrivé de payer un soin non remboursé par votre assurance dans une clinique privée en Espagne ? Partagez votre expérience 👇",
+  "date": "2026-05-28"
+}

@@ -38,6 +38,13 @@ export const MESSAGES = {
     network: 'Netzwerkfehler: Prüf deine Verbindung und versuch es noch einmal.',
     busy: 'Wird angemeldet …',
   },
+  fr: {
+    fallback: 'Une erreur s’est produite. Réessayez.',
+    captchaFailed: 'Le captcha n’a pas pu être vérifié. Réessayez.',
+    captchaMissing: 'Validez d’abord le captcha.',
+    network: 'Erreur réseau : vérifiez votre connexion et réessayez.',
+    busy: 'Inscription…',
+  },
 }
 
 export function messagesFor(lang) {

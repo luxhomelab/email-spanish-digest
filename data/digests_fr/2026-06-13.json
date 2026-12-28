@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "title": "Les prix de l’immobilier atteignent des records alors que l’accessibilité se dégrade fortement",
+      "body": "Les prix de l’immobilier ont atteint des niveaux historiques dans neuf communautés autonomes au premier trimestre 2026. Madrid est en tête avec 4 075 euros le mètre carré, soit une hausse de 16,4 % sur un an, tandis que l’Estrémadure reste la seule région sous la barre des 1 000 euros le mètre carré. L’économiste Santiago Niño-Becerra estime qu’il faut désormais plus de huit années de salaire complet pour acheter, auxquelles s’ajoutent un apport de 20 % et des frais supplémentaires. Sans aide financière, certains acheteurs ne pourraient acquérir un bien qu’à 52 ans.",
+      "sources": [
+        {
+          "name": "20minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-sigue-subiendo-bate-record-burbuja-inmobiliaria-varias-provincias_6982910_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Un nouvel outil en ligne simplifie la procédure de régularisation des migrants",
+      "body": "Une coopérative catalane a lancé Integra, un outil web gratuit et multilingue destiné à simplifier la procédure de régularisation. La plateforme pose un questionnaire pour déterminer l’éligibilité, identifier les documents nécessaires et aider à remplir les formulaires. Cette initiative vise à dissiper la confusion administrative et à réduire les délais de traitement pour les demandeurs.",
+      "sources": [
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/catalunya/cooperativa-crea-app-facilitar-regularizacion-migrantes-deberia-gobierno_1_13295245.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Vox prend la main sur l’immigration en Castille-et-León",
+      "body": "Le président de Castille-et-León Alfonso Fernández Mañueco a nommé le chef de Vox Carlos Pollán premier vice-président. Pollán dirigera le nouveau ministère de la Déréglementation, de la Famille et de l’Aide sociale, qui englobe les compétences en matière d’immigration. María Isabel Blanco Llamas occupe la deuxième vice-présidence, avec le logement et d’autres portefeuilles, dans le nouveau gouvernement de coalition entre le PP et Vox.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/13/6a2d2debfdddffa87b8b45aa.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "À Madrid, le délai d’attente chez le médecin de famille atteint 11 jours",
+      "body": "Les patients madrilènes attendent en moyenne 11 jours pour voir un médecin de famille, car le système de soins primaires reste débordé. Les centres de santé du pays absorbent 2 500 nouveaux internes, ce qui aggrave la bureaucratie existante et la charge de travail. Ces délais prolongés mettent en évidence la crise structurelle que traverse le réseau de santé publique.",
+      "sources": [
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/sociedad/salud/10-dias-espera-ver-medico-crisis-perpetua-atencion-primaria_132_13295305.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Une surcharge de travail porte atteinte aux droits fondamentaux, selon un expert",
+      "body": "Adrián Todolí, professeur de droit du travail, affirme que des charges de travail excessives portent atteinte aux droits fondamentaux, bien avant l’épuisement professionnel. La moitié des salariés espagnols subissent aujourd’hui une pression temporelle ou une surcharge de tâches, ce qui contribue à des taux élevés de stress et de dépression liés au travail. Dans le monde, les risques professionnels provoquent 840 000 décès par an, ce qui illustre le lourd tribut physique et mental de mauvaises conditions de travail.",
+      "sources": [
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/economia/adrian-todoli-jurista-sobrecarga-trabajo-no-llegue-burnout-vulneracion-derechos_128_13296840.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les enseignants de Madrid prévoient des grèves illimitées pour l’année prochaine",
+      "body": "Plus de 20 organisations éducatives madrilènes appellent à une grève illimitée des enseignants dès la prochaine rentrée scolaire. Cette action s’ajoute aux mobilisations en cours dans toute l’Espagne pour de meilleures conditions de travail et davantage de moyens. Par ailleurs, les enseignants de Catalogne et de la Communauté valencienne ont déjà rejeté de récents accords régionaux, ce qui annonce une rentrée agitée dans les classes.",
+      "sources": [
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/sociedad/madrid-dara-continuidad-huelgas-indefinidas-profesorado-anticipa-otono-caliente-aulas_1_13297377.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui : l’essentiel",
+  "engagement": "Alors que les prix de l’immobilier atteignent des records, acheter un logement en Espagne reste-t-il un objectif réaliste pour vous ? 🤔",
+  "date": "2026-06-13"
+}

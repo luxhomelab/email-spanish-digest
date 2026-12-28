@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "title": "TVA de 10 % sur les locations touristiques dès le 1er décembre",
+      "body": "En vertu du décret-loi royal 29/2026, approuvé par le Congrès le 12 novembre, tout séjour en location touristique de 30 nuits ou moins est soumis à une TVA de 10 % à partir du 1er décembre 2026, quels que soient les services proposés. Les séjours plus longs et les chambres situées dans la résidence principale du propriétaire sont exonérés. Les propriétaires doivent s’inscrire via le modelo 036, facturer la taxe et déposer le modelo 303 chaque trimestre.",
+      "sources": [
+        {
+          "name": "Sur",
+          "url": "https://www.diariosur.es/turismo/iva-aterriza-hoy-viviendas-turisticas-radiografia-cambio-20261130054521-nt.html"
+        }
+      ],
+      "category": "taxes",
+      "important": true
+    },
+    {
+      "title": "Sánchez quitte la direction du PSOE après la défaite électorale",
+      "body": "Le président du gouvernement par intérim, Pedro Sánchez, a démissionné de son poste de secrétaire général du PSOE le 30 novembre 2026. La veille, les socialistes avaient perdu cinq sièges et terminé deuxièmes aux élections générales. Une direction intérimaire assurera la gestion du parti. Il ne prendra pas son siège au Congrès et qualifie de résultat « sans équivoque » la majorité de 186 sièges du PP et de Vox.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-dimite-psoe-estara-dirigido-comision-gestora-20261130114053.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le PP et Vox entament les négociations et visent un vote en janvier",
+      "body": "Alberto Núñez Feijóo, leader du PP, et Santiago Abascal, chef de Vox, repartent de zéro après avoir obtenu 186 sièges, soit dix de plus que la majorité. Le PP vise une investiture en janvier et se dit ouvert à une coalition. Abascal réclame une « priorité nationale » pour les Espagnols, des baisses d’impôts, une déréglementation et des expulsions massives. Le Parlement se réunit le 23 décembre.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/pp-apunta-gobierno-coalicion-vox-abascal-marca-lineas-rojas-feijoo_1_13706423.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Euribor grimpe à 3,314 %, son plus haut depuis juillet 2024",
+      "body": "L’Euribor a terminé novembre à 3,314 %, contre 2,217 % un an plus tôt. L’inflation de la zone euro a atteint 4 % en octobre, sous l’effet de la hausse des prix de l’énergie liée à la guerre en Iran, et les marchés anticipent une hausse de taux de la BCE en décembre. Pour un prêt immobilier moyen de 150 000 euros, révisé chaque année, la mensualité augmenterait d’environ 86 à 90 euros.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-11-30/el-euribor-toca-maximos-de-2024-tras-subir-al-3314-en-noviembre.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le PP et Vox veulent abroger le décret qui protège les locataires",
+      "body": "Le PP et Vox veulent abroger le décret sur le logement d’octobre, qui permet aux locataires de prolonger leurs baux et protège les personnes menacées d’expulsion. Environ 1,8 million de contrats et 5 millions de locataires pourraient bénéficier de la prolongation. Les avocats conseillent aux locataires de demander dès maintenant des prolongations et des suspensions d’expulsion, avant toute abrogation. Des syndicats de locataires ont organisé des manifestations dans toute la Catalogne.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/afectaria-derogacion-decreto-vivienda-pp-vox-prorrogas-alquiler-escudo-antidesahucios_1_13706250.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Plafond de 22 % sur les crédits à la consommation à partir de février 2027",
+      "body": "Le décret-loi royal 44/2026, publié au BOE (Journal officiel de l’État), fixe un plafond de 22 % de TAEG pour les crédits à la consommation. Les limites de coût s’appliqueront à partir du 25 février 2027. Les prêteurs ne pourront plus activer les paiements à crédit renouvelable par carte sans le consentement exprès du client. La Banque d’Espagne fixera ultérieurement des plafonds par type de crédit.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/boe-limita-interes-prestamos-consumo-tarjetas-revolving-que-cambia-consumidores_7065813_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Ana Peyró devient la première juge espagnole de la CPI",
+      "body": "La juriste Ana Peyró Llopis, principale conseillère juridique au Bureau des affaires juridiques de l’ONU, a été élue le 30 novembre 2026 première juge espagnole de la Cour pénale internationale. Elle a obtenu 93 voix sur 125 États membres au premier tour. Son mandat de neuf ans court de 2027 à 2036, alors que la Cour fait face aux sanctions américaines contre ses juges et ses procureurs.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/internacional/2026-11-30/ana-peyro-llopis-primera-espanola-en-ser-nombrada-jueza-del-tribunal-penal-internacional.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le fils aîné de Pujol condamné à 16 ans pour délits fiscaux",
+      "body": "L’Audience nationale a condamné Jordi Pujol Ferrusola, fils aîné de l’ancien président catalan Jordi Pujol, à 16 ans de prison pour huit délits, dont fraude fiscale et blanchiment d’argent. Elle n’a trouvé aucune preuve que la corruption explique la fortune de la famille en Andorre. Aucune peine isolée ne dépasse deux ans, il pourrait donc éviter la prison. La défense va faire appel.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Interdiction des arômes de vape et avertissements sanitaires dès le 1er décembre",
+      "body": "Un décret royal en vigueur depuis le 1er décembre 2026 limite les vapoteuses et leurs recharges aux arômes de tabac et impose un avertissement sanitaire sur 30 % des deux plus grandes faces des paquets, même sans nicotine. Les sachets de nicotine sont plafonnés à quatre milligrammes. Les magasins peuvent écouler les produits non conformes pendant un an et demi. Un projet d’interdiction des vapoteuses jetables a été abandonné.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-11-30/los-vapeadores-incluiran-advertencias-sanitarias-igual-que-el-tabaco-claves-de-la-nueva-legislacion-que-entra-el-martes-en-vigor.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "L’Espagne veut financer le gel « peau de papillon »",
+      "body": "La commission de tarification des médicaments du ministère de la Santé a proposé en novembre d’inclure Vyjuvek dans le Système national de santé. Ce gel traite l’épidermolyse bulleuse dystrophique sévère, appelée « peau de papillon », en cicatrisant des plaies qui ne répondent plus aux autres soins et en atténuant la douleur. Plus de 30 patients l’ont déjà utilisé en Andalousie, en Aragon et aux Canaries.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261130/11697362/sanidad-aprueba-financiar-toda-espana-primera-terapia-piel-mariposa.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Rien de spectaculaire en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "Les locations de vacances sont désormais soumises à une TVA de 10 % pour les séjours courts. Vous réserverez quand même ? A) Oui B) Non C) Peut-être 👇",
+  "date": "2026-12-01",
+  "subject": "TVA sur les locations touristiques, démission de Sánchez et Euribor à 3,314 %"
+}

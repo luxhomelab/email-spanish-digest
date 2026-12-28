@@ -10,6 +10,7 @@ import og_images
     ("es", "5 minutos de lectura"),
     ("ru", "5 минут чтения"),
     ("de", "5 Minuten Lesezeit"),
+    ("fr", "5 minutes de lecture"),
 ])
 def test_default_card_summary_has_no_story_count(monkeypatch, lang, summary):
     drawn = []

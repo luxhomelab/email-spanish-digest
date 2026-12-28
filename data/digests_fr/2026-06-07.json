@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "title": "Un responsable américain compare le débarquement de Normandie à une « invasion des immigrés »",
+      "body": "Pete Hegseth, secrétaire américain à la Guerre, a suscité l’indignation en comparant les débarquements alliés de la Seconde Guerre mondiale en Normandie à une « invasion culturelle » d’immigrés en Europe. Il a tenu ces propos à l’occasion de l’anniversaire du D-Day, dans un cimetière américain en France.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/06/07/secretario-guerra-ee-uu-compara-desembarco-normandia-con-invasion-inmigrantes-europa-2026884.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Madrid exige dix ans d’inscription au padrón pour accéder au logement public",
+      "body": "La Communauté de Madrid exige désormais une inscription minimale de dix ans au padrón (registre municipal) pour acheter un logement subventionné. Les critiques estiment que cette condition a un effet discriminatoire indirect à l’égard des immigrés, et une exigence similaire aux Canaries (12 ans) fait déjà l’objet de recours en justice.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/asociaciones-critican-ayuso-exija-diez-anos-empadronamiento-optar-vivienda-publica-prioridad-nacional_1_13268171.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Le fisc met en garde : les espèces au-delà de 1 000 euros peuvent entraîner des amendes",
+      "body": "L’Agence tributaire intensifie la surveillance des opérations en espèces : les montants supérieurs à 1 000 euros déposés ou retirés d’un compte bancaire peuvent éveiller des soupçons de fraude et entraîner des amendes. Aucune limite légale n’existe, mais le fisc considère ces opérations comme des signaux d’alerte.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/07/confirmado-por-hacienda-multas-para-quienes-ingresen-retiren-efectivo-cajero-esta-manera-2024109.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La grève des inspecteurs des impôts tombe au pic de la campagne de l’IRPF",
+      "body": "Une grève de 24 heures des agents de l’Agence tributaire (AEAT) est prévue lundi 8 juin, en pleine période de dépôt des déclarations d’impôt sur le revenu (IRPF). Le syndicat CSIF réclame un plan de carrière professionnelle gelé depuis 2019, le droit au télétravail et une prime de risque pour la surveillance douanière.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/inspectores-agencia-tributaria-llamados-huelga-plena-campana-renta-claves-conflicto_1_13277796.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement reconnaît des retards dans la régularisation extraordinaire",
+      "body": "La ministre Elma Saiz a reconnu certains retards dans la procédure de régularisation extraordinaire des migrants, mais assure que des réponses seront apportées « en temps et en forme voulus ». Elle a salué le travail des agents publics chargés de la procédure et dénoncé les « discours de haine » au sujet de prétendus avantages accordés aux migrants.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-asume-algunas-demoras-proceso-regularizacion-pero-aclara-se-va-dar-respuesta-tiempo-forma_6980087_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "L’affaire « Kitchen » touche désormais Sánchez, après la chute de Rajoy",
+      "body": "Le procès de l’opération « Kitchen », menée à l’époque du PP et portant sur de présumés espionnages ordonnés par l’État, prend un tournant : de nouveaux éléments relient le PSOE et l’entourage de Pedro Sánchez à des pratiques similaires. Ce scandale menace d’impliquer les deux grands partis dans un détournement de la sécurité de l’État à des fins politiques.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/06/6a243a4ce85ecece638b45b5.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les médecins se rebellent contre la réforme de la ministre et divisent le gouvernement",
+      "body": "Des dizaines de milliers de médecins protestent contre le projet de réforme de l’Estatuto Marco, qui, selon eux, ne tient pas compte de leurs revendications sur les conditions de travail, les retraites et les salaires. Le ministère de la Santé a besoin de l’aval des ministères des Finances, du Travail et de la Sécurité sociale, ce qui crée une fracture au sein du gouvernement.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/06/07/6a2301f6fc6c83cd568b45b9.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point du jour 📋 07.06.2026",
+  "engagement": "Soutiendriez-vous une condition de résidence de 10 ans pour accéder aux logements abordables dans votre région ? 🤔",
+  "date": "2026-06-07"
+}

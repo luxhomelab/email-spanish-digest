@@ -1,0 +1,140 @@
+{
+  "items": [
+    {
+      "title": "En juillet, les factures d’électricité bondissent de 19 % pour un ménage moyen",
+      "body": "Le ménage moyen au tarif réglementé paiera environ 56,70 euros en juillet, soit 19 % de plus qu’en juin, où la facture était de 47,65 euros. Les canicules et le conflit iranien ont fait grimper la demande et le coût du gaz naturel, après une hausse de 17 % en juin, quand la TVA est revenue à 21 %. Sur un an, la facture est environ 13 % plus élevée. Les clients au tarif réglementé doivent s’attendre à des coûts énergétiques plus élevés cet été.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/factura-regulada-luz-se-dispara-casi-un-20-julio-por-las-olas-calor-guerra-iran_7019200_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les demandes de prêts immobiliers en Espagne chutent de 30 % au deuxième trimestre",
+      "body": "Les demandes de prêts immobiliers ont reculé de 30 % au deuxième trimestre 2026 par rapport au trimestre précédent, soit deux fois la moyenne de la zone euro. Les banques ont resserré leurs conditions de prêt pour le deuxième trimestre consécutif, en invoquant des perspectives plus sombres pour le marché immobilier et un recours accru à l’épargne par les acheteurs. Les futurs emprunteurs feront face à des critères plus stricts, à des coûts plus élevés et à un risque de refus plus important.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/07/27/6a608a0fe4d4d89b7f8b456d.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement active l’aide aux sinistrés des incendies",
+      "body": "Le Conseil des ministres va déclarer zones sinistrées les territoires touchés par les incendies, ce qui débloquera des aides pour les logements, les entreprises et les exploitations agricoles endommagés. Les montants d’indemnisation, inchangés depuis 2005, comprennent jusqu’à 15 120 euros pour une résidence principale totalement détruite, et 18 000 euros en cas de décès ou d’invalidité permanente. Les propriétaires des zones incendiées peuvent demander ces aides.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/consejo-ministros-activara-este-martes-las-ayudas-para-viviendas-negocios-explotaciones-afectadas-por-los-incendios_7019522_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "⚠️ Les incendies touchent plus de 100 000 personnes dans le centre de l’Espagne",
+      "body": "Plus de 100 000 personnes ont été évacuées ou confinées, alors que des incendies ravagent Madrid, Ávila, Castellón et Tolède. Des milliers d’hectares ont été brûlés et une cinquantaine de routes sont coupées. Les incendies présentent des risques immédiats pour la sécurité et perturbent les déplacements. Les habitants de ces provinces doivent suivre les consignes des services de secours et éviter les routes fermées.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-mas-100000-afectados-miles-hectareas-quemadas-vias-cortadas-fuego-madrid-avila-castellon-toledo-20260727181753.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Une nouvelle aide garantit le salaire des travailleurs touchés par les incendies",
+      "body": "Le gouvernement va approuver une aide qui garantit le versement des salaires et des cotisations de Sécurité sociale aux travailleurs touchés par les incendies, sans coût pour les entreprises. Les salariés conservent aussi leurs droits aux allocations chômage. La mesure étend le congé climatique rémunéré actuel de quatre jours. Les salariés des zones incendiées bénéficieront d’une protection de leurs revenus et de leur emploi pendant l’urgence.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-07-27/trabajo-ultima-prestacion-empresas-y-trabajadores-incendios_4396537/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Licencier les lanceurs d’alerte sur la corruption va devenir illégal",
+      "body": "Un projet de loi rendra illégal le licenciement des salariés qui signalent des faits de corruption, en déclarant ces licenciements nuls. La réforme modifie cinq articles du Statut des travailleurs et protège contre les discriminations et les représailles. Le texte doit passer en Conseil des ministres avant d’arriver au Parlement en septembre. Les salariés espagnols bénéficieront de garanties juridiques renforcées s’ils dénoncent des comportements répréhensibles au travail.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/trabajo-prohibira-despedir-personas-denuncien-corrupcion-empresas_1_13409962.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Quatrième canicule de l’été : la chaleur gagne l’Espagne à partir de mercredi",
+      "body": "Une canicule touchera la majeure partie de l’Espagne du 29 juillet au 2 août au moins, ce qui augmentera fortement le risque d’incendie. L’AEMET a émis un avis spécial pour les vallées fluviales du sud-ouest, la vallée de l’Èbre, les bassins du nord-est et les îles Canaries. Les habitants doivent se protéger contre la chaleur extrême et les éventuelles tensions sur l’approvisionnement énergétique.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-proteccion-civil-emite-alerta-llegada-cuarta-ola-calor-miercoles-avisa-peligro-incendios-20260727152837.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Quatre morts lors de tentatives de traversée à la nage vers Ceuta",
+      "body": "Plus de 200 tentatives d’entrée à la nage à Ceuta ce week-end ont fait quatre morts et au moins 20 disparus. Plus de 100 migrants ont atteint la ville, remplissant le centre CETI jusqu’à sa pleine capacité de 512 places. La plupart venaient du Maroc et d’Algérie. Ce drame met en lumière la pression migratoire qui pèse sur les frontières espagnoles et pourrait alimenter le débat politique.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/cuatros-personas-muertas-desaparecidas-entrar-nado-ceuta_1_13408529.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le décret sur le logement reporté à septembre",
+      "body": "Le gouvernement a repoussé à septembre l’approbation d’un décret royal sur le logement, estimant qu’il lui faut davantage de temps pour obtenir un consensus parlementaire. Le dernier Conseil des ministres avant la pause estivale sera consacré aux mesures d’urgence contre les incendies. Ceux qui attendent des réformes du marché locatif ou de l’achat devront patienter plus longtemps avant d’éventuels changements.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-gobierno-pospone-septiembre-aprobacion-real-decreto-vivienda-falta-acuerdo-20260727114340.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement d’Aragon signalé au parquet pour la suppression d’une allocation aux migrants",
+      "body": "Le ministère de la Jeunesse a saisi le parquet contre le gouvernement PP-Vox d’Aragon, pour avoir supprimé une allocation de 17 euros par semaine réservée aux mineurs migrants non accompagnés. Les enfants espagnols placés en protection continuent de la percevoir. La ministre Sira Rego a qualifié la mesure de « raciste » et de « misérable ». Cette affaire soulève des inquiétudes sur un traitement discriminatoire des enfants migrants.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/aragon/politica/ministerio-lleva-coalicion-pp-vox-aragon-fiscalia-discriminar-ninos-migrantes-paga-semanal_1_13410431.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Un photojournaliste blessé lors de la manifestation anti-tourisme de Palma",
+      "body": "Un photojournaliste a été frappé à la tête par un coup de matraque policier à la fin d’une grande manifestation contre le surtourisme, samedi à Palma. Les organisateurs revendiquent 70 000 participants, la police en compte 25 000. Les forces de l’ordre ont utilisé des balles en caoutchouc et des matraques après avoir restreint l’accès à une place centrale, faisant au moins une douzaine de blessés. Cet incident reflète les tensions sociales liées au tourisme de masse, qui peuvent aussi toucher indirectement les habitants des zones très touristiques.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/sociedad/fotoperiodista-acaba-cabeza-ensangrentada-porrazo-agente-protesta-turistificacion-palma_1_13410107.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Rien ne s’est passé en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "De combien votre facture d’électricité a-t-elle grimpé cet été ? Des conseils pour se rafraîchir sans se ruiner ? 💬",
+  "date": "2026-07-28"
+}

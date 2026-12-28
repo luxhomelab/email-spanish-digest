@@ -1,0 +1,156 @@
+{
+  "items": [
+    {
+      "title": "L’Espagne connaîtra la plus forte baisse du taux de remplacement des retraites en Europe",
+      "body": "D’ici 2050, l’Espagne sera le pays dont le taux de remplacement des retraites baissera le plus parmi les grandes économies européennes, selon une étude de la Fedea. Le vieillissement et les départs à la retraite des baby-boomers ajouteront 2,5 points de PIB au déficit des retraites entre 2022 et 2050. Les travailleurs qui cotisent au système espagnol verront les pensions publiques remplacer une part plus faible de leur dernier salaire.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/21/6ab113a5e85eceee388b458b.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’énergie coûte 148 euros de plus par mois aux indépendants",
+      "body": "Les indépendants (autónomos) subissent 148 euros de frais supplémentaires par mois à cause de la hausse des prix de l’électricité et des carburants, selon l’UPTA. Les transports, l’agriculture et l’élevage sont les secteurs les plus exposés, alors que les prix de l’énergie grimpent avec la guerre en Iran. Ce surcoût pèse directement sur les budgets mensuels.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/22/autonomos-factura-autonomo-se-encarece-hasta-150-euros-mes-por-escalada-energia-2053591.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ceuta augmente le nombre d’évaluations de migrants alors que l’Espagne et le Maroc prévoient des discussions",
+      "body": "Ceuta traite désormais plus de 105 évaluations de triage pour des migrants adultes par jour, avec environ 3 000 à 3 500 personnes qui se trouvent encore dans la rue. Le ministre des Affaires étrangères, José Manuel Albares, rencontrera son homologue marocain à New York cette semaine, et le Maroc affirme qu’il prendra « les mesures nécessaires » pour empêcher une nouvelle entrée massive.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/migracion/noticia-interior-eleva-105-triajes-diarios-adultos-migrantes-ceuta-cifra-3500-quedan-calle-20260921190459.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/albares-reunira-nueva-york-homologo-marroqui-llamamiento-entrar-ceuta-tomaran-medidas-necesarias_1_13527529.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Espagne réforme le registre des listes d’attente médicales pour mettre fin aux « maquillages »",
+      "body": "Le ministère de la Santé prépare un décret royal pour réformer l’inscription sur les listes d’attente et mettre fin aux « maquillages ». Les patients seraient inscrits dès l’indication médicale, avec des données ventilées par priorité clinique. La règle interdirait les listes parallèles, ajouterait les délais des soins primaires et renforcerait le droit à l’information. Le Congrès doit la valider dans un délai de 30 jours.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/gobierno-reformara-registro-listas-espera-medicas-evitar-maquillaje_1_13527013.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Facturation Verifactu : Word et Excel restent autorisés",
+      "body": "Verifactu entrera en vigueur le 1er janvier 2027 pour les entreprises et le 1er juillet 2027 pour les indépendants (autónomos), en vertu du décret-loi royal 15/2025. La facturation de base sur Word ou Excel peut continuer, affirme le conseiller fiscal José Ramón López. Les feuilles de calcul automatisées, les macros ou les outils de réutilisation de données doivent respecter les exigences techniques. Le fisc ciblera ceux qui ne se seront pas mis en conformité avant les échéances.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-09-21/jose-rampon-lopez-asesor-fiscal-usar-word-excel-facturas-agencia-tributaria_4428278/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le salon immobilier The District s’ouvre à Madrid en pleine crise",
+      "body": "The District, le plus grand salon de l’immobilier, s’ouvre mardi à Madrid avec le soutien d’Isabel Díaz-Ayuso, présidente de la Communauté de Madrid. Environ 20 000 professionnels et investisseurs sont attendus, pour un impact économique estimé à 40 millions d’euros. Des collectifs de locataires organisent un sommet alternatif, « El Barrio », de jeudi à dimanche. Madrid n’applique ni la loi sur le logement ni le plafonnement des loyers.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/mayor-feria-inmobiliaria-aterriza-madrid-bendicion-ayuso-hostilidad-inquilinos_1_13525227.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’investissement étranger en Espagne bondit de 31 % à 12 446 millions d’euros",
+      "body": "L’investissement étranger a atteint 12 446 millions d’euros au premier semestre 2026, en hausse de 31,2 % sur un an. Les États-Unis sont le principal investisseur, avec 23 % du total et un investissement brut en hausse de 84 %. Les investissements dans de nouveaux projets (greenfield) ont augmenté de plus de 52 %. Cette hausse traduit la confiance et peut créer des emplois.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inversion-extranjera-espana-crece-hasta-un-31-primer-semestre-roza-ya-los-12-450-millones_7039160_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bruxelles s’interroge sur la demande de clause de sauvegarde pour le déficit de l’Espagne",
+      "body": "Le Conseil budgétaire européen doute que l’Espagne puisse invoquer la clause de sortie nationale pour éviter une procédure de déficit excessif. Il estime que les dépenses de défense ont été « très limitées » et s’interroge sur la souplesse demandée. L’Espagne fait partie du groupe à très forte dette, au-dessus de 90 % du PIB ; la dette a atteint 100,7 % en 2025, avec une prévision de 99,6 % pour 2026. Le déficit était de 2,4 % en 2025.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-advierte-espana-solicitar-clausula-salvaguarda-deficit-gasto-defensa-no-justifica_1_13525422.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement conteste une décision du Tribunal suprême sur le droit de vote des « petits-enfants »",
+      "body": "L’Avocature de l’État a fait appel de la décision conservatoire du Tribunal suprême qui limite le droit de vote des descendants d’exilés de l’époque franquiste. Elle soutient que la décision dépasse les limites de la mesure conservatoire et statue sur une instruction de 2022 qui n’avait pas été contestée dans la procédure. Les personnes ayant obtenu la nationalité au titre de la loi des petits-enfants pourraient voir leur droit de vote affecté.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-carga-excesos-supremo-ley-nietos-dice-nadie-predecir-votarian_1_13526571.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les cas de grippe doublent en Espagne, tandis que la Covid progresse chez les nourrissons",
+      "body": "La positivité de la grippe en soins primaires a doublé pour atteindre 8,2 %, contre 4 % un an plus tôt, même si elle reste sous les seuils épidémiques. L’incidence de la Covid chez les nourrissons de moins d’un an est passée de 47,4 à 125,8 cas pour 100 000 en deux semaines. Cette hausse est due principalement à la grippe A H3N2, sous-clade K, selon le rapport respiratoire de l’ISCIII.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/vuelven-los-virus-gripe-se-duplica-respecto-ano-pasado-los-contagios-covid-se-disparan-entre-bebes-menos-un-ano_7039361_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Le personnel de la justice passe à la semaine de 35 heures",
+      "body": "Le personnel de l’administration de la justice et les greffiers passent à une semaine de travail de 35 heures à partir du 22 septembre, soit un total annuel de 1 512 heures. Les heures comprises entre 17 h et 22 h comptent double ; les nuits, les week-ends et les jours fériés comptent pour 2,5 fois. La règle inclut la journée continue d’été et des horaires d’entrée et de sortie flexibles.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/estos-son-los-trabajadores-que-pasan-manana-jornada-35-horas-1-512-horas-ano-nuevas-compensaciones_7039187_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Des médecins espagnols réussissent des greffes d’organes sans rejet",
+      "body": "Une équipe de l’hôpital La Paz a mis au point une technique expérimentale qui permet au système immunitaire des receveurs d’accepter les organes greffés comme s’ils étaient les leurs. Yassine, 21 ans, et Nora, 55 ans, se portent bien six ans après avoir reçu des organes grâce à cette méthode. L’ONT (Organisation nationale des transplantations) estime que cette formule pourrait éviter une immunosuppression à vie.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/medicos-espanoles-crean-trasplantes-futuro-yassine-nora-viven-organos-vida-rechazo_1_13486590.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui, en quelques lignes",
+  "engagement": "Les indépendants espagnols font face à 148 euros de frais d’énergie en plus par mois. Quelle est votre option ? A) Augmenter vos prix B) Réduire vos coûts C) Absorber la hausse",
+  "date": "2026-09-22"
+}

@@ -1,0 +1,59 @@
+{% extends "fr/base.html" %}
+{% set alt_path = "/editor" %}
+{% block body_class %} class="page-editor"{% endblock %}
+{% block title %}Dmytro Shvechikov, fondateur et rédacteur | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Dmytro Shvechikov s’occupe de « L’Espagne au quotidien » : il choisit les infos, relit les résumés de l’IA et les compare aux articles d’origine.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dmytro Shvechikov, fondateur et rédacteur de Spanified">
+<meta property="og:description" content="Ingénieur logiciel, il vit en Espagne et prépare chaque jour un court résumé de la presse espagnole en français.">
+<meta property="og:url" content="{{ site_url }}/fr/editor">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dmytro Shvechikov, fondateur et rédacteur de Spanified">
+<meta name="twitter:description" content="Ingénieur logiciel, il vit en Espagne et prépare chaque jour un court résumé de la presse espagnole en français.">
+<meta name="twitter:image" content="{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg">
+<meta name="twitter:image:alt" content="Portrait de Dmytro Shvechikov">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block og_image %}<meta property="og:image" content="{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg">
+ <meta property="og:image:width" content="480">
+ <meta property="og:image:height" content="480">
+ <meta property="og:image:alt" content="Portrait de Dmytro Shvechikov">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/fr/editor">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ProfilePage",
+ "name": "Dmytro Shvechikov, fondateur et rédacteur de Spanified",
+ "url": "{{ site_url }}/fr/editor",
+ "inLanguage": "fr",
+ "isPartOf": {"@id": "{{ site_url }}/fr/#website"},
+ "mainEntity": {"@type": "Person", "name": "Dmytro Shvechikov",
+  "jobTitle": "Fondateur et rédacteur",
+  "image": "{{ site_url }}/static/img/editor/dmytro-shvechikov-480.jpg",
+  "description": "Ingénieur logiciel senior, plus de 10 ans d’expérience. Vit en Espagne et étudie activement l’investissement immobilier dans le pays. Rédacteur de la newsletter « L’Espagne au quotidien » de Spanified.",
+  "url": "{{ site_url }}/fr/editor",
+  "sameAs": ["https://www.linkedin.com/in/dshvechikov"],
+  "worksFor": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/fr/"}}}
+</script>
+ <div class="editor">
+  <img class="editor-photo" src="/static/img/editor/dmytro-shvechikov-320.webp?v={{ asset_version }}" srcset="/static/img/editor/dmytro-shvechikov-160.webp?v={{ asset_version }} 160w, /static/img/editor/dmytro-shvechikov-320.webp?v={{ asset_version }} 320w, /static/img/editor/dmytro-shvechikov-480.webp?v={{ asset_version }} 480w" sizes="160px" alt="Portrait de Dmytro Shvechikov" width="160" height="160" fetchpriority="high" decoding="async">
+  <h1>Dmytro Shvechikov</h1>
+  <p class="subtitle">Fondateur de Spanified et rédacteur de « L’Espagne au quotidien »</p>
+
+  <div class="card">
+   <h2>Qui je suis</h2>
+   <p>Bonjour, moi, c’est Dmytro. Je vis en Espagne et je développe des logiciels depuis plus de dix ans. Je m’intéresse de près à ce qui se passe dans le pays, y compris à l’immobilier, côté investisseur. Du coup, la presse espagnole, je la lis tous les jours de toute façon. J’ai créé Spanified pour que ça serve aussi à d’autres : l’essentiel de la journée, en cinq minutes.</p>
+  </div>
+
+  <div class="card">
+   <h2>Ce que je fais ici</h2>
+   <p>Tous les matins, je prépare <a href="{{ lang_url('/') }}">« L’Espagne au quotidien »</a>. Je passe en revue les infos sélectionnées, je compare les résumés avec les articles d’origine et j’enlève ce qui ne tient pas la route. Pour les résumés, une IA m’aide, et c’est elle aussi qui traduit en français. Mais ce qui reste dans l’édition, c’est moi qui le décide, et comme je vis ici, ces infos me concernent aussi. Pour les détails, voici <a href="{{ lang_url('/about') }}">comment se fait une édition</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>Pour m’écrire</h2>
+   <p>Si vous avez vu une erreur, ou s’il y a un sujet dont vous aimeriez que je parle, <a href="{{ lang_url('/contact') }}">écrivez-moi</a>, je lis tous les messages. Vous pouvez aussi me trouver sur <a href="https://www.linkedin.com/in/dshvechikov" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  </div>
+ </div>
+{% endblock %}

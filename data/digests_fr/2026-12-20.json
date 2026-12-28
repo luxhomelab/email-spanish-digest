@@ -1,0 +1,165 @@
+{
+  "items": [
+    {
+      "title": "La tempête Diane : alertes rouges et vagues jusqu’à 12 mètres",
+      "body": "L’Aemet a émis des alertes rouges (risque extrême) pour une mer agitée au Pays basque, aux Asturies, en Cantabrie et en Galice le 20 décembre, avec des vagues de 8 à 12 mètres. La tempête Diane maintient 16 régions et Melilla sous alerte, avec des rafales allant jusqu’à 110 km/h et de la neige en montagne. L’Aemet met en garde contre des conditions de conduite difficiles sur les cols de montagne alors que commencent les déplacements de Noël.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/el-tiempo/2026-12-20/la-borrasca-diane-se-aleja-pero-aun-mantiene-bajo-aviso-a-16-comunidades-y-melilla.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Un nouvel abattement fiscal vise à exonérer d’impôt le salaire minimum",
+      "body": "À partir du 1er janvier 2027, un nouvel abattement de l’IRPF (impôt sur le revenu) pouvant atteindre 1 033,58 euros par an vise à exonérer le salaire minimum (SMI), soit 18 004 euros. Il diminue au-delà de ce niveau et s’annule à 23 171,89 euros. Le Congrès a validé le décret-loi royal 38/2026 le 26 novembre. Les fiches de paie de janvier comporteront encore une retenue, régularisée lors de la déclaration de revenus.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-19/irpf-2027-deduccion-smi-salario-minimo-1033-euros-retenciones-nomina-1qrt_4485007/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La Constitution et le droit européen limitent les projets migratoires de Vox",
+      "body": "Les projets de « priorité nationale » de Vox se heurtent aux limites de la Constitution et du droit européen. Le test est la loi valencienne PP-Vox, qui peut imposer jusqu’à 10 ans d’empadronamiento (inscription municipale) pour accéder au logement public ou aux aides. Le gouvernement sortant l’a déférée au Tribunal constitutionnel. Les règles européennes interdisent les conditions de résidence de plus de cinq ans.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le PP et Vox visent un accord de coalition avant le 23 décembre",
+      "body": "Le PP et Vox affirment tous deux vouloir un accord de coalition avant le 23 décembre, date de constitution des nouvelles Cortes (Parlement). Les deux équipes assurent que les négociations avancent, mais la coalition reste incertaine. Les points les plus difficiles sont la « remigración » (politiques de retour des immigrés), la priorité nationale et les alliances en Europe.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-llega-semana-decisiva-acuerdo-con-vox-con-traspaso-poderes-marcha-coalicion-aire_7074805_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les cotisations sociales augmentent à nouveau en janvier",
+      "body": "Les cotisations de Sécurité sociale augmentent en 2027 pour la troisième année consécutive, avec une hausse triple. À partir de janvier, les fiches de paie afficheront une retenue plus élevée. Plus le salaire est élevé, plus l’ajustement est important, avec une charge supplémentaire pour les hauts revenus. Cet argent doit financer le départ à la retraite de la génération du baby-boom.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/20/nuevo-ano-vuelve-traer-una-triple-subida-cuotas-para-los-que-mas-ganan-2078624.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le prochain gouvernement hérite d’un écart budgétaire de 20 milliards d’euros",
+      "body": "L’AIReF (l’autorité budgétaire) estime que l’Espagne ne respectera pas son plan budgétaire européen, à hauteur d’environ 20 milliards d’euros jusqu’en 2028. Les dépenses ont augmenté trop vite sans recettes supplémentaires ; des sources du ministère des Finances invoquent aussi le conflit au Moyen-Orient et les tempêtes. Le nouveau gouvernement peut présenter un plan révisé avant le 30 avril, ce qui obligerait à recalculer les chiffres.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Premiers patients espagnols traités avec de nouveaux médicaments contre Alzheimer",
+      "body": "Des dizaines de patients en Espagne ont reçu du donanemab et du lécanemab, des médicaments qui éliminent les plaques de bêta-amyloïde et ralentissent le déclin cognitif. La Clínica Universidad de Navarra est le premier hôpital espagnol à administrer du donanemab, efficace aux stades précoces. Ces médicaments coûtent plus de 60 000 euros et ne sont pas financés publiquement ; seuls 1 % à 15 % des patients sont éligibles.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Les bénéficiaires du revenu minimum auront accès à des forfaits moins chers",
+      "body": "À partir du 1er janvier 2027, tous les bénéficiaires de l’ingreso mínimo vital (revenu minimum vital) pourront demander des forfaits fixe et internet à des tarifs inférieurs de 25 % aux prix moyens. La réduction n’est pas automatique : la CNMC (régulateur de la concurrence) doit d’abord fixer des prix de référence. Les règles approuvées en novembre relèvent aussi le débit internet minimal de 10 à 100 Mbit/s.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/20/asi-funcionara-enero-cambio-ingreso-minimo-vital-internet-telefono-fijo-descuento-2077383.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Madrid relève les amendes pour les bailleurs qui ne déposent pas la caution",
+      "body": "Les propriétaires de la région de Madrid qui ne déposent pas la caution (fianza) du locataire risquent désormais des amendes allant jusqu’à 12 000 euros, contre un plafond de 6 010,12 euros fixé il y a presque trois décennies. La loi régionale 6/2026 est en vigueur depuis le 10 octobre. Les locataires peuvent demander à l’Agence du logement social une preuve de dépôt ou déposer une plainte.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261219/11712854/madrid-endurece-multas-caseros-depositan-fianza-alquiler.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La grève des enseignants de Madrid atteint 68 jours",
+      "body": "Les enseignants du public de Madrid sont en grève illimitée depuis le 14 octobre, la plus longue du secteur éducatif de la région. Ils réclament moins d’heures d’enseignement, des classes moins chargées et une hausse mensuelle de 600 euros. Le gouvernement de la présidente régionale Isabel Díaz Ayuso qualifie la grève de « politique » et refuse pour l’instant de négocier avec le comité de grève.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La grippe, le covid et le VRS restent à des niveaux épidémiques",
+      "body": "L’Espagne est au-dessus des seuils épidémiques pour les virus respiratoires depuis deux mois, la grippe, le covid-19 et le VRS circulant tous. Les syndicats mettent en garde contre une saturation des hôpitaux, et un nouveau pic est possible à Noël. Les autorités sanitaires appellent à davantage de prévention, et les masques sont plus visibles dans la rue.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/12/20/los-virus-respiratorios-se-mantienen-niveles-epidemia-antes-un-posible-pico-navidad-2078649.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Pâtés, plats préparés et poivres rappelés en raison de graines toxiques",
+      "body": "L’AESAN, l’agence espagnole de sécurité alimentaire, a rappelé des produits contenant des graines très toxiques d’Abrus precatorius. Il s’agit notamment d’un pâté de canard aux quatre poivres de Mitjans, Casa Forner et Ametller Origen, d’un poulet aux cinq poivres de Carrefour (lots allant jusqu’à L26349) et de poivre rose du Brésil. Toute personne présentant des symptômes doit se rendre dans un centre de santé.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/todos-los-lotes-productos-retirados-por-aesan-tras-detectar-semillas-toxicas-que-causan-dolor-abdominal-vomitos_7075629_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Des scientifiques espagnols expliquent comment les plantes perçoivent le sucre",
+      "body": "Une équipe internationale, avec des chercheurs de l’Université polytechnique de Valence et du CSIC, a découvert comment les plantes perçoivent le sucre pour décider quand croître. Des protéines agissent comme capteurs de sucre et déclenchent la croissance lorsque les conditions sont favorables. L’étude publiée dans Science, dirigée par Elena Baena-González de l’université d’Oxford, pourrait aider les cultures à faire face à des conditions changeantes.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/plantas-deben-crecer-estudio-espanol-descubre-mecanismo-molecular-posible-pm_1_13745910.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne a avancé aujourd’hui. Rattrapez-vous en une minute.",
+  "engagement": "La tempête Diane arrive au moment où commencent les déplacements de Noël. Changez-vous vos projets ? A) Oui B) Non C) Je reste chez moi 👇",
+  "date": "2026-12-20",
+  "subject": "Tempête Diane, allègement fiscal sur le salaire minimum et négociations PP-Vox"
+}

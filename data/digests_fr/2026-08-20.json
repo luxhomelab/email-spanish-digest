@@ -1,0 +1,160 @@
+{
+  "items": [
+    {
+      "title": "Les prix de l’immobilier sur le littoral grimpent de 13,5 %, au détriment des habitants",
+      "body": "Les prix de l’immobilier sur le littoral ont atteint 1 992 euros le mètre carré au premier trimestre 2026, en hausse de 13,5 % sur un an. Les logements de vacances affichent en moyenne 3 150 euros le mètre carré, soit 11,6 % au-dessus de la moyenne nationale. L’effort d’achat sur le littoral atteint 40 % du revenu disponible, au-dessus du seuil recommandé de 35 % : 59 % aux Baléares, 57 % sur la côte de Malaga, 46 % à Alicante. La demande pour les résidences secondaires et les locations touristiques évince les habitants.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/08/20/6a85b45ce4d4d83b6e8b457c.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’inflation de la zone euro monte à 2,9 %, ce qui rapproche la BCE d’une hausse de taux",
+      "body": "L’inflation annuelle de la zone euro est passée à 2,9 % en juillet, contre 2,8 % en juin, tandis que l’inflation de l’UE a atteint 3 %. Les prix de l’énergie ont bondi de 10,3 % sur un an, et l’inflation sous-jacente a légèrement progressé, à 2,5 %. L’inflation harmonisée de l’Espagne s’élève à 3,9 %, au-dessus de la moyenne de la zone euro. Ces chiffres éloignent la BCE de sa cible de 2 % et augmentent la probabilité d’une nouvelle hausse de taux, ce qui renchérirait les prêts immobiliers et les crédits.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/tasa-inflacion-repunto-julio-2-9-eurozona-3-ue-subida-precio-energia_1_13455341.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-eurozona-sube-2-9-julio-por-energia-acerca-otro-alza-tipos-bce_7027210_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La police évacue la plage de Ceuta, tandis que le gouvernement prévoit de transférer 500 jeunes filles",
+      "body": "La police et la Garde civile ont évacué plus de 3 000 migrants de la plage de Trampolín le 20 août. Le ministère de l’Intérieur prévoit de les transférer vers des centres temporaires, de traiter leurs demandes d’asile ou de les renvoyer au Maroc. Par ailleurs, le ministère de la Jeunesse et de l’Enfance élabore un plan de transfert d’environ 500 jeunes migrantes non accompagnées de Ceuta vers le continent, sans transférer la tutelle aux régions.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/08/20/6a8695e8e85ece98148b4594.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/infancia/noticia-gobierno-trabaja-traslado-500-ninas-migrantes-ceuta-peninsula-20260819095852.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les infirmiers de Ceuta réclament l’état d’alarme face à l’effondrement du système de santé",
+      "body": "L’ordre des infirmiers de Ceuta a demandé l’état d’alarme face à ce qu’il qualifie d’effondrement sanitaire sans précédent. Les infirmiers assurent 200 soins par jour, avec des pics de plus de 1 600 interventions, et chacun prend en charge 14 à 16 patients, avec des services de plus de quatre heures. La présidente, Rosa Fuentes, affirme que le système n’a pas les moyens de répondre, et le Conseil général des infirmiers demande une intervention du gouvernement.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.infosalus.com/actualidad/noticia-colegio-enfermeria-ceuta-pide-declaracion-estado-alarma-colapso-sanitario-precedentes-20260819121919.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La Sécurité sociale passe aux notifications en ligne pour les dossiers d’invalidité à partir du 1er septembre",
+      "body": "À partir du 1er septembre 2026, la Sécurité sociale espagnole étendra les notifications électroniques pour certaines démarches, principalement liées à l’invalidité. Les salariés et bénéficiaires concernés doivent consulter la Sede Electrónica (le portail en ligne) au lieu d’attendre un courrier. Les notifications papier subsisteront dans certains cas. Ce changement est encadré par l’ordre ISM/541/2026.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/tu-economia/partir-1-septiembre-son-trabajadores-dejaran-recibir-notificaciones-carta-seguridad-social_1_13455044.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Un indépendant meurt tous les cinq jours en Espagne",
+      "body": "Au cours du premier semestre 2026, 36 indépendants (autónomos) sont morts dans des accidents du travail, soit une hausse de presque 25 % par rapport à la même période de 2025. Le nombre total d’accidents du travail avec arrêt chez les indépendants a reculé de 2,4 %, à 13 358, mais le nombre de décès a augmenté de sept. Le secteur du bâtiment représente près de la moitié des décès. L’UATAE met en garde : moins d’accidents, mais davantage de morts.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/autonomo-muere-cinco-dias-accidente-laboral-espana-bajan-accidentes-suben-fallecimientos_1_13455333.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le crédit à la consommation progresse quatre fois plus vite que les prêts immobiliers",
+      "body": "Le crédit à la consommation a atteint 24,5 milliards d’euros au premier semestre 2026, en hausse de 12 % sur un an, tandis que les prêts immobiliers ont progressé de 3,3 %, à 42,61 milliards d’euros. C’est le volume de crédit à la consommation le plus élevé depuis 2007. Une enquête montre que 36 % des consommateurs prévoient de demander un crédit à la consommation au second semestre 2026, le taux le plus haut depuis 2020.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/credito-consumo-crece-mas-hipotecas_7027380_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le décès du propriétaire ne met pas fin au bail",
+      "body": "Quand un propriétaire décède, le bail se poursuit avec ses héritiers, qui héritent des mêmes droits et obligations. Les héritiers ne peuvent pas unilatéralement augmenter le loyer, modifier les termes du contrat ni expulser le locataire pour relouer plus cher. En général, le locataire doit seulement changer le compte bancaire de ses paiements. L’avocat Alberto Sánchez confirme que le contrat doit être respecté pendant toute sa durée.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-08-20/alberto-sanchez-abogado-fallecimiento-arrendador_4393284/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Avis condamnée à une amende d’un million d’euros pour des frais abusifs liés aux contraventions",
+      "body": "Le ministère espagnol des Droits sociaux, de la Consommation et de l’Agenda 2030 a infligé à la société de location de voitures Avis une amende d’un million d’euros. Avis facturait entre 33,88 et 45 euros à ses clients pour identifier le conducteur d’une contravention, une démarche qu’elle est légalement tenue d’effectuer. Le ministère considère cette clause comme abusive, car elle reporte sur les consommateurs le coût d’une obligation légale.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/consumo-sanciona-compania-coches-alquiler-avis-millon-euros-tasa-gestionar-multas_1_13453049.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les touristes internationaux dépensent 62 % de plus par transaction que les résidents",
+      "body": "En début d’été 2026, les touristes internationaux en Espagne ont dépensé en moyenne 46,77 euros par transaction, soit 62 % de plus que les résidents, qui dépensent 28,88 euros. Les dépenses totales des touristes internationaux ont atteint 63,836 milliards d’euros au premier trimestre, en hausse de 7 % sur un an. L’Espagne a accueilli 46,6 millions de touristes internationaux au premier semestre, soit 4,6 % de plus.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-19/turismo-gasto-hosteleria-consumo-ocio-1hms-1svm_4408319/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Óscar Puente accuse la CNMC de laisser Iryo et Ouigo « parasiter » Renfe",
+      "body": "Le ministre des Transports, Óscar Puente, a critiqué la CNMC, qui oblige Renfe à ouvrir ses ateliers à ses concurrents Iryo et Ouigo. Il affirme que ces entreprises étrangères « parasitent » les infrastructures industrielles de Renfe. Ce différend s’inscrit dans la libéralisation du rail espagnol et peut influencer la concurrence, les prix et la qualité de service sur les lignes à grande vitesse.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-oscar-puente-culpa-cnmc-permitir-iryo-ouigo-parasiten-infraestructura-industrial-renfe-20260819100800.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sécurité en Espagne : les vols en recul, la perception stable",
+      "body": "Les données du ministère de l’Intérieur montrent que les vols et les effractions dans les logements et les commerces ont diminué ces dernières années. Près de trois répondants sur quatre considèrent l’Espagne comme un pays sûr, selon l’Observatoire de Verisure. La sécurité figure parmi les trois principales préoccupations de 6,4 % de la population, selon le CIS. Les chiffres de la criminalité ont légèrement baissé au cours des trois dernières années.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/sociedad/2026-08-20/seguridad-hogares-negocios-espana-bra_4407066/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui, en moins d’une minute",
+  "engagement": "La hausse des prix sur le littoral a-t-elle changé vos projets d’achat ou de location en Espagne ? 👇",
+  "date": "2026-08-20"
+}

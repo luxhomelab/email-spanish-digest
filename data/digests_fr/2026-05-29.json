@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Fraude aux prothèses à Murcie : des stents périmés utilisés lors d’opérations",
+      "body": "Un chirurgien de Murcie figure parmi les 11 personnes arrêtées dans une affaire de fraude de 7 millions d’euros portant sur des stents périmés et des prothèses non homologuées. Les patients et leurs familles s’inquiètent des risques possibles pour leur santé et réclament la transparence des autorités.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/murcia/sociedad/pacientes-familiares-cirujano-detenido-trama-murciana-protesis-denuncian-negligencias-sido-calvario_1_13252489.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "L’euríbor atteint 2,8 %, un sommet en 20 mois, et les prêts coûteront 670 euros de plus par an",
+      "body": "L’euríbor à 12 mois a augmenté pour le troisième mois consécutif, pour atteindre 2,8 % en mai, son niveau le plus élevé depuis septembre 2024. Cela fera grimper de plus de 670 euros par an les mensualités des emprunteurs à taux variable. Cette hausse est alimentée par les craintes liées à la crise énergétique et par d’éventuelles hausses de taux de la BCE.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-repunta-pone-bce-punto-mira_6976422_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’écart de salaire entre hommes et femmes augmente pour la première fois depuis 11 ans, à 16 %",
+      "body": "En 2024, le salaire moyen des hommes a progressé de 5,5 %, pour atteindre 32 058 euros, tandis que celui des femmes n’a augmenté que de 5,1 %, à 26 905 euros, ce qui porte l’écart à 16 %. Selon l’INE, c’est la première hausse de cet écart depuis 2013.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/brecha-salarial-genero-aumento-primera-vez-once-anos-situarse-16-2024_1_13257324.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les indépendants peuvent désormais travailler sans perdre leur pension grâce aux nouvelles règles",
+      "body": "Le gouvernement a approuvé des modifications de la retraite flexible, permettant pour la première fois aux travailleurs indépendants (autónomos) de cumuler une pension et un travail à temps partiel. La fourchette de travail autorisée passe de 25 %-75 % à 33 %-80 % d’un temps plein, et le délai d’attente d’un an est supprimé.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-autonomos-podran-volver-trabajar-sin-perder-pension-asi-cambia-normativa-jubilacion-flexible_6976332_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême rejette la tentative d’Ayuso de bloquer la régularisation des migrants",
+      "body": "Le Tribunal suprême a rejeté la demande urgente de la région de Madrid visant à suspendre la régularisation extraordinaire des migrants, estimant qu’aucune preuve n’indique un effondrement des services publics. Deux juges dissidents ont qualifié cette procédure d’« amnistie administrative déguisée ».",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/supremo-rechaza-argumento-ayuso-regularizacion-no-hay-pruebas-madrid-colapsar_1_13257940.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "L’administration Trump demande à la Cour suprême américaine de faire payer l’Espagne pour les énergies renouvelables",
+      "body": "Le ministère américain de la Justice a demandé à la Cour suprême de rejeter le recours de l’Espagne contre des sentences arbitrales concernant la réduction rétroactive des subventions aux énergies renouvelables. L’Espagne risque de devoir verser des millions d’euros aux investisseurs, le gouvernement estimant que ces décisions portent atteinte à sa souveraineté.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-28/administracion-trump-insta-al-supremo_4363029/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le PNV estime que la législature est terminée et réclame des élections cette année",
+      "body": "Le président du PNV, Aitor Esteban, a déclaré que la législature nationale « est arrivée à son terme » et a exhorté le président du gouvernement Sánchez à convoquer des élections cette année, en mettant en garde contre de nouveaux événements à venir. Il a exclu une motion de censure.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/euskadi/noticia-esteban-afirma-legislatura-llegado-fin-interes-general-demanda-elecciones-ano-20260528102718.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les États-Unis et l’Iran s’accordent pour prolonger la trêve et rouvrir le détroit d’Ormuz",
+      "body": "Les États-Unis ont confirmé un accord préliminaire avec l’Iran pour prolonger la trêve actuelle de deux mois et garantir le passage dans le détroit stratégique d’Ormuz. L’accord prévoit également l’ouverture de discussions sur le programme nucléaire iranien, sous réserve de l’approbation du président Trump.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-eeuu-confirma-principio-acuerdo-iran-extender-tregua-empezar-reabrir-ormuz-20260528210708.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le gazole remonte légèrement après deux semaines de baisse, mais reste sous 1,70 euro",
+      "body": "Le prix moyen du gazole a augmenté de 0,04 %, pour atteindre 1,685 euro le litre, tandis que l’essence a progressé de 1,35 %, à 1,568 euro, ce qui constitue sa quatrième hausse consécutive. Malgré cette remontée, le gazole reste bien en dessous du pic de 1,883 euro atteint avant les mesures fiscales entrées en vigueur en mars.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-diesel-frena-su-tendencia-baja-vuelve-subir-pero-aun-sigue-por-debajo-los-1-7-euros_6976213_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renta 2025 : la date limite est fixée au 30 juin, mais les créneaux de rendez-vous se remplissent vite",
+      "body": "La date limite de dépôt de la déclaration d’impôt sur le revenu (IRPF) reste fixée au 30 juin, mais les rendez-vous d’assistance par téléphone ou en personne se terminent plus tôt. La méthode en ligne via Renta WEB reste disponible jusqu’au dernier jour.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/tu-economia/renta-2025-presentar-declaracion-2026_1_13256894.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point du jour ⚡ 29.05.2026",
+  "engagement": "De combien votre prêt immobilier a-t-il augmenté avec la hausse de l’euríbor ? Dites-le-nous en commentaire ! 👇",
+  "date": "2026-05-29"
+}

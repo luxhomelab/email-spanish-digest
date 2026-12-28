@@ -1,0 +1,96 @@
+{
+  "items": [
+    {
+      "title": "Le pétrole dépasse 100 dollars alors que le conflit iranien s’intensifie",
+      "body": "Le Brent a dépassé le seuil de 100 dollars le baril, alors que le conflit iranien s’intensifie et menace l’approvisionnement mondial. Environ 20 % du pétrole mondial transite par le détroit d’Ormuz, désormais très militarisé, tandis qu’une perturbation dans le détroit de Bab el-Mandeb pourrait encore réduire l’offre de 7 %. Les prix du gaz européen ont dépassé 62 euros le mégawattheure. Cette flambée fait craindre une inflation plus forte et des taux d’intérêt durablement élevés, ce qui pèse directement sur les budgets des ménages et le coût des prêts immobiliers dans toute l’Espagne.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/petroleo-120-dolares-inflacion-tipos-altos-tiempo-afectar-escalada-guerra-iran_1_13405256.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le nouveau décret sur le logement étend la protection des locataires aux chambres et aux locations saisonnières",
+      "body": "Le projet de décret sur le logement du gouvernement placerait la location de chambres et les contrats saisonniers sous le régime de la loi sur les baux urbains. Les baux saisonniers seraient limités à 12 mois et exigeraient la preuve du caractère temporaire de la location. Les locations de chambres deviendraient des résidences habituelles, avec des contrats de cinq ans, et de sept ans si le bailleur est une société. Les propriétaires devraient aussi obtenir une autorisation pour entrer dans les chambres louées. La mesure doit encore être approuvée par des groupes parlementaires, dont Podemos, le PNV et Junts. Ces changements donneraient aux locataires de chambres ou de baux courts des garanties juridiques plus solides contre les expulsions et les conditions arbitraires.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevo-decreto-vivienda-pretende-aprobar-gobierno_1_13405484.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le nombre de migrants morts à Ceuta atteint 24 cette année, après la découverte d’un corps",
+      "body": "La Garde civile a récupéré le corps d’un jeune migrant noyé en tentant de rejoindre Ceuta, soit la 24e mort de ce type dans les eaux de Ceuta en 2026. Les entrées irrégulières ont augmenté, et plus de 100 personnes attendent désormais devant le centre d’accueil CETI, surpeuplé. Ce drame illustre la pression humanitaire à la frontière terrestre espagnole en Afrique du Nord, où de nombreux migrants tentent de passer à la nage ou de franchir la clôture frontalière.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/07/25/guardia-civil-recupera-ceuta-cadaver-joven-migrante-2040026.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "⚠️ Incendies : 115 000 personnes évacuées, Pedro Sánchez prend la main",
+      "body": "Les incendies ont contraint 115 000 personnes à évacuer 39 communes de Madrid, d’Ávila et de Castellón. Le président du gouvernement Pedro Sánchez a activé la « situation opérationnelle 3 », centralisant le commandement de la lutte contre le feu. Les responsables madrilènes ont décrit l’incendie comme « un vrai monstre » qui crée sa propre atmosphère, et la présidente de la région, Isabel Díaz Ayuso, l’a qualifié de « totalement inédit ». Plus de 3 000 personnes déplacées sont accueillies dans des abris, et les autorités concentrent leurs efforts sur la protection des zones habitées.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-07-26/emergencia-incendios-toledo-viento-avila-madrid-evacuaciones_4396051/"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-07-25/sanchez-asume-el-mando-unico-del-incendio-de-madrid-y-avila-y-urge-a-un_4395882/"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Palma : 30 601 euros d’amende pour une villa de luxe louée illégalement à l’année",
+      "body": "La Haute Cour des Baléares a infligé une amende de 30 601 euros à DUX Mansion, une villa de luxe de Palma, pour une location toute l’année alors que la licence ne couvrait que deux mois. Annoncée à plus de 18 000 euros par semaine, la propriété faisait partie de plusieurs cas récemment examinés pour activité touristique illégale. Ces sanctions visent à protéger le marché locatif de longue durée aux Baléares, où beaucoup peinent à trouver un logement.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/sociedad/villas-18-000-euros-semana-agroturismos-licencia-cara-judicial-turistificacion-balears_1_13403786.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le service militaire peut désormais compter pour une retraite anticipée en Espagne",
+      "body": "La Sécurité sociale espagnole a confirmé que jusqu’à 12 mois de service militaire obligatoire ou de service social de remplacement peuvent être comptabilisés dans la durée minimale de cotisation pour une retraite anticipée. Cette mesure n’augmente pas le montant de la pension et ne s’applique pas à la retraite ordinaire. Ceux qui ont effectué leur « mili » en Espagne pourront ainsi partir à la retraite plus tôt que prévu.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-07-26/seguridad-social-mili_4395507/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Une nouvelle loi améliore les pensions de plus de 100 000 professionnels mutualistes",
+      "body": "Une nouvelle loi permet à plus de 100 000 professionnels, comme les avocats et les architectes, de transférer leurs cotisations issues de régimes mutualistes alternatifs vers le système de la Sécurité sociale, ce qui améliore leurs futures pensions. La réforme exclut les 47 000 mutualistes déjà retraités et s’applique à ceux qui ont commencé avant 2013 et cotisaient encore fin 2022. Les modalités précises de l’échange de cotisations doivent encore être précisées par un règlement. Les indépendants de ces professions devraient bénéficier de revenus de retraite plus élevés.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/mutualistas-mejoraran-pension-ley-excluye-pensionistas_7018940_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Rien ne s’est passé en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "Le nouveau décret sur les loyers va-t-il vous faciliter la recherche d’un logement stable, ou les propriétaires trouveront-ils des moyens de le contourner ? 🤔",
+  "date": "2026-07-26"
+}

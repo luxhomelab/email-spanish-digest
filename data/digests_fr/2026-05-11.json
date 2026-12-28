@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "L’Espagne en tête de l’UE pour le risque de pauvreté des familles",
+      "body": "L’Espagne est désormais en tête de l’Union européenne, avec 29,9 % des personnes vivant dans des foyers avec enfants à charge exposées au risque de pauvreté ou d’exclusion sociale (indicateur AROPE), devant la Roumanie et la Bulgarie. Ce chiffre d’Eurostat combine la pauvreté monétaire, la privation matérielle sévère et la faible intensité de travail, et touche un foyer de ce type sur trois en Espagne.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-es-pais-ue-con-mas-riesgo-pobreza-familias-con-hijos-dependientes_6968590_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les infractions liées aux squats baissent de 10 %, mais la Catalogne reste en tête",
+      "body": "Les signalements d’infractions d’okupación (occupation illégale de logements) sont tombés à 14 875 en 2025, soit près de 10 % de moins qu’en 2024, mais restent cinq fois supérieurs aux 2 702 cas de 2010. La seule Catalogne représente 40 % des plaintes (5 913), même si elle enregistre aussi la plus forte baisse.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asi-ha-evolucionado-okupacion-espana-los-ultimos-15-anos-cataluna-acumulo-cuatro-cada-diez-denuncias-2025_6968243_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême doit examiner la suspension de la régularisation des migrants",
+      "body": "Le Tribunal suprême entendra mercredi les arguments concernant les demandes de Vox, de Hazte Oír et d’autres organisations visant à suspendre en urgence le décret extraordinaire de régularisation des migrants adopté par le gouvernement. Le gouvernement défendra cette mesure, tandis que ses opposants affirment qu’elle dépasse les limites légales et modifie en profondeur la politique migratoire.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-analiza-miercoles-varias-peticiones-suspender-regularizacion-extraordinaria-migrantes-20260510104459.html"
+        }
+      ],
+      "category": "migration",
+      "important": true
+    },
+    {
+      "title": "Le gouvernement reconnaît que les projets européens sur le logement pourraient ne pas aboutir",
+      "body": "L’Espagne a indiqué à la Commission européenne qu’elle ne pourra pas mener à bien deux programmes de logements sociaux financés par les fonds de relance européens, alors même que des opérations budgétaires ont utilisé ces mêmes fonds pour payer les retraites. Les plans de logements sociaux locatifs et de réhabilitation des logements sont désormais classés comme « non entièrement réalisables », ce qui aggrave la crise du logement.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/10/6a00778921efa07d5e8b457e.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Les changements voulus par l’UE et le régulateur pourraient augmenter les factures d’électricité",
+      "body": "Bruxelles pousse l’Espagne à réformer son tarif réglementé de l’électricité (PVPC), tandis que la CNMC (Commission nationale des marchés et de la concurrence) étudie deux modifications de frais qui pourraient augmenter les coûts : autoriser plusieurs niveaux de puissance souscrite au cours d’une même journée, et répartir plus équitablement entre tous les consommateurs le coût de l’exploitation du réseau.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/tarifa-regulada-operacion-reforzada-potencias-para-distintos-usos-los-factores-que-podrian-sacudir-alza-factura-luz_6968049_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renfe : céder ses ateliers à Iryo pourrait coûter 60 millions d’euros et réduire les trains",
+      "body": "Renfe estime qu’elle perdrait 60 millions d’euros par an si la CNMC l’obligeait à céder ses ateliers de maintenance lourde à l’opérateur privé Iryo, et que des lignes clés comme Madrid–Barcelone verraient leur service réduit. L’entreprise met en garde contre les conséquences possibles à la fois sur les trains commerciaux et sur les obligations de service public (par exemple l’axe atlantique et l’Avant vers Valladolid).",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/renfe-calcula-ceder-talleres-iryo-costara-60-millones-exigira-quitar-trenes-rutas-clave-madrid-barcelona_1_13208342.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Andalousie : le PP en voie de majorité absolue selon les sondages",
+      "body": "Un sondage Sigma Dos pour El Mundo accorde au Parti populaire 44,7 % des voix et 55 à 58 sièges sur les 109 du Parlement andalou, de quoi conserver la majorité absolue remportée en 2022. Le PSOE et Vox stagnent ou reculent, tandis que 2,7 millions d’électeurs sont encore indécis à une semaine des élections du 17 mai.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-andalucia/2026/05/10/6a0095f021efa0da448b4583.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Hantavirus : le rapatriement du paquebot se déroule bien, des Espagnols placés en quarantaine",
+      "body": "Le gouvernement a salué l’opération « sans précédent » de débarquement des passagers du MV Hondius, après une épidémie d’hantavirus qui a fait trois morts. Les ressortissants espagnols sont désormais en quarantaine à l’hôpital militaire Gómez Ulla, à Madrid. L’OMS prévoit que les rapatriements depuis les Canaries se termineront lundi et a salué la réponse de l’Espagne à la crise.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sanidad-encara-final-operacion-precedentes-frente-hantavirus-pasajeros-espanoles-cuarentena_1_13209696.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La justice confirme pour la première fois la « sale guerre » de la police contre Podemos",
+      "body": "L’Audience nationale a condamné l’ancien commissaire José Manuel Villarejo à trois ans et demi de prison pour avoir fait fuiter une carte téléphonique volée auprès de deux médias, afin de discréditer Podemos et son dirigeant Pablo Iglesias. Ce verdict est la première reconnaissance judiciaire d’une opération policière visant à affaiblir un parti politique, dans le cadre de la « sale guerre » de l’ère du PP.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/sentencia-caso-dina-certifica-primera-vez-operacion-policial-desprestigio_1_13206211.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Iran menace la France et le Royaume-Uni après le déploiement naval à Ormuz",
+      "body": "L’Iran a averti qu’il apporterait une « réponse ferme et immédiate » aux navires de guerre français et britanniques proches du détroit d’Ormuz, après l’annonce d’une mission navale conjointe des deux pays pour protéger la navigation. Le vice-ministre iranien des Affaires étrangères a affirmé que seul l’Iran pouvait garantir la sécurité du détroit et accusé des forces extérieures de militariser la voie maritime.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/05/10/iran-francia-reino-unido-buques-militares-ormuz-2019053.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne – 11.05.2026",
+  "engagement": "L’Espagne a le taux de pauvreté infantile le plus élevé de l’UE. Selon vous, quelle en est la principale cause ?",
+  "date": "2026-05-11"
+}

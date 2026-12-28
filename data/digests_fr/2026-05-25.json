@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "title": "Nouvelles tranches d’imposition de l’épargne : pourquoi vos dépôts sont plus taxés",
+      "body": "En Espagne, l’impôt sur le revenu (IRPF) applicable à l’épargne comporte désormais des tranches progressives, de 19 % sur les gains allant jusqu’à 6 000 euros, à 30 % au-delà de 300 000 euros. Cela concerne les intérêts des dépôts, des comptes et des *Letras del Tesoro* (bons du Trésor), imposés séparément du salaire. De nombreux épargnants ne prennent conscience que maintenant de ces taux plus élevés.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-irpf-ahorro-por-que-depositos-tributan-mas_6972789_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’Andalousie estime à 500 millions d’euros le manque à gagner lié à l’annulation du registre national des locations",
+      "body": "Selon le gouvernement régional, le registre national annulé des locations de courte durée a coûté à l’Andalousie plus de 500 millions d’euros, en frais administratifs et en manque à gagner. Le Tribunal suprême a jugé que l’État n’était pas compétent, donnant raison à l’Andalousie, à Valence, aux Canaries et à Murcie.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/andalucia/2026-05-25/andalucia-cifra-en-500-m-el-impacto-del-registro-estatal-tumbado-por-el-supremo_4359958/"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "L’Espagne réduit le ticket modérateur sur les médicaments pour les revenus moyens et modestes",
+      "body": "Un nouveau décret-loi royal, en vigueur depuis le 14 mai, réduit la participation aux frais pharmaceutiques pour les salariés aux revenus moyens et faibles, en particulier pour les patients chroniques et polymédiqués. La modification ajuste le pourcentage à payer en fonction du revenu et de la situation professionnelle.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/05/25/gobierno-cambia-precio-algunos-medicamentos-estas-son-las-personas-menos-afectadas-2022296.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "L’Espagne négocie pour éviter une hausse de la taxe sur le gazole en pleine guerre en Iran",
+      "body": "Le gouvernement tente de convaincre la Commission européenne de débloquer 475 millions d’euros de fonds Next Generation EU gelés, en renonçant à une hausse obligatoire de la taxe sur le gazole, devenue politiquement impossible en raison de la flambée des prix du pétrole liée au conflit en Iran. La réforme fiscale prévoyait initialement cette hausse.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-negocia-bruselas-no-subir-impuesto-diesel-plena-guerra-iran-descongelar-fondos-europeos_1_13218944.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le boom du solaire fragilise le réseau électrique, Red Eléctrica réclame 600 millions d’euros",
+      "body": "Six années d’expansion incontrôlée des panneaux solaires ont déstabilisé le réseau électrique espagnol, poussant le gestionnaire Red Eléctrica à demander un investissement d’urgence de 600 millions d’euros pour compenser de fortes oscillations, notamment en Andalousie, en Estrémadure et en Castille-La Manche.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/05/25/6a101913fdddff867e8b45ee.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Zapatero au cœur du réseau de corruption de Plus Ultra, selon la police",
+      "body": "L’ancien président du gouvernement Zapatero a été mis en cause en tant que superviseur stratégique du sauvetage de la compagnie aérienne Plus Ultra pendant la pandémie, pour un montant de 53 millions d’euros. Les rapports de police décrivent un réseau de trafic d’influence, de sociétés écrans et de fausses factures, mis en place pour obtenir l’aide publique.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asi-operaba-trama-plus-ultra-zapatero-centro-una-red-testaferros-facturas-millonarias-falsas-trafico-influencias_6974380_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Israël convoque la chargée d’affaires espagnole après l’intervention policière contre des militants de la flottille",
+      "body": "Israël a demandé des explications à l’Espagne après que l’Ertzaintza (la police basque) a chargé des militants revenant d’une flottille à destination de Gaza, à Bilbao. Israël accuse l’Espagne d’hypocrisie, l’accusant de condamner Israël tout en restant silencieuse sur cet incident.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-israel-convoca-encargada-negocios-espana-actuacion-ertzaintza-contra-activistas-20260524162006.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’UE et le Royaume-Uni appellent l’Iran et les États-Unis à formaliser l’accord de cessez-le-feu",
+      "body": "La présidente de la Commission européenne, Ursula von der Leyen, et des responsables britanniques ont appelé l’Iran et les États-Unis à signer un accord de principe ouvrant la voie à un cessez-le-feu durable. Cet appel fait suite aux déclarations de Trump et de Rubio, qui ont affirmé qu’un accord était imminent.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-ue-runido-piden-iran-eeuu-certifiquen-acercamiento-firma-esperado-acuerdo-20260524134053.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point en 5 minutes ☕ 25.05.2026",
+  "engagement": "Combien payez-vous de plus d’impôts sur votre épargne cette année en Espagne ? Les nouvelles tranches atteignent 30 % ! 💬",
+  "date": "2026-05-25"
+}

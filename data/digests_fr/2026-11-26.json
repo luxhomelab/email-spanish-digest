@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "title": "Les congés familiaux allongés à partir du 26 novembre",
+      "body": "En vertu d’un décret-loi royal, le congé de naissance passe à 20 semaines, ou 34 semaines pour les familles monoparentales, à partir du 26 novembre. Le congé de deuil passe à 10 jours ouvrables. La commission permanente du Congrès doit encore le valider. Le secrétaire général du PP, Miguel Tellado, a qualifié ces nouveaux droits de « papel mojado » (sans valeur).",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/20-semanas-permiso-nacimiento-10-dias-duelo-entran-vigor-jueves_1_13691325.html"
+        }
+      ],
+      "category": "work",
+      "important": true
+    },
+    {
+      "title": "Le Conseil des ministres approuve la suppression de la retenue fiscale sur le salaire minimum pour 2027",
+      "body": "Le Conseil des ministres a approuvé le décret-loi royal 38/2026, en attente de validation par le Congrès. À partir du 1er janvier 2027, il supprimerait la retenue de l’IRPF (impôt sur le revenu) pour les salariés au SMI (salaire minimum) et la réduirait pour les rémunérations inférieures à 23 171,89 euros par an. Le SMI augmenterait de 5,3 %, pour atteindre 18 004 euros bruts par an. Les salariés n’attendraient plus de remboursement.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/25/es-oficial-gobierno-cambia-irpf-desde-1-enero-2027-los-trabajadores-que-cobren-salario-minimo-ya-no-tendran-retenciones-este-impuesto-su-nomina-2071667.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’Euribor dépasse 3,3 % et fait grimper les mensualités des prêts immobiliers",
+      "body": "La moyenne de l’Euribor de novembre dépasse 3,3 %, les marchés anticipant une hausse des taux de la BCE à 2,75 % en décembre. La révision annuelle d’un prêt immobilier de 150 000 euros sur 25 ans, avec une marge d’un point, ajouterait environ 90 euros par mois. La hausse des prix de l’énergie liée à la guerre au Moyen-Orient a porté l’inflation de la zone euro à 4 %.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-encarece-hipotecas-aguarda-subida-tipos-bce_7065672_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un modèle électoral donne au PP et à Vox une majorité probable le 29 novembre",
+      "body": "Le modèle d’El País donne au PP et à Vox 83 % de chances d’obtenir une majorité aux élections du 29 novembre, après prise en compte d’une tendance de sondage favorable à la gauche. Son estimation centrale leur attribue environ 190 sièges, contre 176 nécessaires. Le PSOE a réduit l’avance du PP dans les sondages à un peu plus de deux points. Il ne s’agit que de simulations, non de résultats électoraux.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les Canaries déclarent l’urgence face aux arrivées par la mer",
+      "body": "Les Canaries ont déclaré le 25 novembre une urgence de niveau 2, après l’arrivée de plus de 3 000 migrants par la mer en trois jours. L’unité militaire d’urgence (UME) se rendra à El Hierro le 26 novembre pour assurer le tri et les soins primaires. Les autorités régionales affirment que les capacités sanitaires et de prise en charge des enfants sont dépassées.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-11-25/sin-pausa-en-la-ruta-canaria-190-personas-mas-llegan-en-dos-cayucos-a-el-hierro.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le plan de déclaration annuelle de TVA suscite des inquiétudes sur la trésorerie",
+      "body": "Le Conseil des ministres a approuvé le 24 novembre une option de déclaration annuelle de TVA pour les indépendants dont le chiffre d’affaires est inférieur à 85 000 euros. Ceux qui l’adopteraient continueraient à verser des acomptes en avril, juillet et octobre, et perdraient le droit de reporter ou de fractionner leurs paiements. Les organisations professionnelles avertissent que des acomptes calculés sur la cotisation de l’année précédente pourraient peser sur les entreprises en difficulté.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-autonomos-alertan-que-tendran-que-anticipar-iva-tres-veces-ano-aunque-se-acojan-declaracion-anual_7065774_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Grosso Napoletano remporte le titre de meilleure chaîne de pizzas artisanales au monde",
+      "body": "La chaîne Grosso Napoletano, fondée à Madrid, a pris la première place du classement 50 Top World Artisan Pizza Chains 2026 pour la troisième fois, après ses victoires de 2023 et 2024. Elle compte 45 établissements en Espagne. Cinq autres chaînes espagnoles figurent dans le top 50, soit six chaînes espagnoles au classement.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/metropoli/gastronomia/2026/11/25/6b06e714e85ecebd1a8b45ba.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Un projet de rapport pointe des lacunes dans la détection des ruptures sur la grande vitesse",
+      "body": "Un projet de rapport sur un accident ferroviaire indique qu’Adif, la société publique du rail, a approuvé en 2020 un système alors qu’elle savait qu’il ne pouvait pas détecter les ruptures de rail. Les enquêteurs demandent des mesures de sécurité urgentes sur la ligne à grande vitesse Madrid–Andalousie, après l’accident d’Adamuz qui a fait 46 morts. Ils indiquent que le rail s’était rompu 22 heures avant l’accident.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/andalucia/2026/11/25/6b06d406fdddffe3308b45b0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Un litige sur les données locatives accompagne le recours de Madrid contre le décret",
+      "body": "Le ministère du Logement affirme que les données de l’administration fiscale indiquent environ 475 000 logements locatifs supplémentaires entre 2021 et 2025, malgré un nombre d’annonces en baisse. Le gouvernement de Madrid contestera en justice le décret sur le logement validé le 12 novembre, qu’il juge inconstitutionnel. Ce texte prolonge de deux ans les baux arrivant à échéance avant la fin de 2028 et suspend les expulsions de locataires vulnérables sans solution de relogement.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-26/han-desaparecido-400000-pisos-de-alquiler-en-espana-hay-menos-anuncios-pero-mas-casas-alquiladas.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-11-25/el-gobierno-de-ayuso-interpondra-un-recurso-de-inconstitucionalidad-contra-el-decreto-de-vivienda.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les signatures de prêts immobiliers progressent alors que les ventes baissent",
+      "body": "En septembre, les signatures de prêts immobiliers ont augmenté de 2,3 % pour atteindre 46 469, tandis que les ventes ont reculé de 13,4 %, selon l’INE (Institut national de la statistique). Le montant moyen des prêts a atteint 178 352 euros, et le taux d’intérêt moyen est monté à 3,05 %. De janvier à septembre, 383 366 prêts ont été signés, le total le plus élevé pour cette période depuis 2010.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-11-25/las-hipotecas-mantienen-el-pulso-y-crecen-un-23-en-septiembre-pese-al-enfriamiento-general-de-las-ventas.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce qui a compté en Espagne aujourd’hui",
+  "engagement": "Que pensez-vous de l’allongement des congés familiaux ? A) Une bonne chose B) Insuffisant C) Je ne sais pas",
+  "date": "2026-11-26",
+  "subject": "Congés familiaux allongés, allègements fiscaux et hausse de l’Euribor"
+}

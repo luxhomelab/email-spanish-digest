@@ -92,6 +92,17 @@ describe('createI18n German', () => {
   })
 })
 
+describe('createI18n French', () => {
+  const I = createI18n('fr', { '{n} children': { one: '{n} enfant', other: '{n} enfants' } })
+  it('puts a no-break space before %', () => {
+    assert.equal(I.pct(0.077, 1), `7,7${NBSP}%`)
+    assert.equal(I.rawPct(7.5), `7,5${NBSP}%`)
+  })
+  it('counts 0 and 1 as "one"', () => {
+    assert.deepEqual([0, 1, 2, 21].map(n => I.t('{n} children', { n })), ['0 enfant', '1 enfant', '2 enfants', '21 enfants'])
+  })
+})
+
 describe('pageLang / loadDict', () => {
   it('reads <html lang>', () => {
     assert.equal(pageLang({ documentElement: { lang: 'es' } }), 'es')
@@ -102,7 +113,7 @@ describe('pageLang / loadDict', () => {
   })
   it('asks for the page language and survives a missing file', async () => {
     assert.deepEqual(await loadDict('ru', async lang => ({ default: { lang } })), { lang: 'ru' })
-    assert.deepEqual(await loadDict('fr', lang => import(`../static/js/autonomo-${lang}.js`)), {})
+    assert.deepEqual(await loadDict('it', lang => import(`../static/js/autonomo-${lang}.js`)), {})
   })
   it('loads no dictionary on English pages', async () => {
     let calls = 0
@@ -174,7 +185,7 @@ describe('Spanish calculator dictionaries', () => {
 
 // Other dictionaries: the Spanish keys. A value may be an object of the
 // language's plural forms; every form keeps the placeholders of the key.
-const PLURAL_FORMS = { ru: ['few', 'many', 'one'], de: ['one', 'other'] }
+const PLURAL_FORMS = { ru: ['few', 'many', 'one'], de: ['one', 'other'], fr: ['one', 'other'] }
 for (const [lang, forms] of Object.entries(PLURAL_FORMS)) describe(`Calculator dictionaries: ${lang}`, () => {
   for (const calc of ['electricity', 'net-salary', 'autonomo', 'property-buying-cost', 'rental-yield']) {
     it(`${calc}-${lang}.js has the keys of ${calc}-es.js and keeps placeholders`, async () => {

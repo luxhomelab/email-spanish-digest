@@ -1,0 +1,66 @@
+{% extends "fr/base.html" %}
+{% set alt_path = "/terms" %}
+{# French translation of templates/terms.html. Keep the two in sync. #}
+{% block body_class %} class="page-legal"{% endblock %}
+{% block title %}Conditions d’utilisation | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Conditions d’utilisation de Spanified : newsletter et site gratuits, contenus préparés avec l’IA, pas de conseil professionnel, usages autorisés.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Conditions d’utilisation | Spanified">
+<meta property="og:description" content="Conditions d’utilisation de la newsletter gratuite « L’Espagne au quotidien » et du site Spanified.">
+<meta property="og:url" content="{{ site_url }}/fr/terms">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Conditions d’utilisation | Spanified">
+<meta name="twitter:description" content="Conditions d’utilisation de la newsletter gratuite « L’Espagne au quotidien » et du site Spanified.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/fr/terms">
+{% include "partials/hreflang.html" %}{% endblock %}
+{% block content %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage",
+ "name": "Conditions d’utilisation | Spanified",
+ "url": "{{ site_url }}/fr/terms",
+ "description": "Conditions d’utilisation de Spanified : la newsletter gratuite « L’Espagne au quotidien » et le site.",
+ "inLanguage": "fr",
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/fr/"}}
+</script>
+ <div class="legal">
+  <h1>Conditions d’utilisation</h1>
+  <p class="subtitle">En vigueur depuis le 14 septembre 2026. Les règles d’utilisation de Spanified, en langage clair.</p>
+
+  <div class="card">
+   <h2>Ce qu’est Spanified</h2>
+   <p>Spanified publie <a href="{{ lang_url('/') }}">« L’Espagne au quotidien »</a>, un résumé gratuit de l’actualité espagnole en français, chaque matin sur ce site et par e-mail. Le service est gratuit et le restera, sans compte ni contenu payant.</p>
+  </div>
+
+  <div class="card">
+   <h2>Comment les contenus sont préparés</h2>
+   <p>Les résumés s’appuient sur de vrais articles de presse. Ils sont rédigés avec l’aide de l’IA et vérifiés par un rédacteur humain (<a href="{{ lang_url('/about') }}">comment ça marche</a>). Chaque actualité renvoie à ses sources d’origine : vous pouvez tout vérifier en un clic. Si vous repérez une erreur, <a href="{{ lang_url('/contact') }}">signalez-la-nous</a>, nous la corrigerons.</p>
+  </div>
+
+  <div class="card">
+   <h2>Pas de conseil professionnel</h2>
+   <p>Les actualités sur les visas, les impôts, l’immobilier ou la santé sont des informations, pas des conseils. Les règles changent et nos résumés sont volontairement courts. Avant de prendre une décision, vérifiez toujours les sources officielles ou consultez un professionnel qualifié.</p>
+  </div>
+
+  <div class="card">
+   <h2>Usages autorisés</h2>
+   <p>Lisez-nous, partagez nos textes et citez-les avec un lien : ils sont là pour ça. En revanche, ne republiez pas des éditions entières comme si elles étaient les vôtres, n’extrayez pas le contenu du site de façon automatisée et agressive (scraping), n’abusez pas du formulaire d’inscription et n’utilisez pas nos contenus pour tromper. Nous pouvons bloquer les abus pour que le service continue de fonctionner pour tout le monde.</p>
+  </div>
+
+  <div class="card">
+   <h2>Propriété intellectuelle</h2>
+   <p>Notre design, notre logo et notre sélection d’actualités nous appartiennent. Les faits eux-mêmes appartiennent à tout le monde. Les articles d’origine appartiennent à leurs éditeurs, vers lesquels chaque actualité renvoie par un lien.</p>
+  </div>
+
+  <div class="card">
+   <h2>Absence de garantie, responsabilité limitée</h2>
+   <p>Le service est fourni « en l’état », sans garantie d’aucune sorte. Dans les limites permises par la loi, nous ne sommes pas responsables des décisions que vous prenez à partir de nos éditions, ni des interruptions temporaires du service. Rien ici ne limite les droits que vous donne le droit de la consommation applicable.</p>
+  </div>
+
+  <div class="card">
+   <h2>Modifications et contact</h2>
+   <p>Nous pouvons mettre à jour ces conditions à mesure que Spanified se développe (les nouveaux produits auront leurs propres mentions si nécessaire). Les modifications importantes seront signalées ici. Vos questions : <a href="mailto:support@spanified.com">support@spanified.com</a>. Ces conditions sont régies par le droit espagnol.</p>
+  </div>
+ </div>
+{% endblock %}

@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "title": "La crise des loyers pousse plus d’un Espagnol sur deux à déménager ou à partager un logement",
+      "body": "Les loyers ont atteint un record de 15,1 € le mètre carré en mai, ce qui a poussé 53,7 % des habitants à agir : déménager dans un logement moins cher, partager un appartement ou s’installer en banlieue. Par ailleurs, 66 % des ménages consacrent désormais plus de 30 % de leurs revenus au loyer.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-alquiler-condiciona-cada-vez-mas-vida-los-espanoles-mas-mitad-se-ve-obligado-mudarse-compartir-piso_6981032_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "La BCE devrait relever ses taux pour la première fois depuis trois ans",
+      "body": "La BCE devrait porter son taux directeur à 2,25 % cette semaine, sa première hausse depuis 2023. Pimco et Vanguard prévoient deux nouvelles hausses d’ici la fin de l’année, puis une autre au début de 2027, alors que l’inflation a atteint 3,2 % en mai.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuenta-atras-para-bce-las-grandes-gestoras-preven-dos-subidas-tipos-hasta-final-ano-otra-principios-2027_6981249_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un syndicat exige un salaire net minimum de 1 500 euros pour tous les agents de l’État",
+      "body": "La CCOO demande qu’aucun agent de l’État ne gagne moins de 1 500 euros net par mois, alors que 15 % des effectifs touchent un salaire proche du SMI (salaire minimum) de 1 221 euros, versé en 14 mensualités. Le syndicat affirme que la hausse des coûts conduit à refuser des offres d’emploi dans les villes chères.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-09/comisiones-obreras-1500-euros-administracion-1qrt_4369759/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ancien responsable de la Sepi et cadre du PSOE impliqués dans un scandale d’entreprises publiques",
+      "body": "Entre 2019 et 2022, Vicente Martínez et Leire Díez auraient fait pression sur des dirigeants d’entreprises publiques pour obtenir des marchés, en s’appuyant sur la couverture politique de l’ancienne vice-présidente María Jesús Montero. Selon El Mundo, certaines opérations ont abouti, d’autres ont été avortées.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/09/6a26e6a721efa023568b45ad.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les États-Unis bombardent l’Iran en riposte à la destruction d’un hélicoptère Apache",
+      "body": "Les États-Unis ont lancé des frappes aériennes sur l’Iran en riposte à la destruction d’un hélicoptère Apache. L’Iran a répliqué en attaquant des bases américaines au Koweït et en Jordanie, ainsi que des installations radar à Bahreïn.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/06/09/6a2886e7e9cf4a07318b458a.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les agents de l’administration fiscale en grève pendant la campagne de déclaration de revenus",
+      "body": "Les agents de l’Agence tributaire (AEAT) ont fait une grève de 24 heures pendant la campagne de déclaration de revenus (Renta), en dénonçant le non-respect des conventions collectives. Selon le quotidien Heraldo, l’agence affirme que les services aux citoyens n’ont pas été affectés.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/09/huelga-funcionarios-agencia-tributaria-zaragoza-renta-2027642.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’Espagne va supprimer les bons papier pour les médicaments en pharmacie",
+      "body": "Le ministère de la Santé a approuvé un décret remplaçant le cupón precinto (bon de scellement en papier) par un système de vérification numérique. La ministre Mónica García a déclaré qu’il mettait fin aux « ciseaux, aux autocollants et à la bureaucratie » dans les pharmacies.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/adios-cuter-las-farmacias-sanidad-avanza-hacia-un-modelo-digital-para-eliminar-cupon-precinto-los-medicamentos_6981144_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne en 30 secondes",
+  "engagement": "La crise du logement vous a-t-elle obligé à changer de lieu de vie en Espagne ? Racontez-nous votre histoire.",
+  "date": "2026-06-10"
+}

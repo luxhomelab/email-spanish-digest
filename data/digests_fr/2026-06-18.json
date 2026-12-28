@@ -1,0 +1,152 @@
+{
+  "items": [
+    {
+      "title": "Il faut un salaire moyen de 2 000 euros pour acheter un logement en Espagne",
+      "body": "Un salaire net mensuel de 1 999 euros est nécessaire en moyenne pour acheter un logement en Espagne sans surendettement, selon une étude d’Accumin Intelligence. À Saint-Sébastien, les acheteurs ont besoin de 5 074 euros ; à Barcelone et à Madrid, plus de 4 000 euros. Zamora est la capitale de province la moins chère, avec 1 279 euros.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/comprar-una-vivienda-exige-media-un-sueldo-neto-2-000-euros-pero-las-grandes-ciudades-requiere-mas-4-000_6984438_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’Euribor dépasse 2,8 % ; un économiste conseille de changer de prêt immobilier",
+      "body": "L’Euribor à 12 mois a dépassé 2,8 % en juin, avec un taux quotidien de 2,929 %. Cela pourrait augmenter les mensualités des prêts à taux variable de jusqu’à 133 euros par mois. L’économiste Gonzalo Bernardos recommande de passer à un prêt à taux fixe ou plafonné pour sécuriser des mensualités plus basses.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-17/gonzalo-bernardos-ante-subida-euribor-cambien-de-hipoteca-1qrt_4374572/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’inflation dans la zone euro grimpe à 3,2 % en mai",
+      "body": "L’inflation annuelle de la zone euro s’est accélérée à 3,2 % en mai, contre 3,0 % en avril, sous l’effet d’une hausse de 10,8 % des prix de l’énergie. L’inflation sous-jacente, hors énergie et alimentation, s’établit à 2,6 %. Cette hausse alourdit le coût de la vie des ménages de toute la zone euro.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-17/inflacion-de-la-eurozona-sigue-al-alza_4374221/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Inditex accorde une hausse de salaire de 12,5 % aux employés de ses magasins",
+      "body": "Inditex a conclu avec les syndicats une hausse de salaire de 12,5 % jusqu’en 2028 pour près de 30 000 employés de magasins en Espagne. L’accord prévoit des augmentations annuelles de 4 % en 2026, 2027 et 2028. D’ici 2028, le salaire du dimanche passera à 11,25 euros de l’heure, et celui des jours fériés à 13,50 euros. L’aide à la naissance passe de 450 à 506 euros.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/inditex-pacta-subida-salarial-12-2028-30-000-empleados-tiendas-espana_1_13311293.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Conseil de l’Europe demande à l’Espagne de réformer le licenciement abusif",
+      "body": "Le Conseil de l’Europe a réaffirmé que l’indemnisation du licenciement abusif en Espagne, fixée à 33 jours par an, viole la Charte sociale européenne. Il demande une réforme pour que l’indemnisation couvre les préjudices réels et soit dissuasive. Le gouvernement espagnol est invité à modifier la loi, ce qui pourrait renforcer la sécurité de l’emploi pour tous les salariés.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/consejo-europa-reitera-espana-debe-reformar-despido-improcedente-hacerlo-restaurativo_1_13312399.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Parlement européen adopte les règles d’immigration les plus strictes de l’UE",
+      "body": "Le Parlement européen a adopté ce qu’il appelle les règles d’immigration les plus strictes de l’histoire de l’UE. L’an dernier, plus de 719 000 immigrés en situation irrégulière ont été identifiés dans l’Union, mais un peu plus d’un quart des 491 000 ordres d’expulsion seulement ont été exécutés. En Espagne, seuls 5 705 des 53 700 ordres ont été appliqués.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/06/18/parlamento-europeo-aprueba-normativa-inmigracion-mas-dura-historia-ue-2030021.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le président de la Fed maintient les taux à 3,5 %-3,75 %",
+      "body": "Kevin Warsh, nouveau président de la Réserve fédérale, a maintenu les taux d’intérêt américains entre 3,5 % et 3,75 % lors de sa première réunion, en invoquant la hausse de l’inflation. La décision a été prise à l’unanimité. Les prix du pétrole ont baissé après un premier accord entre les États-Unis et l’Iran.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevo-presidente-fed-nombrado-trump-mantiene-tipos-interes-inalterables_1_13312798.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Magnific (Freepik) supprime 30 % de ses effectifs en Espagne dans le cadre d’une restructuration",
+      "body": "Magnific, anciennement Freepik, a engagé une procédure de licenciements collectifs (ERE) touchant 30 % de ses effectifs espagnols, soit environ 100 salariés. Avec 350 employés en Espagne et 196 millions d’euros de revenus récurrents annuels, l’entreprise se restructure pour se concentrer sur l’intelligence artificielle, et non pour des raisons financières.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/andalucia/malaga/magnific-freepik-web-europea-ia-usada-mundo-negocia-ere-30-plantilla-espana_1_13312360.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les médecins catalans font leur 12e grève et menacent d’intensifier le mouvement",
+      "body": "Les médecins de Catalogne ont fait leur 12e journée de grève avant l’été pour réclamer de meilleures conditions de travail. Le syndicat Metges de Catalunya menace d’intensifier le conflit en septembre si le gouvernement n’engage pas de négociations. Selon le gouvernement, 4,2 % des médecins ont suivi la grève ; selon le syndicat, 29 %.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/medicos-movilizan-catalunya-ultima-huelga-verano_1_13312434.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Une canicule intense est attendue en Espagne à partir de dimanche",
+      "body": "L’agence météorologique d’État AEMET a averti d’une canicule intense et durable à partir de dimanche 21 juin. Les températures pourraient dépasser 36 à 38 °C à l’intérieur des terres, atteindre 40 °C dans l’est et jusqu’à 42 °C localement. Lundi 22 juin devrait être la journée la plus chaude.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-aemet-avisa-episodio-calor-intenso-persistente-gran-parte-peninsula-partir-domingo-20260617145228.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Le constructeur chinois Changan installe son siège européen à Madrid",
+      "body": "Le constructeur automobile chinois Changan a installé son siège européen à Alcobendas, près de Madrid. L’entreprise vise la vente de 300 000 véhicules en Europe d’ici trois ans et étudie la construction d’une usine de production en Aragon.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/changan-quiere-conquistar-europa-espana-sede-madrid-posible-planta_1_13313237.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les surfaces brûlées par les incendies ont triplé en Espagne depuis le début de 2026",
+      "body": "De janvier à juin 2026, 39 296 hectares ont brûlé en Espagne, soit trois fois plus que sur la même période en 2025 (12 625 hectares). On a recensé 254 incendies, contre 76, dont huit grands feux, soit le double de la moyenne.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/superficie-quemada-espana-supera-ya-las-39-000-hectareas-triple-que-hace-un-ano_6984392_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui, sans le bruit",
+  "engagement": "Avec un salaire de 2 000 euros nécessaire pour acheter un logement, l’achat immobilier vous paraît-il encore possible en tant que résident étranger en Espagne ?",
+  "date": "2026-06-18"
+}

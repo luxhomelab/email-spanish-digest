@@ -92,9 +92,9 @@ def test_noindex_pages_are_named_nowhere_but_the_switcher(pages, sitemap, lang):
 @pytest.mark.parametrize("lang", [lang for lang in build.TWIN_LANGS if build.LANGS[lang].noindex])
 def test_digest_pages_are_the_noindex_ones(pages, lang):
     kept = [english_path(u) for u in pages[lang] if kept_out(lang, u)]
-    assert {"/" + p.split("/")[1] for p in kept} == {"/archive", "/category"}
+    assert {f"/{p.split('/')[1]}/" for p in kept} == set(build.LANGS[lang].noindex) <= set(build.DIGEST_PAGES)
     assert any(re.fullmatch(r"/archive/\d{4}-\d\d-\d\d", p) for p in kept)
-    assert "/archive/" in kept and "/category/economy" in kept
+    assert "/archive/" in kept
 
 
 @by_lang
@@ -133,7 +133,7 @@ MEDIA_RE = re.compile(r"""podcast\.xml|podcast-player|class="pp-|og:audio|AudioO
 
 def test_no_english_media_or_social_links_where_the_language_opts_out(pages):
     langs = [lang for lang in build.TWIN_LANGS if not build.LANGS[lang].english_media]
-    assert {"ru", "de"} <= set(langs)
+    assert {"ru", "de", "fr"} <= set(langs)
     for lang in langs:
         own = build.SOCIALS.get(lang, {}).values()
         accounts = [url for by_name in build.SOCIALS.values() for url in by_name.values() if url not in own]
@@ -256,6 +256,8 @@ AUDIENCE_RE = {
     "ru": r"\d[\d ]*\+? (?:подписчик|читател)|получили (?:наши )?читатели|нас читают",
     "de": r"\d[\d.]*\+? (?:\w+ )?(?:Abonnent|Leser|Follower|(?:Newsletter-)?Empfänger|subscriber|reader|follower)"
           r"|bei unseren (?:Lesern|Abonnenten)|readers' inboxes",
+    "fr": r"\d[\d ]*\+? (?:abonné|lecteur|lectrice|destinataire|subscriber|reader|follower)"
+          r"|chez nos (?:lecteurs|abonnés)|readers' inboxes",
 }
 
 
@@ -263,7 +265,7 @@ AUDIENCE_RE = {
 def test_new_lists_claim_no_audience(pages, lang):
     """These newsletters start from zero: no subscriber counts, no "as readers got it"."""
     for url, html in pages[lang].items():
-        if kept_out(lang, url):
+        if english_path(url).startswith(build.DIGEST_PAGES):
             continue  # news stories may count anyone's subscribers
         text = unescape(re.sub(r"<[^>]+>", " ", html)).replace("\u00a0", " ")
         found = re.search(AUDIENCE_RE[lang], text)
@@ -322,9 +324,9 @@ def test_calculator_lastmod_follows_the_language_copy(monkeypatch, lang):
 @pytest.mark.parametrize("lang", list(build.LANGS))
 def test_unsubscribe_links_only_its_own_social_accounts(pages, lang):
     html = pages[lang][f"{SITE}/{build.LANGS[lang].dir}unsubscribe"]
-    own = set(build.SOCIALS[lang].values())
-    # The page's own block: the footer links the same accounts.
+    own = set(build.SOCIALS.get(lang, {}).values())
+    # The page's own block: the footer links the same accounts. Without accounts there is none.
     block = re.search(r'<div class="unsub-social">(.*?)</div>', html, re.S)
-    assert block and set(re.findall(r'href="([^"]+)"', block.group(1))) == own
+    assert set(re.findall(r'href="([^"]+)"', block.group(1)) if block else []) == own
     # Nowhere on the page an account of another language.
     assert not [url for accounts in build.SOCIALS.values() for url in accounts.values() if url not in own and f'href="{url}"' in html]

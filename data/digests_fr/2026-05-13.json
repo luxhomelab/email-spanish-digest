@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Le « paradis successoral » de Majorque : comment des étrangers aisés contournent l’impôt grâce à une loi médiévale",
+      "body": "Alors que les habitants peinent face à la flambée des coûts du logement, des cabinets de conseil présentent Majorque à des expatriés aisés, en particulier des Allemands, comme un refuge pour réduire les impôts sur les successions et les donations. Ils mettent en avant la *definición sucesoria*, une ancienne loi civile des Baléares qui permet aux héritiers de recevoir des biens à l’avance et d’échapper entièrement au régime fiscal successoral ordinaire de la région.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/economia/paraiso-herencias-asesorias-venden-mallorca-extranjeros-pagar-impuestos_1_13201484.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "L’Espagne plafonne le coût des médicaments : les dépenses mensuelles désormais limitées pour les revenus faibles et moyens",
+      "body": "Le gouvernement espagnol a approuvé une réforme du système de santé fixant pour la première fois des plafonds mensuels de dépenses pour les ordonnances. Les personnes gagnant moins de 9 000 euros par an ne paieront pas plus de 8,23 euros, tandis que les revenus moyens (jusqu’à 35 000 euros) verront leur plafond mensuel fixé entre 18,52 et 61,75 euros. Cette mesure vise à éviter que des patients n’abandonnent leurs traitements de longue durée pour des raisons de coût.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-reforma-los-copagos-fija-maximos-mensuales-las-rentas-mas-bajas-no-gastaran-mas-8-euros-mes-farmacos_6969356_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Alerte alimentaire urgente : de la listeria trouvée dans du fromage frais de la marque Goya en Espagne",
+      "body": "L’Agence espagnole de sécurité alimentaire (Aesan) demande aux consommateurs de ne pas consommer le fromage frais au lait de vache « Queso Latino » de la marque Goya, en raison d’une contamination à *Listeria monocytogenes*. Les lots concernés portent les numéros 011056 et 021046, avec des dates limites de consommation fixées au 30 et 31 mai 2026. Les autorités recommandent de rapporter le produit en magasin ou de le jeter immédiatement.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/alerta-alimentaria-detectan-presencia-listeria-un-queso-fresco-vaca_6969601_0.html"
+        }
+      ],
+      "category": "health",
+      "important": true
+    },
+    {
+      "title": "600 euros par mois pour les propriétaires qui transforment leurs logements vides en locations sociales",
+      "body": "Une nouvelle mesure du Plan d’État pour le logement 2026-2030 accorde aux propriétaires une aide mensuelle de 600 euros pour la location de leur logement vide dans le cadre d’un dispositif de location sociale ou abordable, pendant sept ans. Cette initiative vise à augmenter l’offre de logements et à protéger les biens inoccupés contre les squats ou la dégradation.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/05/12/adios-vivienda-vacia-ayuda-600-euros-propietarios-como-solicitar-requisitos-2019169.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Les avantages fiscaux clés pour les plus de 65 ans qui déposent leur Renta, la déclaration de revenus espagnole",
+      "body": "Alors que la campagne de la *Renta* (impôt sur le revenu) se poursuit jusqu’au 30 juin, les résidents de plus de 65 ans doivent examiner les exonérations spécifiques de l’*IRPF* (impôt sur le revenu). Les plus-values issues de la vente de la résidence principale sont totalement exonérées d’impôt pour cette tranche d’âge, et les personnes ayant une seule source de revenus inférieure à 22 000 euros ne sont pas tenues de déposer une déclaration, même si cela peut être utile en cas de remboursement.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/12/declaracion-renta-mayores-65anos-exenciones-rebajar-irpf-2016883.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le Trésor espagnol offre les rendements les plus élevés sur la dette à court terme depuis plus d’un an",
+      "body": "Le *Tesoro Público* espagnol a adjugé mardi 2,5 milliards d’euros de *letras* (bons du Trésor) à 3 mois et 9 mois, ce qui a porté les rendements à leur plus haut niveau depuis plus d’un an. Le rendement à 3 mois est monté à 2,163 %, et celui à 9 mois a atteint 2,521 %, attirant une forte demande des investisseurs.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-12/el-tesoro-eleva-la-rentabilidad_4353730/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne prolonge la quarantaine liée à l’hantavirus et autorise les visites pour les passagers négatifs",
+      "body": "La Commission de santé publique espagnole a actualisé son protocole concernant l’épidémie d’hantavirus. Elle a refixé le « jour zéro » au 10 mai, date du débarquement des passagers, et prolongé la quarantaine de 42 jours jusqu’au 21 juin. Le nouveau protocole autorise les visites pour les passagers testés négatifs, seuls ceux évacués directement du navire restant isolés à l’hôpital Gómez Ulla.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sanidad-amplia-cuarentena-hantavirus-permitira-visitas-negativo-partir-proxima-semana_1_13216139.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême bloque la titularisation automatique des agents publics sans concours",
+      "body": "Le Tribunal suprême a jugé que les agents du secteur public occupant des postes temporaires abusifs ne peuvent pas obtenir automatiquement un contrat à durée indéterminée, sauf s’ils ont réussi une *oposición* (concours d’accès à la fonction publique). Selon la Cour, faire autrement porterait atteinte aux principes constitutionnels d’égalité, de mérite et d’accès au service public.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/legal-00345/noticia-supremo-falla-abuso-temporalidad-solo-debe-convertirse-empleo-fijo-si-supera-oposicion-20260512112816.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le juge qui a critiqué « l’Espagne syndiquée » dans l’affaire Glovo échappe à une sanction disciplinaire",
+      "body": "Le Conseil général du pouvoir judiciaire (CGPJ) a classé les plaintes visant le juge Álvaro Lobato, qui avait critiqué des inspecteurs du travail dans une décision concernant la plateforme de livraison Glovo. Dans son jugement de juillet 2025, il avait qualifié les témoignages des inspecteurs d’écho à « l’Espagne syndiquée nostalgique d’hier », avec des « ancrages psychologiques biologiques », ce qui a suscité des accusations de partialité antisyndicale.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/judicial-descarta-sancionar-juez-critico-espana-sindicalizada-sentencia-caso-glovo_1_13212183.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême reporte l’examen de la suspension de la régularisation des migrants",
+      "body": "Le Tribunal suprême a reporté au 22 mai l’audience sur la suspension temporaire du décret du gouvernement pour la régularisation extraordinaire des migrants sans papiers. Le recours visant à suspendre le processus a été déposé par des groupes de droite et par le gouvernement régional de Madrid, tandis que la défense de l’État soutient qu’une pause nuirait aux migrants concernés et à l’intérêt général.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/supremo-retrasa-22-mayo-vista-sobre-medidas-cautelares-contra-regularizacion-extraordinaria-migrantes_6969511_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne – 13.05.2026",
+  "engagement": "Des expatriés aisés utilisent une loi médiévale pour éviter l’impôt sur les successions à Majorque, pendant que les habitants sont évincés du marché. De bonne guerre ou un pas de trop ? 🏠💶",
+  "date": "2026-05-13"
+}

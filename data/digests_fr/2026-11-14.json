@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "title": "Le Conseil des ministres accélère la revalorisation annuelle des retraites",
+      "body": "Le Conseil des ministres a approuvé le 13 novembre une procédure d’urgence pour la revalorisation annuelle des retraites. Elle devrait atteindre environ 3,6 % si l’estimation rapide de l’inflation de novembre, attendue le 27 novembre, correspond aux dernières données. Le décret-loi royal qui fixe cette hausse n’est pas encore approuvé et devra ensuite être soumis au vote du Congrès.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-13/el-gobierno-aprueba-el-tramite-de-urgencia-para-la-revalorizacion-de-las-pensiones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’inflation se maintient à 4,9 % malgré les remises sur les carburants",
+      "body": "L’inflation d’octobre est restée à 4,9 %, sous l’effet des coûts du carburant et du gaz liés au conflit au Moyen-Orient et à la pénurie de carburants raffinés. Le gazole a augmenté de 36,2 % sur un an, et l’essence de 20,7 %, deux hausses supérieures au seuil de 15 %. La remise de 20 centimes par litre sur les deux carburants reste en vigueur jusqu’au 31 décembre 2026.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-13/la-inflacion-se-mantiene-en-octubre-en-el-4-9-por-los-combustibles-y-el-gas_4464135/"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/descuento-20-centimos-gasolina-diesel-mantendra-vigor-final-ano_1_13660815.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le tribunal fiscal juge imposables les indemnités de retraite anticipée volontaire",
+      "body": "Le tribunal économique-administratif central a jugé que les indemnités de retraite anticipée volontaire, conclues d’un commun accord, sont soumises à l’IRPF (impôt sur le revenu). Il a confirmé le refus du fisc d’accorder une exonération à un salarié de banque. L’exonération ne s’applique que dans le cadre d’un licenciement collectif.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/hacienda-dictamina-indemnizacion-prejubilacion-voluntaria-tributa-irpf_1_13660666.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Les partis présentent des plans concurrents sur le logement avant les élections",
+      "body": "Pour les élections du 29 novembre, le PP propose de construire 1 000 000 de logements. Le PSOE et Frente Amplio soutiennent la prolongation des baux et les mesures fiscales des récents décrets royaux sur le logement. Vox inscrit parmi ses priorités la « remigration » et la réduction de la demande de logements liée à l’immigration.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-psoe-frente-amplio-defienden-prorrogas-alquiler-pp-apuesta-construir-vox-reinmigracion-20261113225830.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La France et l’Allemagne proches d’un accord sur la direction de la BCE",
+      "body": "Des médias français et allemands indiquent que Paris et Berlin finalisent un accord pour soutenir l’Espagnol Pablo Hernández de Cos, candidat à la présidence de la BCE, plutôt que le Néerlandais Klaas Knot. Les discussions ne sont pas conclues. Les gouvernements ont jusqu’au 18 novembre pour présenter leurs candidats. Les dirigeants européens comptent trancher les 26 et 27 novembre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alemania-francia-reparto-poder-cupula-bce-favorito-espana_7060934_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne devance ses grands voisins alors que la croissance de la zone euro ralentit",
+      "body": "L’économie espagnole a progressé de 0,6 % au troisième trimestre, devant les 0,2 % de l’Allemagne, la stagnation de l’Italie et une baisse de 0,1 % en France. La croissance de la zone euro a ralenti à 0,4 %, en raison de la hausse des coûts de l’énergie et des courses, ainsi que de la hausse des taux de la BCE. L’emploi dans la zone euro est resté stable.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pib-eurozona-freno-tercer-trimestre-empleo-se-estanco-plena-escalada-los-precios_7060682_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le PP et Vox promettent des baisses d’impôts avant les élections",
+      "body": "Le PP et Vox ont promis des baisses d’impôts lors d’un débat économique avant les élections du 29 novembre. Le PSOE et Frente Amplio ont demandé comment ils éviteraient de réduire les services publics. Vox a affirmé qu’il baisserait les tranches inférieures de l’IRPF (impôt sur le revenu) sans réduire les services ; il ne s’agit encore que de propositions de campagne.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/fiscal-00347/noticia-pp-vox-prometen-bajar-impuestos-psoe-frente-amplio-cuestionan-haran-recortar-servicios-20261113234025.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le débat entre Sánchez et Feijóo prévu le 19 novembre",
+      "body": "Les candidats à la présidence du gouvernement, Pedro Sánchez pour le PSOE et Alberto Núñez Feijóo pour le PP, s’affronteront lors d’un débat le jeudi 19 novembre. La présidente de l’Académie de télévision, María Casado, animera les échanges. Les élections générales auront lieu le 29 novembre.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-cara-cara-pedro-sanchez-alberto-nunez-feijoo-sera-proximo-jueves-moderado-maria-casado-20261113155313.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Frente Amplio propose de supprimer progressivement les appartements touristiques sur trois ans",
+      "body": "La proposition électorale de Frente Amplio prévoit de supprimer progressivement, sur trois ans, les licences d’appartements touristiques dans les immeubles d’habitation et les zones tendues. Toni Valero, candidat d’IU au sein de Frente Amplio, a déclaré que ces logements seraient ensuite définitivement supprimés. Le plan vise aussi les locations temporaires frauduleuses.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/frente-amplio-quiere-extinguir-los-pisos-turisticos-bloques-residenciales-zonas-tensionadas_7060881_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La collecte alimentaire Gran Recapte de Catalogne s’achève le 14 novembre",
+      "body": "La collecte alimentaire Gran Recapte de Catalogne prend fin le 14 novembre. Environ 15 000 bénévoles collectent des dons dans plus de 2 000 commerces alimentaires. Elle s’adresse aux personnes qui travaillent mais peinent à boucler leurs fins de mois, aux familles étranglées par le loyer et aux retraités vivant seuls. Vous pouvez donner de la nourriture ou de l’argent, notamment par Bizum au 33596.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/barcelona/20261114/11683790/gran-recapte-lanza-15-000-voluntarios-pobreza-proximidad.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Journée ordinaire en Espagne. Ordinaire, vraiment ?",
+  "engagement": "Comment limitez-vous vos dépenses alimentaires ? A) Promotions B) Marques de distributeur C) Aucune de ces options",
+  "date": "2026-11-14",
+  "subject": "Inflation à 4,9 %, plans de retraite et promesses fiscales électorales"
+}

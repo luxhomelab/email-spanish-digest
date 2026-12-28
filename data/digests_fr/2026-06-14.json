@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "title": "Les prix de l’immobilier atteignent des records alors que le coliving explose",
+      "body": "Les prix de l’immobilier dans neuf régions espagnoles ont dépassé les records de la période de la bulle au premier trimestre 2026. Madrid mène la hausse à 4 075 euros le mètre carré, soit une progression de 16,4 % sur un an, suivie des Baléares et du Pays basque. Parallèlement, des fonds d’investissement prévoient de doubler l’offre de coliving et de location flexible, pour atteindre 38 000 logements, en contournant le plafonnement des loyers prévu par la loi sur le logement. Ces locations saisonnières non encadrées visent les hauts revenus et les nomades numériques, avec des chambres à 900 euros, ce qui réduit encore les options de logement abordable dans les centres-villes.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-sigue-subiendo-bate-record-burbuja-inmobiliaria-varias-provincias_6982910_0.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/boom-coliving-flex-living-anglicismos-fondos-esquivar-ley-vivienda-habitaciones-900-euros_1_13297214.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le pacte européen sur les migrations renforce les contrôles aux frontières",
+      "body": "Le pacte européen sur la migration et l’asile est entré en vigueur le 12 juin. Il instaure des contrôles aux frontières plus stricts et des expulsions plus rapides dans toute l’Union. L’accord prévoit la création de centres de retour inspirés des politiques italiennes, afin d’accélérer l’expulsion des migrants en situation irrégulière. Le commissaire européen Brunner a critiqué la récente régularisation massive de migrants décidée par l’Espagne, au moment même où cette politique évolue. Ce durcissement à l’échelle européenne annonce un environnement migratoire plus strict, qui pourrait finir par toucher les politiques de visas et les conditions de séjour.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/06/13/6a2c166ae85ece04078b456f.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Un licenciement disciplinaire pour faible performance peut donner lieu à indemnisation",
+      "body": "En Espagne, les entreprises qui tentent de licencier un salarié pour faible performance se heurtent à de sérieux obstacles juridiques. L’avocat spécialisé en droit du travail Juanma Lorente souligne que les licenciements disciplinaires fondés sur une faible productivité sont difficiles à prouver devant un tribunal et aboutissent souvent à une décision de licenciement sans cause réelle et sérieuse. Lorsqu’un juge déclare le licenciement injustifié, le salarié a droit à une indemnisation substantielle, surtout s’il a une longue ancienneté. Les travailleurs devraient consulter un avocat plutôt que d’accepter automatiquement une telle notification de rupture.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/juanma-lorente-abogado-laboralista-revela-despido-favorece-trabajadores-normal-consigas-indemnizacion_6981766_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Espagne s’oppose à une loi valencienne sur le logement qui donne la priorité aux habitants locaux",
+      "body": "Le ministère espagnol du Logement a déposé des objections formelles contre un projet de loi de la Communauté valencienne qui donne la priorité aux habitants locaux pour l’accès au logement abordable. La proposition régionale introduit un critère de « continuité territoriale » pour les projets de logement public-privé, que le ministère national juge potentiellement inconstitutionnel. Ces modifications font suite à un scandale à Alicante concernant l’attribution de logements protégés, et leur adoption nécessite le soutien de Vox. Si elle est votée, la loi pourrait restreindre l’accès des résidents étrangers aux logements subventionnés par les pouvoirs publics dans la région.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/gobierno-alega-ley-vivienda-protegida-perez-llorca-alentar-prioridad-nacional-encubierta_1_13298420.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Un avocat rappelle aux passagers leurs droits à indemnisation en cas de retard de vol",
+      "body": "Les passagers aériens oublient souvent leur droit à une indemnisation en cas de perturbation de leur vol, prévu par le règlement européen 261/2004. L’avocat Xavi Abat rappelle que les voyageurs peuvent réclamer une indemnisation en cas de retard de plus de trois heures, d’annulation ou de refus d’embarquement pour cause de surréservation. Malgré ces protections juridiques claires, de nombreux passagers ignorent encore la procédure à suivre. Les résidents étrangers qui voyagent souvent devraient vérifier leur éligibilité à une indemnisation après toute perturbation importante de leur voyage.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-14/xavi-abat-abogado-vuelo-retrasado-cancelado-derecho-indemnizacion-1qrt_4372242/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Le propriétaire de La Gilda del Norte fait appel de sa condamnation pour atteinte aux droits des salariés",
+      "body": "Le propriétaire du restaurant bilbaïen La Gilda del Norte a fait appel de sa condamnation pénale pour atteinte aux droits du travail de salariés étrangers. Il avait été condamné en avril par l’Audience provinciale de Biscaye, mais son avocat plaide pour l’acquittement, au nom du principe non bis in idem. La défense affirme que, le propriétaire ayant déjà accepté des sanctions administratives et payé des amendes à l’Inspection du travail, une condamnation pénale ne peut être prononcée. Cette affaire illustre l’application continue des protections du travail pour les salariés les plus vulnérables.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/euskadi/dueno-gilda-norte-recurre-sentencia-le-condeno-vulnerar-derechos-laborales-extranjeros_1_13298274.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Les grands titres de l’Espagne aujourd’hui",
+  "engagement": "Avec un mètre carré à 4 075 euros à Madrid, acheter un logement en Espagne est-il désormais totalement hors de portée pour vous ? 🏠",
+  "date": "2026-06-14"
+}

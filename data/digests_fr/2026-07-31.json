@@ -1,0 +1,108 @@
+{
+  "items": [
+    {
+      "title": "Les ventes immobilières reculent de 11,8 %, mais les prix grimpent de 8,8 %",
+      "body": "Les achats de logements ont baissé de 11,8 % en mai par rapport à l’année précédente, soit huit mois consécutifs de recul. Le prix moyen a atteint 2 049 euros le mètre carré, en hausse de 8,8 %. Les ventes d’appartements ont chuté de 14,1 %, tandis que celles de maisons individuelles ont reculé de 4,7 %.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/fuerte-caida-compraventas-pisos-no-frenar-precios-suben-9_1_13417322.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’inflation grimpe à 3,5 % en juillet sous l’effet du carburant et de l’électricité",
+      "body": "L’indice des prix à la consommation espagnol est passé à 3,5 % en juillet, contre 3,2 % en juin, et reste au-dessus de 3 % depuis cinq mois. L’inflation sous-jacente, hors produits alimentaires non transformés et énergie, a légèrement progressé pour atteindre 3 %. Les coûts du carburant et de l’électricité, en partie liés au conflit iranien, sont les principaux facteurs.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ipc-escala-julio-3-5-alza-precios-combustibles-electricidad_1_13416789.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Crise migratoire à Ceuta : 20 000 personnes entrées, l’armée déployée",
+      "body": "Plus de 20 000 personnes sont entrées à Ceuta depuis le Maroc jeudi, la plus importante entrée irrégulière depuis 2021. Neuf corps ont été retrouvés le long de la côte. Le gouvernement a déployé des unités de l’armée pour renforcer la Garde civile et a fermé le poste frontière de Beni Enzar, à Melilla. Le président du gouvernement Pedro Sánchez se rendra à Ceuta vendredi.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/miles-personas-cruzan-ceuta-mayor-entrada-crisis-2021-queremos-ayudar-padres-no-hay_1_13419247.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-despliega-ejercito-ceuta-entrada-miles-personas-marruecos_1_13419220.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le PIB espagnol progresse de 0,7 % au deuxième trimestre, porté par la consommation",
+      "body": "L’économie espagnole a progressé de 0,7 % au deuxième trimestre, en accélération par rapport à 0,6 % au premier trimestre. La croissance sur un an reste à 2,7 %. La consommation des ménages a augmenté de 0,7 %, l’investissement de 0,4 % et les exportations de 0,8 %. L’économie affiche désormais 21 trimestres consécutifs de croissance par rapport au même trimestre de l’année précédente.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/economia-crece-0-7-segundo-trimestre-decima-consumo-hogares-inversion_1_13416795.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La remise sur le carburant ramenée à 10 centimes au début des grands départs",
+      "body": "La remise gouvernementale sur le carburant est passée de 15 à 10 centimes par litre le 1er août, au moment où commencent les grands départs de vacances. L’essence coûte désormais 1,64 euro le litre, et le gazole 1,74 euro. Depuis début juillet, l’essence a augmenté de 7,8 % et le gazole de 14,3 %, ce qui porte le plein de 50 litres à environ 82 à 87 euros.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/07/30/6a6b7b6ce85ece51188b45b6.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Meloni propose de suspendre Schengen après la crise de Ceuta",
+      "body": "La présidente du Conseil italien, Giorgia Meloni, a demandé la suspension de l’accord de libre circulation de Schengen avec l’Espagne, après l’afflux de migrants à Ceuta. Le ministre espagnol des Affaires étrangères José Manuel Albares a qualifié cette proposition d’« inappropriée » et a convoqué l’ambassadeur d’Italie. Albares attribue les événements de Ceuta à une décision de justice, et récuse tout lien avec la régularisation de plus de 500 000 migrants en situation irrégulière en Espagne.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/meloni-plantea-cierre-espacio-schengen-albares-convoca-embajador-protesta_1_13419361.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Grève de Renfe vendredi, avec des services minimums",
+      "body": "Une grève nationale de Renfe, lancée par le syndicat SF-I, perturbe les déplacements le 31 juillet, en plein départ en vacances d’août. Les services minimums sont fixés à 73 % pour les trains à grande vitesse, 65 % pour la moyenne distance et 75 % pour les Cercanías aux heures de pointe. Le syndicat proteste contre la vente de Renfe Mercancías et la fermeture de bases de maintenance.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/huelga-renfe-plena-operacion-salida-agosto-servicios-minimos-73-alta-velocidad-31-julio_1_13416965.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Incendies à Zamora : 1 000 personnes touchées",
+      "body": "Après le retrait de l’état d’urgence national pour Madrid et Ávila, un incendie à Fermoselle, à Zamora, a brûlé environ 11 000 hectares en 24 heures. Quatorze villages ont été évacués, touchant environ 1 000 personnes. Un autre incendie à León a provoqué l’évacuation de cinq villages, et 17 militaires ont été déployés.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/madrid-avila-salen-emergencia-nacional-las-llamas-cercan-ahora-zamora_7021119_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’essentiel du jour en Espagne",
+  "engagement": "Alors que les ventes baissent, les prix de l’immobilier continuent de grimper de 8,8 %. Acheter un logement en Espagne vous paraît-il de plus en plus hors d’atteinte ? 👇",
+  "date": "2026-07-31"
+}

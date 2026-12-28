@@ -1,0 +1,96 @@
+{
+  "items": [
+    {
+      "title": "Les nouveaux contrats de location ont bondi de 8,8 % en 2024, soit le double de l’année précédente malgré la loi sur le logement",
+      "body": "Selon les données de l’INE, les nouveaux contrats de location signés en 2024 ont augmenté de 8,8 %, soit près du double de la hausse de 4,1 % enregistrée en 2023, et presque trois fois la hausse de 2,8 % observée pour les contrats existants. La loi sur le logement, qui visait à protéger les locataires, ne semble pas avoir freiné la hausse des prix : les loyers des nouveaux contrats ont augmenté de 12,9 % en cinq ans.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevos-contratos-alquiler-subieron-8-8-2024-doble-ley-vivienda_1_13212470.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Saudi Aramco prévient d’une crise énergétique prolongée ; l’Espagne face à la hausse des retraites et au débat fiscal",
+      "body": "Le PDG de Saudi Aramco a averti que les perturbations du marché pétrolier liées au blocage d’Ormuz pourraient retarder le retour à la normale jusqu’en 2027, alors que les bénéfices de l’entreprise ont bondi de 25 %, à 32 milliards de dollars. Les retraites espagnoles devraient augmenter de plus de 3 % en raison de l’inflation, ce qui représentera environ 2 000 millions d’euros de dépenses supplémentaires. Le gouvernement a mis de côté un projet de taxe sur les superprofits des entreprises d’électricité, mais pourrait alourdir les impôts sur le gaz et les carburants.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ormuz-retrasa-presion-mercado-petrolero_6969062_0.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/12/pensiones-factura-guerra-pensiones-subiran-gasto-2019380.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-aparca-impuesto-por-ganancias-extraordinarias-las-electricas-por-guerra-pero-apunta-subirlos-gas-carburantes_6968820_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne confirme son premier cas d’hantavirus, mais l’agence de santé publique n’est toujours pas opérationnelle",
+      "body": "Un ressortissant espagnol a été testé positif à l’hantavirus et transféré dans une unité d’isolement de haut niveau à l’hôpital Gómez Ulla, à Madrid. Ce cas met en lumière des lacunes dans la préparation : l’Agence d’État pour la santé publique (AESAP), approuvée par le Congrès en juillet 2025, n’a toujours ni statuts, ni financement, ni siège, ce qui freine la coordination des alertes sanitaires.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/05/11/6a023a7dfc6c831a1b8b45a4.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/agencia-salud-publica-sigue-sin-estatutos-fondos-ni-sede-pese-que-su-creacion-se-aprobo-hace-casi-un-ano_6968845_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Nissan prévoit de supprimer 211 emplois en Catalogne, tandis qu’un économiste annonce 500 000 créations en 2026",
+      "body": "Nissan a annoncé un plan de licenciements collectifs (ERE) touchant 211 salariés en Catalogne, soit 37 % de ses effectifs locaux. Dans un tout autre scénario, l’économiste Gonzalo Bernardos prévoit la création de plus de 500 000 emplois en Espagne cette année, malgré un taux de chômage récemment repassé au-dessus de 10 %.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nissan-prepara-ere-211-trabajadores-catalunya-31-plantilla_1_13212464.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-11/economista-ano-vamos-generar-nuevos-puestos-trabajo_4353257/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Avocature de l’État s’oppose à la suspension du décret de régularisation des migrants",
+      "body": "L’Avocature générale de l’État a demandé au Tribunal suprême de rejeter une suspension conservatoire de la régularisation extraordinaire des migrants approuvée par le gouvernement. Elle affirme que les demandeurs n’acquièrent pas immédiatement de droits irréversibles et que cette mesure favorise l’intégration ainsi que les cotisations à la Sécurité sociale.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/abogacia-opone-supremo-pueda-rechazar-suspension-regularizacion-migrantes_1_13210780.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Un sous-marin nucléaire américain accoste à Gibraltar, près des côtes espagnoles",
+      "body": "Un sous-marin lanceur d’engins américain de classe Ohio, le plus grand de la flotte, a accosté dans le port de Gibraltar le 10 mai 2026. Une zone d’exclusion de 200 mètres a été instaurée autour du navire, ce qui souligne la présence de l’OTAN à proximité des eaux espagnoles.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/05/11/6a02267521efa03f408b45b1.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne – 12.05.2026",
+  "engagement": "Comment la loi sur le logement a-t-elle affecté votre loyer ? 💬 Partagez votre expérience ci-dessous.",
+  "date": "2026-05-12"
+}

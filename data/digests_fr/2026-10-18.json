@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "title": "Pluies torrentielles et inondations dans l’est de l’Espagne",
+      "body": "La tempête Adam a apporté des pluies torrentielles et des inondations dans l’est et le sud-est de l’Espagne, le 17 octobre. Les pompiers recherchent une femme tombée dans un cours d’eau à Cabrera de Mar. Des alertes d’urgence ont averti plusieurs zones catalanes de pluies torrentielles, tandis que des sauveteurs ont dégagé deux personnes âgées coincées dans leur voiture à Sentmenat.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/temporal-lluvia-espana-hoy-directo-comunidad-valenciana-cataluna-murcia-almeria-alerta-las-proximas-horas_7050013_6.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Les annonces de location se figent en attendant la validation des décrets sur le logement",
+      "body": "Les décrets sur le logement approuvés le 7 octobre attendent la validation parlementaire. Les portails immobiliers et les organisations professionnelles signalent un gel temporaire de 2 % à 5 % des annonces de location, et non un retrait massif. Les prolongations protégeraient les locataires dont le bail arrive à échéance avant 2029 contre les expulsions et les hausses de loyer à l’échéance.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/han-retirado-caseros-ofertas-alquiler-decretos-vivienda_1_13591130.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Retraites et logement au cœur de la campagne électorale en Espagne",
+      "body": "Sánchez et Feijóo estiment tous deux que la campagne joue en leur faveur, mais les experts voient une configuration favorable à une option PP-Vox. Sánchez a lancé sa pré-campagne le 17 octobre, en vue du scrutin du 29 novembre, et a mis en garde contre des baisses des retraites par le PP. Feijóo considère que la démission de Mínguez affaiblit le message du PSOE sur le logement.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-lanza-precampana-apelando-movilizacion-alertando-contra-motosierra-pensiones-20261017133128.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-18/los-dos-grandes-creen-que-la-campana-se-va-colocando-donde-querian.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême maintient les restrictions de vote pour les descendants nouvellement naturalisés",
+      "body": "Le Tribunal suprême a confirmé la suspension provisoire du droit de vote de 163 020 personnes naturalisées au titre de la Ley de Nietos pour les élections du 29 novembre. Elle s’applique aux personnes ayant obtenu la nationalité en vertu d’une instruction ultérieure présumant le statut d’exilé. Les personnes couvertes directement par la loi peuvent voter ; les recours en justice restent ouverts.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261018/11661560/batalla-nietos-voto.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les achats immobiliers par des étrangers reculent de 13 % en Espagne",
+      "body": "Les achats de logements par des étrangers ont reculé de 13 % au premier semestre, la plus forte baisse depuis 2020. La plupart des régions ont enregistré des baisses, y compris les zones touristiques, tandis que les acheteurs faisaient face à des coûts plus élevés. Les acheteurs néerlandais sont en tête parmi les non-résidents, et la Communauté valencienne était la destination privilégiée des étrangers non résidents.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/frenazo-compra-extranjera-vivienda-donde-se-concentra-cual-es-su-nacionalidad_7050017_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’Espagne dépasse les 1 000 jours sans projet de budget",
+      "body": "L’Espagne est restée plus de 1 000 jours sans que le gouvernement présente un nouveau projet de loi de finances, et continue d’utiliser les comptes prorogés de 2023. Les experts avertissent que les prolongations répétées freinent l’investissement et la transparence. Les dépenses publiques se poursuivent, et les règles espagnoles ne prévoient pas de fermetures administratives comparables à celles des États-Unis.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/negocios/2026-10-17/mas-de-1000-dias-sin-nuevos-presupuestos-hasta-cuando-puede-vivir-espana-con-las-cuentas-de-2023.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les nouvelles pensions de retraite dépassent en moyenne 1 700 euros",
+      "body": "Les nouvelles pensions de retraite contributives atteignent en moyenne 1 711,4 euros par mois, dépassant 1 700 euros pour la première fois. Ce chiffre ne concerne que les pensions de retraite nouvellement attribuées. Pour l’ensemble du système, la moyenne de septembre était de 1 374,6 euros, en hausse de 4,6 % sur un an.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/17/subida-pensiones-2027-espana-nuevos-jubilados-superaran-1700euros-media-mes-2055234.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La croissance de l’emploi ne fait baisser le chômage que lentement",
+      "body": "Les affiliations à la Sécurité sociale ont progressé de près de 750 000 sur un an, mais le chômage n’a reculé que de 42 000 personnes. Les cotisants ont atteint un record de 22,43 millions. Le chômage enregistré a diminué de 1,74 % sur un an en septembre, contre 5,97 % un an plus tôt, ce qui montre que la hausse de l’emploi ne produit pas une baisse aussi nette du chômage.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/18/empleo-casi-750-000-nuevos-empleos-un-ano-pero-solo-42-000-parados-menos-por-que-2060504.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême rejette le plafond annuel des congés pour soins",
+      "body": "Le Tribunal suprême a jugé que les salariés peuvent demander cinq jours de congé rémunéré pour soins chaque fois qu’une nouvelle situation ouvrant droit survient, rejetant un plafond annuel de cinq jours. Ce congé couvre les maladies graves, les accidents, les hospitalisations et les opérations nécessitant un repos à domicile pour les proches éligibles et les personnes vivant sous le même toit que le salarié.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/cambios-permiso-cuidar-familiar-enfermo-supremo-aclara-cuantas-veces-puedes-pedir-dias_7050024_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Trains Madrid-Barcelone : trajets allongés et suppressions",
+      "body": "Les limitations de vitesse et les suppressions allongent les trajets sur la ligne à grande vitesse Madrid-Barcelone. Certains tronçons sont limités à 160 km/h, et les opérateurs ont revu leurs horaires et réduit leurs services. Un incendie de train AVE à Ricla, le 12 octobre, a aggravé les perturbations sur un itinéraire déjà soumis à des restrictions depuis janvier.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-10-18/la-alta-velocidad-entre-barcelona-y-madrid-pierde-frecuencias-fiabilidad-y-rapidez.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les conducteurs de Renfe appellent à la grève le 29 octobre",
+      "body": "Semaf a appelé à une grève de 24 heures des conducteurs de Renfe le 29 octobre, après l’échec des négociations du 16 octobre. Le syndicat estime que les engagements sur la sécurité et les effectifs sont restés au point mort ; Renfe affirme les avoir respectés. Semaf a aussi annoncé des grèves chez Ouigo les 30 octobre, 2, 6 et 9 novembre, ainsi que les 4 et 8 décembre.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-17/el-sindicato-de-maquinistas-semaf-llama-a-una-huelga-de-24-horas-en-renfe-para-el-dia-29.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les enseignants madrilènes utilisent des fonds de soutien pour tenir la grève",
+      "body": "Les enseignants de Madrid organisent des roulements et utilisent des fonds de résistance pour maintenir une grève illimitée, chaque journée de grève représentant environ 100 euros de salaire perdu. Les éducateurs de la petite enfance de la plateforme PLEI sont en grève depuis avril. La grève accentue la pression sur Ayuso.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sostener-paro-indefinido-educacion-perdiendo-100-euros-dia-huelga-sufrimiento_1_13590517.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Appels commerciaux : préfixe 400 obligatoire à partir du 17 octobre",
+      "body": "Depuis le 17 octobre, les appels commerciaux doivent utiliser des numéros à neuf chiffres commençant par 400, afin de les distinguer des appels du service client. Il est impossible de rappeler ces numéros. Toute personne recevant des appels commerciaux depuis d’autres numéros peut se plaindre auprès du bureau des utilisateurs des télécoms (OAUT) ou les signaler à la CNMC.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/sociedad/2026/10/17/llamadas-comerciales-deberan-identificarse-hoy-codigo-400.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Banderas et Cage en tête de la cinquième saison de True Detective",
+      "body": "HBO Max a annoncé qu’Antonio Banderas et Nicolas Cage seront les têtes d’affiche de la cinquième saison de True Detective, dont le tournage débutera en 2027. Banderas jouera Rai García, et Cage jouera Henry Logan. Issa López revient comme showrunner, et les deux acteurs seront aussi producteurs exécutifs.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/television/series/2026-10-17/antonio-banderas-y-nicolas-cage-protagonizaran-de-la-quinta-temporada-de-true-detective.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce qui a compté en Espagne aujourd’hui",
+  "engagement": "Pendant les fortes pluies, reportez-vous vos déplacements ? A) Toujours B) Parfois C) Jamais",
+  "date": "2026-10-18"
+}

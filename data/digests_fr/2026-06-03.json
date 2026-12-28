@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "L’Espagne atteint un record de 22,3 millions de travailleurs affiliés, tandis que la régularisation fait apparaître 20 000 emplois au noir",
+      "body": "L’Espagne a atteint un record historique de 22,3 millions d’affiliés à la Sécurité sociale en mai, avec 232 000 emplois créés, soit le deuxième meilleur mois de mai de son histoire. Les travailleurs étrangers représentent la moitié de cette progression. Parallèlement, la régularisation massive des immigrés a déjà permis, selon la Fondation Funcas, de faire entrer 20 000 emplois jusqu’alors non déclarés (empleos en « b ») dans l’économie formelle, à l’approche de la date limite de dépôt des demandes, fixée au 30 juin.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/03/6a1ece12e85ece7a028b459f.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espana-alcanza-nuevo-maximo-historico-22-3-millones-trabajadores-sumar-232-000-afiliados-mayo_1_13267591.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’inflation de la zone euro grimpe à 3,2 % en mai, ce qui accroît la pression en faveur d’une hausse des taux de la BCE",
+      "body": "L’inflation de la zone euro a atteint 3,2 % en mai, son plus haut niveau depuis septembre 2023, les prix de l’énergie ayant bondi de 10,9 % en raison du conflit au Moyen-Orient. La BCE se réunit le 11 juin pour décider de ses taux, et la pression en faveur d’une hausse augmente pour lutter contre la persistance de la hausse des prix.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/inflacion-eurozona-eleva-3-2-mayo-da-alas-subida-tipos-bce_1_13268208.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La Commission européenne demande la fin des contrôles aux frontières intérieures dans neuf pays, en pleine vague anti-immigration",
+      "body": "La Commission européenne a demandé formellement à neuf pays de l’UE, dont la France, l’Allemagne et l’Italie, de lever les contrôles aux frontières intérieures qui nuisent à la libre circulation dans l’espace Schengen. Cette demande intervient alors que l’Espagne poursuit la régularisation de 500 000 immigrés sans papiers, que des dirigeants d’extrême droite dénoncent comme une « invasion ».",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/bruselas-exige-paises-eliminacion-controles-internos-europa-fiebre-inmigracion_1_13268388.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement transférera 800 millions d’euros aux régions en juillet pour lancer le plan logement",
+      "body": "Le ministère du Logement versera une première enveloppe de 800 millions d’euros aux communautés autonomes en juillet, pour mettre en œuvre le Plan d’État pour le logement 2026-2030, doté d’un budget total de 7 milliards d’euros. L’Andalousie, Madrid, la Catalogne et la Communauté valencienne recevront les montants les plus élevés. Le plan vise à développer le logement public, à encourager la rénovation et à faciliter l’accès au logement des groupes vulnérables.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-transferira-julio-800-millones-las-comunidades-para-empezar-ejecutar-con-inmediatez-plan-estatal-vivienda_6978107_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Dernier jour pour déposer la Renta : c’est le 30 juin, ne manquez pas la date limite",
+      "body": "La date limite de dépôt de la déclaration d’impôt sur le revenu (IRPF) 2025 est fixée au 30 juin 2026. Les contribuables qui manquent cette échéance s’exposent à des pénalités. La campagne a débuté le 8 avril, et depuis le 29 avril, la déclaration par téléphone est également possible. Vous pouvez déposer votre déclaration en ligne sur le site de l’Agence tributaire.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/02/confirmado-hacienda-hasta-que-dia-puede-hacer-declaracion-renta-2026-1493338.html"
+        }
+      ],
+      "category": "taxes",
+      "important": true
+    },
+    {
+      "title": "Le gouvernement adopte un nouveau statut des soignants malgré la grève",
+      "body": "Le Conseil des ministres a approuvé le nouvel Estatuto Marco (statut-cadre) des professionnels de santé, qui actualise la loi de 2003, malgré les grèves intermittentes des médecins depuis février. Les syndicats d’infirmiers soutiennent la réforme, mais les associations de médecins menacent d’intensifier la mobilisation avec une grève générale après l’été.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/consejo-ministros-da-luz-verde-estatuto-marco-pese-conflicto-abierto-con-los-medicos-que-mantienen-huelga_6978076_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Yolanda Díaz recommande le télétravail pendant la visite du pape à Madrid, Barcelone et aux Canaries",
+      "body": "Le ministère du Travail recommande le télétravail du 6 au 12 juin dans les zones concernées par la visite du pape Léon XIV à Madrid, Barcelone, Grande Canarie et Tenerife. Cette recommandation vise à limiter les déplacements inutiles et à garantir la sécurité des travailleurs pendant les perturbations de circulation attendues.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/yolanda-diaz-recomienda-teletrabajar-durante-visita-papa-madrid-canarias-cataluna_6978096_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La maladie de Lyme progresse en Espagne : un médecin donne des conseils de prévention",
+      "body": "Les cas de maladie de Lyme augmentent régulièrement en Espagne, mais la sensibilisation du public reste faible. Le docteur José Barberán, chef du service de médecine interne de l’hôpital HM Montepríncipe, explique comment se protéger des piqûres de tiques et reconnaître les premiers symptômes, afin d’éviter un diagnostic tardif, qui intervient souvent lorsque l’infection a déjà progressé.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/consumoclaro/medico-explica-protgerse-enfermedad-lyme-transmiten-garrapatas-crece-espana-xp_1_13265090.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Les 10 prêts immobiliers à taux fixe les moins chers en juin 2026 : les points de vigilance",
+      "body": "Les prêts à taux fixe reviennent au premier plan avec la hausse des taux d’intérêt, car ils offrent une prévisibilité des mensualités. Cet article présente les dix offres à taux fixe les moins chères actuellement disponibles, ainsi que les conditions habituelles exigées par les banques, comme la domiciliation du salaire, une assurance ou la souscription à des fonds d’investissement, pour obtenir les meilleurs taux.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/06/02/6a1ecb2ce85ece45748b45a6.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : ce que vous avez manqué 👀 03.06.2026",
+  "engagement": "La régularisation a déjà fait apparaître 20 000 emplois au noir. Pensez-vous que ce dispositif réussira à faire sortir davantage de travailleurs de l’ombre ? Partagez votre avis.",
+  "date": "2026-06-03"
+}

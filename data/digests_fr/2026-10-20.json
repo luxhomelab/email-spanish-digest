@@ -1,0 +1,168 @@
+{
+  "items": [
+    {
+      "title": "Adam : inondations meurtrières et confinements",
+      "body": "La tempête Adam a fait quatre morts et déclenché des centaines de sauvetages. Le 19 octobre, les autorités ont ordonné aux habitants de 145 communes des provinces de Valence et d’Alicante de rester chez eux. Des unités militaires d’urgence se sont jointes aux sauvetages, alors que les inondations dépassaient les services locaux ; routes et approvisionnement électrique ont aussi été perturbés aux Baléares.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-adam-ceba-valenciana-muertos-deja-cortes-luz-carreteras-cortadas-baleares-20261019153410.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Un projet de pension de réversion étendu aux couples non mariés",
+      "body": "Le gouvernement prévoit de soumettre au Conseil des ministres, le 20 octobre, un décret-loi sur la pension de réversion. Il couvrirait les couples non mariés ayant des enfants après deux ans de cohabitation attestée. La commission permanente du Parlement devrait ensuite le valider.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-19/las-parejas-con-hijos-tendran-derecho-a-la-pension-de-viudedad-si-acreditan-dos-anos-de-convivencia.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La mise en œuvre de Verifactu reportée à octobre 2028",
+      "body": "Un second report de Verifactu a été annoncé : son lancement passe de janvier 2027 à octobre 2028. Le système obligerait les entreprises à transmettre leurs factures immédiatement au fisc (Agencia Tributaria). Ce report laisse aux entreprises plus de temps pour acheter du matériel et des logiciels, mais il exaspère celles qui ont déjà investi.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/20/entre-alivio-enfado-segunda-prorroga-facturas-verifactu-se-esta-premiando-defraudador-2060760.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Feijóo s’engage sur 12 points : logements, retraites et baisses d’impôts",
+      "body": "Le dirigeant du PP et candidat à la présidence du gouvernement, Alberto Núñez Feijóo, a signé un engagement électoral en 12 points avant le 29 novembre. Ses promesses comprennent un million de nouveaux logements, des hausses de retraites, des baisses d’impôts et une évolution de la politique migratoire. Il s’agit d’engagements de campagne, et non de mesures en vigueur.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-da-palabra-cumplir-docena-promesas-vivienda-pensiones-inmigracion-no-voy-fallar-20261019125258.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sánchez promet des hausses annuelles du salaire minimum s’il est réélu",
+      "body": "Le président du gouvernement Pedro Sánchez s’est engagé à relever le salaire minimum (SMI) chaque année de son mandat, après les élections du 29 novembre. Il a aussi promis quatre années supplémentaires de hausses des retraites. Selon lui, des salaires plus élevés aideraient le système de retraite public à rester solvable.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-se-compromete-subir-salario-minimo-cada-ano-si-gobierna-pide-una-mayoria-mas-amplia-que-2023_7050735_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Un juge confirme la levée des mandats d’arrêt contre les dirigeants catalans",
+      "body": "Le juge du Tribunal suprême Pablo Llarena a confirmé la levée des mandats d’arrêt visant l’ancien président catalan Carles Puigdemont et deux anciens conseillers régionaux. Il a estimé que la jurisprudence du Tribunal constitutionnel doit s’appliquer, malgré son désaccord. La chambre de jugement du Tribunal suprême doit décider de l’amnistie de Puigdemont. La décision peut encore faire l’objet d’un recours.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261020/11663030/llarena-comparte-criterio-tc-asume-definitivamente-amnistia.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La liste d’attente pour les prestations de dépendance atteint un plus bas historique",
+      "body": "Le gouvernement affirme que la liste d’attente des prestations de dépendance a baissé de 22,7 % en un an, pour atteindre 134 734 personnes au 30 septembre. Ce décompte ne concerne que les personnes en attente depuis plus de six mois. Le délai moyen de traitement est inférieur de 48 jours à celui d’un an plus tôt.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/lista-espera-dependencia-se-ha-reducido-casi-un-23-ultimo-ano-segun-gobierno_7050634_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Les employeurs envisagent un recours contre la grève pour le logement",
+      "body": "L’organisation patronale CEOE envisage de contester en justice la grève générale du 11 novembre, arguant qu’elle n’a pas de motif lié au travail. Son conseil d’administration doit en débattre le 21 octobre. Les syndicats ont déposé la grève pour le logement le 19 octobre.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-19/los-sindicatos-registran-el-paro-por-la-vivienda-del-11-n-esta-huelga-general-es-de-la-calle.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-19/ceoe-impugnara-la-huelga-general-del-11n_4448113/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les coûts du logement font basculer 770 000 travailleurs dans la pauvreté",
+      "body": "Les coûts du logement font basculer 770 000 travailleurs dans la pauvreté, selon Oxfam Intermón. Une fois déduits du revenu les loyers ou les mensualités de prêt immobilier, le taux de pauvreté des travailleurs atteint 15,49 %, soit environ trois millions de salariés.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/vivienda/2026-10-20/el-coste-de-la-vivienda-empuja-a-770000-trabajadores-a-la-pobreza-segun-oxfam-intermon.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Un sondage place la droite sous la majorité qualifiée au Sénat",
+      "body": "Un sondage Sigma Dos pour El Mundo prévoit une majorité au Sénat pour le PP, Vox et l’UPN après le 29 novembre, mais à au moins six sièges des 161 nécessaires pour nommer des magistrats du Tribunal constitutionnel. S’ils se présentent séparément, le PP obtiendrait 125 à 130 sièges et Vox 15 à 22. La majorité absolue exige 134 sièges.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2026/10/19/6ad65700fc6c837b168b4590.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Un citoyen naturalisé au titre de la ley de nietos demande à voter aux élections",
+      "body": "Un homme naturalisé espagnol au titre de la ley de nietos a demandé au Tribunal constitutionnel de lui permettre de voter le 29 novembre. Il veut rejoindre le recours du Défenseur du peuple et faire annuler la suspension prononcée par le Tribunal suprême. L’affaire est en cours et la suspension reste en vigueur.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-10-20/un-nacionalizado-por-la-ley-de-nietos-acude-al-constitucional-para-poder-votar-el-29-n.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les constructeurs automobiles alertent sur un trou dans les aides à l’électrique",
+      "body": "Les constructeurs automobiles préviennent que les élections pourraient retarder les aides à l’achat de véhicules électriques au début de 2027. Le programme Auto+ court jusqu’au 31 décembre 2026 et a déjà utilisé 71 % de ses fonds. Le secteur craint un manque d’incitations au cours du premier semestre 2027.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-20/las-marcas-de-coches-temen-un-nuevo-paron-en-las-ayudas-al-electrico-por-las-elecciones-ya-se-consumio-el-71-de-los-fondos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Primes bancaires pour la domiciliation du salaire : des engagements longs",
+      "body": "Les banques proposent jusqu’à 750 euros aux clients qui y domicilient leur salaire. Les périodes d’engagement vont de 12 à 48 mois, et une sortie anticipée implique de rembourser une part proportionnelle de la prime. De nombreuses offres exigent aussi l’usage de Bizum, le paiement de factures ou l’utilisation de la carte.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/empresas/banca/2026/10/20/6ad5f04b468aebea578b4595.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’actualité espagnole à retenir",
+  "engagement": "Que faudrait-il construire davantage en Espagne ? A) Des locations B) Des premiers logements C) Les deux",
+  "date": "2026-10-20"
+}

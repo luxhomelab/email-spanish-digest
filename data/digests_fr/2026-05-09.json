@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "title": "Économiste : 870 000 Espagnols « employés » sont en réalité inactifs",
+      "body": "L’économiste Marc Vidal critique les données sur l’emploi. Il révèle que 870 000 personnes enregistrées comme fijos discontinuos (salariés permanents discontinus) sont inactives, ni en train de travailler ni rémunérées, mais ne sont pas comptées comme chômeurs. Il souligne que la série corrigée des variations saisonnières ne compte que 41 753 nouvelles affiliations, bien loin des 223 000 annoncées par le gouvernement, et que seuls 16,8 % des nouveaux contrats sont des CDI à temps plein.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/marc-vidal-personas-espana-llevan-meses-cobrar-trabajar-no-cuentan-parados_6968224_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le fisc envoie 130 000 « lettres de la peur » aux contribuables",
+      "body": "L’Agence tributaire (AEAT) enverra environ 130 000 lettres préventives aux contribuables pendant la campagne actuelle de l’impôt sur le revenu (Renta), surnommées familièrement « lettres de la peur ». Ces courriers, envoyés en deux phases en mai et en juin, visent à permettre une correction volontaire des erreurs avant toute sanction, qui peut aller de 50 % à 150 % de l’impôt impayé. L’an dernier, plus de 45 000 personnes ont rectifié leur déclaration après avoir reçu ce type de notification.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/08/hacienda-enviara-unas-130-000-cartas-preventivas-los-contribuyentes-que-hayan-hecho-esto-declaracion-renta-2018548.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’UE assouplit les règles aériennes pour éviter des annulations de vols en masse",
+      "body": "La Commission européenne a adopté des lignes directrices exceptionnelles assouplissant temporairement la réglementation aérienne, afin d’éviter les annulations de vols et les fermetures de lignes liées aux risques de pénurie de kérosène dus à la crise au Moyen-Orient. Ces lignes directrices précisent les droits à indemnisation des passagers et interdisent aux compagnies d’augmenter le prix des billets déjà vendus à cause du renchérissement du carburant. Le double blocage du détroit d’Ormuz touche 40 % du kérosène mondial, et l’AIE a averti que l’UE pourrait connaître des problèmes d’approvisionnement d’ici fin mai si le conflit se prolonge.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-08/bruselas-flexibiliza-las-normas-del-sector-aereo-vuelos_4352137/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un cas possible d’hantavirus détecté chez une femme d’Alicante",
+      "body": "Les autorités sanitaires espagnoles ont identifié un cas possible d’hantavirus chez une femme d’Alicante qui se trouvait dans le même vol qu’un passager décédé ensuite à Johannesbourg. La femme a été isolée chez elle, puis transférée à l’hôpital, dans l’attente des résultats d’un test PCR. Le système européen d’alerte précoce a signalé à l’Espagne deux personnes à bord de ce vol à destination du pays.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/mujer-aislada-espana-sintomas-hantavirus-pasar-ahora_1_13206674.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Aznar critique Vox : « Qui fera le travail des immigrés si on les expulse ? »",
+      "body": "L’ancien président du gouvernement José María Aznar critique les appels à l’expulsion massive des immigrés. Il estime que l’Espagne a besoin de main-d’œuvre immigrée à mesure que sa population autochtone diminue. Il souligne la valeur de l’immigration légale, notamment en provenance d’Amérique latine, en raison de la langue et de la culture communes, et met en garde contre la promotion de l’immigration venant d’autres régions, en pointant les problèmes d’intégration en Catalogne.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/aznar-se-lanza-contra-vox-los-que-piden-expulsion-masiva-deberan-explicar-quien-hara-trabajo-los-inmigrantes_6968163_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne – 09.05.2026",
+  "engagement": "💬 Si vous avez reçu cette année une « lettre de la peur » du fisc, corrigeriez-vous votre déclaration volontairement ou attendriez-vous que cela passe ?",
+  "date": "2026-05-09"
+}

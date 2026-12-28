@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "La location de chambres explose avec l’aggravation de la crise du logement",
+      "body": "Louer une chambre dans un appartement partagé est devenu la seule option de logement pour de nombreuses personnes en Espagne. 3,2 % des Espagnols ont loué ou cherché une chambre au premier semestre 2026, contre 2,8 % en 2025. La province de Madrid concentre 26,35 % de l’offre nationale de chambres, contre 19,26 % auparavant ; la seule ville de Madrid en propose 22,59 %. Barcelone et Valence en représentent respectivement 16 % et 10,9 %.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/22/6ab253f621efa0f8538b458a.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La facture de gaz réglementée pourrait augmenter de plus de 50 % en octobre",
+      "body": "L’OCU estime que le tarif réglementé du gaz (TUR) augmentera d’environ 69 % en octobre. Un foyer consommant 9 000 kWh par an paierait environ 910 euros, contre environ 600 euros actuellement, soit 310 euros de plus par an. Le tarif TUR.2 passerait de 4,12 à 6,95 centimes par kWh.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/factura-regulada-gas-podria-disparar-su-coste-mas-un-50-octubre_7039658_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne étudie la réduction des délais d’expulsion des migrants",
+      "body": "Le gouvernement travaille à raccourcir les délais administratifs et judiciaires d’expulsion des migrants qui ne remplissent pas les conditions d’asile ; les limites actuelles sont de 12 semaines. Fernando Grande-Marlaska, ministre de l’Intérieur, demandera à l’UE la semaine prochaine d’assouplir les règles dans des situations exceptionnelles, comme à Tarajal. Ángel Víctor Torres négocie avec le président de Ceuta, Vivas, pour loger 3 500 personnes.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-estudia-acortar-ley-plazos-expulsion-migrantes-busca-nuevas-plazas-acogida-ceuta_1_13529861.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le fondateur de Glovo renvoyé en procès pour de faux livreurs indépendants",
+      "body": "Un juge de Barcelone a renvoyé en procès Oscar Pierre, fondateur de Glovo, pour avoir maintenu des livreurs comme faux autónomos (indépendants). Le juge a rejeté sa demande de classement de l’affaire et a accepté la demande du parquet et du syndicat CGT. Oscar Pierre est accusé d’avoir porté atteinte aux droits des travailleurs et réduit les coûts en ne garantissant pas un salaire professionnel.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/juez-sienta-banquillo-fundador-glovo-mantener-falsos-autonomos-repartidores_1_13530140.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Pibank relève ses taux d’épargne à 3,03 % sur les dépôts à terme",
+      "body": "Pibank relèvera son dépôt à 12 mois à 3,03 % TAE à partir du 29 septembre, sans montant minimum ni maximum, avec des intérêts trimestriels et la possibilité d’une résiliation partielle ou totale. Le compte rémunéré passera à 2,02 % TAE contre 1,76 %, et le compte de salaire à 2,50 % TIN (2,52 % TAE) pour les soldes supérieurs à 5 000 euros à partir du 1er octobre.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/mercados/2026-09-22/pibank-ahorro-mejora-rentabilidad-depositos-1hms_4428672/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le Congrès doit débattre de la retraite anticipée après 40 ans de cotisations",
+      "body": "Le PSOE et Sumar ont voté pour admettre la proposition de loi de Podemos permettant une retraite anticipée sans pénalité sur la pension pour les personnes ayant au moins 40 ans de cotisations. Quelques mois plus tôt, le PSOE avait voté contre une réforme similaire. La proposition passe maintenant en séance plénière du Congrès.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/22/gobierno-tramitar-prejubilacion-40anos-cotizados-sin-penalizacion-pensiones-2053864.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’équipe nationale d’Espagne célèbre son triomphe en Coupe du monde",
+      "body": "L’équipe nationale de football d’Espagne a tenu sa première séance d’entraînement ouverte à Las Rozas, en tant que championne d’Europe et du monde, sous les acclamations d’une foule nombreuse. Le sélectionneur De la Fuente a retenu 26 joueurs, et le maillot numéro 19 de Lamine Yamal est le plus populaire auprès des supporters.",
+      "sources": [
+        {
+          "name": "Marca",
+          "url": "https://www.marca.com/futbol/seleccion/2026/09/22/apoteosis-seleccion.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Des médecins espagnols réalisent des greffes sans rejet",
+      "body": "Des médecins de l’hôpital universitaire La Paz ont mis au point une technique qui évite le rejet de greffe sans traitement immunosuppresseur à vie. Elle utilise un « passeport immunitaire » issu de la moelle osseuse du donneur. L’ONT affirme que, si elle franchit la phase de sécurité, elle pourrait libérer 20 à 50 % des listes d’attente de retransplantation.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/medicos-han-logrado-trasplantes-rechazo-queremos-acabar-retransplantes-pastillas-vida_128_13508254.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Les exportations espagnoles atteignent un record, mais le déficit commercial se creuse",
+      "body": "Les exportations espagnoles ont atteint un record de 35 554 millions d’euros en juillet, en hausse de 3 % sur un an, mais les importations ont progressé de 6 %, à 40 678 millions d’euros. Le déficit s’est établi à 5 224 millions d’euros, et le déficit cumulé à fin juillet a atteint 38 005 millions d’euros, son plus haut niveau depuis 2022. Les exportations d’énergie ont bondi de 61 %, à 3 319 millions d’euros.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-bate-un-nuevo-record-exportaciones-julio-pero-eleva-su-deficit-comercial-maximos-desde-guerra-ucrania_7039837_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal constitutionnel ouvre la voie à une amnistie pour le détournement de fonds de Puigdemont",
+      "body": "La majorité progressiste du Tribunal constitutionnel va rédiger une décision amnistiant les poursuites pour détournement de fonds contre Carles Puigdemont et d’autres dirigeants du procés, ce qui pourrait permettre à Puigdemont de revenir sans être arrêté. La plénière a rejeté le projet de décision opposé du magistrat conservateur José María Macías. La prochaine plénière aura lieu le 6 octobre.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/mayoria-constitucional-avala-amnistiar-malversacion-puigdemont-resto-condenados-proces_1_13528976.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Journée calme en Espagne. Et puis ceci.",
+  "engagement": "Les factures de gaz pourraient grimper de plus de 50 % en octobre. Quel est votre plan ? A) Changer de tarif B) Consommer moins C) Payer, tout simplement",
+  "date": "2026-09-23"
+}

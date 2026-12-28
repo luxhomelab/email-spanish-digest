@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "Les propriétaires peuvent augmenter le loyer pour l’installation d’une climatisation",
+      "body": "La loi espagnole sur les baux urbains autorise les propriétaires à augmenter le loyer après des travaux d’amélioration, comme l’installation d’une climatisation. La hausse est plafonnée à 20 % du loyer actuel et calculée à partir de l’investissement, auquel s’ajoutent trois points au-dessus du taux d’intérêt légal. Les travaux ne peuvent être effectués qu’après cinq ans de bail, et les locataires doivent être correctement informés.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-06-11/ley-arrendamientos-urbanos-casero_4370922/"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Les propriétaires peuvent déduire jusqu’à 1 356 euros d’assurance habitation sur la déclaration de 2026",
+      "body": "Le fisc confirme que les propriétaires ayant acheté leur bien avant janvier 2013 et disposant d’une assurance habitation liée à leur prêt immobilier peuvent déduire jusqu’à 1 356 euros de leur déclaration d’impôt sur le revenu (IRPF). Cette déduction est valable pour la campagne en cours, qui a débuté le 8 avril. Le prêt doit encore être en cours et l’assurance doit être liée à l’emprunt.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/11/ya-oficial-hacienda-confirma-quienes-seguro-hogar-deducir-1000euros-declaracion-renta-2026-1894682.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le Congrès améliore les retraites des mutualistes, mais pénalise les départs anticipés",
+      "body": "Le Congrès espagnol a approuvé une loi améliorant les pensions de jusqu’à 150 000 professionnels affiliés à des mutuelles alternatives (avocats, architectes, médecins) qui passent au régime RETA. En revanche, un amendement visant à supprimer la pénalité pour ceux qui ont pris une retraite anticipée après plus de 40 ans de cotisations a été rejeté, en raison d’un impact budgétaire de 5,2 milliards d’euros.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/11/6a2aca8721efa0b40d8b45a5.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La BCE relève ses taux et prévoit une inflation de 3 % alors que le pétrole atteint 97 dollars à cause de la guerre en Iran",
+      "body": "La Banque centrale européenne a relevé ses taux de 0,25 point, à 2,25 %, sa première hausse depuis trois ans, pour lutter contre l’inflation alimentée par le conflit en Iran. Les nouvelles projections prévoient une inflation de retour à 3 % d’ici la fin de l’année et un baril de pétrole à 97 dollars, ce qui aggrave la crise du coût de la vie et assombrit les perspectives de croissance de la zone euro.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/06/11/6a2ac2b4fc6c83d5378b45b9.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-sube-los-tipos-interes-0-25-puntos-hasta-su-nivel-mas-alto-casi-tres-anos-por-guerra-iran_6982102_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le pacte européen sur les migrations entre en vigueur, mais l’Espagne et d’autres pays ne sont pas prêts",
+      "body": "Le nouveau pacte européen sur les migrations, qui durcit les procédures d’asile et accélère les expulsions, est entré en vigueur vendredi. Mais de nombreux États membres, dont l’Espagne, n’ont pas encore adopté les textes nécessaires. Le gouvernement espagnol n’a pas annoncé comment il mettra en œuvre les contrôles aux frontières, la rétention et les renvois rapides. La Commission européenne reconnaît que des éléments clés restent inactivés.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/pacto-europeo-endurece-politica-migratoria-entra-vigor-estados-tengan-listo-sistema-aplicarlo_1_13295439.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Les ventes immobilières en Espagne chutent de 11,2 % au premier trimestre, après une année 2025 record",
+      "body": "Les transactions immobilières sont tombées à 163 322 au premier trimestre 2026, soit un recul de 11,2 % sur un an, après un record de plus de 750 000 ventes en 2025. Les experts attribuent ce ralentissement aux prix élevés et aux taux des prêts immobiliers. Ils estiment qu’il pourrait freiner la hausse des prix en 2027, sans toutefois provoquer de baisse.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/compraventa-viviendas-cae-11-2-primer-trimestre-tocar-techo-2025_1_13293939.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Le prix du diesel tombe à 1,61 euro, son niveau le plus bas depuis le début de la guerre en Iran",
+      "body": "Le prix moyen du diesel en Espagne a baissé de 2 % cette semaine, à 1,615 euro le litre, son plus bas niveau depuis début mars, date du début du conflit en Iran. L’essence a elle aussi reculé de 1,74 %, à 1,52 euro. Cette baisse fait suite à des hausses précédentes et bénéficie des mesures fiscales du gouvernement.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/diesel-se-abarata-un-2-se-situa-los-1-61-euros-su-precio-mas-bajo-desde-inicio-guerra-iran_6982071_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "BBVA, Santander et CaixaBank renforcent leurs offres pour attirer les jeunes clients des néobanques",
+      "body": "Les grandes banques espagnoles lancent de nouveaux produits numériques destinés aux jeunes, pour rivaliser avec des néobanques comme Revolut et N26, qui comptent déjà environ 12 millions de clients en Espagne. Leurs dirigeants reconnaissent qu’ils doivent prouver qu’ils proposent des outils similaires, notamment des ETF et des expériences numériques fluides.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bbva-santander-sabadell-caixabank-aceleran-oferta-jovenes-frenar-neobancos-revolut-n26_1_13285324.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême s’oppose à la grâce de l’ancien procureur général García Ortiz",
+      "body": "Le Tribunal suprême espagnol a rejeté une éventuelle grâce pour l’ancien procureur général Álvaro García Ortiz, condamné pour révélation de secrets. Il estime qu’aucune raison de justice, d’équité ou d’intérêt public ne la justifie. La décision finale revient au gouvernement, mais l’opposition du tribunal constitue un obstacle juridique de poids.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-opone-indulte-garcia-ortiz-no-ve-razones-justicia-equidad-utilidad-publica-20260611140521.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce qui s’est passé aujourd’hui en Espagne",
+  "engagement": "Accepteriez-vous que votre propriétaire augmente le loyer pour l’installation d’une climatisation ? Dites-nous ce que vous en pensez ! 🗣️",
+  "date": "2026-06-12"
+}

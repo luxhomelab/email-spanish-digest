@@ -1,0 +1,12 @@
+<footer class="site-footer">
+ <div class="footer-inner">
+  <span>© {{ current_year }} <span class="footer-brand">Spanified</span></span>
+  <span><a href="{{ lang_url('/about') }}">À propos</a> · <a href="{{ lang_url('/contact') }}">Contact</a> · <a href="{{ lang_url('/privacy') }}">Confidentialité</a> · <a href="{{ lang_url('/cookies') }}">Cookies</a> · <a href="{{ lang_url('/cookies#settings') }}" data-cookie-settings>Réglages des cookies</a> · <a href="{{ lang_url('/terms') }}">Conditions d’utilisation</a> · <a href="{{ lang_url('/unsubscribe') }}">Se désinscrire</a></span>
+ </div>
+{% if socials() %}
+ <div class="footer-social">
+  <span class="soc-label">Suivez-nous :</span>
+{% include "partials/social.html" %}
+ </div>
+{% endif %}
+</footer>

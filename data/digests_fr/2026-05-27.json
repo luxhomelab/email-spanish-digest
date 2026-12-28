@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Un travailleur saisonnier marocain presque expulsé pendant la régularisation obtient ses papiers : « je n’ai plus peur »",
+      "body": "Mounir, un travailleur saisonnier marocain (temporero), a été arrêté par la police alors qu’il allait déposer sa demande de régularisation extraordinaire. Après deux semaines passées dans un CIE (centre de rétention pour étrangers) et face à une expulsion imminente, le gouvernement a annulé sa mesure d’éloignement et lui a accordé un titre de séjour provisoire et une autorisation de travail. « Il y a une semaine, je faisais mes valises pour partir, maintenant j’ai mes papiers », dit-il.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/temporero-marroqui-expulsado-plena-regularizacion-papeles-no-miedo_1_13252320.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Factures d’électricité : les changements prennent effet en juin, avec une hausse de 7 à 8 euros par mois",
+      "body": "Le bouclier fiscal du gouvernement sur l’énergie prend fin alors que l’inflation se modère : la TVA (IVA) sur l’électricité et le gaz repasse de 10 % à 21 %, et la taxe spéciale sur l’électricité passe de 0,5 % à 5,11 %. Pour une facture mensuelle moyenne de 60 euros, cela représente une hausse automatique de 7 à 8 euros. L’énergie elle-même ne coûte pas plus cher : c’est simplement la réduction qui disparaît.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/entran-vigor-cambios-factura-luz-precio-disparara-junio_6974972_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Une arnaque aux faux SMS du fisc cible les coordonnées bancaires, alerte l’institut de cybersécurité",
+      "body": "L’Incibe (Institut national de cybersécurité) a détecté une campagne au cours de laquelle des escrocs se font passer pour l’Agence tributaire par SMS, en proposant de faux remboursements d’impôts pour inciter les victimes à cliquer sur des liens malveillants. Le site officiel du fisc se termine toujours par .gob.es ou .es, alors que ces faux liens utilisent les domaines .top ou .click. L’Agence tributaire ne demande jamais d’informations confidentielles par SMS ou par courriel.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/alertan-mensajes-texto-falsos-que-suplantan-agencia-tributaria-para-robar-datos-bancarios_6975459_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Schnabel, de la BCE, laisse entendre une hausse des taux probable en juin : « Je pense qu’elle sera nécessaire »",
+      "body": "Isabel Schnabel, membre allemande du directoire de la BCE, a déclaré qu’une hausse des taux sera nécessaire lors de la réunion du 11 juin, car l’inflation a atteint 3 % et devrait atteindre 4 % d’ici la fin de l’année. Elle a averti qu’ignorer ces pressions persistantes sur les prix n’était plus une option, même si une hausse pouvait aggraver l’impact économique.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-26/bce-inflacion-subida-tipos-interes-1hms_4361546/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement élargit la retraite flexible aux indépendants, qui pourront travailler tout en touchant leur pension",
+      "body": "Le Conseil des ministres a approuvé un décret réformant la « jubilación flexible » (retraite flexible) : les indépendants (autónomos) pourront désormais reprendre une activité à temps partiel tout en percevant leur pension, un avantage jusqu’ici réservé aux salariés. La réforme augmente aussi la part de la pension qui peut être cumulée avec un salaire, et permet aux personnes mises à la retraite d’office de recalculer leurs droits futurs. Les changements entreront en vigueur trois mois après la publication au BOE.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-reforma-jubilacion-flexible-autonomos-podran-volver-trabajar-cobrar-pension_1_13249952.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La Banque d’Espagne appelle les banques à faciliter l’accès au compte pour les immigrés sans papiers",
+      "body": "Le rapport 2025 de la Banque d’Espagne sur l’inclusion financière constate que le compte de paiement de base (CPB) n’atteint pas les immigrés en situation irrégulière : environ 25 000 comptes sont ouverts chaque année, contre 614 000 à 838 000 migrants sans papiers estimés. Les banques hésitent à ouvrir ces comptes en raison des règles de lutte contre le blanchiment. Le régulateur demande des procédures plus simples.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-predisposicion-banca_6975176_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Moncloa se prépare à une crise « longue » alors que la mise en cause de Zapatero menace le gouvernement Sánchez",
+      "body": "La mise en cause judiciaire de l’ancien président Zapatero pour des faits présumés de corruption est considérée comme la plus grave menace pour la coalition de Pedro Sánchez, qui s’ajoute au scandale Ábalos, à l’enquête sur Begoña Gómez et à un soutien parlementaire fragilisé. Des sources à Moncloa décrivent la situation comme une « longue épreuve », avec « cinq balles dans le ventre du gouvernement ».",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/26/6a15ebbee85ece9d528b45b2.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal constitutionnel valide la réforme du travail et rejette le recours de Vox pour un vote « erroné »",
+      "body": "Le tribunal a rejeté à l’unanimité le recours de Vox contre la réforme du travail de 2021, en confirmant que le gouvernement a correctement utilisé la procédure du décret-loi, et que le vote par téléphone erroné du député du PP Alberto Casero ne peut être rectifié. La décision écarte également les allégations de violation de la Constitution.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/tribunal-constitucional-desestima-recurso-vox-reforma-laboral-yolanda-diaz_1_13251861.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le ministère de la Santé alloue 172,4 millions d’euros au renforcement des soins primaires dans toute l’Espagne",
+      "body": "Ces fonds, approuvés par le Conseil des ministres, seront répartis entre toutes les communautés autonomes pour renforcer les soins de santé primaires : adoption de l’intelligence artificielle, renouvellement des équipements cliniques, capacités de diagnostic des IST et détection des violences de genre dans les centres de santé. Cet investissement s’inscrit dans le plan d’action pour les soins primaires et communautaires 2025-2027.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanidad-aprueba-reparto-172-4-millones-euros-para-que-las-comunidades-refuercen-atencion-primaria_6975114_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Trump retire la moitié des bombardiers de l’OTAN et tous les sous-marins, selon un magazine allemand",
+      "body": "Selon Der Spiegel, le ministère américain de la Défense a informé ses alliés que Washington fournira à l’avenir « nettement moins de capacités militaires clés », notamment des avions de combat, des bombardiers, des navires de guerre, des drones et des avions ravitailleurs. Les réductions concernent la moitié des bombardiers et tous les sous-marins stationnés en Europe.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/05/27/trump-retira-otan-mitad-bombarderos-tercio-cazas-todos-submarinos-2023748.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : l’essentiel du jour 📋 27.05.2026",
+  "engagement": "La facture d’électricité augmente de 7 à 8 euros en juin. De combien pensez-vous que votre prochaine facture va grimper ? Partagez vos chiffres ci-dessous ! 👇",
+  "date": "2026-05-27"
+}

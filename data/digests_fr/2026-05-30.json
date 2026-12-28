@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "La flambée des loyers appauvrit les locataires de 19 % en dix ans",
+      "body": "Un nouveau rapport du syndicat CCOO révèle que les nouveaux contrats de location ont augmenté de 37 % depuis 2015, bien plus que les salaires (+26 %) et que les contrats existants (+21 %). Dans la Communauté valencienne, la plus touchée, les loyers des nouveaux contrats ont bondi de 55 %, ce qui représente une perte de pouvoir d’achat de 19 % pour les locataires.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevos-contratos-alquiler-comen-19-adquisitivo-decada-empobrecimiento-provincia-provincia_1_13259751.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "La hausse de l’euríbor ajoute jusqu’à 133 euros aux mensualités des prêts immobiliers",
+      "body": "L’euríbor a clôturé mai à 2,80 % à titre provisoire, son niveau le plus élevé depuis septembre 2024. Pour un prêt type de 350 000 euros sur 30 ans à taux variable, la révision annuelle fait grimper la mensualité de 133 euros, soit de 1 416 euros à 1 549,50 euros.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/mercados/finanzas-personales/2026-05-30/euribor-hipotecas-cuota-tipos-de-interes-bce_4363587/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Interdiction des voitures à étiquette B et des vieux diesels dans les villes espagnoles",
+      "body": "Les zones à faibles émissions (ZBE) ont élargi leurs restrictions : les véhicules portant la vignette environnementale jaune B (essence à partir de 2001, diesel à partir de 2006), ainsi que tous les véhicules diesel de plus de 10 ans, sont désormais interdits. La mesure touche plus de 15 millions de véhicules dans de nombreuses zones urbaines.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/29/ya-ha-entra-vigor-las-nuevas-restricciones-para-los-coches-con-etiqueta-b-los-diesel-con-mas-10-anos-2024082.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les alliés de Sánchez réclament des élections anticipées après de nouvelles révélations de corruption",
+      "body": "Junts et le PNV, deux alliés parlementaires clés, appellent Pedro Sánchez à convoquer des élections anticipées au milieu d’une série de scandales de corruption. Parallèlement, des enquêtes judiciaires placent Santos Cerdán, le « numéro deux » du PSOE, à la tête de trois réseaux criminels présumés, ce qui aggrave la crise du gouvernement.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/29/6a19d320e85ecec4258b45bb.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/05/30/justicia-situa-ya-cerdan-frente-tres-tramas-delictivas-mientras-era-numero-dos-sanchez-2024789.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les baisses de TVA sur l’énergie prennent fin le 1er juin, l’inflation à 3,2 %",
+      "body": "L’inflation espagnole s’est maintenue à 3,2 % en mai, mais l’inflation sous-jacente a grimpé à 2,9 %. Les réductions temporaires de TVA (IVA) sur l’électricité et le gaz naturel prennent fin lundi 1er juin, ce qui alourdira les factures des ménages, tandis que le gouvernement étudie la prolongation d’autres mesures fiscales au-delà du 30 juin.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ipc-mantiene-3-2-mayo-expiren-rebajas-iva-electricidad-gas-natural_1_13259168.html"
+        }
+      ],
+      "category": "economy",
+      "important": true
+    },
+    {
+      "title": "L’UE approuve une aide d’État de 9 milliards d’euros pour le système anti-coupures de courant espagnol",
+      "body": "La Commission européenne a autorisé un plan d’aide de 9 milliards d’euros destiné à créer un marché de capacité pour la flexibilité de l’approvisionnement en électricité. Ce dispositif récompensera les centrales et les systèmes de stockage qui fournissent de l’énergie à la demande, ainsi que les grands industriels qui réduisent leur consommation aux heures de pointe. Il a été mis au point après la panne d’électricité d’avril 2025.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-aprueba-ayuda-9-000-millones-sistema-antiapagones-espana_1_13259936.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un drone russe frappe un immeuble d’habitation en Roumanie ; l’OTAN se dit prête à réagir",
+      "body": "Un drone russe Geran-2 a frappé un immeuble résidentiel à Galați, en Roumanie, près de la frontière ukrainienne, blessant une femme et un enfant et provoquant l’évacuation de 70 personnes. L’OTAN affirme être prête à défendre l’ensemble du territoire allié, tandis que la Roumanie qualifie cet incident de plus grave depuis le début de la guerre.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/internacional/heridos-impactar-dron-edificio-rumania_1_13259120.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Espagne va réformer le licenciement avec les syndicats, malgré l’opposition du patronat",
+      "body": "Le ministère du Travail et les syndicats CCOO et UGT rédigeront ensemble une réforme visant à aligner les règles de licenciement sur les décisions de la Charte sociale européenne, avec des indemnités plus élevées en cas de licenciement abusif et un droit à la réintégration. La CEOE, la fédération patronale, s’oppose fermement à ce projet.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/trabajo-disenara-con-los-sindicatos-reforma-legal-despido-contra-ceoe_6976897_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le syndicat CSIF des fonctionnaires lance des mobilisations sur fond d’incertitude politique",
+      "body": "La CSIF, le plus grand syndicat de la fonction publique, a annoncé des manifestations en raison de la paralysie des négociations sur le 5e accord collectif et sur l’accès à la retraite partielle. Le syndicat accuse la faiblesse politique du gouvernement de bloquer les avancées sur les salaires, les carrières et les conditions de travail des agents de l’État.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-29/funcionarios-aprovechan-debilidad-gobierno-movilizaciones_4363896/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point en 5 minutes ☕ 30.05.2026",
+  "engagement": "De combien votre loyer a-t-il augmenté ces cinq dernières années ? Racontez votre histoire 👇",
+  "date": "2026-05-30"
+}

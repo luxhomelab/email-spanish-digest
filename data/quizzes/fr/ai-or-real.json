@@ -1,0 +1,337 @@
+{
+  "title": "Vraie info ou invention de l’IA ? Le quiz Espagne",
+  "meta_description": "Dix infos venues d’Espagne : certaines sont vraies, les autres sortent tout droit d’une IA. Saurez-vous les démasquer ? Deux minutes suffisent.",
+  "card_kicker": "Quiz actualité",
+  "hook_sub": "10 infos d’Espagne : la moitié est vraie, une IA a inventé le reste. Saurez-vous faire le tri ?",
+  "real_label": "Vrai : c’est arrivé",
+  "fake_label": "Faux : c’est de l’IA",
+  "questions": {
+    "r1": {
+      "headline": "Une ville espagnole renvoie les crottes de chien à domicile, par coursier",
+      "summary": "À Brunete, près de Madrid, des bénévoles guettaient les maîtres qui ne ramassaient pas. Ils engageaient la conversation, se faisaient donner le nom du chien et le cherchaient dans le registre des animaux. La crotte repartait ensuite chez son propriétaire par coursier, dans une boîte marquée « Objet trouvé ». Après 147 livraisons, les infractions auraient baissé de 70 %.",
+      "explanation": "On dirait un canular, mais Brunete a vraiment emballé des crottes comme des « objets trouvés » pour faire honte aux maîtres."
+    },
+    "r2": {
+      "headline": "Malaga identifie les crottes de chien par ADN pour verbaliser les maîtres",
+      "summary": "À Malaga, les chiens doivent être enregistrés avec leur profil ADN, pour que les échantillons ramassés dans la rue mènent jusqu’au maître. Des techniciens prélèvent les crottes sur les trottoirs et comparent les résultats du laboratoire avec le fichier municipal. La campagne de propreté prévoit jusqu’à 500 € d’amende.",
+      "explanation": "On se croirait dans « Les Experts : Trottoir », mais Malaga a vraiment créé un fichier ADN canin pour remonter la piste."
+    },
+    "r3": {
+      "headline": "1 200 moutons bloquent le centre de Madrid au nom d’un droit ancestral",
+      "summary": "Pendant la fête de la Transhumance, des bergers font passer plus de mille moutons mérinos et quelques chèvres par la Puerta del Sol et la Plaza Mayor. La fête défend les chemins de transhumance du Moyen Âge, qui traversent toujours légalement la capitale. Les organisateurs paient même leur passage à la mairie : cinquante maravédis, des pièces médiévales, selon un accord de 1418.",
+      "explanation": "À l’info trafic, on croirait à une blague, mais chaque année en octobre, les voitures de Madrid s’arrêtent bel et bien devant les moutons."
+    },
+    "r4": {
+      "headline": "22 000 personnes se lancent 150 tonnes de tomates à Buñol",
+      "summary": "Pour la Tomatina, plus de vingt mille participants munis d’un billet s’entassent dans une ville de neuf mille habitants. La bataille dure une heure. Sept camions déversent dans les rues des tomates allongées, cultivées exprès et immangeables. Les pompiers passent ensuite tout au jet, et l’acidité des tomates laisse certaines façades plus propres qu’avant.",
+      "explanation": "Une heure, 150 tonnes de tomates : on dirait une salade d’IA, mais Buñol remet ça chaque année en août."
+    },
+    "r5": {
+      "headline": "Des hommes déguisés en diables sautent par-dessus des bébés pour laver leurs péchés",
+      "summary": "À Castrillo de Murcia, les Colachos en costume poursuivent les spectateurs avec des fouets, puis sautent par-dessus des matelas où sont couchés les bébés de l’année. Le saut est censé effacer le péché originel et protéger les petits des maladies. Les bébés reçoivent une pluie de pétales de rose et retrouvent leurs parents. Aucun blessé n’a été signalé.",
+      "explanation": "Des diables qui font du saut de haies au-dessus de nouveau-nés, ça sent l’invention. Ce village de la province de Burgos le fait depuis les années 1620."
+    },
+    "r6": {
+      "headline": "À Barcelone, des habitants arrosent les touristes au pistolet à eau",
+      "summary": "Environ 2 800 personnes ont défilé sur les Ramblas contre le surtourisme, aux cris de « Tourists go home ». Certaines ont aspergé des clients en terrasse et barré l’entrée d’hôtels avec du ruban. Les organisateurs réclamaient une limite au nombre de visiteurs en raison du coût du logement. Le maire a promis la fin progressive des licences de location touristique.",
+      "explanation": "Des touristes attaqués au pistolet à eau, on dirait un sketch, mais les manifestants de Barcelone l’ont vraiment fait en 2024."
+    },
+    "r7": {
+      "headline": "Marbella dément vouloir infliger 750 € d’amende pour un pipi dans la mer",
+      "summary": "Le conseil municipal de Marbella a voté un règlement des plages qui prévoyait jusqu’à 750 € d’amende pour les « évacuations physiologiques » dans la mer ou sur la plage, et 1 500 € en cas de récidive. Tout le pays s’est moqué : « Et qui va s’en apercevoir ? Les méduses ? » La mairie a fini par écrire au Guardian pour préciser que la règle ne vaut pas au large, seulement au bord de l’eau.",
+      "explanation": "On dirait une satire, mais la mairie a vraiment dû démentir. Et selon le même article, l’amende de 750 € existe bel et bien à Vigo."
+    },
+    "r8": {
+      "headline": "Absent du travail pendant six ans, il est trahi par sa médaille d’ancienneté",
+      "summary": "Joaquín García, chef d’équipe dans une compagnie des eaux à Cadix, ne venait plus travailler mais touchait toujours environ 37 000 € par an. Les responsables du bureau d’en face le croyaient affecté ailleurs. On ne s’en est aperçu qu’au moment de lui remettre une plaque pour vingt ans de service. Un tribunal l’a condamné à rembourser près de 27 000 €.",
+      "explanation": "Six ans d’absence sans que personne ne le remarque, ça paraît impossible. Un tribunal de Cadix l’a pourtant confirmé en 2016."
+    },
+    "r9": {
+      "headline": "En Catalogne, les enfants tapent sur une bûche jusqu’à ce qu’elle fasse caca des cadeaux",
+      "summary": "Les familles installent une bûche creuse et souriante, le Caga Tió, la nourrissent de restes dès le début de décembre et la glissent sous une couverture le soir de Noël. Les enfants chantent et la frappent à coups de bâton pendant que les adultes glissent discrètement des cadeaux dessous. La bûche finit par expulser du touron, des jouets et des friandises.",
+      "explanation": "Rien à voir avec la bûche au chocolat. Celle des Catalans prend des coups de bâton et fait caca des cadeaux, tous les ans."
+    },
+    "r10": {
+      "headline": "Dans les crèches espagnoles se cache un paysan qui fait caca pour porter bonheur",
+      "summary": "Le Caganer est une figurine de paysan surpris en plein effort, cachée derrière l’étable dans les crèches catalanes. Selon la tradition, son dépôt fertilise la terre et apporte la prospérité pour la nouvelle année. Les versions modernes représentent des célébrités et des footballeurs, et les enfants adorent le chercher pendant les fêtes.",
+      "explanation": "Un paysan accroupi à deux pas du petit Jésus, ça paraît irrespectueux, mais les Catalans le cachent avec fierté chaque année."
+    },
+    "r11": {
+      "headline": "Une ville enterre une tomate en grande pompe pour sauver sa fête",
+      "summary": "Dans les années 1950, les autorités ont interdit la Tomatina, faute de signification religieuse. En 1957, les habitants ont protesté avec un vrai cortège funèbre : un cercueil, une seule tomate géante à l’intérieur et une fanfare qui jouait des marches funèbres. Le coup d’éclat a marché, et la bataille de tomates a de nouveau été autorisée.",
+      "explanation": "Des obsèques pour une tomate, on dirait une comédie, mais Buñol les a vraiment célébrées. La défunte s’en est très bien remise."
+    },
+    "r12": {
+      "headline": "Une ville espagnole rejoue un coup d’État à la farine, aux œufs et aux pétards",
+      "summary": "À Ibi, dans la province d’Alicante, des rebelles en faux uniformes prennent la mairie pendant la fête des Enfarinats, un putsch pour rire. Ils infligent des amendes absurdes, à payer sur-le-champ, puis affrontent l’opposition avec cent sacs de farine, des milliers d’œufs et des pétards. L’argent récolté va à des associations caritatives locales.",
+      "explanation": "Un putsch où tout le monde finit roulé dans la farine, on dirait une mise en scène. C’en est une, et Ibi la rejoue chaque année en décembre."
+    },
+    "r13": {
+      "headline": "Valence brûle chaque année en mars des sculptures géantes qui valent des millions",
+      "summary": "Pendant les Fallas, Valence se remplit de ninots, des sculptures satiriques en bois et en papier mâché, parfois hautes de plusieurs étages. Après des jours de défilés, de feux d’artifice et d’offrandes de fleurs, toutes partent en fumée le 19 mars, sauf une, qui est graciée. Ce rituel classé par l’Unesco symbolise le renouveau, et les pompiers arrosent les balcons voisins pendant l’incendie.",
+      "explanation": "Brûler des millions d’euros d’art au bout de quatre jours, ça ressemble à du gaspillage. Valence y travaille pourtant toute l’année."
+    },
+    "r14": {
+      "headline": "Des Espagnols montent des tours humaines de dix étages, avec un enfant au sommet",
+      "summary": "En Catalogne et dans la Communauté valencienne, les castellers empilent des centaines de personnes en châteaux humains. Les plus jeunes et les plus légers grimpent jusqu’en haut et lèvent la main. Les équipes travaillent toute l’année l’équilibre, la force et la technique. Cette tradition reconnue par l’Unesco attire les foules, et le casque est obligatoire pour les plus petits, les enxanetas.",
+      "explanation": "Dix étages de gens et un enfant en guise d’antenne, on dirait des effets spéciaux. En Catalogne, on en monte toutes les semaines."
+    },
+    "r15": {
+      "headline": "Des milliers de personnes courent devant des taureaux dans le vieux Pampelune",
+      "summary": "En juillet, chaque matin de la San Fermín, six taureaux de combat et quelques bœufs foncent sur 849 mètres jusqu’aux arènes, derrière des coureurs vêtus de blanc et de rouge. La course dure environ trois minutes et attire des amateurs de sensations fortes du monde entier. Les secours soignent coups de corne, chutes et bousculades dans le virage étroit de la rue Estafeta.",
+      "explanation": "Courir devant une demi-tonne de taureau dans des ruelles, ça paraît suicidaire. Pampelune affiche pourtant complet tous les ans."
+    },
+    "r16": {
+      "headline": "La Sagrada Família est restée 137 ans sans permis de construire",
+      "summary": "Le chantier de la basilique de Gaudí a commencé en 1882. Elle accueillait des millions de visiteurs par an alors qu’il lui manquait, en théorie, un permis de construire municipal. La ville a régularisé la situation en 2019, et l’Église s’est engagée à payer 36 millions d’euros sur dix ans. L’argent finance les transports, le nettoyage des rues et l’accessibilité autour du chef-d’œuvre inachevé.",
+      "explanation": "Une basilique mondialement connue sans permis de construire, ça paraît absurde, mais Barcelone l’a reconnu en 2019."
+    },
+    "r17": {
+      "headline": "Ce restaurant de Madrid sert du cochon de lait rôti depuis 1725",
+      "summary": "Sobrino de Botín, près de la Plaza Mayor, détient le record du plus vieux restaurant du monde resté ouvert sans interruption. Le feu de son four à bois ne se serait jamais éteint en trois siècles. Hemingway y buvait et y a situé des scènes du « Soleil se lève aussi ». On fait toujours la queue pour son cochon de lait et son agneau.",
+      "explanation": "Un restaurant plus vieux que Mozart, on dirait une légende. Chez Botín, le feu d’origine brûle encore."
+    },
+    "r18": {
+      "headline": "Séville ramasse 5 millions de kilos d’oranges trop amères pour être mangées",
+      "summary": "Les cinquante mille orangers amers de Séville parfument les rues au printemps, mais leurs fruits sont immangeables. Chaque hiver, des équipes en ramassent des milliers de tonnes pour éviter les glissades sur les trottoirs. Une bonne partie finit en marmelade britannique, en compost ou en liqueur. Des projets pilotes tirent du méthane des écorces pour fournir de l’électricité à la compagnie des eaux.",
+      "explanation": "Cinq millions de kilos d’oranges dont personne ne veut, l’histoire pourrait finir dans l’amertume. Séville en fait de la marmelade et du courant."
+    },
+    "r19": {
+      "headline": "Séville propose de faire payer l’entrée de sa place la plus célèbre",
+      "summary": "Selon le maire, José Luis Sanz, la Plaza de España, ses alcôves carrelées et son canal attirent chaque jour des millions de personnes, au détriment des céramiques et du budget de sécurité. Il a proposé un billet pour les touristes et la gratuité pour les habitants. L’idée fait suite aux débats sur le surtourisme, comme à Venise, et à des plaintes contre les vendeurs ambulants, les marchands de portraits et les calèches.",
+      "explanation": "Un ticket pour entrer sur une place en plein air, ça paraît gonflé, mais Séville l’a vraiment proposé pour limiter la foule."
+    },
+    "r20": {
+      "headline": "À Majorque, sauter du balcon de l’hôtel coûte des milliers d’euros",
+      "summary": "Les Baléares ont interdit le « balconing », qui consiste à sauter d’un balcon à l’autre ou dans la piscine, après des chutes mortelles liées au tourisme de fête. Les auteurs, et les hôtels qui laissent faire, risquent jusqu’à plusieurs dizaines de milliers d’euros. Les formules tout compris limitent aussi les boissons à Magaluf, à Playa de Palma et à San Antonio.",
+      "explanation": "Une amende spéciale saut du balcon, on dirait une mauvaise blague. La raison est sérieuse : Majorque voulait mettre fin aux accidents mortels."
+    },
+    "r21": {
+      "headline": "Ce village jetait une chèvre du haut du clocher, elle est maintenant en peluche",
+      "summary": "À Manganeses de la Polvorosa, on fêtait le mois de janvier en lâchant une chèvre vivante du haut du clocher dans une toile tendue en bas. La pression des défenseurs des animaux y a mis fin en 2002. Le village promène et lance désormais une chèvre en peluche. La fête, la musique et le public sont restés, et aucun animal ne risque plus rien.",
+      "explanation": "Jeter une chèvre vivante d’un clocher, on se croirait au Moyen Âge. La coutume en venait tout droit, jusqu’à ce que l’Espagne l’interdise."
+    },
+    "r22": {
+      "headline": "La poussière du Sahara a teint le ciel espagnol en orange fluo du jour au lendemain",
+      "summary": "En mars 2022, une énorme calima a apporté du sable du Sahara sur la péninsule et coloré Madrid, l’Andalousie et le sud-est d’un orange inquiétant. Les alertes à la qualité de l’air conseillaient aux asthmatiques de rester chez eux, tandis qu’une boue rouge couvrait voitures, balcons et pistes de ski. Sur les images satellite, le panache s’étirait de l’Afrique jusqu’à la France.",
+      "explanation": "De la neige orange, on dirait un filtre photo, mais la poussière du Sahara colore vraiment le ciel espagnol."
+    },
+    "r23": {
+      "headline": "Des sangliers se promènent dans la banlieue de Barcelone et pillent les poubelles",
+      "summary": "La sécheresse et les collines toutes proches poussent des sangliers affamés vers Sarrià, Vallvidrera et même les promenades du bord de mer, une fois la nuit tombée. Les habitants les filment en train de trotter sur les ronds-points, de renverser les poubelles et d’effrayer les gens qui sortent leur chien. La ville mise sur des couloirs grillagés, la stérilisation et des captures nocturnes, et demande de ne jamais les nourrir.",
+      "explanation": "Des sangliers qui rackettent les joggeurs, on dirait un album d’Astérix, mais ceux de Collserola sortent toutes les nuits en banlieue de Barcelone."
+    },
+    "r24": {
+      "headline": "Madrid ordonne l’abattage de milliers de perruches vertes trop bruyantes",
+      "summary": "Les conures veuves, des perruches venues d’Argentine, ont colonisé le Retiro et la Casa de Campo. Leurs énormes nids collectifs faisaient tomber des branches et chassaient les moineaux. La ville en a compté environ douze mille et a approuvé le retrait des nids et des stérilisations, pour plusieurs millions. Elle invoquait le bruit, les fientes, les dégâts aux cultures et les risques pour les espèces locales.",
+      "explanation": "Déclarer la guerre à des perruches, ça paraît mesquin, mais Madrid a vraiment éliminé des milliers de ces envahisseuses bavardes."
+    },
+    "r25": {
+      "headline": "La loterie de Noël espagnole distribue des milliards en une seule matinée",
+      "summary": "El Gordo de Navidad répartit des milliers de lots pour un total d’environ 2,6 milliards d’euros. Le gros lot rapporte quatre millions par billet entier. Le 22 décembre, des écoliers chantent en direct chaque numéro gagnant, pendant des heures. Des amis, des collègues et des villages entiers se partagent par tradition des dixièmes de billet, les décimos.",
+      "explanation": "Des milliards distribués avant le déjeuner, et en chantant, ça paraît faux. El Gordo le fait tous les ans."
+    },
+    "r26": {
+      "headline": "Un village qui se meurt offre 3 000 € aux familles pour chaque bébé",
+      "summary": "Ponga, dans les Asturies, compte à peine quelques centaines d’habitants dispersés dans des hameaux de montagne. La commune propose 3 000 € par nouveau-né, puis une autre somme au bout de trois ans si la famille reste. Elle espère que de jeunes télétravailleurs rempliront à nouveau les écoles vides. Il faut s’inscrire à la mairie et vivre sur place toute l’année.",
+      "explanation": "Payer les couples pour faire des bébés, ça paraît désespéré, mais le petit village de Ponga verse vraiment une prime par enfant."
+    },
+    "r27": {
+      "headline": "En Espagne, des distributeurs automatiques vendent des jambons entiers",
+      "summary": "Des artisans et des commerces ruraux ont installé des distributeurs réfrigérés qui vendent jour et nuit du jamón sous vide, du fromage et du chorizo. Les producteurs ont ainsi gardé leurs clients pendant les confinements et là où les magasins ferment faute d’habitants. On choisit la taille, on paie par carte et on repart avec un jambon entier, prêt à couper.",
+      "explanation": "On dirait une idée de trois heures du matin, mais l’Espagne a bien des distributeurs de jambon pour les urgences."
+    },
+    "r28": {
+      "headline": "Une plage espagnole interdit de réserver sa place avec une serviette à l’aube",
+      "summary": "San Pedro del Pinatar a interdit de réserver un bout de sable avec une serviette, une chaise ou un parasol laissés sans surveillance avant l’arrivée des baigneurs. La police peut enlever les affaires et verbaliser, car elles bloquent l’accès du public et le nettoyage. Le même règlement interdit le nudisme hors des zones prévues, les jeux de ballon dans la foule et les barbecues au bord de l’eau.",
+      "explanation": "C’est un coup dur pour les lève-tôt de la serviette, mais cette ville leur met vraiment des amendes."
+    },
+    "r29": {
+      "headline": "Magaluf interdit les happy hours et l’alcool dans la rue pour calmer la fête",
+      "summary": "Aux Baléares, les règles contre le tourisme d’excès interdisent les happy hours, les offres « deux pour un », les tournées des bars et la vente d’alcool la nuit dans les magasins à Magaluf, à Playa de Palma et dans une partie d’Ibiza. Boire dans la rue ou insulter les habitants peut coûter des milliers d’euros. Les hôtels doivent aussi retirer leurs distributeurs d’alcool en libre-service.",
+      "explanation": "La fin des happy hours à Magaluf, on dirait un poisson d’avril, mais la station a vraiment fermé le robinet."
+    },
+    "r30": {
+      "headline": "Un village espagnol vote pour ne plus s’appeler « Tue-Juifs »",
+      "summary": "Le nom de Castrillo Matajudíos, près de Burgos, remontait au XVIIe siècle et venait sans doute d’une insulte de l’époque des pogroms. Les habitants ont choisi Castrillo Mota de Judíos, à peu près « la butte des Juifs », en mémoire de la communauté juive du Moyen Âge. Après un référendum et l’accord de la région, la commune a invoqué la dignité et la vérité historique.",
+      "explanation": "Un village qui porte littéralement ce nom, ça paraît impensable. L’Espagne l’a rebaptisé en 2015."
+    },
+    "f1": {
+      "headline": "Benidorm crée une police de la sieste contre les touristes bruyants",
+      "summary": "Cet été, Benidorm déploie 20 agents de la sieste en uniforme, qui surveillent chaque jour les plages, les balcons et les piscines de 15 h à 17 h. Un touriste surpris à crier ou à mettre de la musique reçoit sur-le-champ une amende de 50 € pour interruption de sieste. Les récidivistes sont conduits dans une pièce sombre et calme, volets fermés.",
+      "explanation": "L’indice : Benidorm a des règles contre le bruit, mais aucun marchand de sable assermenté."
+    },
+    "f2": {
+      "headline": "Mercadona vend des pass sieste le dimanche pour éviter la queue du lundi",
+      "summary": "Mercadona teste cet automne, dans des magasins de Valence et de Madrid, un pass sieste du dimanche à 5 €. Son détenteur peut dormir dans un coin calme, derrière un cordon, pendant que le personnel prépare ses courses de la semaine, à retirer le lundi. La chaîne précise que la sieste reste strictement interdite au rayon jambon et devant les surgelés.",
+      "explanation": "L’indice : Mercadona est fermé le dimanche dans toute l’Espagne, et la sieste n’y a jamais été en rayon."
+    },
+    "f3": {
+      "headline": "Valence impose un permis paella après un scandale de riz pour touristes",
+      "summary": "Pour cuisiner une paella pour plus de dix personnes, il faut désormais à Valence un permis à 30 €. L’épreuve pratique dure dix minutes et porte sur le riz, le lapin, les haricots garrofó et la bonne taille de poêle. Le moindre morceau de chorizo entraîne l’élimination immédiate et un sermon de quinze minutes.",
+      "explanation": "L’indice : l’Espagne ne plaisante pas avec la paella, mais le permis de cuire n’existe dans aucune ville."
+    },
+    "f4": {
+      "headline": "Barcelone instaure une taxe selfie de 2 € au parc Güell",
+      "summary": "À partir de juillet, chaque photo posée coûte 2 € à trois points de vue du parc Güell. Un nouveau compteur à selfies repère les trépieds et les bras tendus, puis ajoute la somme au billet d’entrée. Selon la mairie, l’argent servira à réparer les bancs en mosaïque tordus par des influenceurs ambitieux.",
+      "explanation": "L’indice : les taxes de séjour existent, mais aucune ville ne facture à la pose."
+    },
+    "f5": {
+      "headline": "Madrid met aux enchères 500 rendez-vous NIE tous les vendredis",
+      "summary": "Chaque vendredi matin, le bureau des étrangers de Madrid vend 500 rendez-vous NIE très convoités aux plus offrants, directement dans la salle d’attente. Les enchères partent de 10 €, et les meilleurs créneaux du matin devraient atteindre 80 € ou plus. Les recettes serviront à acheter des chaises et des machines à café plus puissantes.",
+      "explanation": "L’indice : décrocher un rendez-vous NIE est une épreuve, mais personne n’y a jamais crié « adjugé, vendu »."
+    },
+    "f6": {
+      "headline": "Colocations : la nouvelle loi limite les locataires à deux sangrias par semaine",
+      "summary": "Un projet de réforme des locations limite les locataires en colocation à deux sangrias par semaine sur le balcon ou la terrasse. Une nouvelle clause de bon voisinage (convivencia) permettrait aux propriétaires d’inspecter le bac de recyclage à la recherche de bouteilles en trop. Les associations de locataires jugent la règle inapplicable, mais la trouvent étrangement précise et très espagnole.",
+      "explanation": "L’indice : les propriétaires demandent parfois de drôles de papiers, mais aucune région ne rationne la sangria."
+    },
+    "f7": {
+      "headline": "Séville rationne la climatisation à 6 heures par jour en août",
+      "summary": "Un nouveau décret municipal sur l’énergie limite les foyers de Séville à six heures de climatisation par jour en août. Une fois le quota atteint, le compteur intelligent coupe le froid. Les logements équipés de rideaux occultants gagnent une heure de bonus. Les retraités, les nouveau-nés et les danseurs de flamenco qui répètent chez eux sont dispensés.",
+      "explanation": "L’indice : pendant les canicules, on distribue des conseils, mais l’Espagne n’a jamais servi la clim au compte-gouttes."
+    },
+    "f8": {
+      "headline": "Alicante offre des churros après 4 heures d’attente pour la carte TIE",
+      "summary": "Au bureau des étrangers d’Alicante, toute personne qui attend plus de quatre heures reçoit gratuitement des churros et un chocolat épais. Le contrat prévoit 200 portions par jour, fournies par le kiosque Expats Corner installé devant la porte. Le personnel assure que le taux de sucre joue nettement sur la patience et sur la réussite des empreintes digitales.",
+      "explanation": "L’indice : la carte TIE demande bien vos empreintes, mais personne ne vous graisse les doigts avant."
+    },
+    "f9": {
+      "headline": "Saint-Sébastien : 100 € d’amende pour une tortilla froide à la plage",
+      "summary": "Cet été, déballer une tortilla froide à moins de deux mètres de l’eau coûte 100 € à Saint-Sébastien. Selon des conseillers municipaux, l’odeur rend les mouettes agressives et gâche la bronzette de tout le voisinage. Les bocadillos chauds, les pintxos et le gaspacho bien frais restent parfaitement légaux sur le sable.",
+      "explanation": "L’indice : fumer est interdit sur certaines plages, mais aucune ville ne fait tout un plat d’une tortilla froide."
+    },
+    "f10": {
+      "headline": "Renfe lance pour les expatriés un abonnement coupe-file à 19,99 € par mois",
+      "summary": "Renfe vend un pass coupe-file à 19,99 € par mois aux expatriés perdus entre les gares, les bureaux de poste et les bureaux des étrangers de six villes pilotes. Il suffit de scanner un QR code doré pour glisser le long de la file, sous le regard incrédule de tous les autres.",
+      "explanation": "L’indice : Renfe vend des abonnements, mais aucun ne permet de griller tout le monde en toute légalité."
+    },
+    "f11": {
+      "headline": "Cet été, la poste espagnole livre les colis à dos d’âne dans les villages blancs",
+      "summary": "Correos teste la livraison à dos d’âne dans 12 villages blancs d’Andalousie, aux ruelles pavées trop raides pour les camionnettes. Chaque animal porte jusqu’à 15 colis et un chapeau de paille au logo de la poste, pour qu’on le voie bien. Les délais vont doubler, mais les occasions de photo vont tripler, se félicitent les responsables.",
+      "explanation": "L’indice : Correos prend parfois son temps, mais aucun âne n’y a jamais eu sa tournée."
+    },
+    "f12": {
+      "headline": "L’Espagne fixe le tremblement officiel du flan dans le menú del día",
+      "summary": "L’agence alimentaire espagnole a défini le tremblement réglementaire du flan : exactement trois oscillations par coup de cuillère, pour tous les desserts du menú del día. Des inspecteurs munis d’une cuillère certifiée et d’un chronomètre feront des contrôles surprises dans tout le pays. Un flan qui ne bouge pas sera publiquement rétrogradé en natillas, sans appel possible.",
+      "explanation": "L’indice : le menú del día est sacré, mais aucune loi n’en a jamais fait tout un flan."
+    },
+    "f13": {
+      "headline": "Pampelune teste des taureaux-trottinettes silencieux pour les coureurs sensibles",
+      "summary": "Pampelune essaie des taureaux montés sur trottinette électrique, qui poursuivent les coureurs dans la vieille ville à 15 km/h. Ces e-taureaux clignotent en rouge et diffusent des mugissements enregistrés, à faible volume par égard pour les voisins. Les traditionalistes crient au scandale, les débutants nerveux y voient un geste d’humanité.",
+      "explanation": "L’indice : les lâchers de taureaux suivent des règles strictes, mais aucune ville n’a encore monté des cornes sur un guidon."
+    },
+    "f14": {
+      "headline": "Malaga facture les serviettes de plage au centimètre, via une appli",
+      "summary": "À partir de juin, sur les plages du centre de Malaga, on paie selon la taille de sa serviette avec la nouvelle ArenaApp. Une serviette standard coûte 3 € par jour, un drap familial XXL 7 €, avec un supplément ombre en option. Les sauveteurs mesurent au laser officiel les nappes de pique-nique d’une taille suspecte.",
+      "explanation": "L’indice : on a bien débattu de places réservées à la plage, mais aucune appli ne fait payer la serviette au centimètre."
+    },
+    "f15": {
+      "headline": "Certificat numérique : il faut désormais le tampon câlin de votre fonctionnaire",
+      "summary": "En Espagne, l’activation du certificat numérique passe par une dernière étape : le tampon câlin du fonctionnaire chargé de votre dossier. Il faut venir en personne pour une brève poignée de main, une étreinte officielle et une attestation de chaleur humaine dûment tamponnée. Selon le ministère, le contact humain réduit de façon mesurable la fraude et les larmes en salle d’attente.",
+      "explanation": "L’indice : la bureaucratie espagnole adore les tampons, mais elle ne serre dans ses bras que les dossiers."
+    },
+    "f16": {
+      "headline": "Après des vols, l’huile d’olive se déverrouille à l’empreinte digitale",
+      "summary": "Après une vague de vols en Andalousie, les supermarchés espagnols équipent leurs bouteilles d’huile d’olive vierge extra de bouchons à empreinte digitale. À la caisse, on déverrouille une seule bouteille avec l’index, sous le regard solennel du personnel. Pas plus d’un litre par foyer et par semaine, sans exception.",
+      "explanation": "L’indice : le prix de l’huile d’olive a flambé, mais aucune bouteille n’obéit au doigt et à l’œil."
+    },
+    "f17": {
+      "headline": "Les bars de plage doivent passer 8 heures de flamenco par jour",
+      "summary": "Un nouveau décret culturel de la région oblige les bars de plage de la Costa del Sol à passer du flamenco au moins huit heures par jour. Les inspecteurs notent les heures de guitare à côté de l’hygiène, du prix des cocktails et de l’enthousiasme des palmas. Le reggaeton reste permis, mais seulement après minuit et à un volume respectueux.",
+      "explanation": "L’indice : les chiringuitos ont des règles à suivre, mais aucune loi ne leur impose le flamenco en boucle."
+    },
+    "f18": {
+      "headline": "L’Espagne se coupe en deux fuseaux horaires : avec ou sans sieste",
+      "summary": "L’Espagne se divise en deux fuseaux, sieste et sans sieste, et le sud ensoleillé retarde d’une heure sur le nord. Dans les régions à sieste, les magasins ferment de 14 h à 17 h, tandis que les bureaux du nord traversent héroïquement l’après-midi. Les horaires de train indiquent l’heure de la sieste et l’heure normale, pour éviter la confusion générale.",
+      "explanation": "L’indice : l’Espagne débat de son fuseau horaire depuis des années, mais celui de la sieste est une histoire à dormir debout."
+    },
+    "f19": {
+      "headline": "Un village offre 200 € de tapas à ses nouveaux habitants",
+      "summary": "Un minuscule village de la province de Teruel offre 200 € en bons de tapas à toute personne qui s’inscrit cette année au registre des habitants (padrón). Les nouveaux venus reçoivent une carte à tamponner, valable dans quatre bars pour des bravas, des croquetas, des migas et du vermouth. Le maire annonce fièrement que douze personnes et un chien d’une loyauté extrême se sont déjà inscrits.",
+      "explanation": "L’indice : l’inscription au padrón est importante, mais aucun village ne la règle en patatas bravas."
+    },
+    "f20": {
+      "headline": "Aéroport de Malaga : du flamenco pour les passagers coincés au contrôle",
+      "summary": "Cet été, dès que l’attente dépasse 40 minutes, l’aéroport de Malaga organise un spectacle de flamenco en pleine file de sécurité. On danse entre les bacs et le scanner corporel pour apaiser les nerfs et les enfants agités. Les passagers qui frappent dans leurs mains en rythme embarquent deux bonnes minutes plus tôt.",
+      "explanation": "L’indice : il y a des grèves dans les aéroports, mais au contrôle, seuls les passagers tapent du pied."
+    },
+    "f21": {
+      "headline": "Une loi interdit les seaux de sangria de plus d’un litre sur les bateaux de fête",
+      "summary": "Au large de Majorque et d’Ibiza, une nouvelle loi côtière interdit sur les bateaux de fête les seaux de sangria de plus d’un litre. Il faut servir dans des pichets gradués, avec une proportion de fruits validée chaque matin par l’inspection sanitaire. Les contrevenants risquent une lourde amende et la saisie immédiate de tous les flamants roses gonflables à bord.",
+      "explanation": "L’indice : l’alcool est encadré dans les zones de fête, mais aucun laboratoire n’homologue les seaux."
+    },
+    "f22": {
+      "headline": "L’université de Salamanque ouvre une licence de découpe de jambon",
+      "summary": "L’université de Salamanque lance un cursus de trois ans en découpe de jamón : anatomie du jambon, physique du couteau et dressage artistique. Les diplômés reçoivent le titre de docteur ès jambon et une pierre à aiguiser gravée à leur nom. Il n’y a que 40 places, et plus de 3 000 candidats affamés ont déjà déposé un dossier.",
+      "explanation": "L’indice : le jambon est une affaire sérieuse, mais aucune université ne délivre de doctorat en tranches fines."
+    },
+    "f23": {
+      "headline": "Madrid taxe les terrasses selon les décibels des commérages",
+      "summary": "À Madrid, la taxe des terrasses dépend du volume des commérages enregistrés les vendredis soir de grande affluence. Une clientèle discrète au vermouth coûte 50 € par an au patron, une terrasse nocturne qui rugit, 400 €. Les micros se fixent sur les parasols, habilement déguisés en olives vertes géantes.",
+      "explanation": "L’indice : les terrasses sont réglementées, mais les potins restent exonérés d’impôt."
+    },
+    "f24": {
+      "headline": "Les employeurs doivent fournir des hamacs pour la sieste du personnel",
+      "summary": "Un nouvel accord national oblige les entreprises de plus de 50 salariés à fournir des hamacs pour une sieste de vingt minutes l’après-midi. Les salles de repos doivent être sombres, silencieuses et sentir légèrement la lavande à toute heure. Les syndicats saluent leur plus grande victoire depuis l’invention de la pause déjeuner.",
+      "explanation": "L’indice : la sieste fait partie de la culture, mais les patrons n’ont jamais été obligés de fournir le hamac."
+    },
+    "f25": {
+      "headline": "Pour organiser une fête, il faut une assurance karaoké jusqu’à 10 000 €",
+      "summary": "Les mairies exigent des organisateurs de fêtes une assurance karaoké qui couvre jusqu’à 10 000 € par événement. Elle prend en charge les tympans percés, les micros cassés et les blessures de Macarena après minuit. Rien qu’à Benalmádena, on prévoit déjà trois sinistres par été, le plus souvent causés par des tontons.",
+      "explanation": "L’indice : une fête a bien besoin d’une autorisation, mais aucune assurance ne couvre un tonton au micro."
+    },
+    "f26": {
+      "headline": "Sécheresse : des voisins nommés shérifs traquent les piscines gonflables",
+      "summary": "Près de Murcie, une ville frappée par la sécheresse charge les voisins de signaler toute piscine gonflable remplie en cachette la nuit. Des shérifs bénévoles patrouillent avec un sifflet et un règlement du tuyau d’arrosage plastifié. En récompense, ils reçoivent une douche publique gratuite et une casquette officielle de héros de la sécheresse, avec insigne.",
+      "explanation": "L’indice : quand l’eau manque, on interdit d’arroser, mais aucun shérif de pataugeoire n’a jamais prêté serment."
+    },
+    "f27": {
+      "headline": "Nationalité espagnole : l’examen ajoute un couplet de « Guantanamera »",
+      "summary": "L’examen de nationalité espagnole ajoute un couplet de « Guantanamera » en karaoké à la partie langue et culture. Il faut le chanter en entier, avec émotion, puis nommer correctement trois tapas régionales. Le jury peut accorder des points en plus pour les castagnettes, un regard ému ou une danse courageuse.",
+      "explanation": "L’indice : pour la nationalité, il faut prouver que vous parlez espagnol, pas que vous chantez juste."
+    },
+    "f28": {
+      "headline": "Une compagnie low cost facture 8 € les grands chapeaux de soleil à bord",
+      "summary": "Cet été, une compagnie low cost qui dessert Alicante fait payer 8 € les grands chapeaux de soleil portés à bord. Selon l’équipage, les bords trop larges bloquent le couloir et sèment le chaos chaque fois que le signal des ceintures retentit. Les casquettes pliables, les petits éventails et les lunettes de soleil agressivement minuscules restent gratuits.",
+      "explanation": "L’indice : les règles sur les bagages se durcissent sans arrêt, mais aucune compagnie ne travaille du chapeau à ce point."
+    },
+    "f29": {
+      "headline": "La cathédrale de Saint-Jacques vend une compostela coupe-file aux pèlerins pressés",
+      "summary": "La cathédrale de Saint-Jacques-de-Compostelle vend à 15 € une compostela coupe-file aux pèlerins terriblement pressés. Ils évitent la longue file des certificats et repartent avec un selfie tamponné à côté du célèbre botafumeiro. Les marcheurs traditionnels reçoivent toujours gratuitement le certificat lent, celui qui sent la sueur, ampoules comprises.",
+      "explanation": "L’indice : les pèlerins adorent les tampons, mais aucune cathédrale ne vend d’indulgences coupe-file."
+    },
+    "f30": {
+      "headline": "Oignon ou pas dans la tortilla ? Un village vote et ferme les bars",
+      "summary": "Dans La Rioja, un village organise un référendum contraignant sur l’oignon dans la tortilla, et tous les bars ferment pendant le dépouillement. On vote « con cebolla » ou « sin cebolla » sur des bulletins légèrement parfumés à l’huile d’olive. Le camp perdant prépare le petit-déjeuner de toute la place le dimanche suivant.",
+      "explanation": "L’indice : toute l’Espagne se dispute sur la tortilla, mais fermer les bars pour un référendum ? Chacun s’occupe de ses oignons."
+    }
+  },
+  "results": {
+    "certified-guiri": {
+      "title": "Guiri pur jus",
+      "text": "Vous avez cru à la police de la sieste ET aux ânes de la poste. Franchement, il faut le faire : l’Espagne est bizarre, mais pas à ce point.\n\nLa bonne nouvelle, c’est qu’on n’apprend jamais aussi vite. Un mois avec « L’Espagne au quotidien » dans votre boîte mail, et vous flairerez un faux titre avant que votre café con leche ait refroidi.",
+      "shareText": "Vraie info d’Espagne ou invention de l’IA ? J’ai fait 0-2/10 : guiri pur jus ! Qui dit mieux, ou pire ?"
+    },
+    "suspicious-tourist": {
+      "title": "Touriste sur ses gardes",
+      "text": "Vous repérez un crime contre la paella, mais l’assurance karaoké est passée comme une lettre à la poste. Vous connaissez assez l’Espagne pour commander des bravas, pas encore assez pour vous disputer sur l’alioli qui va avec.\n\nContinuez à lire « L’Espagne au quotidien », et c’est vous qui expliquerez aux nouveaux venus pourquoi une ville a renvoyé des crottes de chien à leurs propriétaires (histoire vraie, au passage).",
+      "shareText": "Vraie info d’Espagne ou invention de l’IA ? J’ai fait 3-4/10 : touriste sur ses gardes ! Vous pensez faire mieux ?"
+    },
+    "half-spanish": {
+      "title": "Moitié Espagne, moitié doute",
+      "text": "Moitié-moitié ! Vous mettez tout en doute comme un vrai funcionario, mais vous avez gobé le doctorat en jambon. Une moitié de votre cerveau tourne déjà à la logique administrative espagnole, l’autre fait encore beaucoup trop confiance aux titres.\n\nEncore un été de potins en terrasse, de files d’attente pour le NIE et d’éditions du matin, et plus personne ne vous fera avaler une intox.",
+      "shareText": "Vraie info d’Espagne ou invention de l’IA ? J’ai fait 5-6/10 : moitié Espagne, moitié doute ! Vous me battez ?"
+    },
+    "almost-spanish": {
+      "title": "Presque du pays",
+      "text": "Vous avez démasqué la police du flan et l’interdiction des seaux de sangria avec un vrai flair local. Seuls les titres les plus délirants vous ont échappé, et franchement, en Espagne, « délirant » n’élimine presque rien.\n\nDéfendez votre honneur : abonnez-vous, et les éditions de la semaine prochaine vous fourniront des munitions fraîches pour les débats en terrasse.",
+      "shareText": "Vraie info d’Espagne ou invention de l’IA ? J’ai fait 7-8/10 : presque du pays ! Je parie que vous ne ferez pas mieux."
+    },
+    "paella-detector": {
+      "title": "Détecteur de paella intact",
+      "text": "Rien ne vous échappe : ni les enchères de rendez-vous NIE, ni la taxe selfie, ni le tampon câlin. Vous voilà officiellement la personne à qui tout le monde écrit avant de croire une nouvelle d’Espagne, le service de fact-checking de la sobremesa.\n\nAbonnez-vous à la newsletter et prenez les autres de haut. Vous l’avez bien mérité.",
+      "shareText": "Vraie info d’Espagne ou invention de l’IA ? J’ai fait 9-10/10 : détecteur de paella intact ! Qui peut me battre ?"
+    }
+  }
+}

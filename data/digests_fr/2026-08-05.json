@@ -1,0 +1,116 @@
+{
+  "items": [
+    {
+      "title": "⚠️ Crise frontalière à Ceuta : 75 morts, un examen des demandes d’asile lancé pour 2 500 personnes",
+      "body": "Au moins 75 migrants sont morts et environ 2 500 restent à Ceuta, alors que la police nationale a commencé l’examen individuel des demandes d’asile, après l’entrée massive de la semaine dernière, qui a vu 72 000 personnes pénétrer sur le territoire espagnol. Les citoyens marocains dont la demande d’asile sera rejetée feront l’objet de procédures de renvoi. Les ministres de l’Intérieur de l’UE ont salué le « travail extraordinaire » de l’Espagne, qui a renvoyé 70 000 personnes. La présidente du Conseil italien, Giorgia Meloni, a profité de la crise pour relancer son programme anti-migration, notamment des plans d’expulsion vers des pays tiers. Les résultats de cet examen et les réactions politiques européennes pourraient redéfinir les règles applicables à toute personne qui demande une protection en Espagne.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-policia-nacional-comienza-triaje-valorar-asilo-migrantes-ceuta-entrada-masiva-20260804211759.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-08-04/cadaveres-migrantes-ceuta-guardia-civil-1tps_4400821/"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/marlaska-dice-que-ue-reconoce-trabajo-extraordinario-espana-ceuta-sube-72-000-los-migrantes-que-cruzaron-frontera_7022485_0.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/internacional/hay-detras-embestida-meloni-espana-crisis-ceuta_1_13428253.html"
+        }
+      ],
+      "category": "visa",
+      "important": true
+    },
+    {
+      "title": "L’Espagne atteint 22,5 millions de travailleurs après une vaste régularisation de migrants",
+      "body": "Les affiliations à la Sécurité sociale ont atteint en moyenne un record de 22 508 065 en juillet, grâce à la régularisation extraordinaire de près de 262 500 travailleurs migrants auparavant sans papiers. Le chômage a augmenté de 19 500 personnes, ce que le gouvernement attribue en partie à ce même processus de régularisation. Cette formalisation donne pour la première fois à ces travailleurs l’accès complet à la Sécurité sociale et aux droits du travail.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espana-supera-record-22-5-millones-trabajadores-gracias-regularizacion-paro-sube-19-500-personas_1_13426483.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Une nouvelle loi sur la copropriété permet de lutter contre les charges impayées",
+      "body": "Une réforme de la loi sur la copropriété (Ley de Propiedad Horizontal) permet désormais aux propriétaires de réclamer les charges communes impayées inférieures à 2 000 euros, et de retirer le droit de vote aux voisins défaillants lors des assemblées. Les règles, publiées au BOE le 24 juillet, exigent aussi l’accord des trois cinquièmes des propriétaires pour la location d’appartements touristiques. Les créances doivent d’abord être réclamées et notifiées par acte notarié ou par burofax, et une saisie des biens est possible. Ces mesures d’application concernent directement les propriétaires en Espagne.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/08/04/ley-propiedad-horizontal-cambia-normas-si-vecino-no-paga-propietarios-pueden-acudir-articulo-21-1869333.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’Ibex 35 franchit un nouveau cap et clôture au-dessus de 20 000 points",
+      "body": "L’indice de référence Ibex 35 a clôturé à un record de 20 023 points, en hausse de 0,21 %, les marchés européens et américains progressant également. Le pétrole Brent a gagné 1,6 %, à 86 euros le baril, et l’action ArcelorMittal a progressé sur des signaux de reprise dans la sidérurgie. Ce cap concerne les investissements, les retraites et l’épargne dans tout le pays.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ibex-35-bate-registros-superar-20-000-puntos_1_13428045.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le rendement des bons du Trésor à 12 mois grimpe à 2,679 %, son niveau le plus haut depuis 2024",
+      "body": "Le Trésor a vendu 6 215 millions d’euros de bons à six et douze mois. Le taux marginal à 12 mois est passé de 2,523 % à 2,679 %, tandis que le rendement du bon à six mois a progressé à 2,512 %, son niveau le plus élevé depuis janvier 2025, la demande totale atteignant 11 079 millions d’euros. La hausse des rendements peut entraîner une augmentation des taux des prêts immobiliers et des gains sur l’épargne pour les ménages espagnols.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/mercados/2026-08-04/espana-vende-letras-a-un-ano-con-un-interes-del-2-679-maximos-desde-septiembre-de-2024_4400675/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le plan Auto+ s’ouvre avec jusqu’à 4 500 euros de subvention pour les voitures électriques",
+      "body": "Le plan Auto+, doté de 400 millions d’euros, a commencé à accepter les demandes le 4 août pour les achats effectués depuis le 1er janvier 2026. Les subventions atteignent jusqu’à 4 500 euros pour les voitures particulières et 5 000 euros pour les véhicules utilitaires légers, et les concessionnaires doivent accorder une remise d’au moins 1 000 euros. Les personnes qui achètent une voiture électrique en Espagne peuvent faire leur demande en ligne.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/ecomovilidad/solicitar-ayuda-coches-electricos-plan-auto-documentos-necesarios-enviarlos_1_13414017.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Grève à l’aéroport El Prat de Barcelone : des vols annulés et des perturbations de voyage",
+      "body": "Le personnel d’assistance au sol de l’aéroport El Prat de Barcelone a entamé une grève illimitée le 4 août, entraînant au moins 16 annulations et touchant environ 20 vols. Le syndicat CGT affirme que la participation est « très forte » parmi les 1 175 salariés, qui dénoncent la dégradation de la prévention des risques et des charges de travail intenables. Groundforce assure l’assistance des compagnies Air Europa, Lufthansa, Air France, KLM, Qatar Airways et Etihad Airways.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/huelga-personal-tierra-facturacion-embarque-aeropuerto-prat-afecta-20-vuelos_1_13426799.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Espagne confirme son été le plus chaud et le plus sec jamais enregistré",
+      "body": "L’AEMET indique que juin et juillet 2026 ont enregistré une température moyenne de 24,5 °C, soit 2,9 °C au-dessus de la norme 1991-2020, avec seulement 17 litres de pluie par mètre carré, la période la plus sèche depuis le début des relevés en 1961. Cinq des périodes les plus chaudes de ce type se sont produites depuis 2015. Chaleur extrême et sécheresse affectent la santé, les coûts de l’énergie et l’approvisionnement en eau de toutes les personnes vivant en Espagne.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/aemet-confirma-que-este-verano-es-mas-calido-seco-espana-desde-1961_7022418_0.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce dont tout le monde parle en Espagne aujourd’hui",
+  "engagement": "Pensez-vous que la crise de Ceuta compliquera la régularisation des migrants en Espagne ? 👇",
+  "date": "2026-08-05"
+}

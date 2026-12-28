@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "title": "Le Congrès rejette le décret sur le logement : protections contre les expulsions et prolongations de baux supprimées",
+      "body": "Le Congrès a voté par 178 voix contre 172 le rejet du décret-loi du gouvernement sur le logement, avec l’opposition du PP, de Vox, de Junts et de l’UPN. L’abrogation supprime les protections contre les expulsions pour les locataires vulnérables, les prolongations automatiques des baux arrivant à échéance et les limites à l’achat de logements par les fonds d’investissement à moins de 70 % de leur valeur vénale estimée. Le décret n’était en vigueur que depuis 24 heures.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-congreso-rechaza-decreto-medidas-vivienda-votos-pp-vox-junts-upn-20261002153000.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/compensaciones-desahucio-alquiler-temporal-prorrogas-medidas-vivienda-decaen-no-junts_1_13555386.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Record de 22,4 millions de cotisants à la Sécurité sociale après la hausse de septembre",
+      "body": "L’Espagne a gagné 92 327 cotisants à la Sécurité sociale en septembre, un record pour un mois de septembre, pour atteindre 22 437 553 cotisants. Sur environ 90 000 nouveaux cotisants, 84 220 étaient étrangers, sous l’effet du processus de régularisation des migrants. Le chômage enregistré a augmenté de 23 587 personnes pour atteindre 2 379 505, son niveau le plus bas depuis septembre 2007.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-bate-un-nuevo-record-empleo-tras-sumar-92-300-afiliados-septiembre-mayoria-por-regularizacion-migrantes_7044005_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Sánchez envisage des élections anticipées après la défaite du décret sur le logement",
+      "body": "Pedro Sánchez passera le week-end à analyser la défaite des deux décrets-lois sur le logement et la réaction de l’opinion publique avant de décider s’il convoque des élections générales anticipées. Un scrutin anticipé gèlerait les mesures en attente sur le logement, la résidence et la fiscalité, et remanierait le calendrier législatif pour les résidents étrangers.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-decidira-fin-semana-si-adelanta-elecciones-viendo-reaccion-calle-caida-decretos-20261002170301.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sondage : 65 % soutiennent la suspension de la Ley de Nietos",
+      "body": "Un sondage Sigma Dos pour El Mundo révèle que 65,1 % approuvent la suspension conservatoire de la Ley de Nietos par le Tribunal suprême ; 45 % des électeurs du PSOE la jugent favorablement. La loi suspendue aurait permis aux descendants d’Espagnols partis entre 1936 et 1955 de demander la nationalité et le droit de vote, ce qui pouvait ajouter plus de 500 000 nouveaux électeurs.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/10/03/6abff2f8e4d4d872598b45a8.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Projet fiscal rejeté pour les résidences secondaires vides",
+      "body": "Le décret-loi royal 26/2026 aurait modifié l’imposition des résidences secondaires vides à l’impôt sur le revenu (IRPF) à partir de 2027, mais le Congrès l’a rejeté le 2 octobre : ces changements n’entreront pas en vigueur. Les propriétaires continuent de payer l’impôt sur les revenus imputés à 2 % de la valeur cadastrale (1,1 % dans certains cas), sans nouvelle surtaxe sur l’IBI.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-10-02/impuesta-pisos-vacios-segunda-residencia-1qrt_4436886/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "73 % des Espagnols soutiendraient une grève générale pour le logement",
+      "body": "Un sondage de l’Ateneo del Dato pour El Diario révèle que 73 % des Espagnols soutiendraient une grève générale sur le logement, dont plus de 60 % des électeurs du PP et de Vox. Le Sindicato de Inquilinas a appelé à la grève ; les Commissions ouvrières (CCOO) et l’UGT envisagent de la soutenir, avec des mobilisations de masse prévues ce week-end.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/mayoria-ciudadanos-incluidos-votantes-derecha-apoyarian-huelga-general-vivienda_1_13557680.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’inflation de la zone euro grimpe à 3,8 % sous l’effet de la flambée de l’énergie",
+      "body": "L’inflation annuelle de la zone euro a atteint 3,8 % en septembre, son niveau le plus haut depuis septembre 2023, selon l’estimation rapide d’Eurostat. Les prix de l’énergie ont augmenté de 18,8 % et l’inflation sous-jacente a atteint 2,5 %. L’Espagne affiche la plus forte hausse parmi les grandes économies de l’UE, à 4,6 %, ce qui accentue la pression sur les taux de la BCE et sur l’Euribor.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-02/inflacion-eurozona-precios-energia-septiembre-1tps_4436870/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les nouveaux retraités espagnols touchent en moyenne plus de 1 700 euros par mois",
+      "body": "Les nouveaux retraités d’août ont commencé à percevoir une pension de retraite moyenne de 1 711,4 euros par mois, tandis que la moyenne de l’ensemble du système atteignait 1 374,6 euros en septembre, en hausse de 4,6 % sur un an. Les salariés du régime général touchent en moyenne 1 734,7 euros, tandis que les indépendants (autónomos) touchent en moyenne 1 062,8 euros.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/02/subida-pensiones-espana-nuevos-jubilados-superaran-1700euros-media-mes-2027-2055234.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "De fortes pluies privent 400 000 élèves de cours et 20 personnes sont secourues",
+      "body": "Des pluies torrentielles sur la région méditerranéenne ont déversé plus de 200 litres par mètre carré, suspendant les cours de plus de 400 000 élèves à Valence. Environ 20 personnes ont été secourues dans leur véhicule à Tarragone et à Murcie ; dans les Terres de l’Ebre, l’eau est montée jusqu’à hauteur des rétroviseurs. Les alertes restent actives au moins jusqu’à dimanche.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/02/las-fuertes-lluvias-hasta-200-litros-dejan-una-veintena-rescatados-mas-400-000-alumnos-sin-clase-espana-2056693.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Les automobilistes doivent céder le passage aux piétons même sans passage piéton",
+      "body": "À partir du 1er octobre, les conducteurs doivent céder le passage aux piétons même là où il n’y a pas de passage piéton, sur les « calles de plataforma única », où le trottoir et la chaussée sont au même niveau. La règle fait partie du décret royal 518/2026, publié au BOE, et inclut de nouvelles règles pour les trottinettes et les motocyclistes.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/02/oficial-vigor-gobierno-cambia-normas-conductores-deben-ceder-paso-peatones-aunque-no-haya-paso-cebra-2054062.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce dont tout le monde en Espagne parle aujourd’hui",
+  "engagement": "Participeriez-vous à une grève générale contre le coût du logement ? A) Oui B) Non C) Peut-être",
+  "date": "2026-10-03"
+}

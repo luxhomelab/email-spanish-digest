@@ -1,0 +1,106 @@
+{% extends "fr/base.html" %}
+{% set alt_path = "/subscribe" %}
+{# French /subscribe: hero + form with the latest French edition, how it is
+   made, editor, FAQ. Skips the English page's testimonials, reader counts and
+   social section: this edition has no reader or follower counts to show yet. #}
+{% block title %}Newsletter sur l’Espagne en français, gratuite | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Newsletter gratuite sur l’Espagne, en français : l’essentiel en 5 minutes, un e-mail par jour. Désinscription à tout moment.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Newsletter sur l’Espagne en français, gratuite | Spanified">
+<meta property="og:description" content="Newsletter gratuite sur l’Espagne, en français : l’essentiel en 5 minutes, un e-mail par jour. Désinscription à tout moment.">
+<meta property="og:url" content="{{ site_url }}/fr/subscribe">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Newsletter sur l’Espagne en français, gratuite | Spanified">
+<meta name="twitter:description" content="Newsletter gratuite sur l’Espagne, en français : l’essentiel en 5 minutes, un e-mail par jour. Désinscription à tout moment.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+{% block extra_head %}
+{% include "partials/hreflang.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage", "@id": "{{ site_url }}/fr/subscribe#webpage", "name": "Recevez « L’Espagne au quotidien »",
+ "url": "{{ site_url }}/fr/subscribe", "inLanguage": "fr",
+ "isPartOf": {"@id": "{{ site_url }}/fr/#website"}, "about": {"@id": "{{ site_url }}/fr/#spain-daily"},
+ "publisher": {"@id": "{{ site_url }}/fr/#org"}, "isAccessibleForFree": true,
+ "reviewedBy": {"@type": "Person", "name": "Dmytro Shvechikov", "url": "{{ site_url }}{{ lang_url('/editor') }}", "jobTitle": "Fondateur et rédacteur", "sameAs": ["https://www.linkedin.com/in/dshvechikov"]}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "@id": "{{ site_url }}/fr/subscribe#faq", "inLanguage": "fr", "mainEntity": [{% for q, a in faq %}
+  {"@type": "Question", "name": {{ q|tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a|tojson }}}}{% if not loop.last %},{% endif %}{% endfor %}
+ ]}
+</script>
+{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/fr/subscribe">{% endblock %}
+{% block body_class %} class="page-subscribe"{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<section class="sub-hero">
+ <div class="sub-hero-main">
+  <h1>Recevez « L’Espagne au quotidien »</h1>
+  <p class="sub-lede">L’essentiel de l’actualité espagnole, en français et en mots simples. Un e-mail gratuit par jour, vers 8 h (heure de Madrid).</p>
+  {% set btn_label = "S’abonner gratuitement" %}
+  {% set btn_icon = true %}
+  {% set success_url = lang_url('/confirm') %}
+  {% set turnstile_appearance = "interaction-only" %}
+  {% include "partials/subscribe-form.html" %}
+  <div class="reader-proof">
+   <div class="reader-proof-text">
+    <strong>« L’Espagne au quotidien » paraît tous les jours</strong>
+    <span>{{ proof.total_issues_fr }} éditions dans les archives, la première date du {{ proof.first_issue_fr }}</span>
+   </div>
+  </div>
+  <ul class="sub-promises">
+   <li>Gratuit, aucun contenu payant</li>
+   <li>Désinscription en un clic depuis chaque e-mail</li>
+   <li>Votre adresse sert uniquement à vous envoyer « L’Espagne au quotidien » (<a href="{{ lang_url('/privacy') }}">confidentialité</a>)</li>
+  </ul>
+ </div>
+ {% if latest %}{% include "partials/latest-edition-preview.html" %}{% endif %}
+</section>
+
+<section class="sub-steps" aria-labelledby="sub-steps-title">
+ <h2 id="sub-steps-title">Comment se prépare chaque édition</h2>
+ <ol>
+  <li><strong>Nous lisons la presse espagnole</strong><span>Chaque matin, les journaux nationaux et régionaux, plus l’agence Europa Press.</span></li>
+  <li><strong>Nous gardons ce qui compte en Espagne</strong><span>D’abord les loyers, les impôts, les visas, l’emploi et la politique. L’international, seulement quand il touche l’Espagne.</span></li>
+  <li><strong>Nous traduisons et résumons</strong><span>Avec l’aide de l’IA, en français simple, avec un lien vers chaque article d’origine.</span></li>
+  <li><strong>Un rédacteur vérifie</strong><span>Un humain contrôle le choix des infos et les résumés, l’IA se charge de la traduction en français. L’édition part vers 8 h.</span></li>
+ </ol>
+ <p class="sub-outlets">Parmi nos sources : El País, Cinco Días, El Mundo, La Vanguardia, elDiario.es, El Confidencial, 20 Minutos, Heraldo, Diario Sur, Expansión et Europa Press.</p>
+</section>
+
+<section class="sub-people">
+ <div class="sub-who">
+  <h2>À qui s’adresse « L’Espagne au quotidien » ?</h2>
+  <p>Aux gens qui vivent en Espagne, qui vont s’y installer ou qui suivent le pays de loin, et qui n’ont pas envie de lire une douzaine de sites pour savoir ce qui s’y passe. Politique, économie, société, culture et vie de tous les jours, en cinq minutes, avec un lien vers chaque source.</p>
+  {% if latest %}<p class="subscribe-sample">Vous hésitez ? <a href="{{ latest.url }}">Lisez d’abord la dernière édition ({{ latest.date_display }})</a>, sans vous inscrire.</p>
+  {% else %}<p class="subscribe-sample">Vous hésitez ? <a href="{{ lang_url('/archive/') }}">Lisez d’abord quelques éditions passées</a>, sans vous inscrire.</p>{% endif %}
+ </div>
+ <div class="sub-editor">
+  <div class="sub-editor-top">
+   <img class="sub-editor-avatar" src="/static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }}" srcset="/static/img/editor/dmytro-shvechikov-48.webp?v={{ asset_version }} 48w, /static/img/editor/dmytro-shvechikov-96.webp?v={{ asset_version }} 96w, /static/img/editor/dmytro-shvechikov-160.webp?v={{ asset_version }} 160w" sizes="52px" alt="" width="52" height="52" loading="lazy" decoding="async">
+   <div>
+    <p class="sub-editor-name"><a href="{{ lang_url('/editor') }}">Dmytro Shvechikov</a></p>
+    <p class="sub-editor-role">Fondateur et rédacteur, vit en Espagne</p>
+   </div>
+  </div>
+  <p>Je vérifie chaque édition avant qu’elle parte. Si une erreur m’a quand même échappé, ou si vous avez une question, écrivez-moi à <span class="sub-nowrap"><a href="mailto:support@spanified.com">support@spanified.com</a>.</span></p>
+  <p class="sub-editor-links"><a href="{{ lang_url('/editor') }}">Qui je suis</a><a href="https://www.linkedin.com/in/dshvechikov" target="_blank" rel="noopener">LinkedIn</a></p>
+ </div>
+</section>
+
+<section class="sub-faq hm-faq" aria-labelledby="sub-faq-title">
+ <div class="hm-faq-head">
+  <h2 id="sub-faq-title">Avant de vous inscrire</h2>
+  <p>Des réponses courtes aux questions habituelles. Vous en avez une autre ? <a href="{{ lang_url('/contact') }}">Écrivez-nous</a>.</p>
+ </div>
+ <div class="hm-faq-list">
+  {% for q, a in faq %}
+  <details>
+   <summary>{{ q }}</summary>
+   <p>{{ a }}</p>
+  </details>
+  {% endfor %}
+ </div>
+</section>
+
+<script type="module" src="/static/js/subscribe-form.js?v={{ js_version }}"></script>
+{% endblock %}

@@ -1,0 +1,160 @@
+{
+  "items": [
+    {
+      "title": "L’Espagne réforme la loi sur l’immigration et durcit les renvois à Ceuta",
+      "body": "L’Espagne a approuvé un projet de loi réformant les lois sur l’asile et l’immigration, qui accélère les renvois et ramène la période d’identification de sept jours à 72 heures. Il actualise la définition du réfugié en couvrant explicitement le genre, l’identité ou l’expression de genre, et le handicap. Un commandement unique à Ceuta donnera la priorité aux renvois et aux rapatriements. Les résidents étrangers dont le dossier est en cours pourraient faire l’objet de procédures plus rapides.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-aprueba-un-anteproyecto-para-reformar-las-leyes-extranjeria-asilo-plena-crisis-migratoria-ceuta_7029186_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-aprueba-mando-unico-ceuta-coordinacion-devolucion-repatriacion-inmigrantes-20260825142039.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Fisc : les virements familiaux de plus de 10 000 euros doivent être déclarés",
+      "body": "Les virements bancaires pouvant être considérés comme des donations relèvent de l’impôt espagnol sur les successions et donations, avec un seuil de déclaration de 10 000 euros et un contrôle renforcé au-delà de 6 000 euros. Les banques doivent surveiller ces opérations au titre de la loi 10/2010 contre le blanchiment d’argent. Les donations non déclarées peuvent entraîner des amendes allant de 600 euros à 50 % de la valeur de la donation.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/25/cuanto-dinero-puedo-ingresar-familiar-impuestos-hacienda-limite-transferencias-banco-1796863.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Uber Eats repousse à la fin de l’année sa mise en conformité avec la loi Rider",
+      "body": "Uber Eats fait toujours appel à des livreurs indépendants plus de sept mois après s’être engagé à respecter la loi Rider espagnole. Les négociations avec les syndicats sont au point mort depuis juin, même si plus de 10 000 indépendants (autónomos) sont déjà passés à l’emploi salarié en flotte depuis janvier. L’entreprise a conclu un accord pour régler plus de 110 millions d’euros de dettes envers la Sécurité sociale et vise à achever la transition d’ici la fin de l’année.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/08/26/6a8dac7821efa0e3518b4596.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Espagne compte 160 000 postes non pourvus malgré un chômage élevé",
+      "body": "L’Espagne compte près de 160 000 postes vacants malgré 2,5 millions de chômeurs. Des salaires bas, une population active vieillissante, des écarts territoriaux et la crise du logement expliquent ce décalage. Certains emplois sont rémunérés 1 300 euros bruts dans des villes où les loyers dépassent 1 500 euros ; la construction, les transports et l’hôtellerie signalent des difficultés de recrutement. Les résidents étrangers peuvent trouver des offres, mais les bas salaires et le coût du logement restent un frein.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/hay-falta-mano-obra-sectores-vacantes-cubrir-espana-2-5-millones-parados_1_13454215.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les indépendants dépensent près de 3 000 euros par mois rien que pour travailler",
+      "body": "Un indépendant (autónomo) sans salarié et disposant de locaux commerciaux loués dépense en moyenne 2 980 euros par mois, soit 35 760 euros par an, pour faire fonctionner son activité, selon l’UPTA. L’estimation repose sur 286 jours d’ouverture par an. Cela montre pourquoi le travail indépendant peut être financièrement difficile en Espagne.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/26/empleo-autonomos-euros-mes-poder-trabajar-2047159.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les banques espagnoles ferment des agences et suppriment des postes, tandis que les impayés atteignent un plus bas en 17 ans",
+      "body": "Les grandes banques espagnoles ont fermé 440 agences sur un an, jusqu’en juin, ramenant leur réseau à 9 984 bureaux, tout en réalisant des bénéfices record de 20 164 millions d’euros au premier semestre. Santander a fermé 266 agences, davantage que toutes les autres banques réunies. Le taux de créances douteuses est tombé à 2,54 %, son plus bas niveau depuis août 2008, les mauvaises créances ayant reculé de 272 millions d’euros. Moins d’agences peuvent compliquer les opérations bancaires en personne dans les zones rurales.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/08/26/6a8d3030e4d4d8716b8b456d.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/morosidad-banca-espanola-nuevo-minimo_7029068_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne prend le contrôle complet du déploiement des centres de données",
+      "body": "Le gouvernement prendra un décret royal pour contrôler entièrement l’implantation des nouveaux centres de données. Les entreprises devront déposer des déclarations de conformité, et les projets sans autorisation d’accès au réseau pourront être suspendus. L’objectif est d’éviter les flambées des prix de l’électricité et les déséquilibres du réseau constatés en Irlande, aux Pays-Bas et aux États-Unis.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/08/25/6a8dc83521efa0ba2d8b458b.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les dépenses de retraite atteignent un record de 14,47 milliards d’euros en août",
+      "body": "Les dépenses mensuelles de retraite en Espagne ont atteint un record de 14 470 millions d’euros en août, en hausse de 6,2 % sur un an. La Sécurité sociale a versé 10,5 millions de pensions à plus de 9,5 millions de personnes, et la pension moyenne a progressé de 4,6 %, à 1 373,4 euros. La pension de retraite moyenne est de 1 575 euros ; les nouveaux retraités touchent en moyenne 1 707,2 euros. La hausse de ces dépenses pèse sur la viabilité du système à long terme.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gasto-pensiones-alcanza-nuevo-maximo-agosto-superar-los-14-470-millones_7029087_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un épidémiologiste met en garde contre un risque épidémique lié à la crise migratoire de Ceuta",
+      "body": "L’épidémiologiste Joan Caylà met en garde contre une crise de santé publique à Ceuta, où des milliers de migrants, dont plus de 2 000 mineurs, risquent des flambées de tuberculose et de rougeole. Il estime que 5 000 à 10 000 migrants se trouvent à Ceuta et juge prioritaires le logement, l’alimentation et les contrôles de santé, plutôt que le confinement de masse. Il appelle à une couverture vaccinale plus élevée pour atteindre l’immunité collective. Une flambée pourrait se propager au-delà de Ceuta.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/joan-cayla-epidemiologo-si-no-revisamos-diagnosticamos-los-casos-ceuta-se-pueden-generar-brotes-epidemicos_7029110_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La crise de la pomme de terre en France et la récolte espagnole touchée par la chaleur menacent les prix",
+      "body": "Une baisse de 23 % de la récolte française de pommes de terre et une production espagnole affectée par les fortes chaleurs pourraient faire monter les prix. Les importations françaises ont déjà progressé de 33 % en dix ans, passant de 708 000 tonnes en 2016 à 941 000 en 2025. La production espagnole est estimée à 1,96 million de tonnes, mais la COAG estime qu’il faudrait 20 000 hectares supplémentaires pour couvrir la demande.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/crisis-patata-francesa-cosecha-espanola-castigada-calor-amenazan-alza-precios_7029191_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un ministre marocain réitère les revendications sur Ceuta et Melilla",
+      "body": "Le ministre marocain des Affaires islamiques, Ahmed Toufiq, a répété la revendication du Maroc sur Ceuta et Melilla lors d’une célébration religieuse présidée par le roi Mohammed VI. Sa déclaration a été faite en présence du prince héritier Moulay Hassan et du Premier ministre Aziz Akhannouch. Cette revendication récurrente illustre les tensions diplomatiques entre l’Espagne et le Maroc.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-ministro-marroqui-habla-liberacion-ceuta-melilla-mohamed-vi-celebracion-religiosa-20260825120003.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "À Ceuta, des parents craignent d’envoyer leurs enfants à l’école après l’afflux de migrants",
+      "body": "À Ceuta, sept écoles ont été vandalisées et certains parents disent qu’ils ne scolariseront pas leurs enfants à la rentrée du 8 septembre. Environ 8 000 immigrés sans papiers restent dans la ville ; plus de 2 900 mineurs sont arrivés du Maroc, mais il n’existe que 1 635 places vacantes à l’école. Sofía Carrión, mère péruvienne de 32 ans, affirme qu’elle gardera sa fille de 9 ans à la maison tant que ce ne sera pas sans danger.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/08/25/6a8dd7f9fc6c83a6318b45bc.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Rien d’important en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "Vous est-il déjà arrivé de virer plus de 10 000 euros à votre famille en vous demandant si le fisc allait vous poser des questions ? 💬",
+  "date": "2026-08-26"
+}

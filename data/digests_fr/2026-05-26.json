@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "title": "Vous ne payez pas l’IRPF sur un bien immobilier hérité, selon un expert",
+      "body": "Hériter d’un bien immobilier en Espagne ne déclenche pas l’IRPF (impôt sur le revenu), car cela reviendrait à une double imposition, explique l’avocat fiscaliste David Jiménez. Seul l’impôt sur les successions (Impuesto de Sucesiones) s’applique, dont le montant varie selon les régions.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-26/david-jimenez-bienes-adquiridos-herencia-no-tributan-irpf-doble-tributacion_4361351/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Un rapport de police accuse les filles de Zapatero d’être impliquées dans un réseau de trafic d’influence",
+      "body": "Un rapport de l’UDEF indique que la société des filles de l’ancien président Zapatero, Whathefav, n’apportait aucune « valeur technique » et servait à faire transiter des paiements de deux sociétés liées au Venezuela, pour plus de 800 000 euros au total. Selon le rapport, la société se contentait de mettre en forme des rapports et de les envoyer à des clients fournis par Zapatero.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/sumario-caso-zapatero-atribuye-hijas-presidente-puesto-clave-red-trafico-influencias_1_13249498.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le pétrole recule de 6 % dans l’espoir de la paix, tandis que la guerre ajoute 6,2 milliards d’euros aux dépenses de retraite",
+      "body": "Le Brent a chuté de près de 6 %, à 97 dollars, avec les signes d’un accord de paix entre les États-Unis et l’Iran, ce qui allège le prix des carburants. Parallèlement, le gouvernement espagnol envisage de prolonger son bouclier économique anti-guerre, alors que le conflit fait monter l’inflation à 3,1 % et devrait augmenter les dépenses annuelles de retraite de 6,2 milliards d’euros, portant la pension moyenne de retraite à 1 630 euros.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/petroleo-cae-6-97-dolares-posible-acuerdo-paz-eeuu-e-iran_1_13247104.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-se-reunira-con-los-agentes-sociales-para-decidir-si-amplia-modifica-las-medidas-contra-guerra_6974845_0.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/26/6a144097e85ece14148b4593.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le projet de loi sur la réduction des effectifs scolaires profiterait davantage aux écoles aisées qu’aux écoles modestes",
+      "body": "Un projet de loi du gouvernement visant à réduire le nombre d’élèves par classe et le temps de travail des enseignants devrait coûter 2,8 milliards d’euros par an, mais allouerait davantage de fonds aux écoles des quartiers aisés, selon un rapport d’EsadeEcPol. Le texte, encore en attente d’approbation au Congrès, pourrait accentuer les inégalités scolaires.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/proyecto-bajar-ratios-tramita-gobierno-destinara-fondos-colegios-ricos-pobres_1_13248594.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les appels se multiplient pour que Sánchez convoque des élections anticipées face aux scandales de corruption",
+      "body": "Le PP, le PNV, la Coalition canarienne et l’ancien président Felipe González demandent au président du gouvernement, Pedro Sánchez, d’avancer les élections générales, en invoquant plusieurs enquêtes pour corruption impliquant son gouvernement, dont l’« affaire Zapatero » et l’« affaire des masques ».",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-aumentan-voces-pidiendo-sanchez-adelante-elecciones-pp-pnv-cc-felipe-gonzalez-garcia-page-20260525183104.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sánchez dévoile un plan climat social de 9 milliards d’euros, dont 4,7 milliards pour le logement",
+      "body": "Le plan social pour le climat, actuellement soumis à consultation publique, prévoit 4,7 milliards d’euros pour aider les ménages vulnérables à rénover leur logement et le rendre plus économe en énergie, et 4,3 milliards d’euros pour décarboner la mobilité. L’objectif est de réduire les factures d’énergie et les émissions.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/sanchez-lanza-plan-social-clima-9-000-millones-4-700-rehabilitar-vivienda_1_13248052.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La « passerelle RETA » pour les mutualistes bloquée au Congrès par crainte pour les autres indépendants",
+      "body": "La réforme permettant à certains professionnels de passer des mutualités privées au RETA (régime spécial des travailleurs indépendants) a encore été reportée. L’ATA avertit que cette mesure doit rester neutre financièrement pour ne pas pénaliser les indépendants actuels.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-25/pasarela-reta-mutualistas-autonomos-pensiones-1hms-1svm_4361146/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Nouveau cas d’hantavirus détecté en quarantaine, le patient est asymptomatique",
+      "body": "Un autre contact placé en quarantaine à l’hôpital Gómez Ulla a été testé positif à l’hantavirus après l’épidémie survenue sur le paquebot Hondius. Le patient ne présente aucun symptôme et a été transféré dans une unité d’isolement de haut niveau.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.infosalus.com/asistencia/noticia-nuevo-positivo-hantavirus-personas-aisladas-hospital-gomez-ulla-mantiene-asintomatico-20260525195530.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : l’actu du jour 🤔 26.05.2026",
+  "engagement": "Saviez-vous qu’hériter d’un bien immobilier en Espagne ne déclenche pas l’IRPF ? Partagez votre expérience des impôts sur les successions ici 💬",
+  "date": "2026-05-26"
+}

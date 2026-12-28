@@ -93,6 +93,27 @@ export const QUIZ_STRINGS = {
     pageShare: '{title} | Spanified',
     defaultShare: 'Ich hab das Quiz „Echt oder KI?“ gemacht: echte Nachrichten aus Spanien von KI-Fakes unterscheiden | Spanified',
   },
+  fr: {
+    realLabel: 'Vrai : c’est arrivé',
+    fakeLabel: 'Faux : c’est de l’IA',
+    lastTime: 'La dernière fois : <strong>{score}/{total}</strong>, {title}',
+    playAgain: 'Rejouer',
+    hint: 'Tranchez. Le verdict et la source s’afficheront ici.',
+    stampReal: 'Vrai',
+    stampFake: 'Faux',
+    right: 'Bien vu.',
+    wrongReal: 'Raté. C’est vrai.',
+    wrongFake: 'Raté. C’est faux.',
+    source: 'Source : ',
+    invented: 'Inventé par Spanified. Source : notre imagination.',
+    next: 'Question suivante',
+    seeResult: 'Voir mon résultat',
+    step: 'Question {n} sur {total}',
+    scoreLine: 'Votre score : {score} sur {total}',
+    copied: 'Copié !',
+    pageShare: '{title} | Spanified',
+    defaultShare: 'J’ai fait le quiz « Vraie info ou invention de l’IA ? » : démêler le vrai du faux dans l’actualité espagnole | Spanified',
+  },
 }
 
 // Strings for a page language ("es", "es-ES", "en"...): unknown languages

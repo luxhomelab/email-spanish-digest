@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "L’ancien président Zapatero accusé de diriger un réseau de corruption",
+      "body": "Un juge de l’Audience nationale a désigné l’ancien président du gouvernement José Luis Rodríguez Zapatero à la tête d’une structure présumée stable et hiérarchique de trafic d’influence, la première fois depuis le retour de la démocratie qu’un ancien chef de gouvernement fait l’objet d’une enquête pour corruption. L’affaire porte sur le sauvetage de la compagnie Plus Ultra.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/20/6a0c97f121efa03a598b456e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les donations explosent de 134 % alors que sept régions réduisent leurs impôts, dans un contexte de crise du logement",
+      "body": "L’Espagne a enregistré 225 662 donations en 2025, soit une hausse de 134 % sur dix ans, portée par des baisses d’impôts dans sept communautés autonomes qui ont instauré des abattements de plus de 99 % pour les donations directes entre membres de la famille. La hausse est particulièrement marquée en Andalousie (+884 %), où les familles aident les plus jeunes à acheter un bien dans un contexte de crise.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-rebajas-fiscales-disparan-las-donaciones-plena-crisis-vivienda-7-comunidades-han-vaciado-impuesto-desde-2013_6972479_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême, divisé, autorise les proches à contester une euthanasie",
+      "body": "Par 23 voix contre 9, le Tribunal suprême a jugé que les membres de la famille ayant un lien particulièrement étroit peuvent contester devant la justice une euthanasie médicalement approuvée, une brèche que des groupes ultracatholiques ont déjà utilisée pour retarder des décès. La décision a divisé les magistrats.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/supremo-dividido-abre-puerta-familiares-vinculacion-estrecha-impugnen-eutanasias-avaladas-medicos_1_13229450.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Alerte sanitaire à la listeria étendue : d’autres marques de fromage frais concernées",
+      "body": "L’Agence espagnole de sécurité alimentaire a élargi son alerte à la listeria concernant le fromage frais de vache, après l’identification de distributeurs supplémentaires. Les lots concernés, y compris ceux de la marque Goya, sont distribués dans la majeure partie de l’Espagne. Les consommateurs sont invités à ne pas consommer ce produit.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/consumoclaro/ampliada-alerta-sanitaria-presencia-listeria-queso-fresco-vaca-procedente-espana_1_13231637.html"
+        }
+      ],
+      "category": "health",
+      "important": true
+    },
+    {
+      "title": "L’UE conclut un accord commercial avec les États-Unis, tandis que les exportations alimentaires espagnoles vers l’Amérique chutent de 9,6 %",
+      "body": "L’UE a finalisé tôt mercredi un accord commercial avec les États-Unis, qui prolonge la protection jusqu’en 2029 avec de nouvelles garanties, après que Trump a menacé d’imposer des droits de douane de 25 % sur les voitures européennes. Entre-temps, l’effet des incertitudes passées sur les droits de douane est déjà visible : les exportations espagnoles d’alimentation et de boissons vers les États-Unis ont reculé de 9,6 %, à 3 041,7 millions d’euros, alors que l’ensemble des exportations alimentaires a atteint un record de 52 565 millions d’euros.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ue-cerrar-acuerdo-comercial-eeuu-amenazas-trump_1_13234749.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aranceles-trump-golpean-campo-espanol-hunden-9-6-exportaciones-alimentarias-ano_6972158_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Régularisation des migrants un mois après : 120 000 demandes, mais le Tribunal suprême pourrait y mettre son veto",
+      "body": "La procédure extraordinaire de régularisation des migrants sans papiers a reçu 120 000 demandes pendant la première semaine de ce processus d’un mois, qui doit se terminer le 30 juin. Toutefois, le Tribunal suprême examinera vendredi une demande de la région de Madrid visant à suspendre le décret, en invoquant la pression exercée sur les services publics.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/regularizacion-migrantes-cumple-mes-cientos-miles-peticiones-temor-vista-supremo_1_13234409.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Guide des aides au loyer 2026 : jusqu’à 350 euros par mois pour les locataires dans les zones tendues",
+      "body": "Le Bono Joven, aide au logement pour les jeunes, reste fixé à 250 euros par mois pendant deux ans, avec des plafonds de revenus actualisés (25 200 euros au maximum, et jusqu’à 33 600 euros dans certaines régions). Un complément allant jusqu’à 100 euros par mois est aussi disponible si le logement se trouve dans une zone tendue, où le loyer dépasse 30 % du salaire moyen. Plusieurs communautés autonomes ont déjà activé ce complément.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/guia-ayudas-alquiler-2026-como-aprovechar-nuevos-incentivos-zona-tensionada_6966471_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Premier protocole pour aider les salariés atteints d’un cancer dans leur entreprise",
+      "body": "L’Association espagnole contre le cancer (AECC) a lancé le premier protocole destiné à guider les employeurs dans l’accompagnement de leurs salariés, du diagnostic jusqu’au retour au travail. Des témoignages soulignent les difficultés cachées du retour : « on pense que vous êtes la même personne, mais ce n’est pas le cas ».",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/primer-protocolo-empresas-trabajadores-cancer-crece-pelo-creen-no_1_13233351.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les coûts de construction augmentent de 15 % à cause du conflit au Moyen-Orient",
+      "body": "Neuf entreprises du bâtiment sur dix interrogées affirment que la guerre au Moyen-Orient a fortement affecté leur activité. Pour 60 % d’entre elles, le prix du carburant a augmenté de plus de 20 %, et les coûts énergétiques ont grimpé jusqu’à 20 %. Le secteur avertit que la viabilité de nombreuses entreprises est menacée si la situation perdure.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/constructoras-espanolas-calculan-mas-costes-guerra-oriente-proximo_6972297_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point en 5 minutes ☕ 20.05.2026",
+  "engagement": "Avec des donations qui grimpent de 134 %, votre famille vous a-t-elle aidé à acheter un logement en Espagne ? Racontez votre histoire 👇",
+  "date": "2026-05-20"
+}

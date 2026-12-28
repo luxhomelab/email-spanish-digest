@@ -1,0 +1,156 @@
+{
+  "items": [
+    {
+      "title": "Cantabrie : refonte du système de rendez-vous TIE après la découverte d’un marché noir",
+      "body": "La délégation du gouvernement en Cantabrie est passée à un système automatisé qui attribue directement les rendez-vous TIE pour la prise d’empreintes. Ce changement fait suite à la vente illégale de rendez-vous pouvant atteindre 200 euros, qui rendait les créneaux presque impossibles à obtenir. L’ordre des avocats de Cantabrie avait réclamé cette réforme, après avoir découvert que certaines entreprises de l’hôtellerie-restauration avaient obtenu des rendez-vous pour leurs salariés par des voies irrégulières.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cantabria/delegacion-gobierno-cantabria-modifica-sistema-citas-extranjeria-venden-200-euros_1_13427112.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "⚠️ Évacuation ordonnée à Catí, à Castellón, alors que l’incendie de Tírig ravage 684 hectares",
+      "body": "Les services d’urgence ont envoyé une alerte ES-Alert à 16 h 27 dimanche, ordonnant l’évacuation immédiate de Catí, à Castellón. L’incendie reste actif au niveau d’urgence 2, avec deux fronts et un périmètre d’environ 19 kilomètres. Aucun blessé n’a été signalé, mais des fermes ont été protégées pendant que les équipes combattent le feu.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/comunitat-valenciana/noticia-incendio-tirig-afecta-684-hectareas-perimetro-aproximado-19-kilometros-20260809214942.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Crise migratoire à Ceuta : le bilan des morts monte à 83, plus de 15 000 personnes se rassemblent",
+      "body": "Le corps d’un homme retrouvé dans les eaux de Ceuta porte à 83 le bilan de l’entrée massive du 30 juillet. L’Espagne a récupéré 72 corps et le Maroc 11. Le même jour, plus de 15 000 habitants des quatre communautés religieuses de la ville ont rempli la place de la Constitution pour réclamer des réponses urgentes aux autorités espagnoles et européennes. Le rassemblement, soutenu par le président de la communauté hindoue Ramesh Chandiramani, a réuni des élus du PP, du PSOE et de Ceuta Ya !, tandis que Vox s’est tenu à l’écart.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-08-09/suben-fallecidos-entrada-masiva-ceuta_4403443/"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-mas-15000-ceuties-concentran-pedir-respuestas-espana-europa-crisis-migratoria-20260809223909.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Espagne compte 7,7 millions de logements non principaux, soit près de dix fois le déficit de logements",
+      "body": "Un rapport du ministère du Logement indique que 28,6 % des logements espagnols, soit environ 7,7 millions, ne sont pas des résidences principales. Une résidence principale se définit par la résidence effective et l’inscription à la mairie (empadronamiento), et une personne ne peut en avoir qu’une seule. La Banque d’Espagne estime le déficit de logements du pays à 750 000 unités. Ces chiffres font apparaître l’écart entre le grand nombre de logements vides ou secondaires et la pénurie de logements abordables.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espana-8-millones-viviendas-no-principales-30-total_1_13371525.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les taux des prêts immobiliers espagnols se rapprochent de 3 % alors que les banques mettent fin à leur guerre des prix",
+      "body": "Le coût moyen du financement immobilier a atteint 2,89 % en juin, contre 2,67 % au début de l’année, son niveau le plus élevé depuis janvier 2025. Cette hausse fait suite à une remontée des taux de la BCE, plus tôt que prévu, provoquée par le conflit au Moyen-Orient et son effet sur l’Euribor. Les six plus grandes banques espagnoles font aussi l’objet d’une enquête de la CNMC pour d’éventuelles pratiques anticoncurrentielles, tandis que les tranches à taux fixe des prêts mixtes ont été révisées à la hausse.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-espanola-encarece-hipotecas-investigacion-cnmc_7023567_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne rétablit temporairement les contrôles pour les voyageurs venant d’Italie",
+      "body": "Les contrôles dans les ports et les aéroports pour les passagers arrivant d’Italie ont commencé samedi, après la publication au BOE, en réponse à la pression migratoire sur la route de la Méditerranée centrale. La troisième vice-présidente Sara Aagesen a souligné que l’espace Schengen n’a pas été violé et que personne n’est arrivé sur le continent depuis Ceuta. Toute prolongation nécessiterait une nouvelle décision motivée, conformément au code frontières Schengen.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-espera-italia-reaccione-tenga-claro-espacio-schengen-no-sido-violado-20260809130639.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les achats immobiliers sans prêt reculent à leur plus faible part depuis cinq ans",
+      "body": "De janvier à mai 2026, 25,8 % des logements ont été achetés sans prêt, contre 32,5 % un an plus tôt, un niveau égal à celui de 25,5 % enregistré en 2021. Au total, les ventes immobilières ont reculé de 3,4 %, à 288 176 unités, tandis que les signatures de prêts ont bondi de 6,2 %, à 213 777. Cette tendance reflète la hausse des prix et des conditions d’emprunt toujours attractives.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/subida-los-precios-las-hipotecas-atractivas-reducen-compra-viviendas-contado-minimos-cinco-anos_7018094_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’éclipse solaire devrait attirer 446 000 touristes et faire grimper de 522 % les recherches d’hôtels",
+      "body": "L’éclipse du 12 août devrait attirer environ 446 700 visiteurs supplémentaires et générer un impact économique net de 347,6 millions d’euros. Les recherches d’hébergement depuis l’étranger pour les 12 et 13 août ont bondi de 522 % à Soria, tandis que León et Palencia connaissent également de fortes hausses. La DGT a annoncé des restrictions de circulation pour gérer l’afflux.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-09/eclipse-solar-espana-turismo-1tps_4403328/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Des droits de douane américains allant jusqu’à 50 % sur le quartz frappent Cosentino, qui prépare un plan d’action",
+      "body": "De nouveaux droits de douane américains de 25 % à 50 % sur les surfaces en quartz artificiel entrent en vigueur le 15 août et frappent directement Cosentino, dont le siège est à Almería. Cette multinationale réalise la moitié de ses ventes en Amérique du Nord. La mesure a été réclamée par son concurrent américain Cambria, dont le PDG est un donateur de Donald Trump. Le Canada, le Mexique et plusieurs autres pays sont exemptés, contrairement à l’UE.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nuevo-arancel-cuarzo-trump-golpea-cosentino-avisa-empleados-planes-actuacion_1_13434820.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Des barbelés aux centres de retour : une décennie de durcissement de la politique migratoire européenne",
+      "body": "Un peu plus de dix ans après que la Commission européenne a demandé à l’Espagne de trouver des alternatives aux barbelés sur les clôtures de Ceuta et Melilla, l’UE débat désormais de centres de retour pour les migrants dans des pays tiers. La Commission ouvre la porte à un renforcement des frontières extérieures, avec davantage de moyens matériels, technologiques et humains. C’est un virage net par rapport aux exigences antérieures de proportionnalité et de respect des droits fondamentaux.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-concertinas-centros-retorno-europa-endurecido-politica-migratoria-ultima-decada-20260809103139.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Incendie à Niebla, à Huelva : 8 000 hectares brûlés, plus de 600 intervenants mobilisés",
+      "body": "Selon le directeur d’Infoca, Antonio Sanz, l’incendie est actif depuis jeudi et mobilise désormais 605 professionnels. La zone touchée couvre 8 000 hectares, et les autorités préviennent que la situation reste imprévisible.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/andalucia/huelva-00354/noticia-dispositivo-incendio-niebla-huelva-supera-600-efectivos-cualquier-escenario-imprevisible-20260809232601.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Les nouvelles règles européennes sur les emballages imposent de nouvelles étiquettes et interdiront les produits de toilette des hôtels d’ici 2030",
+      "body": "Un règlement européen sur les emballages entre en vigueur le 12 août et imposera, dans un premier temps, jusqu’à 24 nouvelles combinaisons d’étiquetage par emballage. À partir de 2030, les supermarchés devront cesser d’emballer fruits et légumes dans du plastique, et les emballages à dose unique, les sacs légers et les produits de toilette des hôtels seront interdits. Les contenants porteront également des étiquettes uniformes l’année prochaine, pour vous aider à trier les matériaux.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ue-pone-marcha-esta-semana-revolucion-envase-que-vetara-bolsas-monodosis-cortesias-hotel_7022923_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce qui s’est passé en Espagne pendant que vous étiez occupé",
+  "engagement": "Quelqu’un d’autre est-il coincé dans le cauchemar des rendez-vous TIE en Espagne ? Les réservations automatiques auraient-elles changé la donne ? 👇",
+  "date": "2026-08-10"
+}

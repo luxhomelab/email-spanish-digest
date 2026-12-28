@@ -1,0 +1,37 @@
+{% extends "fr/base.html" %}
+{% set alt_path = "/contact" %}
+{% block body_class %} class="page-contact"{% endblock %}
+{% block title %}Contact | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Écrivez-nous : questions, corrections, avis, suggestions ou demandes de presse. Nous lisons tout et répondons en général sous quelques jours.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | Spanified">
+<meta property="og:description" content="Écrivez-nous : questions, corrections, avis, suggestions ou demandes de presse. Nous lisons tout et répondons en général sous quelques jours.">
+<meta property="og:url" content="{{ site_url }}/fr/contact">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Contact | Spanified">
+<meta name="twitter:description" content="Écrivez-nous : questions, corrections, avis, suggestions ou demandes de presse. Nous lisons tout et répondons en général sous quelques jours.">
+<meta name="twitter:image" content="https://spanified.com/logo.jpg">{% endblock %}
+{% block extra_head %}{% include "partials/hreflang.html" %}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/fr/contact">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ContactPage",
+ "name": "Contact | Spanified",
+ "url": "{{ site_url }}/fr/contact",
+ "description": "Écrivez-nous : questions, corrections, avis, suggestions ou demandes de presse. Nous lisons tout et répondons en général sous quelques jours.",
+ "inLanguage": "fr",
+ "isPartOf": {"@id": "{{ site_url }}/fr/#website"},
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/fr/",
+  "contactPoint": {"@type": "ContactPoint", "email": "support@spanified.com",
+   "contactType": "customer support", "availableLanguage": ["French", "English"]}}}
+</script>
+ <div class="contact">
+  <h1>Écrivez-nous</h1>
+  <p class="subtitle">Questions, avis, corrections, presse : nous lisons tout.</p>
+  <div class="card">
+   <a class="mail-link" href="mailto:support@spanified.com">support@spanified.com</a>
+   <p class="note">Nous répondons en général sous quelques jours.</p>
+  </div>
+ </div>
+{% endblock %}

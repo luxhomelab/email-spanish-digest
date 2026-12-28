@@ -1,0 +1,165 @@
+{
+  "items": [
+    {
+      "title": "Les salariés au salaire minimum bénéficient d’un allègement fiscal dès janvier",
+      "body": "Le Conseil des ministres a approuvé une retenue à la source de l’IRPF (impôt sur le revenu) nulle à partir du 1er janvier 2027 pour les salariés touchant le SMI (salaire minimum) de 18 004 euros. Les employeurs doivent recalculer leur paie. La déduction annuelle atteint jusqu’à 1 033,58 euros et diminue progressivement jusqu’à disparaître à 23 171,89 euros de revenus ; d’autres revenus peuvent modifier le montant final de l’impôt.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-18/hacienda-obliga-a-los-empleadores-a-recalcular-las-nominas-para-dejar-sin-retencion-de-irpf-al-salario-minimo.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le Conseil des ministres ouvre l’accès au salaire moyen des collègues",
+      "body": "Un décret-loi royal approuvé par le Conseil des ministres le 17 novembre permettrait aux salariés de demander le salaire moyen pour un travail de même valeur, ventilé par sexe. Les employeurs auraient deux mois pour répondre, et les entreprises de 50 salariés ou plus publieraient leur écart de salaire. Les amendes maximales passeraient de 750 euros à 7 500 euros.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/18/gobierno-elimina-secreto-salarial-espana-cuanto-cobra-companero-trabajo-2069685.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’inflation espagnole atteint 4,9 % sous l’effet de la hausse de l’énergie",
+      "body": "Selon Eurostat, l’inflation annuelle de l’Espagne a atteint 4,9 % en octobre, contre 4 % dans la zone euro. La hausse des prix de l’énergie a tiré l’accélération dans la zone euro, tandis que les produits frais ont augmenté de 4,6 %.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-18/inflacion-zona-euro-octubre-1hms_4467378/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Sánchez et Feijóo débattent le 19 novembre",
+      "body": "Le président du gouvernement, Pedro Sánchez, et le chef du PP, Alberto Núñez Feijóo, se retrouvent lors d’un débat télévisé le 19 novembre, dix jours avant les élections générales. Le logement, les impôts, les services publics, la corruption et l’immigration sont au programme. Feijóo ouvre le débat, et Sánchez prononce la conclusion.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-llegan-manana-cara-cara-clima-crispacion-enfrentamientos-falta-dialogo-20261118192926.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le Congrès approuve l’élargissement des pensions et un congé pour ménopause",
+      "body": "La commission permanente du Congrès a approuvé le 18 novembre un décret-loi royal étendant les pensions de survivant aux couples non mariés ayant des enfants, à condition de prouver deux ans de vie commune. Il crée aussi un congé spécifique pour ménopause et un soutien aux parents d’enfants gravement malades. Le PP et Vox ont critiqué ce décret.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/congreso-amplia-viudedad-parejas-hecho-aprueba-baja-menopausia-prestaciones_1_13673123.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le PP propose une TVA réduite sur l’alimentation et des baisses pour les indépendants",
+      "body": "Le programme électoral du PP propose une TVA de 0 % sur les produits alimentaires de base pendant la crise de l’inflation. Les indépendants (autónomos) dont le chiffre d’affaires est inférieur à 85 000 euros n’auraient ni à facturer ni à déclarer la TVA. La TVA sur l’achat d’une première résidence pour les moins de 40 ans passerait de 10 % à 4 % ; il s’agit de promesses électorales, non de lois.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/menos-irpf-iva-0-alimentos-basicos-ventajas-para-autonomos-todas-las-medidas-economicas-pp_7062626_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’UE désigne la pénurie de logements comme le principal risque pour l’Espagne",
+      "body": "La Commission européenne désigne la pénurie de logements comme le principal risque économique pour l’Espagne, en avertissant qu’elle pourrait limiter la mobilité des travailleurs. Une étude de la Banque d’Espagne constate que les ménages consacrant plus de 30 % de leurs revenus au loyer consomment en moyenne 15 % de moins que des propriétaires comparables ayant des charges de logement faibles.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-19/menos-consumo-trabas-laborales-y-mas-desigualdad-la-crisis-de-la-vivienda-amenaza-con-enfriar-el-auge-economico-espanol.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les aides à l’achat de voitures électriques bientôt épuisées",
+      "body": "Le fonds Auto+ de 350 millions d’euros, destiné aux acheteurs particuliers de voitures électriques et hybrides rechargeables, devrait être épuisé fin novembre ou début décembre. Les aides atteignent jusqu’à 4 500 euros, et la déduction fiscale de 15 % sur l’impôt sur le revenu pour les voitures électriques prend fin à la fin de l’année. La prolongation promise pour 2027 dépend du résultat des élections.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261119/11687600/ayudas-compra-coches-electricos-agotaran-15-dias.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos rallie des soutiens pour la présidence de la BCE",
+      "body": "L’ancien gouverneur de la Banque d’Espagne, Pablo Hernández de Cos, rassemble des soutiens pour prendre la tête de la Banque centrale européenne. Il lui faut encore une majorité qualifiée renforcée des pays de la zone euro. La répartition des postes à responsabilité que la France et l’Allemagne négocient doit encore être confirmée.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/19/pablo-hernandez-cos-asegura-los-apoyos-para-convertirse-presidente-bce-2069878.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le Congrès reconnaît le statut de famille monoparentale et finance la dépendance",
+      "body": "La commission permanente du Congrès a approuvé le 18 novembre un décret-loi royal reconnaissant juridiquement les familles monoparentales et prévoyant 7,24 milliards d’euros pour la réforme de la prise en charge de la dépendance. Cette reconnaissance doit ouvrir la voie à de nouvelles règles sur les aides, la formation, les subventions et les réductions dans les transports.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/congreso-aprueba-nuevo-titulo-familias-monoparentales-7-240-millones-dependencia_1_13674419.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Arrivées aux Canaries : plus de 6 000 personnes, une immigration qui façonne la main-d’œuvre",
+      "body": "Plus de 6 000 personnes ont atteint les Canaries depuis le début du mois de novembre. En janvier, l’Espagne comptait plus de 10 millions de résidents nés à l’étranger, soit 20,2 % de la population, tandis que les travailleurs étrangers représentaient 14,1 % des cotisants à la Sécurité sociale. La plupart des migrants arrivent par avion ; les bateaux ne représentent que 7 % des arrivées.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-11-19/inmigracion-espana-aviones-empleo-problema-canarias_4459910/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo envisage une abrogation totale ou partielle de la loi sur l’euthanasie",
+      "body": "Le chef du PP et candidat à la présidence du gouvernement, Alberto Núñez Feijóo, a déclaré dans un entretien à un podcast que le PP n’est pas d’accord avec la loi sur l’euthanasie et la modifierait s’il gouvernait, éventuellement par une abrogation totale ou partielle. Il lie tout changement aux soins palliatifs. Il s’agit d’une déclaration de campagne ; aucune proposition n’a été déposée.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/11/18/feijoo-plantea-derogacion-total-parcial-ley-eutanasia-2069730.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Vicente Luis Mora remporte le National Book Award",
+      "body": "L’écrivain Vicente Luis Mora et le traducteur Rahul Bery ont remporté le National Book Award américain de la littérature traduite pour « Centroeuropa ». Mora est présenté comme le premier Espagnol à remporter ce prix. Son premier roman avait été publié en Espagne en 2020.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cultura/literatura/2026/11/19/6afe9199e85ece407a8b45a5.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Vos voisins en Espagne le savent déjà",
+  "engagement": "Avec une inflation à 4,9 %, reportez-vous vos gros achats ? A) Oui B) Non C) Parfois",
+  "date": "2026-11-19",
+  "subject": "Inflation de 4,9 % en Espagne, allègements fiscaux et débat télévisé"
+}

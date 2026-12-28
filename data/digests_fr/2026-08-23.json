@@ -1,0 +1,152 @@
+{
+  "items": [
+    {
+      "title": "Le loyer pèse désormais 10 points de plus que le coût d’un prêt immobilier",
+      "body": "Une famille espagnole moyenne doit consacrer 39 % de son revenu net au loyer pour un logement de deux chambres, contre 29 % pour un prêt immobilier type, selon les données d’Idealista pour le deuxième trimestre 2026. Les propriétaires exigent désormais un CDI, un an d’ancienneté professionnelle, des relevés bancaires détaillés, trois mois de caution, et même un profil LinkedIn. Un locataire sur trois déménage dans un autre quartier pour pouvoir payer son loyer.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/23/esfuerzo-para-pagar-renta-una-vivienda-se-dispara-diez-puntos-por-encima-destinado-compra-2046575.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/23/uno-cada-tres-inquilinos-se-muda-barrio-para-poder-pagar-alquiler-2046576.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les travailleurs frontaliers de Gibraltar devront revenir en Espagne chaque semaine",
+      "body": "Au titre du nouveau traité UE-Royaume-Uni-Espagne sur Gibraltar, plus de 10 000 travailleurs frontaliers, pour la plupart espagnols, devront rentrer en Espagne au moins une fois par semaine. Le traité est entré provisoirement en vigueur il y a plus d’un mois, mettant fin à la frontière physique. Les citoyens de l’UE résidant légalement en Espagne mais travaillant à Gibraltar, y compris les indépendants (autónomos), doivent s’y conformer. Les certificats de travailleur sont valables 12 mois, sont renouvelables, et peuvent être demandés en ligne.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/andalucia/2026/08/23/6a888cb9e9cf4a706f8b4578.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Un responsable de la Sécurité sociale critique les pénalités de départ anticipé à la retraite",
+      "body": "Les salariés ayant plus de 40 ans de cotisations subissent toujours une pénalité lorsqu’ils partent à la retraite de manière anticipée, selon le responsable de la Sécurité sociale Alfonso Muñoz. Le départ anticipé est possible avec au moins 35 ans de cotisations, mais la pension est définitivement réduite. L’association ASJUBI40 réclame la suppression des coefficients de réduction pour les longues carrières.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alfonso-munoz-funcionario-seguridad-social-hay-personas-que-han-trabajado-mas-40-anos-son-penalizados-cuando-solicitan-su-pension-anticipadamente_7028404_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ceuta toujours dans le chaos alors que la crise migratoire persiste",
+      "body": "Trois semaines après le passage de 72 000 migrants depuis le Maroc, Ceuta reste débordée : des milliers de personnes sont toujours dans la rue et le CETI est saturé. Les pertes commerciales atteignent 27,7 millions d’euros, et le ministre Carlos Cuerpo se rendra sur place pour apporter son aide, dont 25 millions d’euros pour les mineurs non accompagnés. Le Maroc a demandé à l’Espagne de rapatrier les survivants et les corps des personnes noyées lors du passage.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ceuta-sumida-caos-gobierno-fracasa-devolucion-reagrupacion-migrantes-miles-continuan-calles-ciudad_7028289_0.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/08/23/gobierno-intenta-parar-golpe-economico-crisis-ceuta-con-visita-ministro-carlos-cuerpo-para-inyectar-ayudas-2046594.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-marruecos-pide-espana-devuelva-migrantes-supervivientes-fallecidos-paso-ceuta-20260822165043.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Espagne montre une vulnérabilité climatique critique avec les décès liés à la chaleur et les incendies",
+      "body": "Des milliers de décès cet été sont attribuables à la chaleur, un quart de million d’hectares a brûlé, et la sécheresse oblige certaines villes du nord à dépendre de camions-citernes. L’évaluation gouvernementale de 2025 alerte sur la hausse des températures, la multiplication des canicules, la baisse des précipitations et davantage d’événements extrêmes. Des schémas similaires s’étaient produits en 2022 et en 2025.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/espana-muestra-vulnerabilidad-critica-cambio-climatico-miles-muertes-calor-incendios-sequia_1_13455322.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Grève des médecins suspendue dans cinq régions espagnoles",
+      "body": "Les syndicats de médecins ont conclu des accords dans les Asturies, en Galice, dans la Communauté valencienne, au Pays basque et en Andalousie pour suspendre les grèves. Des négociations restent en suspens en septembre à Madrid et en Aragon. Les revendications communes incluent une semaine de travail ordinaire de 35 heures et la suppression progressive, d’ici cinq ans, du caractère obligatoire des gardes. Une amélioration des salaires des internes MIR est également prévue.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/salud/2026/08/22/6a8095a3fdddffc1778b45a3.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Nouvelle menace de grève chez Airbus Espagne sur le télétravail et les salaires",
+      "body": "Les salariés d’Airbus Espagne envisagent une grève illimitée à partir du 25 août, après des conflits sur la réduction du télétravail et le mécontentement face aux salaires. Des assemblées lundi décideront d’une nouvelle grève illimitée à partir du mardi 25 août. Airbus propose de garantir que les augmentations de salaire suivent l’inflation (IPC) et d’accélérer la récupération du pouvoir d’achat perdu. Les syndicats UGT, CGT et Útil sont impliqués.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/airbus-afronta-nueva-huelga-conflicto-estallo-teletrabajo-revelado-ola-insatisfaccion_1_13458383.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Ceuta met à l’épreuve l’accord Espagne-Maroc sur le retour des mineurs",
+      "body": "L’accord hispano-marocain de 2007 sur le retour des mineurs non accompagnés n’a jamais abouti à un rapatriement depuis son entrée en vigueur en 2012. Ceuta a identifié 2 168 mineurs non accompagnés, dont beaucoup sont toujours dans la rue sans prise en charge. Le secrétaire d’État à la Jeunesse et à l’Enfance, Rubén Pérez Correa, a qualifié la situation d’anormale et d’urgente. Les experts soulignent que ce pacte n’est pas une autorisation générale de renvoi.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/ceuta-vuelve-poner-prueba-acuerdo-retorno-menores-marruecos-no-autorizacion-devolucion_1_13460711.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les contrôles aux frontières visant les voyageurs venant d’Italie concernent près de 7 700 personnes",
+      "body": "Les contrôles d’identité des voyageurs venant d’Italie, décidés après la suspension de Schengen par l’Italie, ont concerné 7 696 personnes dans les aéroports espagnols au 22 août. Ils ont commencé le 8 août et couvrent 696 vols, avec 1 144 agents mobilisés. Les contrôles se concentrent à Madrid-Barajas, à El Prat, à Malaga, à Séville, à Valence et dans les aéroports des îles.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-controles-fronterizos-espana-viajeros-procedentes-italia-afectan-ya-casi-7-700-personas_7028369_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le ministre rejette une deuxième piste pour l’aéroport d’Alicante-Elche",
+      "body": "Le ministre des Transports, Óscar Puente, estime que l’aéroport d’Alicante-Elche a besoin d’agrandir son terminal, et non d’une deuxième piste, malgré des records de fréquentation. La Generalitat valencienne réclamait cette piste après que l’aéroport a dépassé 19,9 millions de passagers en 2025, soit une hausse de 8,5 % sur un an. L’Espagne prévoit 13 milliards d’euros d’investissements aéroportuaires pour 2027-2030.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/comunitat-valenciana/noticia-puente-rechaza-segunda-pista-aeropuerto-alicante-elche-no-tiene-sentido-ahora-necesita-terminal-fingers-20260822102249.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "La directrice de HP Iberia juge l’Espagne attractive pour les investissements",
+      "body": "Inés Bermejo, directrice générale de HP Iberia, met en avant la combinaison de talents, d’infrastructures et de qualité de vie de l’Espagne pour attirer les investissements, même si le pays n’est le meilleur dans aucun domaine précis. Elle a commencé chez HP il y a plus de 25 ans, en tant que stagiaire. L’intelligence artificielle est perçue comme une opportunité clé pour que les entreprises se démarquent.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/08/22/6a6a4186fc6c83551a8b458a.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui. En bref.",
+  "engagement": "Déménageriez-vous dans un autre quartier juste pour pouvoir payer votre loyer en Espagne ?",
+  "date": "2026-08-23"
+}

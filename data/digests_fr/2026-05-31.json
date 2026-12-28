@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "title": "Les retards de régularisation laissent des centaines de migrants dans l’incertitude",
+      "body": "Sur 549 596 demandes de régularisation extraordinaire, seules 91 905 ont obtenu une autorisation provisoire de travail, et plus de 50 000 personnes attendent au-delà du délai de 15 jours promis. De nombreux migrants disent attendre plus de 40 jours sans réponse, ce qui suscite angoisse et incertitude.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/retrasos-regularizacion-inquietan-cientos-migrantes-15-dias-llevamos-40-respuesta_1_13261196.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Les prix immobiliers ne baissent pas malgré le ralentissement du marché",
+      "body": "Les prix des logements ont augmenté de 12,5 % en 2025, ce qui porte le taux d’effort à 8 années de revenus, un niveau jamais atteint depuis 2011. Alors que les ventes ralentissent, les experts prévoient un « refroidissement », mais pas de baisse des prix, en raison de l’inflation et de la hausse des taux d’intérêt.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/cambio-ciclo-vivienda-enfriamiento-no-caida-precios-compra_1_13261297.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Les indépendants peuvent désormais travailler tout en touchant leur pension complète",
+      "body": "Une nouvelle loi permet aux travailleurs indépendants (autónomos) de reprendre une activité après leur retraite sans perdre leur pension, à condition de ne pas avoir été inscrits comme indépendants pendant les trois années précédentes. Le délai d’attente d’un an a également été supprimé, ce qui rend la retraite flexible plus accessible.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/31/cambios-normativa-jubilacion-flexible-autonomos-jubilados-podran-trabajar-sin-perder-pension-2024344.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La grippe aviaire fait grimper le prix des œufs en Espagne",
+      "body": "L’Espagne a abattu 2,7 millions de poules pondeuses (5,6 % du cheptel) à cause de la grippe aviaire depuis l’automne, ce qui a entraîné une baisse de 32,5 millions de douzaines d’œufs produits. Cette pénurie contribue à la hausse des prix des œufs dans les supermarchés.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gripe-aviar-impulsa-alza-precio-huevo-espana-tras-sacrificar-2-7-millones-aves_6977063_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le prix du pétrole fluctue au gré de la guerre en Iran et des espoirs de cessez-le-feu",
+      "body": "Le conflit en cours en Iran et les menaces pesant sur le détroit d’Ormuz font évoluer les cours du pétrole en montagnes russes. Chaque déclaration diplomatique de Trump provoque une hausse ou une baisse des prix, ce qui influe sur le coût de la vie dans le monde.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/petroleo-cotiza-riesgo-geopolitico-esperanza-alto-fuego-desatasque-colapso-ormuz_129_13259764.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un responsable du PSOE mis en cause dans un complot contre les enquêteurs de la corruption",
+      "body": "L’ancien secrétaire à l’organisation du PSOE, Santos Cerdán, fait l’objet d’une enquête pour avoir prétendument orchestré un complot visant à trouver des informations compromettantes sur la Garde civile et les procureurs qui enquêtent sur la corruption socialiste. Ce complot aurait impliqué un membre du parti et un entrepreneur, et aurait été financé, selon les informations, par le PSOE.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/santos-cerdan-impulso-trama-conspiranoica-investigadores-corrupcion-socialista_1_13261462.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : l’actu du jour 🤔 31.05.2026",
+  "engagement": "Le gouvernement avait promis 15 jours pour la régularisation : attendez-vous toujours ? Partagez votre expérience ci-dessous.",
+  "date": "2026-05-31"
+}

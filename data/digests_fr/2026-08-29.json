@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "title": "Les carburants poussent l’inflation à 4,3 % en août",
+      "body": "L’indice des prix à la consommation en Espagne est passé à 4,3 % en août, soit 0,7 point de plus qu’en juillet et son plus haut niveau depuis début 2023. L’inflation sous-jacente a reculé à 2,9 %. La hausse des prix des carburants, liée au conflit en Iran et aux départs en vacances, a porté l’inflation, tandis que les prix alimentaires ont moins baissé qu’il y a un an. La durée du conflit a aussi poussé l’Euribor à son plus haut niveau depuis septembre 2024, ce qui alourdira les dépenses de la rentrée.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/subida-precio-carburantes-acelera-inflacion-4-3-agosto-alta-2023_1_13471795.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/enquistamiento-conflicto-iran-inflama-precios-energeticos-propicia-peor-cuesta-septiembre-anos_1_13472069.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement transfère les premiers 800 millions d’euros du plan logement",
+      "body": "Le gouvernement a transféré aux communautés autonomes les premiers 800 millions d’euros du Plan d’État pour le logement 2026-2030. Le plan représente un investissement total de 7 000 millions d’euros, financé à 60 % par l’État et à 40 % par les régions. Les logements publics construits avec ces fonds devront rester protégés de manière permanente. Le ministère a ouvert une consultation publique sur les mécanismes de suivi.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-transfiere-primeros-800-millones-plan-vivienda-autonomias_1_13472188.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "⚠️ La retraite flexible s’ouvre désormais aux indépendants",
+      "body": "Le nouveau régime de retraite flexible est entré en vigueur le 28 août, trois mois après son approbation, et permet aux indépendants (autónomos) de cumuler une pension et une activité. Il prévoit de nouveaux compléments pour ceux qui optent pour ce régime. L’UPTA affirme que la réforme exclut les indépendants qui ont cotisé au RETA dans les trois ans précédant leur départ à la retraite, ce qui crée une période de « quarantaine ». L’association estime que les anciens salariés devenus indépendants après leur retraite y ont un accès plus facile.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/entra-vigor-jubilacion-flexible-autonomos-volver-trabajar-cobrar-pension-viernes_1_13471856.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/upta-denuncia-que-nueva-jubilacion-flexible-impide-acceso-los-autonomos-que-se-retiran_7030312_0.html"
+        }
+      ],
+      "category": "work",
+      "important": true
+    },
+    {
+      "title": "Marlaska : 5 000 migrants restent à Ceuta, plan frontalier de 35 millions d’euros",
+      "body": "Le ministre de l’Intérieur Marlaska affirme que 5 000 migrants restent à Ceuta, dont 1 500 mineurs ; 72 000 sont entrés les 30 et 31 juillet, et 70 000 sont repartis. Le PP et Vox affirment que le chiffre réel avoisine 20 000. Le gouvernement a annoncé 35 millions d’euros pour renforcer la frontière et a demandé l’appui de Frontex, d’Europol et de l’EUAA. L’aide humanitaire pour Ceuta est passée de 6,4 à 44,51 millions d’euros, et la capacité du CETI a augmenté de 116 %, à 1 105 places.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/marlaska-rebaja-5-000-los-migrantes-que-siguen-ceuta-anuncia-35-millones-para-reforzar-permanentemente-frontera_7030326_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-espana-solicita-comision-europea-apoyo-frontex-europol-triaje-inmigrantes-irregulares-ceuta-20260828191953.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/directo-crisis-migratoria-ceuta-ultima-hora-comparecencias-marlaska-albares-elma-saiz_7029801_6.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Plus de 100 migrants expulsés pour des délits à Ceuta",
+      "body": "Plus de 100 migrants ont été placés en garde à vue pour des délits à Ceuta, et leur expulsion a été demandée. Les autorités ont recensé 17 agressions sexuelles, dont sept viols et dix autres agressions, les victimes étant surtout des femmes vulnérables. Les associations humanitaires signalent une hausse des intimidations et des violences, ce qui pousse certains bénévoles à partir. Jeudi, des dizaines de personnes ont bloqué pendant plus de deux heures un camion de la Croix-Rouge sur la plage de Trampolín, en criant « la Croix-Rouge est une mafia ».",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/mas-un-centenar-inmigrantes-han-sido-expulsados-por-delitos-ceuta-donde-se-han-registrado-menos-17-agresiones-sexuales_7030363_0.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/ataques-trabajadores-humanitarios-ceuta-obligan-retirarse-seguridad_1_13473262.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Ibex 35 revient à 20 000 points après des signaux sur les taux",
+      "body": "L’Ibex 35 a progressé de 0,81 % pour clôturer à 20 041,9 points. Cette hausse a permis à l’indice de repasser au-dessus de la barre des 20 000 points. Le discours du président de la Réserve fédérale Kevin Warsh à Jackson Hole a alimenté les attentes d’une possible hausse de taux.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-retoma-20000-puntos-subir-casi-warsh-adelantando-nuevas-subidas-tipos-20260828181750.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce dont tout le monde en Espagne parle aujourd’hui",
+  "engagement": "La dernière flambée de l’inflation a-t-elle modifié votre budget mensuel en Espagne ? 🤔",
+  "date": "2026-08-29"
+}
