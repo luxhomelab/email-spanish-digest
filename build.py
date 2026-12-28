@@ -3461,11 +3461,25 @@ def _hms(seconds):
     return f"{seconds // 3600:02d}:{seconds % 3600 // 60:02d}:{seconds % 60:02d}"
 
 
+# YouTube cuts longer episode titles, losing the date.
+PODCAST_TITLE_MAX = 100
+
+
 def podcast_episode_title(episode, number):
-    """"#<n> <title> | Spain Daily News | <d Mon YYYY>"; any leading date in the stored title is dropped."""
+    """"#<n> <title> | Spain Daily News | <d Mon YYYY>"; any leading date in the stored title is dropped.
+
+    Over PODCAST_TITLE_MAX: "Spain News", then no year, then the title is cut."""
     title = re.sub(r"^\d{4}-\d{2}-\d{2}\s*[:\-–—]\s*", "", episode["title"]).strip()
     dt = datetime.strptime(episode["date"], "%Y-%m-%d")
-    return f"#{number} {title} | Spain Daily News | {dt.day} {dt:%b %Y}"
+    prefix, day = f"#{number} ", f"{dt.day} {dt:%b}"
+    for suffix in (f" | Spain Daily News | {day} {dt.year}",
+                   f" | Spain News | {day} {dt.year}",
+                   f" | Spain News | {day}"):
+        room = PODCAST_TITLE_MAX - len(prefix) - len(suffix)
+        if len(title) <= room:
+            return f"{prefix}{title}{suffix}"
+    title = title[:room].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+    return f"{prefix}{title}{suffix}"
 
 
 PODCAST_SUPPORT_URL = "https://buymeacoffee.com/spanified"
