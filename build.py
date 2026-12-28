@@ -3468,17 +3468,18 @@ PODCAST_TITLE_MAX = 100
 def podcast_episode_title(episode, number):
     """"#<n> <title> | Spain Daily News | <d Mon YYYY>"; any leading date in the stored title is dropped.
 
-    Over PODCAST_TITLE_MAX the show name goes first, then the end of the title."""
+    Over PODCAST_TITLE_MAX: "Spain News", then no year, then the title is cut."""
     title = re.sub(r"^\d{4}-\d{2}-\d{2}\s*[:\-–—]\s*", "", episode["title"]).strip()
     dt = datetime.strptime(episode["date"], "%Y-%m-%d")
-    prefix, date = f"#{number} ", f" | {dt.day} {dt:%b %Y}"
-    full = f"{prefix}{title} | Spain Daily News{date}"
-    if len(full) <= PODCAST_TITLE_MAX:
-        return full
-    room = PODCAST_TITLE_MAX - len(prefix) - len(date)
-    if len(title) > room:
-        title = title[:room].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
-    return f"{prefix}{title}{date}"
+    prefix, day = f"#{number} ", f"{dt.day} {dt:%b}"
+    for suffix in (f" | Spain Daily News | {day} {dt.year}",
+                   f" | Spain News | {day} {dt.year}",
+                   f" | Spain News | {day}"):
+        room = PODCAST_TITLE_MAX - len(prefix) - len(suffix)
+        if len(title) <= room:
+            return f"{prefix}{title}{suffix}"
+    title = title[:room].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+    return f"{prefix}{title}{suffix}"
 
 
 PODCAST_SUPPORT_URL = "https://buymeacoffee.com/spanified"
