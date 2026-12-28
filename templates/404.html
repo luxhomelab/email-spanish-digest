@@ -32,7 +32,8 @@
    "notFound": t("Not found", lang=l.code),
    "language": t("Language", lang=l.code),
    "links": {"today": lang_url("/", lang=l.code), "archive": lang_url("/archive/", lang=l.code),
-             "about": lang_url("/about", lang=l.code), "home": lang_url("/", lang=l.code)}
+             "about": lang_url("/about", lang=l.code), "home": lang_url("/", lang=l.code),
+             "subscribe": lang_url("/subscribe", lang=l.code)}
   }|tojson }}{% if not loop.last %},{% endif %}
  {%- endfor %}
  };
@@ -49,6 +50,13 @@
  var home=document.querySelector('.breadcrumbs a'),here=document.querySelector('.crumb-current');
  if(home){home.textContent=c.home;home.setAttribute('href',c.links.home);}
  if(here)here.textContent=c.notFound;
+ // Footer and cookie banner come later in the page. They and the header stay
+ // English, so mark them so; the logo and Subscribe lead to this language.
+ document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('.site-header,.site-footer,.cookie-banner').forEach(function(el){el.setAttribute('lang','en');});
+  document.querySelectorAll('.brand').forEach(function(el){el.setAttribute('href',c.links.home);});
+  document.querySelectorAll('a[href="/subscribe"]').forEach(function(el){el.setAttribute('href',c.links.subscribe);});
+ });
  // Header language switcher: this language becomes the current one, English a link.
  var nav=document.querySelector('.lang-switch');
  if(!nav)return;
@@ -58,6 +66,7 @@
  en.setAttribute('href','/');en.setAttribute('hreflang','en');en.setAttribute('lang','en');en.textContent=from.textContent;
  cur.setAttribute('aria-current','true');cur.setAttribute('lang',lang);cur.textContent=to.textContent;
  from.replaceWith(en);to.replaceWith(cur);
+ nav.setAttribute('lang',lang);
  nav.setAttribute('aria-label',c.language);
  var summary=nav.querySelector('summary'),sr=summary.querySelector('.sr-only'),name=sr.querySelector('span');
  sr.firstChild.textContent=c.language+': ';

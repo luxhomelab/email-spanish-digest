@@ -52,12 +52,12 @@ TEXT = {
         "half-spanish": ["ÍNDICE DE", "INTEGRACIÓN", "CULTURAL"],
         "almost-spanish": ["ÍNDICE DE", "OLFATO", "CULTURAL"],
         "paella-detector": ["ÍNDICE DE OLFATO CULTURAL", "DETECTOR INTACTO"],
-        "bullets": ["Titulares reales", "Bulos de la IA", "Tu perfil"],
+        "bullets": ["Titulares reales", "Bulos de la IA", "Tu personaje"],
         "subline": "10 titulares, 2 minutos",
         "hook": "BULO: ¡LA PAELLA VUELA!",
     },
     "ru": {
-        "lawless-guiri": "Поверил в\u00a0комендантский час для паэльи",
+        "lawless-guiri": "Поверил в\u00a0комендантский час для\u00a0паэльи",
         "petty-offender": "Знает пляжные штрафы",
         "suspicious-vecino": "Следит с балкона",
         "model-citizen": "Читает все объявления",
@@ -66,7 +66,7 @@ TEXT = {
         "suspicious-tourist": ["ИНДЕКС", "ПОДЛИННОСТИ"],
         "half-spanish": ["ИНДЕКС", "КУЛЬТУРНОЙ", "ИНТЕГРАЦИИ"],
         "almost-spanish": ["ИНДЕКС", "КУЛЬТУРНОГО", "ЧУТЬЯ"],
-        "paella-detector": ["ИНДЕКС КУЛЬТУРНОГО ЧУТЬЯ", "ДЕТЕКТОР ЦЕЛ"],
+        "paella-detector": ["ИНДЕКС КУЛЬТУРНОГО ЧУТЬЯ", "ДЕТЕКТОР ИСПРАВЕН"],
         "bullets": ["Настоящие заголовки", "Фейки от ИИ", "Ваш типаж"],
         "subline": "10 заголовков, 2 минуты",
         "hook": "ФЕЙК: ПАЭЛЬЯ УМЕЕТ ЛЕТАТЬ!",
@@ -74,14 +74,14 @@ TEXT = {
     "de": {
         "lawless-guiri": "Glaubt an die Paella-Sperrstunde",
         "petty-offender": "Kennt die Strand-Bußgelder",
-        "suspicious-vecino": "Wacht auf dem Balkon",
+        "suspicious-vecino": "Späht vom Balkon",
         "model-citizen": "Liest jeden Aushang",
         "honorary-funcionario": "Stempelt den eigenen Papierkram",
         "certified-guiri": ["DURCHGEFALLEN"],
         "suspicious-tourist": ["ECHTHEITS-", "WERT"],
-        "half-spanish": ["KULTURELLER", "INTEGRATIONS-", "WERT"],
-        "almost-spanish": ["KULTUR-", "GESPÜR-", "WERT"],
-        "paella-detector": ["KULTURGESPÜR-WERT", "DETEKTOR INTAKT"],
+        "half-spanish": ["INTEGRATIONS-", "WERT"],
+        "almost-spanish": ["KULTUR-", "GESPÜR"],
+        "paella-detector": ["KULTURGESPÜR", "DETEKTOR INTAKT"],
         "bullets": ["Echte Schlagzeilen", "KI-Fakes", "Dein Typ"],
         "subline": "10 Schlagzeilen, 2 Minuten",
         "hook": "FAKE NEWS: PAELLA KANN FLIEGEN!",
@@ -308,40 +308,51 @@ def law_card(lang, slug):
     return img
 
 
-def erase_boxes(img, boxes, thresh=45):
+def erase_boxes(img, boxes, thresh=45, grow=2, paper=None):
     """Erase the English lines: boxes are (cx, cy, w, h, angle)."""
+    mask = np.zeros((img.height, img.width), bool)
     for box in boxes:
-        img = erase(img, ink(img, rect(*box), thresh), grow=2)
-    return img
+        mask |= ink(img, rect(*box), thresh)
+    return erase(img, mask, grow=grow, paper=paper)
 
 
 def ai_card(lang, slug):
     img = source(AI, f"og-quiz-{slug}.jpg")
     lines = TEXT[lang][slug]
     if slug == "certified-guiri":
-        region = [(1012, 185), (1032, 179), (1048, 183), (1072, 182), (1099, 164), (1108, 161),
-                  (1120, 176), (1100, 194), (1076, 204), (1050, 208), (1026, 203), (1008, 193)]
-        img = erase(img, ink(img, region, 38), grow=3)
-        write_arc(img, lines[0], (1051, 112), 87, 12, 18, (184, 52, 40), max_deg=80)
+        yy, xx = np.mgrid[0:img.height, 0:img.width]
+        radius = np.hypot(xx - 1051, yy - 112)
+        turn = np.degrees(np.arctan2(xx - 1051, yy - 112))
+        band = (radius > 66) & (radius < 93) & (turn > -31) & (turn < 53)
+        rgb = np.asarray(img, dtype=np.float32)
+        letters = band & (np.sqrt(((rgb - np.median(rgb[band], axis=0)) ** 2).sum(axis=2)) > 26)
+        grown = Image.fromarray((letters * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(7))
+        img = erase(img, (np.asarray(grown) > 0) & (radius < 93.5), grow=0,
+                    sources=radius < 93.5, paper=(1008, 144, 1024, 160))
+        write_arc(img, lines[0], (1051, 112), 89, 12, 18, (184, 52, 40), max_deg=76)
         return img
     if slug == "suspicious-tourist":
-        img = erase_boxes(img, [(1069, 153.5, 110, 22, 0), (1069, 172, 58, 21, 0)], thresh=38)
-        cap = fit_cap(lines, 15, 100)
-        for line, y in zip(lines, (154, 172.5)):
+        img = erase_boxes(img, [(1069, 153.5, 103, 20, 0), (1069, 172, 52, 20, 0)], thresh=38)
+        cap = min(fit_cap(lines[:1], 15, 96), fit_cap(lines[1:], 15, 82))
+        for line, y in zip(lines, (153, 169.5)):
             write(img, line, 1070, y + 1, cap, (112, 22, 18), align="center")
             write(img, line, 1069, y, cap, (250, 215, 150), align="center")
         return img
     if slug in ("half-spanish", "almost-spanish"):
         if slug == "half-spanish":
-            boxes = [(1056.5, 137, 108, 26, 6), (1056.5, 161, 140, 27, 6), (1053.5, 184, 76, 25, 6)]
+            boxes = [(1056.5, 138, 108, 21, 6), (1056.5, 161, 134, 25, 6), (1053.5, 184, 76, 25, 6)]
             anchor, color, widths = (1056, 160.5), (128, 30, 26), (112, 136, 100)
+            paper = (1024, 36, 1040, 52)
         else:
-            boxes = [(1058, 146, 118, 27, 6), (1056.5, 171, 100, 26, 6), (1055, 193.5, 78, 25, 6)]
+            boxes = [(1058, 147, 114, 21, 6), (1056.5, 171, 100, 26, 6), (1055, 193.5, 78, 25, 6)]
             anchor, color, widths = (1056, 170), (150, 44, 30), (116, 128, 92)
-        img = erase_boxes(img, boxes)
+            paper = (1012, 112, 1028, 128)
+        img = erase_boxes(img, boxes, thresh=28, grow=2, paper=paper)
+        if len(lines) == 2:  # centred in the three-line space
+            widths = widths[:2] if slug == "almost-spanish" else (widths[1], widths[1])
         cap = min(fit_cap([line], 17, w) for line, w in zip(lines, widths))
         for i, line in enumerate(lines):
-            off = (i - 1) * 23.5
+            off = (i - (len(lines) - 1) / 2) * 23.5
             write(img, line, anchor[0] - off * np.sin(np.radians(6)), anchor[1] + off * np.cos(np.radians(6)),
                   cap, color, align="center", angle=6, grain=0.3)
         return img
@@ -350,8 +361,9 @@ def ai_card(lang, slug):
     edge = 162.5 + (xx - 939) * (19.0 / 171)
     for box, side in (((1020, 157.5, 158, 20, 6.1), yy < edge - 1), ((1018, 186.5, 118, 21, 5.8), yy > edge + 1)):
         img = erase(img, ink(img, rect(*box), 60) & side, grow=2, sources=side)
-    for line, (x, y), w in zip(lines, ((1020.5, 157.5), (1018, 186)), (154, 128)):
-        write(img, line, x, y, fit_cap([line], 14.5, w), (108, 20, 14), align="center", angle=6, grain=0.2)
+    styles = ((1020.5, 157.5, 154, (108, 20, 14), 0.2), (1018, 186, 130, (70, 4, 2), 0.0))
+    for line, (x, y, w, color, grain) in zip(lines, styles):
+        write(img, line, x, y, fit_cap([line], 14.5, w), color, align="center", angle=6, grain=grain)
     return img
 
 
@@ -364,18 +376,18 @@ def cover(lang):
     module = __import__(f"lang_{lang}")
     text = TEXT[lang]
     write(img, module.STRINGS["SPAIN DAILY"], 66, 76, 24, (164, 34, 36), tracking=7, width=100)
-    title = quiz_text(lang, AI)["title"]
+    title = quiz_text(lang, AI)["title"].replace(" ИИ?", "\u00a0ИИ?")
     cap, lines = wrap(title, 50, 615, 3, weight=700, width=87)
     step = cap * 1.42
     sub_cap = fit_cap([text["subline"]], 27, 600, weight=350, width=87)
     # The block must sit between the kicker (ends ~90) and the divider (~340).
     while True:
         height = cap + step * (len(lines) - 1) + 30 + sub_cap
-        if height <= 220:
+        if height <= 192:
             break
         cap, lines = wrap(title, cap - 1, 615, 3, weight=700, width=87)
         step = cap * 1.42
-    y = 218 - height / 2 + cap / 2
+    y = 214 - height / 2 + cap / 2
     for line in lines:
         write(img, line, 64, y, cap, (18, 20, 28), weight=700, width=87)
         y += step

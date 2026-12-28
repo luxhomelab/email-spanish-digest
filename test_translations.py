@@ -120,9 +120,11 @@ def test_json_ld_parses_and_names_the_page_language(pages, lang):
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             data = json.loads(block)
             for node in data.get("@graph", [data]):
-                # The videos are in English on whatever page embeds them.
-                expected = "en" if node["@type"] == "VideoObject" else lang
-                assert node.get("inLanguage", expected) == expected, (url, node["@type"])
+                if node["@type"] == "VideoObject":  # the video's languages, not the page's
+                    video = build.load_videos()[node["embedUrl"].rsplit("/", 1)[1]]
+                    assert node["inLanguage"] == (["en", "es"] if video.get("audio_es") else "en"), url
+                else:
+                    assert node.get("inLanguage", lang) == lang, (url, node["@type"])
 
 
 MEDIA_RE = re.compile(r"""podcast\.xml|podcast-player|class="pp-|og:audio|AudioObject|VideoObject|video-embed"""
@@ -321,6 +323,8 @@ def test_calculator_lastmod_follows_the_language_copy(monkeypatch, lang):
 def test_unsubscribe_links_only_its_own_social_accounts(pages, lang):
     html = pages[lang][f"{SITE}/{build.LANGS[lang].dir}unsubscribe"]
     own = set(build.SOCIALS[lang].values())
-    # Any profile or community link on the social networks the brand uses.
-    found = set(re.findall(r'href="(https://(?:www\.)?(?:threads\.(?:com|net)|reddit\.com|facebook\.com|t\.me)/[^"]*)"', html))
-    assert found == own
+    # The page's own block: the footer links the same accounts.
+    block = re.search(r'<div class="unsub-social">(.*?)</div>', html, re.S)
+    assert block and set(re.findall(r'href="([^"]+)"', block.group(1))) == own
+    # Nowhere on the page an account of another language.
+    assert not [url for accounts in build.SOCIALS.values() for url in accounts.values() if url not in own and f'href="{url}"' in html]

@@ -1025,7 +1025,9 @@ def video_embed_html(video_id, lang="en"):
     caption_label = ("{caption}. Spanish audio. <a {link}>Watch on YouTube</a>" if dubbed
                      else "{caption}. <a {link}>Watch on YouTube</a>")
     ld = {
-        "@context": "https://schema.org", "@type": "VideoObject", "inLanguage": "en",
+        "@context": "https://schema.org", "@type": "VideoObject",
+        # The same on every page that embeds the video, whatever its language.
+        "inLanguage": ["en", "es"] if v.get("audio_es") else "en",
         "name": v["title"], "description": v["description"],
         "thumbnailUrl": [thumb, f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"],
         "uploadDate": v["upload_date"], "duration": f"PT{mins}M{s}S",

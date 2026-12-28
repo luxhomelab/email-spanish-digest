@@ -118,8 +118,11 @@ const home = made(), crumb = made(), to = made(), from = made(), nav = made(), n
 to.textContent = 'native'; from.textContent = 'English';
 nav.querySelector = s => s.startsWith('a[') ? to : s.startsWith('span[') ? from
     : {lastChild: last, querySelector: () => ({firstChild: first, querySelector: () => name})};
+const regions = [made(), made(), made()], logo = made(), signup = made(), later = [];
+const all = {'.about [data-k]': texts, '.site-header,.site-footer,.cookie-banner': regions, '.brand': [logo],
+    'a[href="/subscribe"]': [signup]};
 const document = {documentElement: {lang: 'en'}, title: 'en', createElement: made,
-    querySelectorAll: () => texts,
+    addEventListener: (event, fn) => later.push(fn), querySelectorAll: s => all[s],
     querySelector: s => ({'.breadcrumbs a': home, '.crumb-current': crumb, '.lang-switch': nav})[s]};
 const location = {pathname: process.argv[1]};
 """
@@ -133,21 +136,27 @@ def test_404_speaks_the_language_of_the_path(env, path):
     html = env.get_template("404.html").render(crumbs=[{"name": "Home", "url": "/"}, {"name": "Not found", "url": "/404", "current": True}])
     assert '<html lang="en"' in html and "Lost in Spain?</h1>" in html  # the no-JavaScript page
     script = re.search(r"<script data-404-i18n>(.*?)</script>", html, re.S).group(1)
-    report = ("console.log(JSON.stringify({lang: document.documentElement.lang, title: document.title,"
+    for part in ('class="site-header"', 'class="site-footer"', 'class="cookie-banner"', 'class="brand"', 'href="/subscribe"'):
+        assert part in html
+    report = ("later.forEach(fn => fn()); console.log(JSON.stringify({lang: document.documentElement.lang, title: document.title,"
               " texts: texts.map(e => e.textContent), hrefs: texts.map(e => e.attrs.href).concat(home.attrs.href),"
               " crumbs: [home.textContent, crumb.textContent], current: from.replacement && to.replacement.attrs.lang,"
-              " code: last.textContent}))")
+              " code: last.textContent, switcher: nav.attrs.lang, regions: regions.map(e => e.attrs.lang),"
+              " header: [logo.attrs.href, signup.attrs.href]}))")
     out = json.loads(subprocess.run(["node", "-e", DOM_404 + script + report, "--", path], check=True,
                                     capture_output=True, encoding="utf-8").stdout)
     code = path.split("/")[1]
     if code not in build.TWIN_LANGS:
         assert out["lang"] == "en" and out["title"] == "en" and not any(out["texts"])
+        assert out["header"] == [None, None] and not any(out["regions"])
         return
     assert (out["lang"], out["current"], out["code"]) == (code, code, code.upper())
     assert out["title"] == build.tr(code, "Page not found — Spanified")
     assert out["texts"][0] == build.tr(code, "Lost in Spain?") and all(out["texts"])
     assert out["crumbs"] == [build.tr(code, "Home"), build.tr(code, "Not found")]
     home = f"/{code}/"
+    assert out["regions"] == ["en"] * 3 and out["switcher"] == code
+    assert out["header"] == [home, f"/{code}/subscribe"]
     assert out["hrefs"] == [None, None, None, home, f"/{code}/archive/", f"/{code}/about", home]
 
 
