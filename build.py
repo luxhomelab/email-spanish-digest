@@ -23,6 +23,7 @@ Usage: python3 build.py [--out dist] [--listmonk local] [--analytics on|off|auto
 
 import argparse
 import calendar
+import functools
 import hashlib
 import html
 import json
@@ -1525,6 +1526,16 @@ def quiz_flow_paths(lang="en"):
             for page in ["subscribed", "success"] + [f"result-{r['slug']}" for r in q.get("results", [])]]
 
 
+def quiz_image(lang, slug, name):
+    """Site path of a quiz picture: static/img/quiz/<slug>/<lang>/<name> when
+    that localised copy exists (tools/localize_quiz_images.py), else the
+    English static/img/quiz/<slug>/<name>."""
+    base = f"/static/img/quiz/{slug}"
+    if lang != "en" and os.path.isfile(os.path.join(SCRIPT_DIR, *base.split("/"), lang, name)):
+        return f"{base}/{lang}/{name}"
+    return f"{base}/{name}"
+
+
 def load_quiz_cards(homepage=False, lang="en"):
     """Light metadata for every quiz (load_quizzes(lang)).
 
@@ -1541,9 +1552,8 @@ def load_quiz_cards(homepage=False, lang="en"):
         title = quiz.get("title")
         if not slug or not title:
             continue
-        cover = f"/static/img/quiz/{slug}/quiz-cover.jpg"
-        if homepage and slug == "ai-or-real":
-            cover = f"/static/img/quiz/{slug}/quiz-hook.jpg"
+        name = "quiz-hook.jpg" if homepage and slug == "ai-or-real" else "quiz-cover.jpg"
+        cover = quiz_image(lang, slug, name)
         cards.append({
             "slug": slug,
             "title": title,
@@ -2522,6 +2532,10 @@ def render_quizzes(env, proof=None, latest_url=None, lang="en"):
     for quiz in load_quizzes(lang):
         slug = quiz["slug"]
         others = [c for c in cards if c.get("slug") != slug]
+        quiz_img = functools.partial(quiz_image, lang, slug)
+        if lang != "en":  # quiz.js and the success page read result.image
+            quiz = dict(quiz, results=[dict(r, image=quiz_img(f"og-quiz-{r['slug']}.jpg"))
+                                       for r in quiz.get("results", [])])
         quiz_json = _json.dumps(quiz)
         quiz_base = lang_path(lang, f"/quiz/{slug}")
         base = f"{SITE_URL}{quiz_base}"
@@ -2539,7 +2553,7 @@ def render_quizzes(env, proof=None, latest_url=None, lang="en"):
             quiz=quiz, quiz_json=quiz_json, crumbs=crumbs,
             js_version=js_version(), share=share, proof=proof,
             other_quizzes=others, latest_digest_url=latest_url,
-            page_lang=lang, quiz_base=quiz_base,
+            page_lang=lang, quiz_base=quiz_base, quiz_img=quiz_img,
         )
         pages = [
             ("quiz.html", f"quiz/{slug}.html", f"/quiz/{slug}"),
@@ -2565,6 +2579,7 @@ def render_quizzes(env, proof=None, latest_url=None, lang="en"):
             result_share = share_links(result_url, share_text, share_long)
             result_ctx = dict(
                 quiz=quiz,
+                quiz_img=quiz_img,
                 result=result,
                 all_results=quiz.get("results", []),
                 friend_score=None,

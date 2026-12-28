@@ -86,7 +86,7 @@ function init() {
   const play = $('quiz-play')
   const stage = $('quiz-stage')
   const body = document.body
-  const personaImg = result => `/static/img/quiz/${slug}/og-quiz-${result.slug}.jpg`
+  const personaImg = result => result.image || `/static/img/quiz/${slug}/og-quiz-${result.slug}.jpg`
   // Per-question correctness, in order; drives the progress segments.
   const verdicts = []
 
