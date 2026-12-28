@@ -1,0 +1,212 @@
+{
+  "items": [
+    {
+      "title": "King opens talks on Spain's next prime minister",
+      "body": "King Felipe VI opens two days of consultations on December 28 to propose a candidate for prime minister after the November 29 general election. Alberto Núñez Feijóo, leader of the PP, starts with support already signalled by Vox. Negotiations with Vox are still under way.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Electric car tax deduction: act by December 31",
+      "body": "Buyers can cut their IRPF (personal income tax) by 15% of an electric car's value, up to €3,000, if they buy and register it by December 31, 2026. Or they can pay at least 25% by then and complete the purchase by December 31, 2028. The car must be for private use and within the price limit. Public grants are subtracted from the base.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/28/hacienda-confirma-deduccion-renta-comprar-coche-electrico-requisitos-plazos-2079647.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Inflation outpaces wages in 2026, but pensions keep up",
+      "body": "Average CPI (consumer price index) inflation is expected to reach 3.6% in 2026, driven by an energy crisis linked to the war in Iran. Collectively agreed wages rose 3.1% up to November. Public employees got 2%, with 0.5% still to be paid. In 2027, contributory pensions will rise 3.5% and the SMI (minimum wage) 5.3%.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-doblega-las-subidas-salariales-los-funcionarios-pero-vuelve-dejar-indemnes-pensionistas-smi_7077394_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Home prices rise 11.9% as mortgage costs climb",
+      "body": "Home prices rose 11.9% year on year, says INE (national statistics institute), and the rate on new mortgages hit 3.05%. Consumer group Asufin says higher wages and more new homes made buying slightly easier, a first for its index, but calls the relief more statistical than real. Young people still need 59.1% of salary to buy.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261228/11717740/acceso-vivienda-sigue-presionado-euribor-compra-extranjeros.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Five years on, labour reform cuts temporary contracts",
+      "body": "The share of employees on temporary contracts has fallen from 26.2% in 2021 to 15.4%, five years after the cabinet approved a labour reform that limited temporary hiring. Employment is at a record 22.85 million, but the jobless rate is still 10.2%. Studies agree that jobs are more stable but differ on how much.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-28/examen-a-cinco-anos-de-reforma-laboral-mas-empleo-menos-temporalidad-y-todavia-mucho-paro.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Madrid spends least per pupil, its own report says",
+      "body": "The Madrid region spends less public money per non-university pupil than any other, says a report by its own School Council. It spent €6,502 per public school pupil in 2024-2025, up on the previous year. The region also has the highest class ratios and the highest family spending on education.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/informe-gobierno-ayuso-reconoce-madrid-comunidad-invierte-alumno_1_13753524.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "PP accuses Sánchez of withholding EU budget details",
+      "body": "The PP accuses the government of acting Prime Minister Pedro Sánchez of hiding key information about talks on the EU's 2028-2034 budget. The 27 member states are due to debate it at a special summit in Brussels on January 21 and 22, 2027. The party says Spain has \"a lot of money at stake\".",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261228/11716728/primeros-tratados-temblor-esencial-ambas-manos-me-emocione-dejar-temblar.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Muface members can switch health provider from January 1",
+      "body": "Members of Muface, the civil servants' mutual insurer, can change health provider from January 1 to 31, 2027. The options are Asisa, Adeslas, and the public system. Only one request is allowed, online or by form, and it also covers beneficiaries. The next window is expected in June. There are no waiting periods for care after a switch.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Catalan hospital eases tremor in both hands with ultrasound",
+      "body": "Germans Trias, a public hospital in Badalona, has used focused ultrasound on both sides of the brain in more than 70 patients, without opening the skull. In a study of 55 people with essential tremor, seven in 10 felt much or very much better six months after the second treatment. Patients spend a year on the waiting list.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-mutualistas-muface-podran-cambiar-entidad-sanitaria-entre-1-31-enero_7078106_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Binance still lacks approval under EU crypto rules",
+      "body": "Crypto platform Binance is still seeking approval under MiCA, the EU's rules for crypto companies. In Spain, 21 entities are authorised, a fifth of those that sought permission. The European Commission is already working on a revision of the rules, and regulators want the power to block providers.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Barcelona proposes €516,000 fine for property fund Vandor",
+      "body": "Barcelona City Council has proposed a €516,000 fine for the Vandor fund, accused of not reserving 30% of a 12-flat building as affordable housing. The council says the works on Rocafort street were a major renovation, which triggers the quota. The fine is not final. It is the second case against Vandor in a month.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/barcelona/20261227/11717215/barcelona-multa-medio-millon-euros-fondo-inmobiliario.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "engagement": "It's Día de los Santos Inocentes, Spain's own April Fools' Day. Has anyone pranked you yet? A) Yes B) Not yet C) I'm pranking 👇",
+  "subject": "Pay lags inflation, electric car deadline and King's talks",
+  "threads_hook": "Got a pay rise this year? Now check it against prices. Collectively agreed wages in Spain rose 3.1% up to November, but average inflation is heading for 3.6%. Pensions kept up. Two in three workers in those deals got 3% or less.",
+  "variant": "The Spain update you actually need",
+  "headline": "The Spain update you actually need",
+  "date": "2026-12-28",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-28T07:02:08.235519+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 474,
+    "items_selected_pass1": 11,
+    "fact_sheets_extracted": 11,
+    "items_after_importance_filter": 11,
+    "items_in_digest": 11
+  },
+  "selection_reasons": {
+    "24": "The King's consultation round starts today and sets the path to Feijóo's investiture, a head-of-state event that the whole country follows.",
+    "209": "Tax Agency confirms a 15% IRPF deduction for buying an electric car, with conditions and deadlines that affect residents' tax returns.",
+    "299": "Housing access is shaped by Euribor and foreign buying, which matters for buyers, renters and investors.",
+    "97": "Inflation is outpacing wage rises for public employees and collective agreements, a cost-of-living impact on residents' purchasing power.",
+    "16": "Six months into MiCA, 21 Spanish entities hold licences, which matters for crypto users and investors in Spain.",
+    "27": "The EU 2028-2034 budget will be debated at the extraordinary European Council on 21-22 January, with direct funding impact on Spain.",
+    "435": "Muface mutualists can switch health insurer from 1 to 31 January, a concrete healthcare deadline for civil servants and their families.",
+    "233": "Five-year review of the 2021 labour reform with data on temporary contracts and unemployment affects workers across Spain.",
+    "320": "Barcelona fined a housing fund €500,000 for breaching the 30% protected-housing obligation, a enforcement precedent for developers.",
+    "37": "Madrid's education strike is dragging on and an official report shows the region spends least per pupil, affecting families across the region.",
+    "304": "Positive story: Germans Trias hospital treated 70 patients with HIFU for essential tremor, the largest series in the world."
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
+      "reason": "The King's consultation round starts today and sets the path to Feijóo's investiture, a head-of-state event that the whole country follows."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/28/hacienda-confirma-deduccion-renta-comprar-coche-electrico-requisitos-plazos-2079647.html",
+      "reason": "Tax Agency confirms a 15% IRPF deduction for buying an electric car, with conditions and deadlines that affect residents' tax returns."
+    },
+    {
+      "url": "https://www.lavanguardia.com/economia/20261228/11717740/acceso-vivienda-sigue-presionado-euribor-compra-extranjeros.html",
+      "reason": "Housing access is shaped by Euribor and foreign buying, which matters for buyers, renters and investors."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-doblega-las-subidas-salariales-los-funcionarios-pero-vuelve-dejar-indemnes-pensionistas-smi_7077394_0.html",
+      "reason": "Inflation is outpacing wage rises for public employees and collective agreements, a cost-of-living impact on residents' purchasing power."
+    },
+    {
+      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html",
+      "reason": "Six months into MiCA, 21 Spanish entities hold licences, which matters for crypto users and investors in Spain."
+    },
+    {
+      "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+      "reason": "The EU 2028-2034 budget will be debated at the extraordinary European Council on 21-22 January, with direct funding impact on Spain."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-mutualistas-muface-podran-cambiar-entidad-sanitaria-entre-1-31-enero_7078106_0.html",
+      "reason": "Muface mutualists can switch health insurer from 1 to 31 January, a concrete healthcare deadline for civil servants and their families."
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-28/examen-a-cinco-anos-de-reforma-laboral-mas-empleo-menos-temporalidad-y-todavia-mucho-paro.html",
+      "reason": "Five-year review of the 2021 labour reform with data on temporary contracts and unemployment affects workers across Spain."
+    },
+    {
+      "url": "https://www.lavanguardia.com/local/barcelona/20261227/11717215/barcelona-multa-medio-millon-euros-fondo-inmobiliario.html",
+      "reason": "Barcelona fined a housing fund €500,000 for breaching the 30% protected-housing obligation, a enforcement precedent for developers."
+    },
+    {
+      "url": "https://www.eldiario.es/madrid/informe-gobierno-ayuso-reconoce-madrid-comunidad-invierte-alumno_1_13753524.html",
+      "reason": "Madrid's education strike is dragging on and an official report shows the region spends least per pupil, affecting families across the region."
+    },
+    {
+      "url": "https://www.lavanguardia.com/vida/20261228/11716728/primeros-tratados-temblor-esencial-ambas-manos-me-emocione-dejar-temblar.html",
+      "reason": "Positive story: Germans Trias hospital treated 70 patients with HIFU for essential tremor, the largest series in the world."
+    }
+  ]
+}
