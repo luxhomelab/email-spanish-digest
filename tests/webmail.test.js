@@ -3,12 +3,12 @@ import assert from 'node:assert/strict'
 import { webmailFor } from '../static/js/webmail.js'
 
 describe('webmailFor', () => {
-  it('opens a Gmail search in the account that was typed', () => {
+  it('opens a Gmail search without putting the address in the URL', () => {
     const { name, url } = webmailFor(' Ana+news@Gmail.com ')
     assert.equal(name, 'Gmail')
     const parsed = new URL(url)
     assert.equal(parsed.host, 'mail.google.com')
-    assert.equal(parsed.searchParams.get('authuser'), 'Ana+news@Gmail.com')
+    assert.doesNotMatch(decodeURIComponent(url), /ana|@/i)
     assert.equal(decodeURIComponent(parsed.hash), '#search/spanified in:anywhere newer_than:1d')
   })
 

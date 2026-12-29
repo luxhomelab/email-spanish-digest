@@ -15,11 +15,15 @@ export function markSubscribed(storage, email = '') {
   }
 }
 
-// The address from the last successful submit, '' when unknown.
-export function subscribedEmail(storage) {
+const RECENT_MS = 60 * 60 * 1000
+
+// The address from a successful submit in the last hour, '' otherwise: the
+// record is permanent, but /confirm says the email was sent just now.
+export function subscribedEmail(storage, now = Date.now()) {
   try {
     const data = JSON.parse(storage.getItem(SUBSCRIBED_KEY))
-    return data && typeof data.email === 'string' ? data.email.trim() : ''
+    if (!data || typeof data.email !== 'string') return ''
+    return now - Date.parse(data.at) < RECENT_MS ? data.email.trim() : ''
   } catch {
     return ''
   }

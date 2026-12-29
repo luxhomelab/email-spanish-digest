@@ -1,5 +1,5 @@
 // /confirm: show the address the visitor just typed (a typo is easy to spot)
-// and a button to their webmail. With no stored address the page keeps its
+// and a button to their webmail. With no recent address the page keeps its
 // generic text.
 import { subscribedEmail } from './subscription-store.js'
 import { webmailFor } from './webmail.js'

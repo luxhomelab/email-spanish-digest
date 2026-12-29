@@ -50,4 +50,15 @@ describe('subscribedEmail', () => {
     assert.equal(subscribedEmail(storage), '')
     assert.equal(subscribedEmail(null), '')
   })
+
+  it('forgets the address after an hour, or when the record has no date', () => {
+    const storage = memStorage()
+    const at = '2026-01-01T10:00:00.000Z'
+    storage.setItem(SUBSCRIBED_KEY, JSON.stringify({ subscribed: true, email: 'a@b.com', at }))
+    assert.equal(subscribedEmail(storage, Date.parse('2026-01-01T10:59:00Z')), 'a@b.com')
+    assert.equal(subscribedEmail(storage, Date.parse('2026-01-01T11:00:00Z')), '')
+    storage.setItem(SUBSCRIBED_KEY, JSON.stringify({ subscribed: true, email: 'a@b.com' }))
+    assert.equal(subscribedEmail(storage), '')
+    assert.equal(isSubscribed(storage), true)
+  })
 })
