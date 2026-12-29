@@ -4,6 +4,7 @@ import {
   SUBSCRIBED_KEY,
   markSubscribed,
   isSubscribed,
+  subscribedEmail,
 } from '../static/js/subscription-store.js'
 
 function memStorage() {
@@ -36,5 +37,28 @@ describe('subscription store (site-wide opt-in record)', () => {
     const bad = { getItem: () => { throw new Error('deny') }, setItem: () => { throw new Error('deny') } }
     assert.equal(isSubscribed(bad), false)
     assert.equal(markSubscribed(bad, 'a@b.com'), false)
+  })
+})
+
+describe('subscribedEmail', () => {
+  it('returns the stored address, or an empty string when there is none', () => {
+    const storage = memStorage()
+    assert.equal(subscribedEmail(storage), '')
+    markSubscribed(storage, 'a@b.com')
+    assert.equal(subscribedEmail(storage), 'a@b.com')
+    storage.setItem(SUBSCRIBED_KEY, 'not json')
+    assert.equal(subscribedEmail(storage), '')
+    assert.equal(subscribedEmail(null), '')
+  })
+
+  it('forgets the address after an hour, or when the record has no date', () => {
+    const storage = memStorage()
+    const at = '2026-01-01T10:00:00.000Z'
+    storage.setItem(SUBSCRIBED_KEY, JSON.stringify({ subscribed: true, email: 'a@b.com', at }))
+    assert.equal(subscribedEmail(storage, Date.parse('2026-01-01T10:59:00Z')), 'a@b.com')
+    assert.equal(subscribedEmail(storage, Date.parse('2026-01-01T11:00:00Z')), '')
+    storage.setItem(SUBSCRIBED_KEY, JSON.stringify({ subscribed: true, email: 'a@b.com' }))
+    assert.equal(subscribedEmail(storage), '')
+    assert.equal(isSubscribed(storage), true)
   })
 })

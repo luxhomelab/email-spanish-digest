@@ -3779,6 +3779,7 @@ def js_version():
                    "net-salary-foral.js",
                    "quiz.js",
                    "quiz-logic.js", "subscribe-form.js", "subscription-store.js",
+                   "confirm.js", "webmail.js",
                    "electricity.js", "electricity-calc.js", "electricity-form.js",
                    "video-embed.js", "cookie-consent.js", "cookie-consent-logic.js",
                    "election-explorer.js", "election-filter.js", "election-compare.js",
