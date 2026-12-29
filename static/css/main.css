@@ -1813,7 +1813,10 @@ body.page-subscribe .sub-social-card:focus-visible { outline: 3px solid rgba(170
 .confirm-hint{font-size:.85rem;color:#666;margin:0 0 12px}
 .quiz-back-btn{background:#fff;border:2px solid #d4cfc7;color:#3C4858;border-radius:12px;padding:12px 24px;font-size:.95rem;font-weight:700;cursor:pointer;font-family:inherit}
 .quiz-back-btn:hover{border-color:#AA151B;color:#AA151B}
-.confirm-card .quiz-cta-btn {
+.confirm-card .confirm-mail-btn { display: block; box-sizing: border-box; margin-top: 18px; text-decoration: none; }
+.confirm-card .confirm-mail-btn[hidden] { display: none; }
+.confirm-email { overflow-wrap: anywhere; }
+.confirm-card .quiz-cta-btn, .confirm-card .confirm-mail-btn {
  width: 100%; text-align: center;
  background-color: #AA151B; color: #ffffff;
  font-family: Roboto, Helvetica, sans-serif;
@@ -1821,7 +1824,7 @@ body.page-subscribe .sub-social-card:focus-visible { outline: 3px solid rgba(170
  padding: 14px 40px; border: none; border-radius: 3px;
  cursor: pointer; transition: background-color 0.2s;
 }
-.confirm-card .quiz-cta-btn:hover { background-color: #8B1218; }
+.confirm-card .quiz-cta-btn:hover, .confirm-card .confirm-mail-btn:hover { background-color: #8B1218; }
 button.cta-button { border: none; cursor: pointer; font-family: inherit; }
 .unsub-keep p { color: #6C7A89; margin-bottom: 18px; }
 

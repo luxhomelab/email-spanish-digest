@@ -1,6 +1,7 @@
 // Site-wide subscription record (no DOM) — testable with node:test.
 // Written on ANY successful subscription (subscribe page, any quiz gate,
-// quiz-success double-opt-in click) and read to unlock quiz results.
+// quiz-success double-opt-in click) and read to unlock quiz results and to
+// show the address on /confirm.
 // Storage shape: JSON { subscribed: true, email, at: <ISO timestamp> }.
 
 export const SUBSCRIBED_KEY = 'spanified_subscribed'
@@ -11,6 +12,16 @@ export function markSubscribed(storage, email = '') {
     return true
   } catch {
     return false
+  }
+}
+
+// The address from the last successful submit, '' when unknown.
+export function subscribedEmail(storage) {
+  try {
+    const data = JSON.parse(storage.getItem(SUBSCRIBED_KEY))
+    return data && typeof data.email === 'string' ? data.email.trim() : ''
+  } catch {
+    return ''
   }
 }
 

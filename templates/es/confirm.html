@@ -10,7 +10,8 @@
   <div class="card confirm-card">
   <p class="confirm-kicker">Ya casi está</p>
   <h1>Confirma tu email</h1>
-  <p class="confirm-lead">Te acabamos de enviar un email. Haz clic en el enlace de confirmación que contiene y ya estarás suscrito.</p>
+  <p class="confirm-lead">Te acabamos de enviar un email<span data-confirm-to hidden> a <strong class="confirm-email" data-confirm-email></strong></span>. Haz clic en el enlace de confirmación que contiene y ya estarás suscrito.</p>
+  <a class="confirm-mail-btn" data-open-mail target="_blank" rel="noopener noreferrer" hidden>Abrir <span data-mail-name></span></a>
   <ol class="confirm-steps">
    <li><div><strong>Abre el email</strong> de Spanified (llega en un minuto)</div></li>
    <li><div><strong>Haz clic en el enlace de confirmación</strong></div></li>
@@ -27,4 +28,5 @@
   </div>
  </div>
  </div>
+<script type="module" src="/static/js/confirm.js?v={{ js_version }}"></script>
 {% endblock %}
