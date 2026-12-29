@@ -597,6 +597,7 @@ def digest_context(data, lang="en", title_subject=True):
         "date": date,
         "date_display": display_date(date, lang),
         "headline": headline,
+        "title": digest_title(items, subject if title_subject else None) or headline,
         "stories": items,
         "mercadona": mercadona_line(date, lang),
         "story_count": len(items),
@@ -619,6 +620,12 @@ def lang_path(lang, path):
     return f"/{LANGS[lang].dir}{path[1:]}"
 
 
+def digest_title(items, subject=None):
+    """What an edition is called: its email subject, else its top story title."""
+    return (subject or "").strip() or next(
+        (i["title"].strip() for i in items if i.get("title")), "")
+
+
 def digest_meta_title(date, items, subject=None, dated=False, lang="en"):
     """Story-first title: '<email subject> | Spain News in English'.
 
@@ -626,22 +633,17 @@ def digest_meta_title(date, items, subject=None, dated=False, lang="en"):
     main stories) and the evergreen query expats search for. The date is in
     the URL, H1, description and datePublished, so it is left out unless
     `dated` is set (see `dedupe_digest_titles`). Older digests without
-    a subject fall back to the top story title plus the date. The lead is cut
-    at a word boundary so the whole title stays under ~82 characters.
+    a subject fall back to the top story title plus the date. The lead is
+    never shortened, even when the whole title runs long.
     """
     day = short_day(date, lang)
-    subject = (subject or "").strip()
-    if subject:
-        top = subject
+    top = digest_title(items, subject)
+    if (subject or "").strip():
         suffix = tr(lang, "Spain News in English, {day}", day=day) if dated else tr(lang, "Spain News in English")
     else:
-        top = next((i.get("title", "").strip() for i in items if i.get("title")), "")
         suffix = tr(lang, "Spain News {day}", day=day)
     if not top:
         return tr(lang, "Spain News {day}, {year} | Spain Daily Digest", day=day, year=date[:4])
-    room = 82 - len(suffix) - 3
-    if len(top) > room:
-        top = top[:room - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
     return f"{top} | {suffix}"
 
 
@@ -3478,11 +3480,25 @@ def _hms(seconds):
     return f"{seconds // 3600:02d}:{seconds % 3600 // 60:02d}:{seconds % 60:02d}"
 
 
+# YouTube cuts longer episode titles, losing the date.
+PODCAST_TITLE_MAX = 100
+
+
 def podcast_episode_title(episode, number):
-    """"#<n> <title> | Spain Daily News | <d Mon YYYY>"; any leading date in the stored title is dropped."""
+    """"#<n> <title> | Spain Daily News | <d Mon YYYY>"; any leading date in the stored title is dropped.
+
+    Over PODCAST_TITLE_MAX: "Spain News", then no year, then the title is cut."""
     title = re.sub(r"^\d{4}-\d{2}-\d{2}\s*[:\-–—]\s*", "", episode["title"]).strip()
     dt = datetime.strptime(episode["date"], "%Y-%m-%d")
-    return f"#{number} {title} | Spain Daily News | {dt.day} {dt:%b %Y}"
+    prefix, day = f"#{number} ", f"{dt.day} {dt:%b}"
+    for suffix in (f" | Spain Daily News | {day} {dt.year}",
+                   f" | Spain News | {day} {dt.year}",
+                   f" | Spain News | {day}"):
+        room = PODCAST_TITLE_MAX - len(prefix) - len(suffix)
+        if len(title) <= room:
+            return f"{prefix}{title}{suffix}"
+    title = title[:room].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+    return f"{prefix}{title}{suffix}"
 
 
 PODCAST_SUPPORT_URL = "https://buymeacoffee.com/spanified"

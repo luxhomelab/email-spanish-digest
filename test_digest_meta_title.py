@@ -21,11 +21,15 @@ def test_57_char_subject_is_kept_whole():
     assert digest_meta_title("2026-11-08", ITEMS, subject) == f"{subject} | Spain News in English"
 
 
-def test_long_subject_is_cut_under_82_chars():
+def test_long_subject_is_kept_whole():
     subject = "November 11 strike, rail closure, heat pump incentives and a new pension calculation rule"
-    title = digest_meta_title("2026-11-08", ITEMS, subject)
-    assert len(title) <= 82
-    assert title.endswith("… | Spain News in English")
+    assert digest_meta_title("2026-11-08", ITEMS, subject) == f"{subject} | Spain News in English"
+
+
+def test_archive_title_has_no_suffix_or_date():
+    raw = {"date": "2026-11-09", "items": ITEMS, "headline": "Spain today. Briefly."}
+    assert digest_context({**raw, "subject": "Housing vote"})["title"] == "Housing vote"
+    assert digest_context(raw)["title"] == "Housing decrees face November 12 survival vote"
 
 
 def test_repeated_subject_gets_the_date():
