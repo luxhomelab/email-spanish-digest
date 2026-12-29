@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "title": "Le PP étudie une voie légale pour les idées migratoires de Vox",
+      "body": "Le PP étudie comment intégrer les idées de « remigration » de Vox dans une nouvelle règle européenne sur les retours. Les options, aucune n’étant approuvée, comprennent davantage d’expulsions d’étrangers ayant commis des délits, des règles de séjour plus strictes et des centres d’accueil à l’étranger. Cette règle interdit les expulsions indiscriminées. Le président du PP, Alberto Núñez Feijóo, attend le gouvernement dans quelques semaines.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-avanza-gobierno-centroderecha-reformista-defienda-politica-europea-comun-fronteras-seguras-20261212125001.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les appartements touristiques rapportent toujours plus que les locations longue durée",
+      "body": "Les locations de courte durée rapportent encore plus que les locations longue durée dans toutes les villes étudiées, sauf Madrid, bien que les annonces aient reculé de 9,1 % pour atteindre 78 100 en un an. Un appartement touristique rapporte en moyenne 28 560 euros bruts par an, contre 19 116 euros pour un logement de 100 m² loué à long terme. Les séjours courts sont soumis à une TVA de 10 % depuis le 1er décembre.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les achats immobiliers par des non-résidents reculent de 18 %",
+      "body": "Les achats de logements par des non-résidents ont reculé de 18 % au premier semestre, plus de deux fois la baisse de 7,7 % de l’ensemble des achats. Seuls 22 940 achats par des non-résidents ont été enregistrés, le niveau le plus bas depuis la pandémie. Heraldo impute ce recul à des hausses de prix sans précédent et à des prêts de plus en plus chers.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/vivienda-extranjeros-tambien-pisan-freno-compra-vivienda-espana-boom-precios-2076690.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’Espagne renonce à 62 milliards d’euros de prêts européens",
+      "body": "L’Espagne a renoncé à 62 milliards d’euros de prêts européens du plan de relance, alors que les fonds Next Generation EU touchent à leur fin. Ces fonds ont stimulé l’investissement et la croissance grâce à des dépenses record. Ils ont aussi entraîné des retards, des modifications de plans, des objectifs non atteints et des difficultés à utiliser les fonds.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/economia-mana-europeo-llega-fin-espana-renuncia-62-000-millones-prestamos-pierde-825-millones-por-incumplimientos-2076681.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’économie espagnole devrait ralentir après cinq années solides",
+      "body": "L’économie espagnole continuera de croître dans les années à venir, mais plus lentement qu’aujourd’hui. Elle progresse plus vite que la moyenne de l’UE depuis cinq ans d’affilée, alors que de grandes économies comme l’Allemagne ont fait moins bien. La question ouverte est de savoir si cet avantage reflète une amélioration durable ou des facteurs temporaires qui pourraient s’estomper.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/13/economia-pierde-impulso-hasta-cuando-podra-seguir-creciendo-por-encima-europa-2076692.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Étude : les gens sont assez en bonne santé pour travailler plus longtemps, mais pas tous",
+      "body": "Un projet de recherche de 30 ans publié par la Fedea conclut qu’en moyenne, les habitants d’Espagne sont suffisamment en bonne santé pour travailler plus d’années. Les personnes plus pauvres et celles qui exercent des métiers plus pénibles sont moins bien loties, et les chercheurs avertissent que les politiques ne doivent pas creuser cet écart. Une étude associée relie un départ à la retraite plus tardif à un risque plus élevé de décès entre 60 et 69 ans.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/trabajar-anos-estudio-concluye-hay-salud-diferencias-renta-oficios_1_13729419.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Espagne en tête du classement des nomades numériques pour la troisième année",
+      "body": "L’Espagne se classe première du Global Digital Nomad Report 2026 pour la troisième année consécutive, avec 85,36 points, devant la Nouvelle-Zélande et l’Uruguay. Les titres délivrés au titre de la loi sur les entrepreneurs ont dépassé 200 000 en 2026, dont environ 36 800 nomades numériques et 31 270 membres de leur famille. La fiscalité est le point faible de l’Espagne, où elle se classe 22e.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/dinero/20261213/11706280/nomadas-digitales-eligen-espana.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Les retraites d’entreprise, un chantier pour le prochain gouvernement",
+      "body": "Les plans de retraite d’entreprise restent rares en Espagne, et les groupes professionnels Inverco et BME souhaitent une inscription automatique des salariés, avec la possibilité de se retirer. Inverco demande également le retour de l’avantage fiscal sur les plans individuels, réduit à 1 500 euros par an contre 8 000 euros auparavant. Rien n’est encore approuvé. Le programme du PP promet un traitement fiscal égal pour toutes les formes d’épargne.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/impulsar-ahorro-colectivo-para-jubilacion-uno-los-retos-pendientes-nuevo-gobierno_7072588_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le bureau de l’immigration de Saragosse ouvre le samedi",
+      "body": "Le bureau de l’immigration de la Police nationale à Saragosse ouvre désormais six jours par semaine, avec du personnel supplémentaire, pour traiter les dossiers de la régularisation extraordinaire, une procédure spéciale d’obtention d’un statut légal. Les demandes ont été clôturées le 30 juin, mais des dizaines de migrants font la queue à la porte chaque jour depuis octobre.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/12/13/filas-migrantes-las-puertas-extranjeria-zaragoza-para-completar-su-regularizacion-2076730.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Les données de patients de HM Hospitales diffusées en ligne",
+      "body": "Le groupe hospitalier HM Hospitales indique que les noms, numéros d’identité, détails des soins, numéros de téléphone, courriels et adresses de patients ont été divulgués et publiés en ligne. Il l’a découvert le 4 décembre et a alerté l’autorité de protection des données ainsi que la police. Les patients ne doivent communiquer ni mots de passe, ni codes, ni coordonnées bancaires, et ne pas payer en cas de menace.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/hm-hospitales-comunica-sus-pacientes-una-filtracion-sus-datos-personales-salud-pide-extremar-precauciones_7072657_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Journée calme en Espagne. Sur le papier.",
+  "engagement": "Les appartements touristiques rapportent toujours plus que les locations longue durée. Trop nombreux dans votre rue ? A) Oui B) Non C) Pas sûr 👇",
+  "date": "2026-12-13",
+  "subject": "Rentabilité des appartements touristiques, projets migratoires du PP et acheteurs étrangers"
+}

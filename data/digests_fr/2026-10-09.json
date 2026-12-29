@@ -1,0 +1,156 @@
+{
+  "items": [
+    {
+      "title": "⚠️ Le décret sur le logement entre en vigueur alors que l’offre locative recule",
+      "body": "Le principal décret sur le logement en Espagne est entré en vigueur le 8 octobre après sa publication au BOE. Il doit encore être validé par la Diputación Permanente, les Cortes ayant été dissoutes en vue des élections du 29 novembre. Les annonces de location longue durée sur Idealista ont baissé de 9,2 % à Madrid, de 7,5 % à Valence et de 12,5 % à Murcie en six jours, selon EsadeEcPol.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-decreto-vivienda-vigor-afecta-alquiler-hoy-cambia-inquilinos-propietarios-20261008121036.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-08/oferta-pisos-alquiler-redujo-grandes-ciudades-anuncio-decretos_4441006/"
+        }
+      ],
+      "category": "property",
+      "important": true
+    },
+    {
+      "title": "Nouvelle déduction sur le loyer jusqu’à 1 163 euros à partir de 2027",
+      "body": "Le gouvernement a approuvé une déduction d’État sur le loyer permettant aux locataires de récupérer jusqu’à 1 163 euros par an via l’impôt sur le revenu (IRPF) à partir de 2027. Elle s’applique au loyer payé en 2027, et non à la déclaration fiscale 2027 portant sur les revenus de 2026 ; elle est progressivement supprimée au-delà d’une base imposable de 23 007,20 euros, pour s’éteindre à 33 007,20 euros.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nueva-deduccion-hasta-1-163-euros-por-alquiler-quien-puede-aplicarla-cuales-son-los-limites-renta_7046425_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La BCE évite de donner des indications sur ses futures hausses de taux",
+      "body": "La BCE a relevé de 25 points de base son taux de facilité de dépôt, à 2,5 %, lors de sa réunion des 9 et 10 septembre, mais n’a donné aucune indication sur les taux futurs. Elle a invoqué le conflit au Moyen-Orient et un choc énergétique qui ne s’est pas pleinement matérialisé, l’inflation d’août s’établissant à 3,2 %.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/actas-bce-evitan-adelantar-movimientos_7046614_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Yolanda Díaz plaide pour une hausse du salaire minimum au-dessus de l’inflation",
+      "body": "Yolanda Díaz a ouvert la commission d’experts sur le salaire minimum (SMI) et lui a demandé de recommander une hausse qui compense au moins l’inflation, l’IPC s’établissant à 4,9 % sur un an. Le rapport est demandé plus tôt que d’habitude, afin que le salaire minimum puisse augmenter avant les élections du 29 novembre.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/yolanda-diaz-defiende-salario-minimo-suba-inflacion-empresas-repartan-riqueza_1_13572547.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "76 % des Espagnols favorables à l’intervention de l’État sur le logement",
+      "body": "Une enquête du CIS portant sur 6 000 entretiens révèle que 76 % sont favorables à une intervention de l’État pour garantir l’accès au logement, et 70 % soutiennent le gel des loyers pendant deux ans. Elle montre aussi que 86 % s’inquiètent de la situation du logement.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espanoles-apoyan-masivamente-decretos-vivienda-76-cree-hay-intervenir-mercado_1_13572002.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les conducteurs de Semaf appellent à six jours de grève chez Ouigo",
+      "body": "Le syndicat des conducteurs de train Semaf a appelé à six jours de grève chez Ouigo, autour des jours fériés de novembre et décembre, dont des arrêts de travail de 24 heures les 30 octobre et 2 novembre. Le mouvement touche les voyageurs à grande vitesse dans 15 provinces.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/maquinistas-semaf-convocan-seis-dias-huelga-ouigo-durante-puentes-noviembre-diciembre_1_13571932.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Tagliafico, comme Messi, salue la prestation de l’Espagne en finale de la Coupe du monde",
+      "body": "Le défenseur argentin Nicolás Tagliafico a déclaré que l’Espagne avait surclassé l’Argentine en finale de la Coupe du monde 2026 et qu’elle était nettement supérieure. Il a pointé la fatigue physique et mentale de l’Argentine, reprenant le rejet des théories du complot de Lionel Messi.",
+      "sources": [
+        {
+          "name": "Marca",
+          "url": "https://www.marca.com/futbol/argentina/2026/10/08/tagliafico-une-messi-espana-paso-encima-jugaron-mejor-nosotros.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Changements pour les comptes bancaires de base gratuits en Espagne",
+      "body": "Un nouveau décret royal modifie la manière dont les clients prouvent leur éligibilité à un compte de paiement de base gratuit lorsqu’ils se trouvent en situation de vulnérabilité économique ou risquent l’exclusion financière. Les seuils de revenus restent liés à l’IPREM, et aucun membre de la famille ne peut posséder de bien immobilier autre que la résidence habituelle.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cambios-cuentas-basicas-gratuitas-que-son-quienes-pueden-pedirlas_7046626_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne facilite la cotation des entreprises à Wall Street",
+      "body": "Un décret royal publié au BOE permet aux entreprises espagnoles d’être cotées en double sur des bourses hors de l’UE, comme celles de New York ou de Londres, sans transférer leur siège à l’étranger. Il aurait permis à Ferrovial de conserver son siège social en Espagne.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-facilita-empresas-espanolas-coticen-wall-street_7046678_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bizum fête ses 10 ans avec 310 milliards d’euros transférés",
+      "body": "Bizum fête ses 10 ans avec 32,5 millions d’utilisateurs et 40 paiements par seconde en Espagne. Environ 70 % des adultes l’utilisent, et le paiement moyen entre particuliers est de 55 euros.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bizum-cumple-10-anos-40-pagos-segundo-espana-han-transferido-310-000-millones-euros_1_13571317.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Des dizaines de milliers de personnes manifestent dans toute l’Espagne après l’expulsion de Maricarmen",
+      "body": "Des dizaines de milliers de personnes ont défilé à Madrid et dans d’autres villes espagnoles en hommage à Maricarmen, la femme de 87 ans expulsée le 23 septembre et décédée mardi. À Madrid, 20 000 personnes se sont rassemblées, selon la Délégation du gouvernement.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/fotos-espana-sale-calle-maricarmen-imagenes_3_13573853.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Les infections respiratoires restent au niveau épidémique pour la deuxième semaine",
+      "body": "Les infections respiratoires sont restées au-dessus du seuil épidémique pour la deuxième semaine consécutive, avec un taux de 493,8 cas pour 100 000 habitants. La bronchiolite progresse chez les enfants de moins de cinq ans, mais les hospitalisations restent faibles, à 0,2 pour 100 000, grâce à l’immunisation.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/las-infecciones-respiratorias-encadenan-su-segunda-semana-niveles-epidemicos-sube-bronquiolitis-entre-los-menores-5-anos_7046523_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Journée calme en Espagne. Puis ceci.",
+  "engagement": "Le taux de la BCE est de 2,5 %. Quel est votre type de prêt immobilier ? A) Fixe B) Variable C) Pas de prêt immobilier 🤔",
+  "date": "2026-10-09"
+}

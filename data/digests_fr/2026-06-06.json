@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Les Espagnols consacrent un record de 50 % de leur salaire brut au loyer",
+      "body": "En 2025, le loyer moyen a absorbé 50 % du salaire brut, la part la plus élevée depuis 2019, selon une étude d’InfoJobs et de Fotocasa. Les loyers ont augmenté de 6,9 %, alors que les salaires n’ont progressé que de 1 %. Seul l’Aragon a enregistré une baisse du rapport entre salaire et loyer.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/05/infojobs-fotocasa-coinciden-aragon-descenso-sueldo-pagar-alquiler-vivienda-2025248.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "L’Espagne manque l’échéance européenne sur la transparence salariale, et les entreprises sont dans le flou",
+      "body": "Le gouvernement n’a pas transposé dans le droit espagnol la directive européenne sur la transparence salariale avant la date limite du 7 juin, ce qui plonge les entreprises dans l’incertitude juridique. Le ministère du Travail n’a pas encore transmis de proposition formelle aux partenaires sociaux, ce qui expose le pays à de lourdes sanctions de la part de Bruxelles.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/05/6a22f446e9cf4a65258b4595.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "8 000 patients quittent un hôpital privé galicien après des scandales",
+      "body": "Près de 8 000 patients de Vigo ont demandé à passer du centre privé Povisa à l’hôpital public CHUVI, le plus grand transfert collectif de la région. Cet exode fait suite aux polémiques sur les listes d’attente et la réutilisation de matériel dans les hôpitaux du groupe Ribera Salud.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/galicia/huyen-gallegos-ribera-salud-8-000-pacientes-principal-hospital-concertado-piden-traslado-publica_1_13278229.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La prime pour report de la retraite dépasse 20 000 euros en moyenne",
+      "body": "Le versement forfaitaire accordé pour avoir reporté son départ à la retraite a été multiplié par cinq depuis sa création, et dépasse désormais 20 000 euros. Près de 30 000 salariés ont choisi cette option, alors qu’une majoration de 4 % à vie de la pension pourrait être plus rentable à long terme.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/06/pensiones-cheque-por-retrasar-jubilacion-se-multiplica-por-cinco-desde-su-creacion-sobrepasa-los-20-000-euros-2026646.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’agenda de Leire Díez comporte quatre mentions des initiales « PS »",
+      "body": "L’agenda saisi par l’UCO à la « fontanera » du PSOE mentionne une « réunion avec PS » et trois autres mentions de ces initiales, ce qui soulève des questions sur l’implication de Pedro Sánchez. Le gouvernement dément que ces initiales désignent le président du gouvernement.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/05/6a2300bae4d4d80e798b458d.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Sánchez nie avoir eu connaissance du complot et s’appuie sur les nationalistes pour sauver son mandat",
+      "body": "Pedro Sánchez a déclaré qu’il n’avait « ni su ni approuvé » les agissements de Leire Díez dans l’affaire de corruption, alors que son gouvernement compte sur le PNV et Junts pour rejeter la motion de Feijóo. Il évoque désormais le budget 2027 pour afficher la continuité de son action.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/sanchez-aferra-portazo-pnv-junts-feijoo-salvar-legislatura_1_13277881.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le PIB de la zone euro recule de 0,2 % au premier trimestre, sous l’effet de la guerre",
+      "body": "Eurostat a révisé à la baisse son estimation et annonce une contraction de 0,2 %, la première depuis le quatrième trimestre 2022, le conflit au Moyen-Orient ayant pesé sur l’économie. L’Espagne a continué de croître, tandis que l’Irlande a chuté de 12,1 %.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-05/pib-eurozona-primer-trimestre-golpe-guerra_4367896/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos considéré comme un candidat de premier plan à la présidence de la BCE",
+      "body": "La présidente de l’AEB, Alejandra Kindelán, a qualifié l’ancien gouverneur de la Banque d’Espagne de « candidat de premier ordre » pour remplacer Christine Lagarde. Un sondage de l’OMFIF lui donne une légère avance sur d’autres candidats, comme Nagel, de la Bundesbank.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-05/hernandez-cos-banco-central-europeo-1hms-1svm_4368062/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les notifications d’arrêt maladie passent au numérique en juin",
+      "body": "Le BOE a confirmé que toutes les communications relatives à l’incapacité temporaire seront désormais envoyées par SMS ou par courriel, avec un accès par identifiant numérique. Un accueil en personne restera assuré dans les centres CAISS pour les personnes qui ne maîtrisent pas les outils numériques.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/boe-aclara-como-se-comunicaran-las-notificaciones-los-trabajadores-baja-partir-ahora_6979715_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Avocat : le tribunal médical ne décide pas de l’invalidité, c’est l’INSS qui tranche",
+      "body": "L’avocat Víctor Arpa précise que l’Équipe d’évaluation des incapacités (EVI) se contente d’évaluer et de proposer ; la décision finale sur l’invalidité permanente revient au directeur de l’INSS. Beaucoup de demandeurs se trompent sur cette procédure.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-05/victor-arpa-abogado-tribunal-medico_4367681/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : l’actu du jour 🤔 06.06.2026",
+  "engagement": "Quand le loyer représente la moitié de votre salaire, comment joignez-vous les deux bouts en Espagne ? Racontez votre histoire.",
+  "date": "2026-06-06"
+}

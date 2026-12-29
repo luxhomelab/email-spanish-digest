@@ -1,0 +1,164 @@
+{
+  "items": [
+    {
+      "title": "L’Espagne célèbre sa deuxième Coupe du monde",
+      "body": "L’équipe nationale espagnole a remporté sa deuxième Coupe du monde, déclenchant d’immenses célébrations dans tout le pays. On estime à deux millions le nombre de personnes descendues dans la rue pour fêter cette victoire historique. Le tournoi a été marqué par des performances remarquables, notamment les 22 buts de Kylian Mbappé et les 799 passes record de Rodri. Cette victoire est un grand motif de fierté pour le pays.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/futbol/mundial-de-futbol/2026/07/22/6a6120da21efa0113f8b459d.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Des mafias vendent des rendez-vous à l’ambassade d’Espagne jusqu’à 6 000 euros",
+      "body": "Des groupes criminels font payer jusqu’à 6 000 euros des rendez-vous de visa à l’ambassade d’Espagne à Islamabad, en profitant de centaines de familles pakistanaises dont les demandes de séjour ont été approuvées. Certaines familles attendent depuis plus de deux ans un rendez-vous, alors qu’elles ont toutes leurs autorisations en main. Elles n’ont d’autre choix que de payer, selon ATPCat, une association qui soutient la communauté pakistanaise en Espagne. Cette pratique freine gravement le regroupement familial des familles pakistanaises.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/mafias-lucran-vendiendo-citas-embajada-espanola-islamabad-piden-6-000-euros-visado_1_13397033.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Les baux de location prolongés automatiquement jusqu’en 2028",
+      "body": "Sumar a confirmé que le nouveau décret sur le logement prolongera automatiquement les contrats de location jusqu’en 2028, une mesure destinée à protéger environ 4 millions de locataires. Les dispositions contre les expulsions sont encore en négociation avec les groupes parlementaires. Cette prolongation vise à offrir davantage de stabilité aux locataires face à la hausse des coûts du logement. Pour les locataires étrangers, ce changement offre une garantie de sécurité du logement à plus long terme.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-sumar-confirma-decreto-vivienda-prorrogara-alquileres-2028-negociara-medidas-antidesahucios-20260722151531.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La BCE devrait maintenir ses taux à 2,25 % jusqu’en septembre",
+      "body": "La Banque centrale européenne devrait maintenir son taux directeur à 2,25 % ce mois-ci, après que l’inflation de la zone euro a reculé à 2,8 % en juin, sa première baisse en 2026. Les analystes envisagent toutefois une possible hausse de taux en septembre si le prix du pétrole fait à nouveau grimper l’inflation. Cette décision touche l’Euribor, le taux de référence de nombreux prêts immobiliers à taux variable en Espagne, ce qui place les propriétaires dans l’attente. La croissance de la zone euro étant stagnante au premier trimestre, la politique monétaire reste prudente.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-aplazara-tipos-hasta-septiembre_7017798_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le congé des indépendants coûte plus que leur revenu mensuel moyen",
+      "body": "Un nouveau rapport révèle que le remplacement d’un indépendant pendant le premier mois de congé coûte 2 339,90 euros, alors que le revenu net mensuel moyen n’est que de 2 298 euros. Cet écart met en péril 3,4 millions d’autónomos, qui risquent de voir leur activité échouer s’ils prennent un congé familial ou personnel. Pour les indépendants espagnols, dont beaucoup sont de nationalité étrangère, concilier vie professionnelle et vie privée reste un défi financier majeur.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-07-22/coste-conciliacion-autonomos-negocio-1hms-1svm_4394200/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême demande des données sur l’impact électoral de la « loi des petits-enfants »",
+      "body": "Le Tribunal suprême a demandé à la Junta Electoral Central (JEC) de lui fournir des documents sur la « loi des petits-enfants », qui accorde la nationalité espagnole aux descendants d’exilés. Cette demande fait suite au recours de l’association Iustitia Europa contre la suspension du recensement CERA. L’association soutient que la loi affecte les listes électorales. Le résultat pourrait influencer les futures demandes de nationalité par cette voie, un chemin clé vers la citoyenneté espagnole pour certains demandeurs étrangers.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-requiere-jec-informacion-ley-nietos-recurso-contra-efectos-electorales-20260722181719.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "La loi antitabac pourrait fermer 30 000 bars, avertit le secteur de l’hôtellerie",
+      "body": "Les associations de l’hôtellerie-restauration préviennent qu’une loi antitabac interdisant de fumer en terrasse pourrait entraîner la fermeture de 30 000 bars et la suppression de 300 000 emplois. Ce texte, déjà approuvé par le Conseil des ministres, doit encore être voté au Parlement. Les terrasses représentent 30 à 50 % du chiffre d’affaires de nombreux établissements, ce qui rendrait cette interdiction potentiellement fatale. Le secteur, qui emploie beaucoup de travailleurs étrangers, se prépare à un choc majeur.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/restaurantes-hoteles-alertan-ley-antitabaco-cobraria-300-000-empleos-30-000-bares_7017650_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le constructeur chinois Geely produira des voitures dans l’usine Ford de Valence",
+      "body": "Ford et le constructeur chinois Geely sont convenus que Geely utilisera une chaîne de montage inutilisée de l’usine d’Almussafes, à Valence, pour produire des véhicules. Ford reste propriétaire de l’usine, qui produisait jusqu’à 420 000 voitures par an mais compte désormais un excédent de 1 000 salariés. L’accord, en présence du président du gouvernement Pedro Sánchez, garantit l’avenir de l’usine et apporte des emplois indispensables à la région. Les étrangers installés à Valence pourraient bénéficier de cet investissement industriel.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/motor/2026/07/22/6a60f936e4d4d8eb788b4581.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "⚠️ L’Aemet lance une alerte rouge, la canicule atteint 44 °C",
+      "body": "L’Aemet a déclenché une alerte rouge pour danger extraordinaire dans certaines zones de Murcie et de Valence, prévenant que les températures pourraient dépasser 44 °C dans les vallées de la Vega del Segura et du Guadalentín. Les zones intérieures du sud de Valence et d’Alicante devraient aussi atteindre 42 °C ou plus, avec des alertes orange et jaunes sur le reste de l’est et du sud du pays. Les autorités demandent à tous les habitants de prendre des précautions contre la chaleur extrême, dont les risques sanitaires sont graves. Cette canicule est la pire de l’été à ce jour.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-07-23/1qrt-peor-ola-calor-aemet-peligro-mas-44-grados-zonas-afectadas-espana_4394554/"
+        }
+      ],
+      "category": "health",
+      "important": true
+    },
+    {
+      "title": "Les régions réclament de nouvelles négociations sur le statut-cadre de la santé",
+      "body": "Les conseils régionaux de santé demandent à la ministre de la Santé Mónica García de relancer les négociations sur le statut-cadre, une réforme de la santé qui a provoqué des mois de grèves de médecins. L’accord avec les syndicats limiterait les gardes à 17 heures et fixerait une durée hebdomadaire maximale de 45 heures, mais les syndicats de médecins réclament un statut distinct, avec une semaine de 35 heures. Des grèves ont lieu chaque mois depuis février, avec une menace de grève illimitée en septembre. Le dénouement est essentiel pour préserver les services de santé publics auxquels recourent aussi les étrangers.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/comunidades-exigen-monica-garcia-reinicie-negociacion-estatuto-marco-conflicto-medicos_1_13399334.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Le PP et Vox adoptent le budget 2026 de Valence, de 33,3 milliards d’euros",
+      "body": "Les Cortès valenciennes ont approuvé le budget régional 2026 de 33 305 millions d’euros, en hausse de 3,1 %, grâce aux votes des partis au pouvoir, le PP et Vox. Premier budget du président Pérez Llorca, il comprend une clause controversée de « priorité nationale », tandis qu’un amendement de Vox visant à retirer 1 million d’euros à l’académie de langue AVL a été rejeté par le PP. Le PSPV et Compromís ont voté contre le budget. Ce plan de dépenses façonne les services publics d’une région qui compte une importante communauté internationale.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/comunitat-valenciana/noticia-pp-vox-aprueban-les-corts-presupuestos-2026-introducen-ley-prioridad-nacional-20260722120321.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Une femme meurt, un bébé sauvé après l’arrivée d’une embarcation de migrants à El Hierro",
+      "body": "Une femme de 30 ans est morte et un bébé de six mois a été réanimé après l’arrivée à El Hierro d’un cayuco transportant 165 migrants. L’embarcation avait passé environ 10 jours en mer après son départ de Gambie, le 12 juillet. Le bébé a fait un arrêt cardiaque et a été évacué vers Tenerife, tandis que 14 autres migrants ont été hospitalisés, dont plusieurs dans un état grave. Cet épisode illustre la crise humanitaire qui se poursuit à la frontière maritime sud de l’Espagne.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/07/22/6a612bdefdddff835a8b45a4.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les incendies ont ravagé plus de 101 000 hectares en Espagne en 2026",
+      "body": "Les données provisoires indiquent que les incendies ont brûlé 101 163,82 hectares en Espagne depuis le début de l’année, avec 22 grands incendies recensés au 22 juillet. Ces chiffres proviennent du MITECO et du Système européen d’information sur les feux de forêt, et témoignent d’une saison d’incendies très grave. Les dégâts menacent la qualité de l’air, les biens et la sécurité, en particulier pour les habitants des zones rurales. Le risque d’incendie reste élevé alors que la canicule s’intensifie.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-fuego-arrasa-mas-101100-hectareas-22-julio-22-grandes-incendios-registrados-2026-20260722114455.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui, en bref",
+  "engagement": "Les rendez-vous de visa dans les consulats espagnols à l’étranger : une démarche fluide ou un cauchemar administratif ? Partagez votre expérience 💬",
+  "date": "2026-07-23"
+}

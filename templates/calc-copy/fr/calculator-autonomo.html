@@ -1,0 +1,44 @@
+{# Long copy of calculator-autonomo.html for /fr/ (short UI strings live in lang_fr.py).
+   Same variables and macros in every templates/calc-copy/<lang>/; context: calc_year, t(), lang_url(). #}
+{% set page_title = "Simulateur autónomo Espagne : cotisation, IRPF et net" %}
+{% set page_desc = "Combien paie un travailleur indépendant en Espagne ? Calculez cotisation d’autónomo et IRPF selon la région, le bénéfice et la famille. Gratuit." %}
+{% set og_desc = "Simulateur pour travailleurs indépendants en Espagne : cotisation d’autónomo et impôt sur le revenu (IRPF) selon la région et le bénéfice." %}
+{% set faqs = [
+ ("Comment est calculée la cotisation d’autónomo ?", "Depuis 2023, la cotisation à la Sécurité sociale (Seguridad Social) dépend de votre bénéfice réel, c’est-à-dire vos recettes moins vos dépenses professionnelles. Il y a 15 tranches. Votre bénéfice annuel estimé tombe dans l’une d’elles, et c’est elle qui fixe ce que vous payez chaque mois. Les cotisations officielles de 2026 sont fixées par l’Orden PJC/297/2026."),
+ ("Qu’est-ce que la tarifa plana ?", "C’est un tarif réduit pour les nouveaux autónomos : 80 € par mois pendant les 12 premiers mois, pour que les débuts coûtent moins cher. S’y ajoute le supplément MEI, environ 8,65 €. En 2026, on vous prélève donc à peu près 88,65 € par mois. Après la première année, vous payez la cotisation normale de votre tranche."),
+ ("Quelles déductions s’appliquent aux autónomos ?", "Pour la Sécurité sociale, un autónomo classique retire 7 % de son bénéfice, sans plafond, et un autónomo avec société 3 %. Le résultat détermine la tranche. Pour l’IRPF, tous les autónomos déduisent d’abord leurs cotisations sociales de l’année. Sur le bénéfice qui reste, ils retirent encore 10 % pour les dépenses difficiles à justifier, avec un maximum de 3 000 € par an en 2026."),
+ ("Comment est calculé l’IRPF d’un autónomo ?", "L’IRPF est l’impôt sur le revenu espagnol. Pour un autónomo, la base imposable est le bénéfice moins les cotisations sociales, moins un forfait de 10 % sur ce qui reste (3 000 € au maximum en 2026). L’abattement personnel réduit encore l’impôt. Le barème est progressif et il a deux parts : celle de l’État et celle de la région, que chaque communauté autonome fixe elle-même."),
+ ("Un parent à charge ou un handicap réduisent-ils l’IRPF ?", "Oui. Chaque parent de plus de 65 ans qui vit avec vous ajoute 1 150 € à votre abattement personnel, quel que soit son âge s’il est en situation de handicap. Après 75 ans, c’est 1 400 € de plus. Ce parent doit vivre chez vous et gagner moins de 8 000 € par an. Un handicap ajoute 3 000 € à partir de 33 % (6 000 € en cas de mobilité réduite) et 12 000 € à partir de 65 %. Les résidents de Ceuta et Melilla ne paient que 40 % de l’IRPF (réduction de 60 %, art. 68.4 LIRPF)."),
+] %}
+{% macro irpf_explainer() %}      <h4>Qu’est-ce que l’IRPF ?</h4>
+      <p>L’IRPF (Impuesto sobre la Renta de las Personas Físicas) est l’impôt sur le revenu espagnol. Un autónomo le paie sur son bénéfice : recettes moins dépenses générales et cotisations sociales. Ce qui reste est la base imposable (base imponible).</p>
+      <h4>Part de l’État et part régionale</h4>
+      <p>L’IRPF se partage à peu près moitié-moitié entre l’État et votre communauté autonome (région). Chacun applique son propre barème, donc changer de région peut changer nettement votre impôt. Madrid a les taux régionaux les plus bas. La Communauté valencienne, la Catalogne et les Asturies comptent parmi les plus chères.</p>
+      <h4>Les tranches</h4>
+      <p>L’IRPF est progressif : le taux d’une tranche ne s’applique qu’à la part du revenu qui tombe dedans. Gagner 1 € de plus ne fait donc jamais passer tout votre revenu à un taux supérieur. Les taux de l’État vont de 9,5 % sur les premiers 12 450 € à 24,5 % au-delà de 300 000 €. Les taux régionaux varient d’une région à l’autre.</p>
+      <h4>Abattement personnel (mínimo personal y familiar)</h4>
+      <p>En Espagne, chaque contribuable a droit à un abattement personnel, une part du revenu qui échappe en pratique à l’impôt. Il ne réduit pas la base imposable : on calcule l’impôt sur l’abattement et on le retire de votre facture. L’abattement de l’État est de 5 550 €. Il augmente avec l’âge (65 ans et plus, 75 ans et plus), les enfants à charge, les parents de 65 ou 75 ans et plus qui vivent avec vous et le handicap (mobilité réduite comprise). Pour la moitié régionale de l’IRPF, ce sont les abattements de votre région qui comptent : Madrid (5 956,65 €), la Communauté valencienne et les Asturies (6 105 €), l’Andalousie, la Galice, les Canaries et les Baléares vont au-delà de ceux de l’État. La Catalogne et les autres régions reprennent ceux de l’État.</p>
+      <p class="save" id="irpf-saving" hidden></p>
+      <h4>Déductions propres aux autónomos</h4>
+      <p>Avant le calcul de l’IRPF, on retire de votre base imposable :</p>
+      <ul>
+       <li>Les dépenses générales : pour la Sécurité sociale, 7 % du bénéfice (sans plafond) pour un autónomo classique et 3 % pour un autónomo avec société. C’est ce qui détermine votre tranche. Pour l’IRPF, un autre forfait s’applique, le même pour tous : 10 % du bénéfice après cotisations sociales (3 000 € au maximum, pour 2026, selon le Real Decreto-ley 43/2026).</li>
+       <li>Les cotisations sociales : vos cotisations de toute l’année sont déductibles à 100 % pour l’IRPF.</li>
+      </ul>
+      <p class="curbase" id="irpf-base" hidden></p>
+      <p class="note">Remarque : ce simulateur utilise la méthode directe simplifiée (estimación directa simplificada). Les résultats sont des estimations, données à titre indicatif. Pour votre vraie déclaration, adressez-vous à une gestoría ou à un conseiller fiscal.</p>
+{% endmacro %}
+{% macro explainer() %}   <h2>Comment fonctionnent les impôts des autónomos en Espagne</h2>
+   <p>Depuis 2023, les travailleurs indépendants en Espagne (autónomos) paient leurs cotisations sociales selon leur bénéfice réel, avec un système de 15 tranches. Sur ce qui reste, ils paient l’impôt sur le revenu (IRPF). Ce simulateur estime les deux, pour toutes les régions d’Espagne.</p>
+   <p>Tout est expliqué étape par étape, avec les déductions, l’IVA, les modelos 130 et 303 (formulaires fiscaux), la régularisation et le calendrier fiscal, dans le <a href="{{ lang_url('/articles/autonomo-taxes-spain') }}">guide complet des impôts pour autónomos en Espagne</a>. Voici ce qu’il y a derrière les chiffres ci-dessus :</p>
+   <ul class="related-calcs">
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#combien-coute-la-cotisation-dautonomo') }}">Les 15 tranches de cotisation à la Sécurité sociale</a>, de 205,88 € à 607,35 € par mois, et comment la déduction de 7 % détermine la vôtre.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#la-regularisation-annuelle-regularizacion') }}">La régularisation annuelle (regularización)</a> : un remboursement ou un supplément à payer, un an plus tard.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#impot-sur-le-revenu-du-benefice-a-la-base-imposable') }}">Du bénéfice à la base imposable</a> : le forfait de 10 % pour 2026 et la réduction de 20 % au démarrage, que ce simulateur ne compte pas.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#pourquoi-votre-region-compte') }}">Pourquoi l’IRPF dépend de votre région</a>, avec le Pays basque, la Navarre, Ceuta, Melilla et les Canaries.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#que-peut-deduire-un-autonomo') }}">Ce que vous pouvez déduire</a> : bureau à domicile, repas, voiture, matériel.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#payer-en-cours-dannee-retenue-et-modelo-130') }}">La retenue à la source et le modelo 130</a>, puis <a href="{{ lang_url('/articles/autonomo-taxes-spain#la-tva-iva-qui-la-paie-vraiment') }}">l’IVA avec le modelo 303</a>.</li>
+    <li><a href="{{ lang_url('/articles/autonomo-taxes-spain#la-tarifa-plana-pour-les-nouveaux-autonomos') }}">La tarifa plana pour les nouveaux autónomos</a> et les régions qui la remboursent.</li>
+   </ul>
+   <p class="src">Source des cotisations : <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296" target="_blank" rel="noopener">Orden PJC/297/2026 (BOE-A-2026-7296)</a>. Forfait IRPF de 10 % : <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" target="_blank" rel="noopener">Real Decreto-ley 43/2026 (BOE-A-2026-24701)</a></p>
+{% endmacro %}

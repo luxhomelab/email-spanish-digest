@@ -1,0 +1,4 @@
+{# Long copy of calculator-rental-yield-amount.html for /fr/ (short UI strings live in lang_fr.py).
+   Same variables and macros in every templates/calc-copy/<lang>/; context: calc_year, p (formatted figures), t(), lang_url(). #}
+{% macro assumptions() %}  <p class="field-note ns-seo-assume">Calcul pour {{ p.calc_year }} : appartement ancien à Madrid acheté sans prêt, taxe foncière (IBI) de {{ p.ibi }} par an, charges de copropriété de {{ p.community }} par mois, 5 % de vacance locative, 5 % d’entretien, 2 % de frais d’achat en plus de la taxe. Le propriétaire est résident en Espagne et paie 30 % d’impôt sur les loyers après l’abattement de 50 %. Vous pouvez tout modifier dans le simulateur.</p>
+{% endmacro %}

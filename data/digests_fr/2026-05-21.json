@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Les prix immobiliers espagnols vont continuer à grimper jusqu’en 2027, selon Oxford Economics",
+      "body": "Les prix immobiliers en Espagne continuent d’augmenter de plus de 10 % par an et ne se modéreront pas avant 2027, selon Oxford Economics. Malgré le ralentissement de la demande et la baisse de l’activité de crédit immobilier, un déficit de 800 000 logements depuis 2021 maintient les prix élevés. Les analystes estiment toutefois qu’il n’y a pas de risque de bulle, car l’endettement des ménages n’est pas excessif.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/precios-vivienda-seguiran-subiendo-doble-digito-no-frenaran-2027-oxford_1_13236558.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Les fausses affirmations d’Ayuso contre la régularisation des migrants devant le Tribunal suprême",
+      "body": "Le gouvernement de Madrid demande au Tribunal suprême de suspendre la régularisation extraordinaire des migrants, affirmant qu’elle va faire « s’effondrer » le système de santé et d’aide sociale. Ses détracteurs répondent que les migrants ont déjà droit aux soins de santé, et que les affirmations de Madrid sur un accès immédiat aux prestations sont fausses : la Renta Mínima de Inserción, revenu minimum d’insertion, exige une année de résidence légale.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/bulos-ayuso-pide-supremo-frenar-regularizacion-colapso-sanitario-ayudas-inmediatas_1_13237545.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Les médecins en grève accusent la ministre de la Santé de les ignorer pour sa campagne",
+      "body": "La grève des médecins de Madrid entre dans sa quatrième semaine, et le syndicat Amyts affirme que la ministre Mónica García ne répond plus depuis qu’elle a annoncé sa candidature à la présidence régionale. Le syndicat réclame sa démission, estimant qu’elle privilégie Más Madrid au détriment de ses fonctions ministérielles.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/madrid/2026-05-21/medicos-huelga-monica-garcia-mas-madrid_4358554/"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême reconnaît à Madrid le droit de facturer les soins à un migrant en situation irrégulière",
+      "body": "Le Tribunal suprême a jugé que la Communauté de Madrid peut réclamer le paiement de soins médicaux administrés à un ressortissant mexicain qui n’était pas résident légal en 2021. La Cour a appliqué la loi de 2003, et non le récent décret qui étend la gratuité des soins publics aux migrants en situation irrégulière : la dette est donc maintenue.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/supremo-avala-comunidad-madrid-exigiera-ciudadano-mexicano-gastos-asistencia-sanitaria_1_13237524.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "L’inflation de la zone euro grimpe à 3 %, l’Espagne atteint 3,5 %, le niveau le plus élevé parmi les grandes économies de la zone",
+      "body": "Eurostat a confirmé que l’inflation de la zone euro s’est accélérée à 3 % en avril, son plus haut niveau depuis 2023, sous l’effet de la hausse des coûts de l’énergie (+10,8 %) liée au conflit en Iran. L’inflation harmonisée de l’Espagne a atteint 3,5 %, au-dessus de l’Allemagne (2,9 %), de l’Italie (2,8 %) et de la France (2,5 %).",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-20/inflacion-de-la-eurozona-escala-hasta-el-3_4358202/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les failles de l’impôt sur la fortune font perdre 80 % des recettes potentielles",
+      "body": "Une étude d’Oxfam Intermón révèle que les exonérations accordées aux entreprises familiales, combinées au plafonnement lié à l’impôt sur le revenu (IRPF), font que l’impôt espagnol sur la fortune ne collecte en moyenne que 0,17 % des actifs déclarés, et que les 0,1 % les plus riches ne paient que 0,1 %. Cet impôt est rare dans l’UE (seuls la Norvège et la Suisse ont des dispositifs similaires) et pourrait rapporter quatre fois plus s’il était réformé.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/agujeros-impuesto-patrimonio-provocan-pierda-80-recaudar_1_13237048.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Les entreprises doivent compenser les jours fériés tombant le samedi, selon la justice",
+      "body": "L’Audience nationale espagnole a jugé que, si un jour férié coïncide avec le jour de repos hebdomadaire du salarié le samedi, celui-ci a droit à un jour de congé supplémentaire. Cette décision concerne directement le secteur des centres d’appels, mais les syndicats estiment qu’elle crée un précédent pour tous les secteurs.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/audiencia-nacional-fija-festivos-caigan-sabado-deben-recuperados_1_13237818.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Espagne élargit le dépistage du cancer du sein aux femmes de 45 à 74 ans",
+      "body": "La Commission de santé publique a approuvé l’extension des mammographies de dépistage, qui concernaient jusqu’ici les femmes de 50 à 69 ans, aux femmes de 45 à 74 ans. Les communautés autonomes disposent de six ans pour atteindre une couverture proche de 100 %, conformément aux recommandations européennes et cliniques, afin de détecter les tumeurs plus tôt et de réduire la mortalité.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/sanidad-amplia-cribados-cancer-mama-mujeres-45-74-anos_1_13235316.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Le Parlement reporte au 26 mai le débat sur le transfert des mutualistes vers la Sécurité sociale",
+      "body": "La commission parlementaire chargée d’examiner la « passerelle » destinée aux mutualistes (professionnels comme les avocats ou les architectes, qui étaient hors du régime général de la Sécurité sociale) a reporté sa séance d’une semaine. Sumar avait demandé la date la plus rapprochée possible, mais le débat attend désormais les rapports économiques du gouvernement.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/debate-pasarela-miles-mutualistas-seguridad-social-atrasa-26-mayo_1_13236952.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le secteur du gaz fait pression sur le gouvernement pour relever le tarif réglementé, au nom des coûts réels",
+      "body": "Sedigas, l’Association espagnole du gaz, demande au ministère de la Transition écologique de revoir à la hausse le TUR (tarif réglementé du gaz), estimant qu’il repose sur des références dépassées et ne couvre pas les coûts d’approvisionnement. Le TUR actuel s’établit à 21 euros/MWh, contre environ 50 euros/MWh sur le marché libre, un écart que le secteur juge « destructeur pour le marché ».",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sector-gasista-apremia-aagesen-revisar-alza-tarifa-regulada-no-refleja-los-costes-reales-gas_6972994_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : l’actu du jour 🤔 21.05.2026",
+  "engagement": "Les prix immobiliers en Espagne ne baisseront pas avant 2027 : comment cela affecte-t-il vos projets d’achat ou de location ? 👇",
+  "date": "2026-05-21"
+}

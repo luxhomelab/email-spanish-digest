@@ -1,0 +1,144 @@
+{
+  "items": [
+    {
+      "title": "La pénurie de rendez-vous à la police retarde la délivrance des cartes TIE pour les régularisés",
+      "body": "Sur près de 1,2 million de demandes de régularisation, seules 609 000 ont été admises et 11 000 approuvées à ce jour. Les personnes approuvées doivent maintenant obtenir un rendez-vous à la police pour la prise d’empreintes, afin d’obtenir leur carte TIE. Mais les ONG et les syndicats alertent sur une pénurie chronique de créneaux et sur une vente illégale de rendez-vous. Les résidents étrangers restent ainsi dans une situation juridique incertaine, sans pouvoir travailler ni voyager pendant l’attente.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/nueva-fase-regularizacion-choca-bloqueo-venta-ilegal-citas-policia-arrastra-anos_1_13355694.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "L’Espagne accuse un déficit de 750 000 logements alors que les réformes stagnent",
+      "body": "Selon la Banque d’Espagne, l’Espagne compte plus de 7 millions de logements prévus sur le papier, mais les retards administratifs et de financement font qu’il manque encore 750 000 unités. Le nouveau plan logement du gouvernement ne réforme pas la loi foncière, comme le demandait la Commission européenne ; il prolonge les contrats de location, prévoit des allègements de l’impôt sur le revenu et impose une TVA de 21 % sur les appartements touristiques. Les critiques estiment que ces mesures ne traitent pas les causes profondes de la pénurie, qui fait monter les prix.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/07/05/6a47b555fc6c83e90a8b4592.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/07/05/espana-tiene-suelo-no-casas-atasco-impide-construir-viviendas-2034632.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Espagne-Portugal en Coupe du monde : un nouveau chapitre après 42 matchs",
+      "body": "Les deux voisins ibériques se sont affrontés 42 fois depuis le premier match, le 18 décembre 1921. Leur prochaine rencontre en Coupe du monde, à Dallas, n’est que la deuxième de l’histoire de la compétition entre eux. Cette rivalité historique promet un spectacle captivant pour les amateurs de football.",
+      "sources": [
+        {
+          "name": "Marca",
+          "url": "https://www.marca.com/futbol/seleccion/2026/07/05/espana-portugal-rivalidad-42-capitulos.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "En Navarre, les contrôles des loyers font baisser les prix",
+      "body": "La Navarre a été la seule région espagnole où les prix immobiliers ont baissé en avril, avec des ventes en recul de 3,9 % et des loyers en baisse de 7 % dans les secteurs soumis à l’encadrement des loyers. Plus de 20 % du parc de logements de la région est protégé par les pouvoirs publics, et des plafonds de loyers s’appliquent dans 21 communes. L’an dernier, 870 logements neufs ont été achevés, dont 449 avec une forme de protection, ce qui en fait un modèle potentiel pour le reste du pays.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/navarra/vivienda-protegida-e-intervencion-mercado-navarra-frenado-precios-venta-alquiler_1_13353183.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le ministre de l’Économie : le logement est la priorité, mais il n’y a pas de solution rapide",
+      "body": "Carlos Cuerpo, ministre espagnol de l’Économie, a souligné que le logement est la priorité du gouvernement, tout en avertissant qu’il n’existe pas de solution unique. Il espère approuver un budget national en septembre, après trois années de prorogation. Parmi les mesures proposées figurent la construction de davantage de logements locatifs abordables et la réforme de la fiscalité des appartements touristiques.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/carlos-cuerpo-vivienda-gran-prioridad-no-hay-bala-plata_128_13353722.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "14 régions en alerte alors que la canicule gagne l’Espagne",
+      "body": "Des températures pouvant atteindre 42 degrés Celsius sont attendues dans plusieurs régions d’Espagne, avec des alertes orange en Andalousie, en Catalogne, à Madrid et dans d’autres régions. L’AEMET met en garde contre les risques sanitaires pour les personnes vulnérables et contre un danger accru d’incendie. Les habitants des zones concernées doivent prendre des précautions pour rester au frais et bien s’hydrater pendant cette chaleur extrême.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/07/05/6a49fc5421efa02f3e8b458b.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La Catalogne envisage des péages sur les autoroutes d’ici deux ou trois ans",
+      "body": "Le gouvernement catalan envisage d’instaurer des péages sur des axes clés, dont l’AP-2 entre Barcelone et Madrid, afin de réduire les embouteillages et les accidents. Les responsables estiment qu’un péage uniquement en Catalogne serait injuste, ce qui pourrait nécessiter une coordination nationale. Ce projet pourrait augmenter les coûts de déplacement des conducteurs réguliers et ne sera pas mis en œuvre avant plusieurs années.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/cataluna/2026-07-05/el-govern-negocia-con-otros-grupos-reimplantar-los-peajes-en-cataluna-en-dos-o-tres-anos_4383162/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le PP et Vox forment des gouvernements de coalition dans quatre régions",
+      "body": "L’Andalousie, l’Estrémadure, l’Aragon et la Castille-et-León disposent désormais de gouvernements communs entre le PP conservateur et Vox, parti d’extrême droite. Le pacte en Andalousie prévoit 1,3 milliard d’euros de baisses d’impôts. Ces alliances visent à défier le président du gouvernement Pedro Sánchez et pourraient modifier les politiques régionales en matière de services et d’impôts qui touchent les habitants.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/07/05/6a493c10e4d4d8090f8b4583.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La marche de la Fierté de Madrid rassemble un million de participants",
+      "body": "Les organisateurs estiment qu’un million de personnes ont participé au défilé annuel de la Fierté, dont le slogan était « Dans la rue avec fierté ! Dissidence et résistance ». Des responsables du gouvernement, dont Ana Redondo (PSOE) et Mónica García (Sumar), ont assisté au défilé, aux côtés d’Irene Montero (Podemos). Des fermetures de rues ont touché le centre-ville, à l’occasion d’un événement qui a illustré les valeurs d’inclusion de l’Espagne.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-07-04/orgullo-derechos-lgtbi-resistencia-marcha-1tps_4383599/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Le bilan espagnol du séisme au Venezuela monte à 34 morts",
+      "body": "Le nombre de ressortissants espagnols tués dans le double séisme du nord du Venezuela est passé à 34, et 140 personnes sont toujours portées disparues. Onze personnes sont piégées sous les décombres. La catastrophe touche principalement des Espagnols à l’étranger, mais les personnes ayant des liens familiaux avec la région peuvent aussi être concernées.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-exteriores-eleva-34-espanoles-fallecidos-terremotos-venezuela-rebaja-desaparecidos-140-20260704111450.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Incendie à Huesca : évacuations et déploiement de l’UME",
+      "body": "Un incendie de forêt près de la Sierra de Guara a brûlé 75 hectares et entraîné l’évacuation d’environ 30 habitants de San Juan de Banzo. L’Unité militaire d’urgence (UME) a été déployée alors que les efforts se concentrent sur le confinement du feu. Les habitants et les visiteurs de la zone doivent suivre les alertes locales et respecter les ordres d’évacuation.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/aragon/sociedad/incendio-loporzano-sierra-guara-complica-activada-ume-desalojado-san-julian-banzo_1_13357112.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce dont tout le monde parle en Espagne aujourd’hui",
+  "engagement": "Avez-vous eu des retards pour obtenir un rendez-vous à la police pour votre TIE ? Combien de temps avez-vous attendu ? 💬",
+  "date": "2026-07-05"
+}

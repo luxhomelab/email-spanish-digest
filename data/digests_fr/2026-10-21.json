@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "title": "La tempête Adam fait six morts, et Valence approuve une aide",
+      "body": "La tempête Adam a fait six morts dans toute l’Espagne depuis le 17 octobre. Le gouvernement valencien a approuvé une aide de 23,5 millions d’euros, dont 6 000 euros pour les résidences principales endommagées et 3 000 euros pour les résidences secondaires. Les familles ayant perdu leur résidence principale peuvent recevoir 800 euros par mois pendant 12 mois pour se reloger.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/10/20/6ad7b3dffdddff6a428b45b5.html"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/valencia/20261020/11663993/consell-aprueba-primer-paquete-ayudas-23-5-millones-euros-afectados-dana-adam.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "L’indemnisation proposée pour les locataires risque d’être rejetée au Parlement",
+      "body": "Le décret-loi royal 28/2026 est publié, mais son entrée en vigueur dépend d’un vote parlementaire peu susceptible d’aboutir. Il obligerait les propriétaires refusant le renouvellement à verser au moins 12 mois de loyer pour un logement similaire. Après les durées minimales, les baux seraient renouvelés pour cinq ans, ou sept ans si le bailleur est une personne morale, sauf congé valablement donné.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/20/confirmado-nuevo-decreto-incluye-indemnizaciones-inquilinos-casero-no-renueva-alquiler-2057837.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême accorde l’amnistie à quatre dirigeants catalans",
+      "body": "Le Tribunal suprême a accordé l’amnistie à l’ancien vice-président catalan et dirigeant d’ERC Oriol Junqueras, ainsi qu’aux anciens ministres catalans Raül Romeva, Jordi Turull et Dolors Bassa. La décision fait suite à l’approbation par le Tribunal constitutionnel de l’amnistie pour détournement de fonds, l’infraction pour laquelle les quatre personnes avaient été condamnées.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-amnistia-junqueras-romeva-turull-bassa-dirigentes-proces-condenados-malversacion-20261020125615.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême exige la visite de l’intérieur pour les évaluations immobilières",
+      "body": "Le Tribunal suprême a jugé que les experts du fisc doivent inspecter l’intérieur et l’extérieur d’un bien lors de son évaluation. Le cadastre, Google Maps et les photos aériennes ne suffisent pas. La décision annule un arrêt de juillet 2024 du Tribunal supérieur de justice d’Estrémadure.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-20/supremo-exige-visita-inmueble-hacienda-1tps_4448701/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement double les financements du logement pour les régions à plafonnement des loyers",
+      "body": "Le gouvernement a approuvé 180 millions d’euros pour cinq régions appliquant la Ley de Vivienda (loi sur le logement), soit le double du montant annoncé en septembre. Ces fonds peuvent soutenir le logement abordable et couvrir les loyers impayés dans 317 communes d’environ neuf millions d’habitants.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vivienda-duplica-subvencion-comunidades-aplican-ley-vivienda-180-millones_1_13599587.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les prix augmentent plus vite que les salaires, et les négociations collectives stagnent",
+      "body": "L’inflation dépasse les revalorisations salariales moyennes alors que les négociations collectives sont au point mort. Six accords sectoriels ou d’entreprise sur dix ne comportent pas de clause qui ajuste automatiquement les salaires en cas de hausse des prix.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-21/la-brecha-entre-salarios-y-precios-se-ensancha-por-el-pico-de-la-inflacion-y-la-paralisis-en-los-convenios.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême valide un taux réduit de droits de mutation pendant la grossesse",
+      "body": "Le Tribunal suprême a validé le taux de 4 % de droits de mutation appliqué par Madrid, plutôt que 6 %, pour les familles dont le troisième enfant avait été conçu à la signature de l’acte, à condition que l’enfant naisse vivant. Un certificat de famille nombreuse n’est pas requis à la signature. Les familles ayant payé 6 % dans des cas similaires peuvent demander un remboursement.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/fiscal/2026/10/21/rebaja-fiscal-compra-vivienda-tercer-hijo-camino.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le Conseil des ministres ouvre la pension de réversion aux partenaires non mariés",
+      "body": "Le Conseil des ministres a approuvé un décret-loi royal permettant aux partenaires non mariés ayant déjà demandé une année de pension de réversion d’y accéder. Il couvre les décès passés où le couple avait des enfants, vivait ensemble depuis plus de deux ans et n’était ni marié ni inscrit comme partenaire. Le Parlement doit le valider dans un délai d’un mois.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/igualdad/noticia-parejas-hijos-fallecimientos-pasados-tendran-ano-acceder-pension-viudedad-si-reclamado-20261020140203.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement garantit une hausse de 4,5 % pour les fonctionnaires en janvier",
+      "body": "Le gouvernement a garanti une hausse de salaire de 4,5 % à partir du 1er janvier 2027, dans le cadre de l’accord en vigueur qui couvre plus de trois millions d’agents publics. Les syndicats souhaitent une approbation formelle avant les élections du 29 novembre. Une hausse supplémentaire de 0,5 % pour 2026 dépend d’une inflation de fin d’année d’au moins 1,5 %.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-garantiza-sindicatos-sueldo-funcionarios-subira-45-enero-20261020194527.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les parents en garde partagée obtiennent une décision fiscale sur la pension alimentaire",
+      "body": "Le Tribunal suprême a jugé que les parents en garde partagée peuvent déduire les pensions alimentaires versées de l’impôt sur le revenu (IRPF). Cette décision corrige la position du fisc. Le Tribunal a rejeté l’idée que s’occuper des enfants et payer leur pension alimentaire doive entraîner une pénalité fiscale.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/mis-derechos/2026-10-20/el-supremo-corrige-a-hacienda-los-padres-con-custodia-compartida-si-pueden-deducirse-el-irpf-de-la-pension-de-alimentos.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Arquia propose 3 % sur les dépôts de bienvenue à 12 mois",
+      "body": "Le dépôt de bienvenue à 12 mois d’Arquia Banca rapporte 3 % par an sur des sommes de 10 000 à 200 000 euros transférées depuis d’autres banques, avec des demandes ouvertes jusqu’au 30 octobre. Les intérêts sont versés à l’échéance ; une clôture anticipée fait perdre tous les intérêts, et les retraits partiels ne sont pas autorisés. La garantie des dépôts espagnole couvre jusqu’à 100 000 euros par titulaire.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/ahorro/2026/10/21/6ad7fc6ee5fdea43348b456f.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les alliances au Sénat deviennent un enjeu de la campagne électorale",
+      "body": "Le PP et Vox étudieraient une alliance au Sénat après que le PSOE et Frente Amplio ont enregistré une coalition visant à mettre fin à la majorité absolue du PP. Le Sénat contribue à désigner les membres du Tribunal constitutionnel et d’autres instances clés, qui exigent des majorités renforcées.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/senado-se-convierte-nuevo-campo-batalla-electoral-para-frenar-contrario-hacer-nombramientos-estrategicos_7051173_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les consulats vérifient le droit de vote au titre de la Ley de Nietos",
+      "body": "Au total, 48 bureaux consulaires ont vérifié en tout ou partie l’éligibilité au vote des citoyens naturalisés au titre de la Ley de Nietos (loi des petits-enfants). En vertu d’une décision du Tribunal suprême, seules les personnes dont la qualité de descendant d’exilé a été vérifiée pourront voter aux élections du 29 novembre 2026.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-casi-medio-centenar-consulados-remitido-ya-informacion-nacionalizaciones-ley-nietos-20261020130255.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les manifestations de rue divisent les partis pendant la campagne électorale",
+      "body": "Les manifestations de rue et une éventuelle grève générale sont devenues des sujets de campagne avant le scrutin du 29 novembre. Le gouvernement voit dans la mobilisation de la gauche un atout, tandis que ses opposants critiquent les manifestations et établissent des comparaisons avec la France.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-21/la-calle-juega-en-campana-ayuso-se-lanza-contra-las-protestas-mientras-el-gobierno-abraza-incluso-la-huelga-general.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce qui s’est passé en Espagne pendant votre journée",
+  "engagement": "Votre salaire augmente-t-il automatiquement avec l’inflation ? A) Oui B) Non C) Je ne sais pas",
+  "date": "2026-10-21"
+}

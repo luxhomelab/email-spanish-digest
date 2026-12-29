@@ -10,9 +10,9 @@
 const NBSP = String.fromCharCode(0xa0) // no-break space
 
 // Number format per language; one that is not listed uses its own code.
-const LOCALES = { en: 'en-US', es: 'es-ES', ru: 'ru-RU', de: 'de-DE' }
+const LOCALES = { en: 'en-US', es: 'es-ES', ru: 'ru-RU', de: 'de-DE', fr: 'fr-FR' }
 // Languages that put a (no-break) space before "%".
-const PERCENT_SPACE = ['es', 'de']
+const PERCENT_SPACE = ['es', 'de', 'fr']
 
 /** Language code of the document: 'es' for <html lang="es-ES">; 'en' by default. */
 export function pageLang(doc = globalThis.document) {
@@ -43,7 +43,7 @@ export async function loadDict(lang, loader) {
  *
  * A dictionary value may be an object of plural forms picked by vars.n, with
  * the category names of Intl.PluralRules: { one, few, many } in Russian,
- * { one, other } in German.
+ * { one, other } in German and French.
  */
 export function createI18n(lang = 'en', dict = {}) {
   const en = lang === 'en'
@@ -74,7 +74,8 @@ export function createI18n(lang = 'en', dict = {}) {
       })
       formatters.set(key, f)
     }
-    return f.format(n)
+    // French groups with a narrow no-break space; the pages use the normal one.
+    return f.format(n).replace(/\u202f/g, NBSP)
   }
 
   /** Percent of a fraction: 0.077 -> "7.7%" / "7,7 %" (es) / "7,7%" (ru). */

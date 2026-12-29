@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Le loyer absorbe 98,7 % du salaire des jeunes, le taux d’émancipation au plus bas",
+      "body": "En 2025, les jeunes Espagnols ont consacré 98,7 % de leur salaire au seul loyer, et 33,6 % lorsqu’ils partagent un logement. Le taux d’émancipation des 16 à 34 ans tombe à 14,5 %, son niveau le plus bas depuis 2006. L’âge moyen de départ du domicile familial atteint 30,2 ans, bien au-dessus de la moyenne européenne de 26,2 ans.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/22/6a0f2f81fc6c83b91e8b4587.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Zapatero a facturé 490 000 euros de voyages, la justice gèle ses comptes",
+      "body": "L’ancien président du gouvernement José Luis Rodríguez Zapatero a facturé 490 780 euros, à travers 36 factures, à la société de conseil Análisis Relevante pour des voyages en Chine, en Colombie et au Maroc, présentés comme « recherche de clients ». Un tribunal a bloqué ses comptes bancaires à hauteur de ce montant.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/05/21/6a0f663cfdddff6b308b45ad.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême examine la suspension de la régularisation de 500 000 migrants",
+      "body": "Le Tribunal suprême examine cinq recours visant à suspendre temporairement la procédure extraordinaire de régularisation du gouvernement, qui vise à accorder un titre de séjour et de travail à environ 500 000 migrants sans papiers. La procédure a été ouverte le 16 avril et a reçu 200 000 demandes ; la date limite est fixée au 30 juin.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/supremo-estudia-hoy-si-paraliza-cautelarmente-regularizacion-extraordinaria-migrantes_6973636_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Les entreprises doivent compenser les jours fériés tombant un samedi",
+      "body": "L’Audience nationale a jugé que les employeurs doivent accorder un jour de congé supplémentaire pour les jours fériés tombant un samedi, lorsque les salariés ont déjà ce jour de repos, afin que les 14 jours fériés légaux soient tous pris. Cette décision, à la suite de plaintes syndicales, s’applique dans un premier temps aux centres d’appels et aux loueurs de voitures.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-21/1qrt-confirmado-audiencia-nacional-empresas-devolver-dias-festivos-sabado_4358978/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le fisc enverra 130 000 lettres préventives concernant les erreurs de la Renta",
+      "body": "L’Agence tributaire enverra environ 130 000 lettres d’avertissement pendant la campagne actuelle de la Renta (déclaration de revenus) pour signaler aux contribuables d’éventuelles incohérences dans leur déclaration. Il ne s’agit pas d’amendes, mais d’une invitation à corriger les erreurs avant toute enquête formelle.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-21/hacienda-enviara-130000-cartas-preventivas_4358781/"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’UGT appelle à une grève historique samedi contre Inditex, Mango et Primark",
+      "body": "L’UGT a appelé à une grève nationale samedi 23 mai dans le secteur du textile et de la chaussure, pour protester contre un pré-accord signé par l’organisation patronale ARTE (qui regroupe notamment Inditex, Mango et Primark) avec CCOO et Fetico. Selon le syndicat, cet accord supprime des droits et crée des inégalités territoriales.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ugt-convoca-huelga-sabado-23-textil-calzado-convenio-patronal-inditex-mango-primark_1_13239279.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême annule le registre unique des locations touristiques du gouvernement",
+      "body": "Le Tribunal suprême a annulé le registre centralisé des locations de courte durée et saisonnières, en estimant que le gouvernement avait empiété sur les compétences des régions. Toutefois, le guichet numérique et l’obligation de transmission des données demeurent ; le gouvernement affirme que le système a déjà permis de repérer 11 000 annonces illégales.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/supremo-anula-registro-unico-alquiler-turistico-temporada-gobierno-falta-competencias_1_13239352.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Les travaux pénibles accomplis dans d’autres pays de l’UE comptent pour la retraite espagnole",
+      "body": "Dans une affaire portée par un mineur slovaque ayant travaillé en République tchèque, la Cour de justice de l’Union européenne a jugé que le temps passé dans des emplois pénibles (trabajos penosos) dans d’autres États membres doit être reconnu pour un départ anticipé à la retraite en Espagne.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/22/los-trabajos-penosos-realizados-otros-paises-ue-computaran-para-jubilacion-2022447.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Espagne, seul pays de l’UE dont la prévision de croissance 2026 est relevée, à 2,4 %",
+      "body": "La Commission européenne a relevé à 2,4 % sa prévision de croissance du PIB espagnol pour 2026, soit un dixième de plus que sa prévision d’automne. L’Espagne est le seul État membre à bénéficier d’une révision à la hausse, malgré la crise énergétique liée au conflit en Iran. Le chômage devrait passer sous la barre des 10 % cette année, pour la première fois depuis 2008.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espana-unico-pais-europeo-bruselas-eleva-previsiones-crecimiento-2-4-2026_1_13238176.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La guerre en Iran approche de son troisième mois, et le risque de stagflation menace l’Europe",
+      "body": "Alors que le conflit en Iran approche de trois mois et que le détroit d’Ormuz reste bloqué, le prix du pétrole reste supérieur à 100 dollars le baril. L’Agence internationale de l’énergie prévient que les réserves commerciales seront épuisées dans quelques semaines, ce qui fait craindre une stagflation en Europe.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/guerra-iran-se-acerca-su-tercer-mes-riesgo-una-estanflacion-asoma-horizonte_6972493_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point du jour 📋 22.05.2026",
+  "engagement": "Le loyer absorbe désormais 98,7 % du salaire d’un jeune : seriez-vous prêt à déménager dans une ville plus petite ou à partager un appartement pour vous en sortir ?",
+  "date": "2026-05-22"
+}

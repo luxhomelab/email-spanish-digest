@@ -1,0 +1,129 @@
+{
+  "items": [
+    {
+      "title": "Accident d’Urda : indemnisations, conclusions et ministre sous pression",
+      "body": "L’assurance obligatoire couvre 72 121 euros par décès et de 2 400 à 84 000 euros pour les blessures après l’accident d’Urda, qui a déjà fait 69 morts. Les versements doivent intervenir dans moins de trois mois. Les enquêteurs estiment que l’impact s’est produit entre 160 et 200 km/h après une défaillance de la signalisation. Le ministre des Transports, Óscar Puente, fait face à des appels à sa démission et s’exprimera devant le Congrès le 3 novembre.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261029/11671580/primer-informe-senala-ave-choco-iryo-velocidad-160-200-km-h.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/30/pedro-sanchez-elude-cese-oscar-puente-pese-presion-creciente-sus-propios-aliados-2064234.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-30/hasta-84000-euros-para-victimas-con-graves-secuelas-asi-seran-las-indemnizaciones-por-la-tragedia-ferroviaria.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-congreso-pone-fecha-comparecencia-puente-accidente-urda-noviembre-20261029180346.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "La BCE maintient ses taux mais signale une hausse en décembre",
+      "body": "La Banque centrale européenne a maintenu ses taux à 2,5 % le 29 octobre, car la hausse des rendements obligataires avait déjà resserré les conditions d’emprunt. La présidente de la BCE, Christine Lagarde, a signalé une hausse probable en décembre, tout en précisant que la banque n’a pas de trajectoire fixe. L’inflation était de 3,8 % en septembre, au-dessus de la cible de 2 %.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/2026/10/29/bce-deja-tipos-2-5-presion-mercado-deuda.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renfe : grèves prévues du 10 au 12 novembre",
+      "body": "Le syndicat des conducteurs Semaf a appelé à une grève de Renfe d’une journée complète le 10 novembre et à des arrêts partiels le 12 novembre, autour de la grève générale du 11 novembre. Les voyageurs subiront trois jours de perturbations. Semaf affirme que les discussions sur la sécurité sont au point mort ; Renfe affirme avoir respecté ses engagements.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/29/los-maquinistas-convocan-dos-nuevas-jornadas-huelga-renfe-para-10-12-noviembre-2064199.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le budget 2023 prorogé limite les investissements dans les infrastructures",
+      "body": "L’Espagne utilise toujours son budget de l’État de 2023, après trois prolongations. L’ancienne présidente de la Cour des comptes, María José de la Fuente, affirme que cela limite la modernisation et l’entretien des infrastructures, car les crédits ne suivent pas la hausse des coûts. Elle explique aussi que l’incertitude sur les investissements de l’État empêche les régions et les communes de planifier.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/10/30/ausencia-presupuestos-generales-castiga-inversion-infraestructuras.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "15 années de cotisation ouvrent droit à une pension de retraite",
+      "body": "Selon les règles actuelles, 15 années de cotisation donnent droit à une pension de 50 % de la base réglementaire, avec un départ à la retraite à 66 ans et 10 mois. En 2026, les compléments sous conditions de ressources peuvent porter la pension mensuelle à 1 256,60 euros avec un conjoint à charge, à 936,20 euros pour un foyer d’une seule personne, ou à 888,70 euros sans conjoint à charge.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/30/seguridad-social-confirma-aquellos-hayan-cotizado-15-anos-podran-cobrar-pension-minima-888-euros-cambia-edad-jubilacion-2027-2062737.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le départ de Lagarde ouvre la course à la présidence de la BCE",
+      "body": "La présidente de la BCE, Christine Lagarde, quittera ses fonctions le 7 février, près de neuf mois avant la fin de son mandat. L’ancien gouverneur de la Banque d’Espagne Pablo Hernández de Cos et l’ancien gouverneur de la banque centrale néerlandaise Klaas Knot mènent la course à sa succession. Selon les experts, les deux candidats sont presque à égalité.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-29/christine-lagarde-dejara-la-presidencia-del-bce-el-7-de-febrero-y-abre-la-carrera-por-su-sucesion.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Saragosse remporte le titre de Capitale verte européenne 2028",
+      "body": "La Commission européenne a désigné Saragosse Capitale verte européenne 2028. La mairie affirme que ce titre récompense des décennies de politique climatique locale. Les bus électriques représentent 60 % de la flotte urbaine, et 250 000 arbres ont été plantés en vue d’un objectif de 700 000. Le programme 2028 se concentrera sur la lutte contre le changement climatique et l’adaptation à ses effets.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-10-30/natalia-chueca-alcaldesa-de-zaragoza-todos-vivimos-las-consecuencias-del-cambio-climatico-y-negar-la-obviedad-tiene-poco-recorrido.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Les restrictions catalanes d’achat de logements restent en négociation",
+      "body": "Le projet de loi catalan en est encore à l’étape des amendements, avec un vote en séance plénière attendu en décembre. Les modifications proposées par les Comuns exempteraient de restrictions d’achat les particuliers possédant moins de cinq logements dans les zones tendues. Le gouvernement régional n’a pas donné son accord et souhaite réglementer l’usage résidentiel plutôt que les ventes.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/catalunya/2026-10-30/comuns-suaviza-su-ley-contra-la-compra-especulativa-para-los-pequenos-propietarios-pero-rechaza-el-plan-del-govern.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Milei prévoit de venir au sommet de Madrid à partir du 4 novembre",
+      "body": "Le président argentin Javier Milei prévoit d’assister au sommet ibéro-américain de Madrid les 4 et 5 novembre, selon des sources du gouvernement argentin, sous réserve d’une confirmation officielle. Ce sommet réunit des dirigeants de 22 pays. Ce retour fait suite aux insultes adressées au président du gouvernement Pedro Sánchez lors d’une visite précédente à Madrid.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/argentina/2026-10-30/milei-vuelve-a-espana-despues-de-sacudir-la-campana-con-sus-insultos-a-pedro-sanchez.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Rien de notable en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "Pour les trajets à l’intérieur de l’Espagne, que préférez-vous ? A) Le train B) Le bus C) La voiture",
+  "date": "2026-10-30",
+  "subject": "La BCE maintient son taux à 2,5 %, mais une hausse en décembre semble probable"
+}

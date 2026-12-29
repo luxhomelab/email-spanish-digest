@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the es/ru/de copies of the quiz images that carry English text.
+"""Make the es/ru/de/fr copies of the quiz images that carry English text.
 
     py tools/localize_quiz_images.py            # write static/img/quiz/<slug>/<lang>/
     py tools/localize_quiz_images.py --sheets D # also one contact sheet per language
@@ -85,6 +85,21 @@ TEXT = {
         "bullets": ["Echte Schlagzeilen", "KI-Fakes", "Dein Typ"],
         "subline": "10 Schlagzeilen, 2 Minuten",
         "hook": "FAKE NEWS: PAELLA KANN FLIEGEN!",
+    },
+    "fr": {
+        "lawless-guiri": "A cru au couvre-feu de\u00a0la\u00a0paella",
+        "petty-offender": "Connaît les amendes de la plage",
+        "suspicious-vecino": "Surveille depuis son\u00a0balcon",
+        "model-citizen": "Lit tous les avis de\u00a0la\u00a0mairie",
+        "honorary-funcionario": "Tamponne ses propres\u00a0papiers",
+        "certified-guiri": ["RECALÉ"],
+        "suspicious-tourist": ["AUTHENTICITÉ", "À PROUVER"],
+        "half-spanish": ["INDICE", "D’INTÉGRATION", "CULTURELLE"],
+        "almost-spanish": ["INDICE DE", "FLAIR", "CULTUREL"],
+        "paella-detector": ["INDICE DE FLAIR CULTUREL", "DÉTECTEUR INTACT"],
+        "bullets": ["Vrais titres", "Inventions de l’IA", "Votre profil"],
+        "subline": "10 titres, 2 minutes",
+        "hook": "INTOX\u00a0: LA PAELLA VOLE\u00a0!",
     },
 }
 
@@ -295,7 +310,8 @@ def law_card(lang, slug):
     t_style, c_style = dict(weight=700, squeeze=0.82), dict(weight=600, squeeze=0.95)
     t_cap, t_lines = wrap(title, 84, max_w, 3 if len(title.split()) > 2 else 2, **t_style)
     c_cap, c_lines = wrap(caption, 33, max_w, 3, **c_style)
-    t_step, c_step, gap = t_cap * 1.22, c_cap * 1.52, 34
+    # French accented capitals (MODÈLE) need more room between title lines.
+    t_step, c_step, gap = t_cap * (1.4 if lang == "fr" else 1.22), c_cap * 1.52, 34
     height = t_cap + t_step * (len(t_lines) - 1) + gap + c_cap + c_step * (len(c_lines) - 1)
     y = middle - height / 2 + t_cap / 2
     for line in t_lines:
@@ -334,7 +350,10 @@ def ai_card(lang, slug):
     if slug == "suspicious-tourist":
         img = erase_boxes(img, [(1069, 153.5, 103, 20, 0), (1069, 172, 52, 20, 0)], thresh=38)
         cap = min(fit_cap(lines[:1], 15, 96), fit_cap(lines[1:], 15, 82))
-        for line, y in zip(lines, (153, 169.5)):
+        ys = (153, 169.5)
+        if lang == "fr":  # keep the accent of "À" clear of the line above
+            cap, ys = min(cap, 13), (151.5, 171.5)
+        for line, y in zip(lines, ys):
             write(img, line, 1070, y + 1, cap, (112, 22, 18), align="center")
             write(img, line, 1069, y, cap, (250, 215, 150), align="center")
         return img

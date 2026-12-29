@@ -229,6 +229,7 @@ describe('confirmPath', () => {
     assert.equal(confirmPath('es'), '/es/confirm')
     assert.equal(confirmPath('ru'), '/ru/confirm')
     assert.equal(confirmPath('de'), '/de/confirm')
+    assert.equal(confirmPath('fr'), '/fr/confirm')
     assert.equal(confirmPath('en'), '/confirm')
     assert.equal(confirmPath(undefined), '/confirm')
   })

@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "Factures d’électricité en hausse de 28 % avec la fin de la baisse de TVA ; Díaz réclame un décret d’urgence",
+      "body": "Les familles subissent un double coup : les prix de l’électricité ont augmenté de 27,8 % en mai, et la réduction de la TVA (IVA) a pris fin, rétablissant le taux de 21 %. La vice-présidente Yolanda Díaz a réclamé un décret d’urgence pour rétablir les baisses d’impôts sur l’énergie et geler les loyers, mais le gouvernement ne disposait pas auparavant du soutien parlementaire nécessaire à des mesures similaires. Le gouvernement a commencé à retirer les aides après que l’IPC (inflation) d’avril a atteint 3,2 %.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/02/energia-las-familias-afrontan-un-doble-golpe-factura-luz-dispararse-su-precio-un-28-decaer-rebaja-iva-2025366.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/yolanda-diaz-exige-un-decreto-urgente-para-recuperar-rebaja-fiscal-luz-gas-congelacion-los-alquileres_6977566_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le pétrole s’envole après la suspension des négociations entre l’Iran et les États-Unis",
+      "body": "Le Brent a bondi de plus de 4,5 %, à près de 95 dollars le baril, après que l’Iran a suspendu les négociations avec les États-Unis à la suite d’attaques israéliennes au Liban. Bien que Trump ait annoncé un cessez-le-feu au Liban, la volatilité reste forte et les risques de perturbation des livraisons d’énergie par le détroit d’Ormuz persistent.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/mercados-y-bolsa/petroleo-dispara-suspension-negociaciones-iran-eeuu_6977749_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’UE veut des centres de rétention pour expulsions sur le modèle italien, l’Espagne isolée",
+      "body": "L’UE a franchi une étape importante vers la création de centres de retour pour migrants dans des pays tiers, sur le modèle de la présidente du Conseil italienne, Giorgia Meloni. L’Espagne est le seul État membre à s’y opposer, ce qui la place à l’écart dans la politique migratoire européenne.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/06/01/6a1de38221efa004378b45b3.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "La grève des enseignants s’intensifie alors que les épreuves du PAU commencent à Valence",
+      "body": "La grève illimitée des enseignants de la Communauté valencienne entre dans sa quatrième semaine, et le président de la région accuse les syndicats d’encourager des « actes de vandalisme ». Le conflit survient au moment où les élèves préparent le PAU (Pruebas de Acceso a la Universidad, l’examen d’entrée à l’université), dont le département de l’Éducation a garanti la tenue.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/06/02/6a1dd205e4d4d84e558b45b0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les médecins menacent d’une cinquième grève de l’année, faute de progrès dans les négociations",
+      "body": "Les syndicats médicaux dénoncent l’« incapacité totale » du ministère de la Santé à résoudre le conflit autour de la réforme du Estatuto Marco. Une cinquième grève des médecins est prévue du 15 au 19 juin, après une dernière réunion qui n’a débouché sur aucune proposition concrète.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-sindicatos-medicos-denuncian-nula-capacidad-sanidad-para-desbloquear-conflicto-evitar-quinta-huelga-ano_6977768_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Feijóo demande aux élites économiques catalanes de soutenir une motion de censure",
+      "body": "Le chef du PP, Alberto Núñez Feijóo, doit affirmer devant l’influent Cercle d’Economia que la Catalogne « ne peut pas accepter cette situation de blocage », et réclamer une motion de censure à visée instrumentale pour renverser le président du gouvernement Sánchez et provoquer des élections anticipées. Le PP entend faire pression sur Junts et le PNV par l’intermédiaire des chefs d’entreprise.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/01/6a1dbda4fc6c8390668b4586.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Espagne en tête des investissements des constructeurs automobiles chinois en Europe",
+      "body": "Le groupe chinois SAIC (MG) a choisi l’Espagne pour sa première usine automobile en Europe, rejoignant Chery, Leapmotor et CATL dans une vague d’investissements chinois dans les véhicules électriques et les batteries. Le gouvernement a toutefois failli perdre la candidature pour une troisième usine de BYD en Europe.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/motor/2026/06/02/6a1daaf521efa084728b4598.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’administration fiscale a restitué 5,71 milliards d’euros à 8,3 millions de contribuables",
+      "body": "Au cours des deux premiers mois de la campagne 2025 de l’IRPF (impôt sur le revenu), l’Agence tributaire a remboursé 5 710 millions d’euros à 8,28 millions de contribuables, soit 61 % des montants réclamés. Le service de rendez-vous en personne pour le dépôt des déclarations a commencé lundi.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/agencia-tributaria-devuelve-5-710-millones-que-va-campana-renta-8-3-millones-contribuyentes_6977750_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Boris Vujčić succède à Luis de Guindos à la vice-présidence de la BCE",
+      "body": "L’économiste croate Boris Vujčić a pris ses fonctions de vice-président de la BCE pour un mandat de huit ans non renouvelable, en remplacement de l’Espagnol Luis de Guindos. Sa nomination intervient alors que le débat porte sur un relèvement des taux directeurs, actuellement à 2 %, pour lutter contre l’inflation liée à la guerre en Iran.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nuevo-vicepresidente-bce_6977549_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point du jour 📋 02.06.2026",
+  "engagement": "Les prix de l’électricité ont bondi de 28 % et la baisse de TVA a disparu. Quel impact cela a-t-il sur votre budget familial ?",
+  "date": "2026-06-02"
+}

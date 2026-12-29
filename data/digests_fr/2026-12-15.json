@@ -1,0 +1,189 @@
+{
+  "items": [
+    {
+      "title": "Les pensions contributives devraient augmenter de 3,5 % à partir de janvier 2027",
+      "body": "Le gouvernement intérimaire doit approuver la hausse 2027 le 15 décembre 2026. Les pensions contributives augmenteraient de 3,5 %, soit l’inflation moyenne. Les pensions minimales progresseraient de 8,8 % et les pensions non contributives de 14,2 %, car elles sont indexées sur le seuil de pauvreté. Une pension moyenne de 1 580,60 euros par mois atteindrait environ 1 636 euros.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-14/el-gobierno-funciones-aprobara-subida-pensiones-2027_4483616/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Campagne de déclaration d’impôt sur le revenu du 6 avril au 30 juin",
+      "body": "L’Agence tributaire mènera la campagne de l’IRPF (impôt sur le revenu) du 6 avril au 30 juin 2027. La déclaration en ligne ouvre le 6 avril, l’aide téléphonique le 5 mai et l’accueil en bureau le 1er juin. Les salariés doivent déclarer au-delà de 22 000 euros bruts par an auprès d’un seul payeur, ou 15 876 euros auprès de plusieurs payeurs si le deuxième et les suivants versent plus de 1 500 euros.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/14/hacienda-confirma-calendario-renta-fechas-clave-quien-obligado-declarar-2076975.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Redsys reconnaît un vol de données de cartes lors du Cyber Monday",
+      "body": "L’entreprise de paiement Redsys a confirmé que des données de cartes ont été volées le 30 novembre, lors du Cyber Monday, sur des achats en ligne saisis manuellement, avec, selon les informations, les codes CVV. Elle estime à environ 500 000 le nombre de cartes concernées ; des sources bancaires avancent de deux à trois millions. Redsys affirme que les paiements en magasin, Bizum et les cartes enregistrées n’ont pas été touchés. Activez les alertes de paiement.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les expulsions locatives reculent de près de 41 %, mais restent les deux tiers du total",
+      "body": "Les expulsions ont reculé de 34,4 % sur un an, à 3 172 au troisième trimestre 2026. Les expulsions locatives ont baissé de près de 41 %, à 2 121, mais représentent encore 66,9 % du total. Elles ont augmenté à Madrid et dans la Communauté valencienne. Un décret approuvé par la commission permanente du Congrès suspend les expulsions de personnes vulnérables sans solution de logement jusqu’à fin 2030.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Feijóo accepte la « remigración » de Vox sous une forme restreinte",
+      "body": "Le leader du PP, Alberto Núñez Feijóo, a accepté le 14 décembre le terme « remigración » de Vox, une demande clé de leurs négociations gouvernementales. Mais il l’a limité à l’expulsion d’immigrés ayant commis des délits et au refus de droits aux immigrés en situation irrégulière. Rien n’est encore conclu. L’expulsion exige aujourd’hui une peine de prison d’au moins un an ; la droite veut l’élargir.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-15/feijoo-se-abre-a-la-remigracion-de-vox-con-una-version-limitada-expulsar-a-los-inmigrantes-que-delincan-y-recortar-derechos-a-los-irregulares.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo demande à Sánchez des informations sur six dossiers",
+      "body": "Le leader du PP, Alberto Núñez Feijóo, a rencontré le président du gouvernement par intérim, Pedro Sánchez, le 14 décembre pour préparer la passation. Il a demandé des informations sur les fonds européens, l’accord sur Gibraltar, le Maroc, le Venezuela et le budget national, en s’engageant à adopter un budget 2027. Il a également demandé au gouvernement sortant d’éviter les décisions majeures qui engageraient le prochain gouvernement.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/asuntos-feijoo-pedido-informacion-pedro-sanchez-reunion-traspaso-poderes_7073193_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Un manuscrit en Espagne pourrait réécrire l’histoire du télescope",
+      "body": "Un manuscrit du XVIIe siècle conservé à la Bibliothèque nationale d’Espagne décrit un télescope à quatre lentilles attribué à Galilée. Le chercheur José María Moreno Madrid, de l’Université de Limerick, affirme que, si le texte est exact, Galilée avait testé de tels télescopes au plus tard en 1630. Ce serait plus d’une décennie plus tôt qu’on ne le pensait, mais cela reste une hypothèse.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/spin/manuscrito-siglo-xvii-revelar-invento-galileo-cambiaria-historia-telescopio-pm_1_13734678.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême durcit les règles de nationalité pour les séfarades",
+      "body": "Le Tribunal suprême a rendu environ six décisions rendant plus difficile l’obtention de la nationalité espagnole pour les descendants des juifs séfarades expulsés en 1492. Un certificat ne suffit pas à prouver l’origine, et la concordance des noms de famille ne suffit pas non plus. Les demandeurs doivent démontrer un « lien spécial » avec l’Espagne. La loi de 2015 avait suscité plus de 132 000 demandes d’ici 2019.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "Les taux des dépôts atteignent 2,35 % alors que l’écart avec les prêts se resserre",
+      "body": "Le taux moyen des dépôts en Espagne est monté à 2,35 % en octobre, son plus haut niveau depuis septembre 2024. Le taux moyen des prêts était de 3 %, parmi les plus bas d’Europe. L’écart entre les deux s’est réduit à 27,6 %, contre 60 % en avril ; en juillet 2022, il avait atteint 1 135 %. Les promotions des banques en ligne alimentent la concurrence pour les épargnants.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bde-recorta-depositos-coste-hipotecas_7073361_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La BCE soutient Hernández de Cos comme prochain président",
+      "body": "Le conseil des gouverneurs de la BCE a soutenu Pablo Hernández de Cos, ancien gouverneur de la Banque d’Espagne, pour succéder à Christine Lagarde à la présidence de la BCE à partir du 8 février. Les dirigeants de l’UE devraient le nommer le 16 décembre. La BCE se réunit le 17 décembre, date à laquelle elle devrait porter son taux de dépôt à 2,75 %.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-respalda-nombramiento-cos-presidente-bce_7073308_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Saisies sur comptes du fisc : ce qui reste protégé en 2027",
+      "body": "Les salaires et pensions ne peuvent pas être saisis jusqu’au salaire minimum (SMI), aujourd’hui de 1 221 euros bruts par mois, ou de 1 286 euros si la hausse prévue pour 2027 est confirmée. Une décision du tribunal fiscal central permet au fisc de saisir l’intégralité d’un solde si celui-ci ne provient que de revenus supérieurs à ce seuil. Au-dessus du SMI, 30 % à 90 % de l’excédent peuvent être saisis par tranches.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/14/hacienda-podra-retirar-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La CCOO appelle à une grève des camionneurs les 23 et 24 décembre",
+      "body": "Le syndicat CCOO a appelé à une grève des camionneurs les 23 et 24 décembre, pour obtenir une retraite anticipée pour les conducteurs de camions et de bus. Il rencontre les responsables de la Sécurité sociale le 15 décembre et renoncerait à la grève si une commission, bloquée depuis juillet, publie son dernier rapport. D’autres syndicats se réunissent le 16 décembre et pourraient se joindre au mouvement ; les employeurs jugent la grève injustifiée.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-camioneros-exigen-avances-gobierno-funciones-sobre-jubilacion-anticipada-para-desconvocar-su-huelga-navidad_7073245_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Nouvelles règles de crédit à la consommation en vigueur le 25 janvier",
+      "body": "Le décret-loi royal 44/2026, publié au BOE (Journal officiel de l’État) le 25 novembre, entre en vigueur le 25 janvier 2027. Les prêteurs doivent vérifier que les clients peuvent rembourser et proposer une renégociation avant d’engager une action en justice. Un plafond provisoire de 22 % de TAEG s’applique trois mois après la publication. Le crédit à la consommation a atteint un record de 122,549 milliards d’euros en septembre.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-15/la-nueva-norma-de-credito-al-consumo-llega-con-la-cartera-en-maximos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le Parlement européen rejette un vote anticipé sur l’accord concernant Gibraltar",
+      "body": "Le Parlement européen a rejeté le 14 décembre la demande des socialistes de voter immédiatement sur l’accord UE-Royaume-Uni concernant Gibraltar, par 217 voix contre 204, avec 11 abstentions. Les groupes PPE, Patriotes et CRE avaient convenu d’attendre le prochain gouvernement espagnol. Un vote est probable en février 2027 ; les gouvernements de l’UE devront ensuite l’approuver à l’unanimité, ce qui permettrait à l’Espagne de bloquer le texte.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b201eabfdddff9e3d8b459d.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les aides à la rénovation atteignent 21 400 euros seulement pour les travaux lourds",
+      "body": "Les logements situés dans les zones de réhabilitation de quartier peuvent obtenir jusqu’à 21 400 euros, mais uniquement pour des travaux qui réduisent d’au moins 60 % la consommation d’énergie non renouvelable. Une économie de 30 à 45 % donne droit à 6 300 euros maximum, et de 45 à 60 % à 11 600 euros, plafonnés à 80 % du coût. Les cuisines ou salles de bains ne comptent que dans le cadre de travaux plus larges, comme l’isolation ou les fenêtres. Vérifiez les délais régionaux.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/15/ya-es-oficial-los-propietarios-vivienda-espana-podran-solicitar-hasta-21-400-euros-para-reformar-bano-cocina-2075179.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Pendant ce temps, en Espagne…",
+  "engagement": "Des données de cartes ont été volées lors de l’attaque Redsys du Cyber Monday. Recevez-vous une alerte pour chaque paiement par carte ? A) Oui B) Non C) Pour certaines cartes 👇",
+  "date": "2026-12-15",
+  "subject": "Fuite de données de cartes chez Redsys, hausse des pensions et dates fiscales 2027"
+}

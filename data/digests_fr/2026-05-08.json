@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "En dix ans, les logements ont augmenté deux fois plus que les salaires en Espagne",
+      "body": "Selon Pisos.com, les prix des logements ont grimpé de 68,4 % depuis 2016, alors que les salaires moyens n’ont augmenté que de 34 %. Le prix moyen du mètre carré atteint désormais 2 164 euros, et 5 157 euros/m² à Madrid. Les experts préviennent que de nombreux acheteurs, surtout les jeunes, sont exclus du marché.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/precio-vivienda-ha-subido-doble-que-los-salarios-los-ultimos-diez-anos-duda-es-si-comprador-aguantara-estos-ritmos_6967559_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Les stations-service espagnoles encaissent 800 millions d’euros de plus grâce à la guerre en deux mois",
+      "body": "Depuis le début du conflit en Iran, le chiffre d’affaires quotidien des stations-service espagnoles est passé de 52,2 millions d’euros en février à 68 millions en mars. Si les niveaux d’avril restent similaires, le secteur aura réalisé plus de 800 millions d’euros de revenus supplémentaires grâce à la guerre.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/08/las-gasolineras-espanolas-hacen-caja-con-guerra-recaudan-800-millones-extra-dos-meses-2018445.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le fisc enverra 130 000 « lettres de la peur » aux contribuables ayant commis des erreurs",
+      "body": "L’Agence tributaire (AEAT) enverra environ 130 000 lettres d’avertissement pendant la campagne actuelle de l’impôt sur le revenu (IRPF), afin de permettre aux contribuables de corriger volontairement leurs erreurs avant toute sanction. Les pénalités peuvent aller de 50 % à 150 % du montant impayé.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/08/hacienda-enviara-unas-130-000-cartas-preventivas-los-contribuyentes-que-hayan-hecho-esto-declaracion-renta-2018548.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Plus de 4 600 immigrants ont demandé la régularisation en seulement 10 jours à Saragosse",
+      "body": "Après une forte hausse des demandes de certificats de padrón (registre municipal), l’attention s’est déplacée vers l’obtention de rendez-vous dans 12 bureaux administratifs. Le processus de régularisation extraordinaire a saturé le système, et les démarches en ligne se révèlent compliquées.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/05/08/mas-4-675-demandas-regularizacion-se-han-presentado-desde-zaragoza-10-dias-2018348.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "L’UE assouplit les règles aériennes pour éviter les annulations, alors que la crise du kérosène frappe les compagnies",
+      "body": "La Commission européenne a adopté des lignes directrices exceptionnelles pour assouplir les obligations de ravitaillement et les règles de créneaux horaires, en raison des pénuries de kérosène liées au blocage du détroit d’Ormuz. Par ailleurs, IAG (Iberia, British Airways) a annoncé une hausse de 71 % de son bénéfice au premier trimestre, à 301 millions d’euros, mais prévient que le renchérissement du carburant réduira ses bénéfices annuels.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-08/bruselas-flexibiliza-las-normas-del-sector-aereo-vuelos_4352137/"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/iag-gana-301-millones-hasta-marzo-pero-rebaja-previsiones-crisis-queroseno_6967869_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Opération internationale de grande ampleur pour contenir l’hantavirus à bord d’un paquebot arrivant aux Canaries",
+      "body": "23 pays, l’UE et l’OMS coordonnent un plan concernant le paquebot MV Hondius, à bord duquel 3 personnes sont mortes et 5 présentent des symptômes d’hantavirus. Les passagers seront évalués, puis rapatriés immédiatement dans leur pays d’origine, sans contact avec la population locale.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/23-paises-coordinados-ue-oms-dispositivo-precedentes-evitar-propagacion-hantavirus_1_13203608.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’OMS alerte sur des injectables défectueux potentiellement mortels distribués dans le monde entier",
+      "body": "L’OMS a lancé une alerte mondiale concernant trois produits de contraste iodés (Accupaque, Omnipaque, Visipaque) qui pourraient contenir des particules métalliques. Injectés, ils peuvent provoquer des complications comme un AVC, une embolie ou la mort. Seuls les flacons plastiques de 100 ml sont concernés.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/05/08/oms-lanza-alerta-global-ts-inyectables-defectuosos-potencialmente-letales-2018589.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "Stellantis va produire une nouvelle Opel électrique à Saragosse et pourrait céder son usine de Madrid à Leapmotor",
+      "body": "Stellantis produira à partir de 2028 un nouveau SUV électrique Opel de segment C dans son usine de Figueruelas, et prévoit de céder son usine de Villaverde, à Madrid, au constructeur chinois Leapmotor. Cette opération s’inscrit dans le développement de la production de véhicules électriques en Espagne.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/stellantis-fabricara-nuevo-electrico-zaragoza-planea-traspasar-leapmotor-planta-madrid_1_13205390.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Renfe saisit la justice contre le régulateur qui veut partager ses ateliers avec ses concurrents privés",
+      "body": "Renfe conteste l’obligation imposée par la CNMC (Commission nationale des marchés et de la concurrence) de permettre à Ouigo et Iryo d’utiliser ses ateliers de maintenance lourde. Renfe affirme que cela menace le service public, tandis que le régulateur exige un accès non discriminatoire.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/renfe-choca-competencia-obligar-empresa-publica-ceder-talleres-ouigo-e-iryo_1_13203826.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne – 08.05.2026",
+  "engagement": "L’État doit-il intervenir davantage sur les prix immobiliers ou laisser le marché s’ajuster ? Quelle a été votre expérience en location ou à l’achat ?",
+  "date": "2026-05-08"
+}

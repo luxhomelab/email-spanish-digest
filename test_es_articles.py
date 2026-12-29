@@ -176,7 +176,7 @@ def test_es_articles_list(site):
 
 
 def test_sitemap_alternates_for_articles(monkeypatch):
-    monkeypatch.setattr(build, "TWIN_PATHS", {"es": {"/articles/how-spain-votes"}, "ru": set(), "de": set()})
+    monkeypatch.setattr(build, "TWIN_PATHS", {"es": {"/articles/how-spain-votes"}, "ru": set(), "de": set(), "fr": set()})
     for url in (f"{SITE}/articles/how-spain-votes", f"{SITE}/es/articles/how-spain-votes"):
         links = build.sitemap_hreflang(url)
         assert f'hreflang="es" href="{SITE}/es/articles/how-spain-votes"' in links

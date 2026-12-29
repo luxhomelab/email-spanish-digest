@@ -1,0 +1,94 @@
+{% extends "fr/base.html" %}
+{% set alt_path = "/cookies" %}
+{# French translation of templates/cookies.html. Keep the two in sync
+   (cookie names and retention periods must match). Button names quoted
+   below must match the French banner in partials/cookie-banner.html. #}
+{% block body_class %} class="page-legal"{% endblock %}
+{% block title %}Politique de cookies | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Les cookies et le stockage du navigateur utilisés par Spanified, ceux qui demandent votre accord et comment changer d’avis.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Politique de cookies | Spanified">
+<meta property="og:description" content="Les cookies utilisés par Spanified et comment changer d’avis.">
+<meta property="og:url" content="{{ site_url }}/fr/cookies">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Politique de cookies | Spanified">
+<meta name="twitter:description" content="Les cookies utilisés par Spanified et comment changer d’avis.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/fr/cookies">
+{% include "partials/hreflang.html" %}{% endblock %}
+{% block content %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage",
+ "name": "Politique de cookies | Spanified",
+ "url": "{{ site_url }}/fr/cookies",
+ "description": "Les cookies et le stockage du navigateur utilisés par Spanified, ceux qui demandent votre accord et comment changer d’avis.",
+ "inLanguage": "fr",
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/fr/"}}
+</script>
+ <div class="legal">
+  <h1>Politique de cookies</h1>
+  <p class="subtitle">En vigueur depuis le 6 novembre 2026. Les cookies de statistiques et de publicité ne sont chargés que si vous dites oui.</p>
+
+  <div class="card">
+   <h2>Ce que sont les cookies</h2>
+   <p>Les cookies et les technologies similaires (comme le stockage local de votre navigateur) sont de petites données qu’un site conserve sur votre appareil. Le droit européen (la directive ePrivacy et, en Espagne, l’article 22.2 de la loi LSSI) permet à un site d’utiliser sans demander ceux dont il a strictement besoin. Pour tout le reste, il lui faut d’abord votre consentement.</p>
+  </div>
+
+  <div class="card" id="settings">
+   <h2>Votre choix</h2>
+   <p>À votre première visite, un bandeau vous demande si nous pouvons utiliser des cookies de statistiques et de marketing. « Refuser » est aussi simple qu’« Accepter », et rien de facultatif n’est chargé avant votre choix. Nous gardons votre réponse pendant 12 mois, puis nous vous reposons la question.</p>
+   <p>Vous pouvez modifier ou retirer votre consentement à tout moment : <a href="#settings" data-cookie-settings>ouvrir les réglages des cookies</a> (le même lien se trouve en bas de chaque page). Si vous le retirez, nous supprimons les cookies de statistiques et de marketing de notre domaine et nous rechargeons la page.</p>
+  </div>
+
+  <div class="card">
+   <h2>Strictement nécessaires (toujours actifs)</h2>
+   <p>Ils font fonctionner ce que vous avez demandé. Sauf mention contraire, ils ne quittent jamais votre navigateur, et ils ne servent pas à vous suivre.</p>
+   <table class="cc-table">
+    <thead><tr><th>Nom</th><th>Type</th><th>Utilité</th><th>Durée</th></tr></thead>
+    <tbody>
+     <tr><td><code>spanified_cookie_consent</code></td><td>Stockage local</td><td>Mémorise votre choix sur les cookies, même un refus</td><td>12 mois</td></tr>
+     <tr><td><code>*-calculator-state</code></td><td>Stockage local</td><td>Rétablit ce que vous avez saisi dans un simulateur</td><td>Jusqu’à ce que vous l’effaciez</td></tr>
+     <tr><td><code>spanified_quiz_*</code></td><td>Stockage local</td><td>Garde votre score au quiz pour l’afficher sur la page de résultat</td><td>Jusqu’à ce que vous l’effaciez</td></tr>
+     <tr><td><code>spanified_subscribed</code></td><td>Stockage local</td><td>Mémorise votre inscription (avec l’adresse e-mail saisie) pour débloquer les résultats des quiz</td><td>Jusqu’à ce que vous l’effaciez</td></tr>
+     <tr><td><code>spanified:podcast:*</code></td><td>Stockage local</td><td>Reprend un épisode là où vous l’avez arrêté</td><td>Jusqu’à la fin de l’épisode</td></tr>
+     <tr><td>Cloudflare Turnstile</td><td>Tiers (Cloudflare)</td><td>Contrôle anti-robots des formulaires d’inscription. Ne se lance que lorsque vous vous inscrivez et ne sert pas à vous suivre.</td><td>Session</td></tr>
+    </tbody>
+   </table>
+  </div>
+
+  <div class="card">
+   <h2>Statistiques (avec votre consentement)</h2>
+   <table class="cc-table">
+    <thead><tr><th>Nom</th><th>Fournisseur</th><th>Utilité</th><th>Durée</th></tr></thead>
+    <tbody>
+     <tr><td><code>_ga</code></td><td>Google Analytics 4</td><td>Distingue les visites pour que nous puissions compter les lecteurs</td><td>2 ans</td></tr>
+     <tr><td><code>_ga_*</code></td><td>Google Analytics 4</td><td>Conserve l’état de la visite en cours</td><td>2 ans</td></tr>
+    </tbody>
+   </table>
+   <p>Fournisseur : Google Ireland Ltd. Les données peuvent être traitées aux États-Unis selon le cadre de protection des données UE–États-Unis (Data Privacy Framework). Voir les <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">règles de confidentialité de Google</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>Marketing (avec votre consentement)</h2>
+   <table class="cc-table">
+    <thead><tr><th>Nom</th><th>Fournisseur</th><th>Utilité</th><th>Durée</th></tr></thead>
+    <tbody>
+     <tr><td><code>_fbp</code></td><td>Pixel Meta</td><td>Mesure combien d’inscriptions viennent de nos publicités sur Facebook et Instagram</td><td>3 mois</td></tr>
+     <tr><td><code>_fbc</code></td><td>Pixel Meta</td><td>Enregistre le clic sur la publicité à l’origine de votre visite</td><td>3 mois</td></tr>
+    </tbody>
+   </table>
+   <p>Fournisseur : Meta Platforms Ireland Ltd. Les données peuvent être traitées aux États-Unis selon le cadre de protection des données UE–États-Unis (Data Privacy Framework). Voir la <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">politique de confidentialité de Meta</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>Vidéos intégrées</h2>
+   <p>Dans les versions anglaise et espagnole du site, les vidéos des pages de simulateurs n’affichent qu’une image d’aperçu tant que vous n’avez pas lancé la lecture. C’est seulement à ce moment-là que le lecteur se charge depuis le domaine de YouTube à confidentialité renforcée (youtube-nocookie.com). YouTube peut alors enregistrer des données sur votre appareil selon les <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">règles de confidentialité de Google</a>. En lançant la lecture, vous choisissez de le charger.</p>
+  </div>
+
+  <div class="card">
+   <h2>Questions</h2>
+   <p>Vos droits selon le RGPD sont expliqués dans notre <a href="{{ lang_url('/privacy') }}">politique de confidentialité</a>. Vous pouvez aussi écrire à <a href="mailto:support@spanified.com">support@spanified.com</a>. Et vous pouvez supprimer les cookies et le stockage local à tout moment dans les réglages de votre navigateur.</p>
+  </div>
+ </div>
+{% endblock %}

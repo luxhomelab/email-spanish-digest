@@ -1,0 +1,160 @@
+{
+  "items": [
+    {
+      "title": "Les prix des logements anciens en hausse de 34 250 euros sur un an",
+      "body": "Acheter un logement ancien de 80 mètres carrés coûte désormais en moyenne 253 270 euros en Espagne, soit 34 250 euros de plus qu’il y a un an. Les prix ont augmenté de 15,6 % sur un an en août, le prix moyen au mètre carré atteignant 3 166 euros. Le marché enchaîne désormais 70 mois consécutifs de hausse des prix. La région de Murcie est en tête des hausses régionales, avec 28,8 %, et 13 régions affichent des hausses supérieures à 10 %.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/09/01/6a9581b4e4d4d8753a8b456f.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’Euribor atteint 2,95 %, son plus haut niveau depuis deux ans",
+      "body": "L’Euribor a clôturé août à 2,95 %, son plus haut niveau depuis août 2024, en hausse de 11 points de base par rapport à juillet et de 84 points de base sur un an. Un prêt à taux variable de 150 000 euros verra sa mensualité augmenter de 70,25 euros, soit 843 euros par an. Ces données sont provisoires, dans l’attente de la confirmation de la Banque d’Espagne.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/euribor-cierra-agosto-2-95-nivel-alto-anos-adelanta-subidas-hipotecarias_1_13476629.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Électricité et frais de rentrée pèsent sur les familles",
+      "body": "La facture moyenne d’électricité réglementée a atteint 88,81 euros en août, en hausse de 19 % sur un an, son niveau le plus élevé pour un mois d’août depuis 2022. Les frais de rentrée atteignent désormais 2 484 euros par enfant, soit 4 % de plus que l’an dernier et 514 euros de plus qu’en 2019. Les carburants et l’électricité ont porté l’inflation à un plus haut de trois ans. Madrid et la Catalogne restent les régions les plus chères.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-31/factura-electrica-luz-dispara-precio-agosto-1tps_4415100/"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-familias-afrontan-cuesta-septiembre-con-luz-las-gasolinas-disparadas-inflacion-maximos-tres-anos_7031112_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le plein de gazole coûte 22,70 euros de plus qu’il y a un an",
+      "body": "Remplir un réservoir de gazole de 50 litres coûte désormais 93,05 euros, soit 22,70 euros de plus qu’il y a un an, tandis que le plein d’essence revient à 86,15 euros, soit 12,30 euros de plus. Le prix du gazole ayant progressé de 15,7 % en juillet, une remise automatique de 20 centimes par litre s’applique à partir de septembre ; l’essence bénéficie d’une remise de 5 centimes. Les prix ont désormais augmenté pendant huit semaines consécutives.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/09/01/6a95aeb3e4d4d851658b4581.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La capacité d’accueil des migrants à Ceuta a doublé, des agressions signalées",
+      "body": "Le gouvernement a doublé en une semaine les places d’hébergement temporaire pour migrants adultes à Ceuta, passant de 1 800 à plus de 3 300, et vise 6 000 places. Pedro Sánchez a exclu tout transfert de migrants vers le continent. Les autorités ont expulsé 200 migrants après leur interpellation pour des délits présumés. Le parquet a recensé 23 agressions sexuelles à Ceuta au cours du dernier mois, avec huit suspects identifiés.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/gobierno-duplica-plazas-migrantes-ceuta-semana-descarta-traslado-peninsula_1_13477642.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/fiscalia-eleva-23-las-agresiones-sexuales-registradas-ceuta-desde-entrada-masiva-inmigrantes_7031065_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les vagues de chaleur font un bilan record de 5 200 morts",
+      "body": "Les décès imputables aux fortes chaleurs ont atteint 5 232 cet été, le chiffre le plus élevé depuis la mise en place du système de suivi MoMo en 2015. Les étés les plus meurtriers jusqu’ici étaient ceux de 2022, avec 4 789 décès, et de 2025, avec 3 832. Le seul mois d’août a enregistré 2 147 décès, un chiffre qui pourrait dépasser les 2 184 d’août 2025.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/las-olas-calor-dejan-mas-5-200-muertos-este-verano-maximo-historico-espana-son-una-amenaza-creciente-para-salud_7030941_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "L’Espagne lance la plus grande restauration de zones humides de l’histoire de l’UE",
+      "body": "L’Espagne va restaurer 26 100 hectares de zones humides dans les 17 communautés autonomes sur une décennie, en mobilisant jusqu’à 271 millions d’euros. C’est le projet le plus ambitieux de l’histoire du programme LIFE de l’UE. Dix des 107 sites sont déjà confirmés. Les zones humides espagnoles sont les plus diverses d’Europe et les troisièmes les plus nombreuses au monde.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/singularidad-humedales-espanoles-activa-proyecto-europeo-life-ambicioso-historia_1_13465877.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Ceuta obtient 168 millions d’euros pour le chômage partiel et l’embauche",
+      "body": "Le gouvernement doit approuver un plan d’urgence de 168 millions d’euros pour Ceuta, soit 8 % du PIB du territoire. Le dispositif renforcé d’ERTE (chômage partiel) versera des allocations sans cotisation préalable, et les aides à l’embauche passeront de 50 % à 75 %. Les entreprises pourront bénéficier d’aides à 100 %. Ces mesures s’appliqueront aussi à Melilla.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-reforzara-erte-ceuta-derecho-paro-cotizacion-previa-100-bonificados-empresas_1_13475989.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’INSS passe aux notifications électroniques pour les demandes d’invalidité",
+      "body": "À partir du 1er septembre, la Sécurité sociale remplacera les courriers papier par des notifications électroniques pour toutes les demandes d’invalidité temporaire ou permanente. Les demandeurs pourront recevoir des alertes par SMS ou par courriel, mais les documents juridiques seront consultables sur la Sede Electrónica (le portail en ligne). Des garanties sont maintenues pour les personnes ayant un accès numérique limité.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/manana-entra-vigor-nuevo-sistema-notificaciones-inss-para-las-incapacidades-temporales-permanentes_7030895_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Madrid exige l’empadronamiento pour le pass transport des jeunes",
+      "body": "Depuis juin, la Communauté de Madrid exige l’empadronamiento (inscription municipale) pour obtenir les abonnements personnels de transport. Ce changement touche des milliers de jeunes, dont les étudiants qui arrivent pour la rentrée. Un étudiant non inscrit verra son coût annuel de transport passer de 90 à 500 euros.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/somos/jovenes-pagan-mueven-gobierno-ayuso-exige-padron-abono-si-elijo-uni_1_13476052.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Espagne prolonge de 15 jours les contrôles aux frontières avec l’Italie",
+      "body": "L’Espagne a prolongé de 15 jours les contrôles des passagers arrivant par mer ou par avion depuis l’Italie. Cette mesure répond à la décision de l’Italie de prolonger la suspension de l’accord de Schengen avec l’Espagne. Les voyageurs entre les deux pays peuvent faire l’objet de contrôles supplémentaires et de retards.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-espana-prorroga-15-dias-controles-pasajeros-italia-respuesta-decision-gobierno-meloni-20260831125959.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les salariés d’Airbus Espagne votent la poursuite de la grève",
+      "body": "Les salariés des usines Airbus de Getafe, de San Pablo et de Tablada ont voté la poursuite de leur grève illimitée. Les salariés d’Illescas ont voté vendredi dernier une suspension de la mobilisation. Les décisions ont été prises lors d’assemblées ce lundi. L’impact se limite à certains sites.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-trabajadores-airbus-espana-deciden-mantener-huelga-indefinida-votacion-lunes-20260831143901.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Rien d’important en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "Avec l’électricité, les carburants et les frais de rentrée qui augmentent, quel poste a le plus pesé sur votre budget en septembre ? 💬",
+  "date": "2026-09-01"
+}

@@ -1,0 +1,160 @@
+{
+  "items": [
+    {
+      "title": "Urgences liées aux inondations à Valence et aux Baléares",
+      "body": "Le gouvernement régional de Valence a activé le niveau d’urgence 2 le 19 octobre, alors que des inondations frappent La Safor et la Marina Alta. L’Aemet a émis une alerte rouge aux pluies pour certaines zones de Majorque. Les cours sont suspendus le 19 octobre à Majorque, à Eivissa et à Formentera. Suivez les alertes officielles, évitez les zones inondables et ne restez pas dans les sous-sols ni les garages.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-10-19/maxima-alerta-en-gandia-y-denia-por-las-lluvias-torrenciales-y-las-inundaciones-que-activa-a-la-ume.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/illes-balears/govern-balear-suspende-clases-mallorca-eivissa-formentera-lunes-pide-ayuda-ume_1_13595662.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Le gouvernement prévoit une hausse des retraites après les chiffres d’inflation de novembre",
+      "body": "Le gouvernement prévoit d’approuver la hausse des retraites 2027 après les données d’inflation publiées à partir du 27 novembre. Le premier vice-président et ministre de l’Économie, Carlos Cuerpo, affirme que la loi en vigueur garantit la hausse. Il estime qu’un gouvernement en affaires courantes pourrait approuver le décret-loi royal avant la fin de 2026.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/cuerpo-asegura-que-subida-las-pensiones-esta-asegurada-por-una-ley-que-pp-rechazo_7050174_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les seuils de départ à la retraite changent en janvier 2027",
+      "body": "Les changements des règles de départ à la retraite entrent en vigueur le 1er janvier 2027. Pour partir à 65 ans avec une pension complète, il faudra au moins 38 ans et 6 mois de cotisations ; sinon, l’âge standard sera de 67 ans. Le départ anticipé volontaire reste possible jusqu’à 24 mois plus tôt, avec une réduction de la pension.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/19/ya-es-oficial-jubilacion-cambiara-mayor-edad-retiro-nuevos-calculos-subida-mei-2027-2059757.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Conseil des ministres prévoit un décret sur les prestations le 20 octobre",
+      "body": "Un décret-loi royal de la Sécurité sociale, prévu pour approbation par le Conseil des ministres le 20 octobre, améliorerait plusieurs prestations. Les victimes de violences de genre en arrêt maladie percevraient 60 % du salaire de base jusqu’au 20e jour, puis 75 % ensuite. La commission permanente du Parlement devrait le confirmer dans un délai d’un mois ; le gouvernement a besoin du soutien de la gauche et du PNV.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-19/el-gobierno-arranca-los-martes-sociales-con-un-decreto-para-mejorar-las-prestaciones-por-viudedad-incapacidad-para-victimas-del-terrorismo-y-de-violencia-de-genero.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal constitutionnel examine le recours contre la suspension du vote des descendants",
+      "body": "Le Tribunal constitutionnel commence à examiner le 19 octobre s’il admet le recours du Défenseur du peuple contre la suspension du droit de vote de plus de 160 000 Espagnols résidant à l’étranger au titre de la Ley de Nietos. L’ordonnance provisoire du Tribunal suprême reste en vigueur. Le ministère des Affaires étrangères indique que certains consulats ne pourront pas compiler toutes les données avant les élections du 29 novembre.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-19/el-constitucional-discute-si-intervenir-ya-en-la-controversia-sobre-la-suspension-del-derecho-al-voto-de-160000-espanoles-por-la-ley-de-nietos.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/10/19/6ad51e63e85eceb80e8b458c.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le décret sur la TVA des appartements touristiques attend la confirmation parlementaire",
+      "body": "Un décret publié au BOE (Bulletin officiel de l’État) et en attente de confirmation parlementaire appliquerait une TVA de 10 % à tous les appartements touristiques à partir du 1er décembre 2026. Les propriétaires pourraient aussi déduire la TVA sur des dépenses comme le ménage et les réparations. Ces déductions pourraient limiter l’effet de la mesure sur le basculement de logements vers la location longue durée.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/10/19/6ad2072c21efa0481e8b457c.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La construction de logements est très en retrait par rapport à la croissance des ménages",
+      "body": "L’Espagne a achevé 81 109 logements entre juillet 2025 et juin 2026, tandis que 238 585 nouveaux ménages se sont formés : un déficit de 157 476. Seules Cáceres et Soria échappent à ce manque. La pénurie d’offre fait monter les prix d’achat et de location, surtout dans les zones les plus peuplées.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/espana-crea-157-500-viviendas-menos-que-hogares-ultimo-ano-con-escasez-general-todas-las-provincias-salvo-dos_7047011_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Un sondage prévoit 201 sièges pour le PP et Vox",
+      "body": "Un sondage Sigma Dos pour El Mundo prévoit 201 sièges au total pour le PP et Vox aux élections du 29 novembre. Le scénario le plus probable donne 136 sièges au PP et 65 à Vox, contre 117 pour le PSOE, Frente Amplio et Podemos. L’enquête a été menée au cours de la première quinzaine d’octobre.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2026/10/19/6ad4f168e9cf4a2c7a8b458b.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Des données sur l’emploi en retard laissent un trou dans les statistiques du chômage",
+      "body": "Le ministère de l’Économie a reporté une statistique de l’INE (Institut national de la statistique) dont la publication accuse plus d’un an de retard. Les experts estiment que 800 000 à 900 000 salariés en contrat à durée indéterminée intermittent sont inactifs, mais exclus des chiffres du chômage. Le recours accru à ces contrats depuis 2021 rend ce manque de données plus important.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/10/18/6ad24cb721efa0ea438b45ab.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’UGT affirme que les employeurs bloquent le télétravail pour des millions de salariés",
+      "body": "Plus de 3,4 millions de personnes pourraient travailler à domicile, mais leurs employeurs ne le permettent pas, selon une étude de l’UGT. Elles représentent 16,1 % des actifs occupés, sur la base d’une enquête de 2025. Le syndicat pointe une culture de présence au bureau ; plus de trois millions de personnes travaillent déjà à distance.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/3-4-millones-personas-teletrabajar-no-permiten-empresas_1_13590326.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Feijóo demande le soutien des Catalans pour un changement de gouvernement",
+      "body": "Le dirigeant du PP et candidat à la présidence du gouvernement, Alberto Núñez Feijóo, a appelé le 18 octobre la Catalogne à offrir une large majorité pour un changement de gouvernement. Cet appel intervient avant les élections générales du 29 novembre.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-feijoo-pide-catalunya-impulse-gran-mayoria-decencia-si-sanchez-no-20261018125450.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Rufián s’excuse de l’échec à unir la gauche",
+      "body": "Le chef de file d’ERC et porte-parole au Congrès, Gabriel Rufián, s’est excusé de l’échec de la gauche à s’unir avant les élections du 29 novembre. Dans un entretien diffusé le 17 octobre, il a appelé les électeurs déçus à voter et a déclaré qu’il aurait souhaité un accord entre Podemos et Frente Amplio.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/rufian-se-disculpa-por-ridiculo-izquierda-pide-voto-aunque-sea-desilusionado-cabreado-29n_7050101_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui, en moins d’une minute",
+  "engagement": "Déménageriez-vous dans une petite ville pour un logement moins cher ? A) Oui B) Non C) Peut-être",
+  "date": "2026-10-19"
+}

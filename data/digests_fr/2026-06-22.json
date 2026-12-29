@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "title": "Saragosse dépasse les 22 000 demandes de régularisation, à une semaine de la date limite",
+      "body": "Saragosse a reçu plus de 22 000 demandes dans le cadre de la procédure exceptionnelle de régularisation des immigrés en Espagne. La date limite est fixée dans une semaine, le 29 juin. La période de dépôt a débuté le 16 avril. Ce nombre élevé de demandes témoigne de la forte attente d’un statut juridique de la part des immigrés sans papiers.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/06/22/zaragoza-supera-las-22-000-solicitudes-regularizacion-falta-una-semana-para-que-concluya-plazo-2031044.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    },
+    {
+      "title": "L’Espagne bat l’Arabie saoudite 4-0 en Coupe du monde",
+      "body": "L’Espagne a battu l’Arabie saoudite 4-0 lors de son deuxième match de groupe en Coupe du monde. Lamine Yamal était titulaire pour le champion d’Europe en titre. Cette victoire dissipe les doutes sur la prestation espagnole du premier match.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/deportes/futbol/mundial-00639/noticia-espana-da-cara-mundial-20260621200710.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Crise du logement : il faut 17,4 ans de revenus complets pour acheter un appartement",
+      "body": "Un rapport de la Banque d’Espagne indique qu’une famille doit consacrer 17,4 ans de revenus complets pour acheter un logement moyen à Marbella, 14 ans à Palma et 9 ans à Madrid. Par ailleurs, le podcast d’El Mundo présente la crise du logement comme le plus grand problème social et économique de l’Espagne. Chaque année, plus de deux fois plus de ménages se forment qu’il ne se construit de logements, et les salaires ne suivent pas la hausse des coûts. Le rapport couvre d’autres villes : Malaga, à 9,9 ans, Benidorm, à 9,1 ans, et Barcelone, à 8 ans. Les villes côtières se situent entre 6,4 et 7,7 ans.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/podcasts/el-mundo-al-dia/2026/06/22/6a358fc6e4d4d837328b4581.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/linares-marbella-comprarte-un-piso-espana-te-obliga-destinar-hasta-17-4-anos-todo-que-ganas_6985631_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les frais de garde d’enfants dépassent 700 euros par mois, ce qui dissuade les familles nombreuses",
+      "body": "Dans les grandes villes espagnoles, les crèches privées coûtent plus de 700 euros par mois, ce qui représente souvent plus de 30 % des revenus du foyer. Une mère célibataire de Madrid déclare payer 550 euros pour une place de base, plus 100 euros pour les horaires étendus, et 800 à 900 euros pour les centres de vacances. Les places en crèche publique sont rares : Madrid en comptait 4 131 l’an dernier, mais 7 200 familles sont restées sur la liste d’attente. Ce coût élevé décourage les familles d’avoir un deuxième enfant.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/06/21/6a0c959421efa058188b45df.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le PP réclame l’examen urgent de la loi foncière face à la pénurie de logements",
+      "body": "Le Parti populaire demande au gouvernement d’examiner en urgence sa loi foncière, en invoquant une pénurie de 750 000 logements entre 2021 et 2025. Il critique également le président du gouvernement Sánchez pour ne pas avoir mis en œuvre les garanties de prêts de l’ICO annoncées il y a six mois. Le parti affirme que cette paralysie aggrave la crise du logement.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-insta-gobierno-tramitar-urgencia-ley-suelo-critica-bloqueo-avales-ico-sanchez-20260621113911.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La nouvelle facture d’électricité affichera la consommation moyenne des voisins",
+      "body": "Le ministère de la Transition écologique propose une nouvelle facture d’électricité qui indiquera la consommation moyenne de foyers similaires dans le même code postal. Elle comprendra aussi des données sur l’autoconsommation, le type de contrat et le nom du produit. Cette mesure avait été proposée en 2022, mais n’a été mise en œuvre qu’aujourd’hui. Elle vise à aider les consommateurs à mieux comprendre et comparer leur consommation d’énergie.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/datos-autoconsumo-gastan-vecinos-sera-nueva-factura-electricidad_1_13318663.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les stations-service d’Aragon demandent la prolongation de la remise fiscale",
+      "body": "Le prix du diesel en Aragon est passé de 1,684 à 1,529 euro le litre au cours du dernier mois, mais la remise fiscale du gouvernement sur les hydrocarbures expire le 30 juin. Les exploitants de stations avertissent que, sans prolongation, les prix pourraient remonter. Ils demandent au gouvernement de maintenir cette remise pour que le carburant reste abordable.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/06/22/las-gasolineras-aragon-piden-prorrogar-las-ayudas-para-no-frenar-caida-precios-2030997.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Canicule en Espagne : des alertes dans 15 régions",
+      "body": "L’Espagne connaît sa première canicule de l’été, avec des températures pouvant atteindre 42 °C dans certaines vallées. L’AEMET maintient des alertes dans 15 communautés autonomes jusqu’à mercredi. Les températures devraient baisser jeudi. Il est conseillé aux habitants de bien s’hydrater et d’éviter le soleil aux heures les plus chaudes.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/el-tiempo/ola-calor-achicharra-espana-aemet-mantiene-avisos-15-comunidades-pm_1_13322155.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Le Parlement européen approuve l’accord commercial UE-États-Unis",
+      "body": "Le Parlement européen a approuvé deux règlements mettant en œuvre l’accord commercial UE-États-Unis, conclu en août 2025. L’accord supprime les droits de douane sur tous les produits industriels américains et réduit les droits sur l’automobile de 25 % à 15 %. Il prévoit aussi un accès préférentiel pour certains produits agricoles américains. Cet accord pourrait faire baisser le prix des voitures en Espagne, un grand pôle de production automobile.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/automocion-respira-paz-arancelaria-ue-eeuu_1_13315832.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Des transporteurs refusent de renouveler les contrats de bus scolaires, des lignes menacées",
+      "body": "Les petites et moyennes entreprises de bus de Castille-La Manche, du Pays basque et d’Andalousie ne renouvellent pas leurs contrats de transport scolaire, faute de financement suffisant. Dans la province de Jaén, 98 % des lignes pour l’année scolaire 2026-2027 n’ont reçu aucune offre. Les contrats en Castille-La Manche se fondent sur des tarifs de 2014 à 2017. Ce risque pourrait s’étendre à Madrid, à la Catalogne et à la Communauté valencienne, et perturber le transport scolaire de milliers de familles.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/vuelta-cole-sin-ruta-escolar-bus-se-planta-ante-gobierno-ccaa-empieza-no-renovar-contratos-precios-sin-actualizar_6985033_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce qui s’est passé en Espagne pendant que vous étiez occupé",
+  "engagement": "La date limite de la régularisation exceptionnelle en Espagne arrive dans une semaine. Avez-vous déposé votre demande ?",
+  "date": "2026-06-22"
+}

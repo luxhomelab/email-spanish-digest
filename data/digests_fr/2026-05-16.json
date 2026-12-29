@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Les donations des parents à leurs enfants atteignent un record dans un contexte de crise du logement",
+      "body": "En 2025, l’Espagne a enregistré 225 662 donations parentales, soit une hausse de 13,1 % par rapport à 2024 et un niveau record. Les notaires soulignent que ce chiffre a triplé depuis 2013, les familles utilisant de plus en plus le transfert de patrimoine intergénérationnel pour faire face aux coûts du logement.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-donaciones-padres-hijos-alcanzan-maximos-historicos-espana-plena-crisis-vivienda_6970828_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Les banques espagnoles suppriment 8 200 postes et 1 250 agences dans le sillage de l’essor de l’IA",
+      "body": "Les six plus grandes banques espagnoles ont réduit leurs effectifs de 8 193 salariés et fermé 1 247 agences au cours de la dernière année, alors qu’elles adoptent l’intelligence artificielle. Santander, qui compte désormais 185 243 salariés contre 196 503 il y a un an, a conclu un accord avec OpenAI pour devenir une « banque native de l’IA ».",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/empresas/gran-banca-espanola-prescinde-casi-8-200-empleados-1-250-oficinas-pleno-auge-ia_6971019_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Fonds européens : 1,4 milliard d’euros restitués à cause de la bureaucratie et du silence",
+      "body": "Une enquête du quotidien EL MUNDO révèle qu’au moins 1,4 milliard d’euros de fonds Next Generation EU ont été abandonnés par des organismes publics et des entreprises, soit 3,5 % des fonds exécutés. La plupart des ministères refusent de communiquer les détails, ce qui soulève des inquiétudes en matière de transparence.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/05/16/6a060de3fc6c83bf678b45ba.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les Comuns catalans proposent une « taxe Zucman » de 2 % sur les milliardaires",
+      "body": "Le parti Comuns propose un taux d’imposition effectif minimum de 2 % sur les fortunes dépassant 100 millions d’euros, reprenant les idées de l’économiste Gabriel Zucman. Ils souhaitent renforcer l’impôt temporaire sur la fortune en Espagne, alors que des négociations sont en cours pour le budget de la Catalogne.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/comuns-negocian-illa-impulsar-impuesto-2-multimillonarios-congreso_1_13224183.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le ministère du Logement, Sumar et Junts s’opposent sur la prolongation des baux et les avantages fiscaux",
+      "body": "Après que le PP, Vox et Junts ont bloqué la prolongation des baux, les négociations sur le logement reprennent avec des priorités divergentes. Sumar insiste sur la prolongation des contrats, Junts réclame des déductions fiscales pour les locataires et les emprunteurs immobiliers, tandis que le gouvernement veut encadrer les locations saisonnières.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/vivienda-junts-sumar-toman-posiciones-reimpulsar-negociacion-alquileres-prorroga-aire_1_13222314.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Le responsable budgétaire de l’UE juge « inacceptable » l’absence de budget en Espagne",
+      "body": "Johan Van Overtveldt, président de la commission du budget du Parlement européen, critique l’Espagne pour ne pas avoir voté de budget depuis 2023, ce qui suscite la méfiance de ses partenaires européens. Il demande également une enquête sur le détournement présumé de fonds européens au profit des retraites.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/15/6a07401821efa0e12c8b4582.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement maintient les aides aux carburants et aux transports, mais abandonne la baisse de la TVA sur l’électricité",
+      "body": "Le gouvernement va poursuivre les aides aux carburants, à l’agriculture et aux transports, en raison de la guerre en Iran, mais laissera expirer le 1er juin la baisse de la TVA sur l’électricité et le gaz, à mesure que les prix se normalisent. Le PP demande le maintien de la baisse de la TVA sur l’électricité.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gobierno-mantendra-ayudas-combustibles-agricultura-transportistas-guerra_1_13224507.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les banques centrales restent prudentes face aux craintes de stagflation liées à la guerre en Iran",
+      "body": "La BCE a maintenu son taux directeur à 2 %, et les autres banques centrales attendent, craignant une stagflation liée au conflit en Iran et à la perturbation du détroit d’Ormuz. Elles évitent les décisions brutales, en se rappelant la prudence des années 1970.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bancos-centrales-lamen-heridas-guerra-abordar-temida-estanflacion_1_13222156.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Jerome Powell quitte la présidence de la Fed : bilan et tensions avec Donald Trump",
+      "body": "Jerome Powell quitte la présidence de la Réserve fédérale le 15 mai, tout en restant membre du conseil. Son mandat a été marqué par son conflit avec le président Donald Trump sur l’indépendance de la banque centrale.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/finanzas-00340/noticia-powell-deja-presidencia-fed-cronologia-batalla-trump-claves-economia-20260515092948.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les patients isolés pour hantavirus pourront voir leur famille lundi si leur test PCR est négatif",
+      "body": "La ministre de la Santé, Mónica García, a annoncé que 13 voyageurs du MV Hondius placés en quarantaine pourront recevoir leur famille et accéder aux espaces communs lundi, s’ils sont négatifs à l’hantavirus. Un patient positif se rétablit bien.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/monica-garcia-permitira-los-confinados-gomez-ulla-tener-contactos-con-sus-familiares-este-lunes-si-pcr-es-negativa_6970832_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 16.05.2026 – Les donations parentales explosent, les banques suppriment des postes, des milliards d’euros de fonds européens rendus",
+  "engagement": "Des parents font des donations record à leurs enfants : est-ce le seul moyen pour les jeunes de se loger en Espagne aujourd’hui ?",
+  "date": "2026-05-16"
+}

@@ -1,0 +1,8 @@
+{# French layout for the French-only /fr/ templates (subscribe flow, legal).
+   Sets page_lang = "fr" for <html lang>, the cookie banner and any partial
+   that branches on it, and swaps in the French footer. Shared templates
+   rendered in French (digest, archive, category) get page_lang from
+   build.py instead. #}
+{% extends "base.html" %}
+{% set page_lang = "fr" %}
+{% block site_footer %}{% include "partials/fr/footer.html" %}{% endblock %}

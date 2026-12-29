@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "title": "L’expulsion d’une femme de 87 ans pousse le gouvernement vers un décret urgent sur le logement",
+      "body": "L’expulsion de Maricarmen, 87 ans, du logement où elle vivait depuis plus de 70 ans, a conduit le gouvernement à envisager un décret urgent sur le logement dès mardi. L’Espagne a enregistré 4 000 expulsions au premier trimestre 2026 et 24 540 en 2025, dont 74,6 % pour impayés de loyer. La Catalogne, l’Andalousie, Valence et Madrid concentrent la plupart des cas.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/09/24/6ab55f2221efa05c598b4577.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/mapa-los-desahucios-espana-casi-45-lanzamientos-dia-primer-trimestre-2026_7040941_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les prix immobiliers progressent deux fois plus vite que les revenus depuis les années 1980",
+      "body": "Les données de la Banque d’Espagne montrent que les prix immobiliers réels ont été multipliés par 3,5 depuis 1980, alors que le revenu disponible réel des ménages a été multiplié par 1,8. La sous-gouverneure Soledad Núñez a averti d’un déficit de 750 000 logements entre 2021 et 2025. Les prix ont accéléré pour atteindre des niveaux comparables à ceux de 2005, faute d’offre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-vivienda-aumenta-doble-que-renta-disponible-los-hogares-espanoles-desde-los-anos-80_7041041_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’Andalousie baisse les droits de mutation, au bénéfice de 150 000 familles",
+      "body": "L’Andalousie va réduire les droits de mutation à titre onéreux (ITP) sur les logements anciens de 7 % à 6,75 %, et relever de 150 000 à 200 000 euros le prix maximal pour le taux réduit de 6 %. Cette mesure, issue de l’accord PP-Vox, bénéficiera à environ 146 500 familles.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/andalucia/andalucia-anuncia-una-nueva-bajada-impuestos-para-compra-vivienda-que-beneficiara-cerca-150-000-familias_7040879_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les prix du carburant atteignent un nouveau sommet annuel, près de 2 euros le litre",
+      "body": "L’essence s’établit en moyenne à 1,928 euro le litre et le diesel à 1,918 euro, après 11 hausses hebdomadaires consécutives. L’essence a grimpé de 30 % depuis fin juin ; faire le plein d’un réservoir de 55 litres coûte environ 106 euros, soit 25 euros de plus qu’il y a un an. Les prix restent inférieurs aux records de juillet 2022, de 2,141 euros pour l’essence et 2,1 euros pour le diesel.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-gasolinas-sin-techo-sus-precios-tocan-un-nuevo-maximo-anual-se-asoman-los-2-euros-por-litro_7040806_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Réforme des retraites, phase finale : 38,5 ans de cotisations pour partir à 65 ans",
+      "body": "À partir du 1er janvier 2027, il faudra avoir cotisé 38 ans et six mois pour partir à 65 ans avec une pension à taux plein. Ceux qui ont moins de cotisations devront attendre 67 ans. La période transitoire de la réforme des retraites de 2011 prend fin le 1er janvier 2027.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/09/24/jubilacion-65-anos-nacidos-1961-1965-requisito-cambia-2027-2037333.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement cherche des moyens juridiques pour raccourcir les délais d’asile",
+      "body": "Le gouvernement a chargé des juristes de trouver des formules juridiques pour raccourcir le traitement des demandes d’asile et accélérer les retours après l’arrivée massive de migrants à Ceuta le 30 juillet. Le ministre Ángel Víctor Torres a indiqué que des mécanismes sont à l’étude pour réduire le délai de trois mois prévu par le pacte européen sur les migrations. Ces réformes s’appliqueraient aux urgences futures, et non à la situation actuelle de Ceuta.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-designa-un-grupo-tecnicos-para-buscar-formulas-legales-que-acorten-plazos-asilo-devoluciones-inmigrantes_7040028_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Renault investira 600 millions d’euros en Espagne jusqu’en 2030",
+      "body": "Renault investira 600 millions d’euros en Espagne de 2026 à 2030 pour produire cinq nouveaux modèles à Valladolid et à Palencia, dont ses premiers véhicules 100 % électriques fabriqués en Espagne. Le projet, soutenu par le gouvernement espagnol et par la Castille-et-León, comprend une ligne d’assemblage de batteries à Valladolid.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/renault-invertira-600-millones-espana-2030-incluyendo-ayudas-publicas_1_13534314.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Des vidéos confirment que des soldats ont frappé des migrants à Ceuta",
+      "body": "elDiario.es a vérifié des vidéos montrant des militaires en uniforme frapper des migrants à Ceuta lors de l’entrée massive récente. Le gouvernement a exprimé sa « consternation totale et sa condamnation » et a ouvert une enquête. Deux douzaines de migrants avaient déjà signalé des coups et des humiliations.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/videos-confirman-palizas-militares-migrantes-ceuta_1_13536621.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo propose une TVA à 0 % sur les produits de base et une aide fiscale pour les enfants",
+      "body": "Le chef du PP, Alberto Núñez Feijóo, propose de ramener la TVA sur les produits alimentaires de base à 0 %, de doubler les déductions fiscales pour enfants jusqu’à la fin de l’année, et de baisser la TVA sur l’énergie de 21 % à 10 %. Le PP demandera l’approbation au Congrès et au Sénat, où il détient la majorité absolue.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/09/24/feijoo-iva-alimentos-basicos-cero-desgravaciones-hijos-2054318.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La justice européenne autorise le remboursement des clauses abusives au-delà de trois ans",
+      "body": "La Cour de justice de l’UE a jugé qu’un délai national de trois ans ne peut pas faire obstacle au remboursement des sommes perçues au titre de clauses abusives. L’affaire concernait un contrat de chauffage allemand, mais cet arrêt pourrait toucher des réclamations similaires en Espagne, y compris pour les clauses de prêts immobiliers. Le Tribunal suprême espagnol a par ailleurs annulé des prêts hypothécaires multidevises de CaixaBank pour manque de transparence.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-09-24/tjue-clausula-abusiva-devolucion-consumidor-1hms_4430728/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les cas de Covid doublent en une semaine chez les nourrissons et les personnes âgées",
+      "body": "L’incidence de la Covid a doublé en une semaine chez les moins d’un an, passant de 123,6 à 225,5 cas pour 100 000, et chez les plus de 80 ans, de 18,1 à 30,9. Les infections respiratoires globales sont passées de 270 à 370 pour 100 000. Le VRS a doublé chez les enfants de moins de cinq ans.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-casos-covid-se-doblan-una-semana-entre-mayores-ninos-incidencia-sigue-disparada-entre-bebes-menores-un-ano_7040897_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Un chirurgien poursuit en justice la ministre de la Santé de Madrid pour ses déclarations sur les listes d’attente",
+      "body": "Le chirurgien Luis Martos a déposé une plainte contre Fátima Matute, ministre de la Santé de Madrid, après avoir signalé que l’hôpital Ramón y Cajal avait abaissé la priorité de 57 patients pour améliorer les listes d’attente. Fátima Matute l’avait accusé de manipuler les listes pour « travailler moins ». Des dizaines de personnes se sont rassemblées devant l’hôpital pour le soutenir.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/madrid/cirujano-denuncio-cambio-prioridad-pacientes-ramon-cajal-querella-consejera-sanidad_1_13534385.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La Junte électorale renforce les règles d’inscription des électeurs à l’étranger",
+      "body": "La Junte électorale centrale a approuvé des exigences plus strictes pour que les électeurs résidant à l’étranger justifient la commune et la circonscription dans lesquelles ils votent. La règle concerne les personnes naturalisées au titre de la « loi des petits-enfants ». Si aucune commune n’est indiquée, le bureau consulaire la déterminera.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/jec-endurece-los-requisitos-para-que-los-nacionalizados-cera-justifiquen-provincia-donde-votan_7040962_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Benjamín Noval remporte la course sur route junior aux Mondiaux de Montréal",
+      "body": "Le cycliste espagnol Benjamín Noval a remporté la course sur route junior aux championnats du monde de Montréal, en s’échappant à 45 km de l’arrivée pour gagner en solitaire. Cette victoire complète un doublé après son titre au contre-la-montre.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/ciclismo/2026/09/24/6ab56e5efdddff35028b45dd.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Presque rien de notable en Espagne aujourd’hui",
+  "engagement": "L’Espagne compte 45 expulsions par jour. Quelle est votre situation de logement ? A) Locataire B) Propriétaire C) En recherche",
+  "date": "2026-09-25"
+}

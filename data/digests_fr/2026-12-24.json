@@ -1,0 +1,149 @@
+{
+  "items": [
+    {
+      "title": "Les recettes de l’impôt sur le revenu visent un record de 160 milliards d’euros",
+      "body": "L’Agence tributaire a perçu 150,27 milliards d’euros d’IRPF (impôt sur le revenu) de janvier à novembre 2026, soit une hausse de 12,7 % sur un an. Davantage d’emplois et des salaires plus élevés ont entraîné cette hausse, mais aussi des tranches d’imposition qui ne sont pas généralement indexées sur l’inflation. Les recettes fiscales totales ont atteint 332,032 milliards d’euros, déjà supérieures à celles de 2025 tout entière, malgré les baisses d’impôts sur l’énergie.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "La Catalogne inflige ses premières amendes pour dépassement des plafonds de loyer, pour 720 000 euros",
+      "body": "Pour sa première sanction d’un grand bailleur, le gouvernement catalan a condamné le propriétaire et sa société de location à une amende de 720 000 euros. Des chambres de deux appartements de la rue Santa Madrona, à Barcelone, ont été louées à des prix atteignant jusqu’à 64 % au-dessus de la limite légale. Les locataires ont en outre reçu des contrats saisonniers pour des logements qui constituaient leur résidence principale.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/catalunya/catalunya-impone-primera-multa-720-000-euros-gran-tenedor-incumplido-tope-alquileres_1_13755884.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le prochain gouvernement hérite de la dette de 27,8 milliards d’euros de la Sareb",
+      "body": "La Sareb, la « bad bank » créée en 2012 pour reprendre les actifs toxiques, doit entrer en liquidation en 2027 avec environ 27,8 milliards d’euros de dette garantie par l’État. Le gouvernement sortant de Pedro Sánchez a décidé de transférer 40 000 logements à Casa 47, la société publique du logement. Le PP, qui espère diriger le prochain gouvernement, avait annoncé en 2025 qu’il fermerait Casa 47.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’économie espagnole a progressé de 0,7 % au troisième trimestre, au-delà des prévisions",
+      "body": "Le PIB a augmenté de 0,7 % au troisième trimestre 2026, soit un dixième de point au-dessus de l’estimation précédente, a annoncé l’INE (Institut national de la statistique) le 23 décembre. La consommation des ménages a progressé de 0,8 %, soutenue par un marché de l’emploi solide, et les exportations ont dépassé les attentes. La croissance annuelle atteint 2,7 %, contre 2,6 % au deuxième trimestre.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La Banque d’Espagne fixera les plafonds de taux sur les crédits à la consommation",
+      "body": "La commission permanente du Congrès a validé le 22 décembre un décret-loi royal sur le crédit à la consommation. Il confie la fixation des taux d’intérêt maximaux à la Banque d’Espagne, qui supervisera aussi les prêteurs jusqu’ici hors de son contrôle. Les ménages devraient bénéficier d’informations plus claires. Ces règles arrivent alors que les banques développent les crédits à la consommation à l’approche de Noël.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/banca-sube-apuesta-credito-consumo-plenas-compras-navidenas-ley-limita-intereses_1_13756887.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le PP ignore encore si Vox rejoindra le prochain gouvernement",
+      "body": "Le PP ne sait toujours pas si Vox rejoindra un gouvernement dirigé par Alberto Núñez Feijóo. Un accord de programme est désormais attendu après le 6 janvier. Vox soutient Feijóo pour la présidence du gouvernement, avec un vote probablement la semaine du 11 janvier ou plus tard. Auparavant, le roi Felipe VI rencontrera les représentants des partis les 28 et 29 décembre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/pp-admite-que-no-sabe-si-vox-entrara-gobierno-tras-tantearle-varias-veces-sin-exito-aleja-pacto-hasta-despues-reyes_7077314_0.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les cas de grippe augmentent, pic attendu d’ici le 6 janvier",
+      "body": "Les syndromes grippaux ont dépassé pour la première fois cette saison le seuil épidémique au cours de la semaine du 14 au 20 décembre. Les régions prévoient une vague assez bénigne, qui culminera entre le Nouvel An et le 6 janvier. La vaccination est recommandée aux plus de 60 ans, aux enfants de 6 à 59 mois, aux femmes enceintes, aux personnes atteintes de maladies chroniques et aux professionnels de santé, entre autres.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-12-24/la-gripe-crece-a-las-puertas-de-las-navidades-y-las-comunidades-esperan-alcanzar-el-pico-de-casos-entre-ano-nuevo-y-reyes.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "L’Espagne enregistre le plus grand nombre de naissances mensuelles depuis cinq ans",
+      "body": "L’Espagne a enregistré 29 175 naissances en octobre 2026, le chiffre mensuel le plus élevé depuis octobre 2021, selon les estimations de l’INE. De janvier à octobre, on compte 270 940 naissances, soit 3 896 de plus qu’un an plus tôt, mais 21,3 % de moins que sur la même période de 2016. Les décès dépassent toujours les naissances, mais l’écart s’est réduit à 93 346, contre 98 211 auparavant.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261223/11715467/espana-registra-octubre-cifra-mensual-nacimientos-mas-alta-cinco-anos.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Faire un don avant le 31 décembre pour réduire votre impôt 2026",
+      "body": "Les dons effectués cette année à des organisations à but non lucratif éligibles comptent dans votre déclaration IRPF 2026. Les 250 premiers euros donnent droit à une déduction de 80 %. Au-delà, la déduction est de 40 %, ou de 45 % pour les dons récurrents à une même organisation, sous réserve de respecter les règles légales. Un don de 500 euros donne droit à une déduction de 300 euros. Vous avez besoin d’un certificat de l’organisation.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/donar-antes-diciembre-salirte-mas-barato-puedes-ahorrar-declaracion-renta_7076843_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Les entreprises doivent respecter la loi sur le service client avant le 28 décembre",
+      "body": "Le délai d’adaptation des entreprises à la loi espagnole sur le service client prend fin le 28 décembre. Elle concerne les grandes entreprises et les fournisseurs de services essentiels. Elles doivent proposer des délais de réponse plus courts, des canaux accessibles et une attention personnalisée. Les entreprises financières, énergétiques et de télécommunications étaient généralement mieux préparées que celles disposant de moins de ressources.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/legal/2026-12-23/ley-de-atencion-a-la-clientela-estan-las-empresas-realmente-preparadas.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Des enseignants madrilènes en grève défilent déguisés en servantes dans un centre commercial",
+      "body": "Des dizaines d’enseignants en grève, déguisés en personnages de « La Servante écarlate », ont défilé le 22 décembre dans un centre commercial de la région de Madrid. Leur grève, commencée le 14 octobre, est la plus longue du secteur éducatif de la région. Ils réclament des classes moins chargées et de meilleurs salaires. Le gouvernement régional ne prévoit toujours pas de négocier avec le comité de grève.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-12-23/profesores-en-huelga-se-manifiestan-en-un-centro-comercial-de-madrid.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Il ne s’est rien passé en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "C’est la Nochebuena ! Quel est le plat vedette de votre dîner de réveillon ? A) Fruits de mer B) Viande rôtie C) Seulement le dessert 👇",
+  "date": "2026-12-24",
+  "subject": "Hausse des recettes de l’impôt sur le revenu, premières amendes sur les loyers et pics de grippe"
+}

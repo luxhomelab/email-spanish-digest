@@ -1,0 +1,30 @@
+{% extends "fr/base.html" %}
+{% set switch_path = "/confirm" %}
+{% block body_class %} class="page-confirm"{% endblock %}
+{% block title %}Confirmez votre inscription | L’Espagne au quotidien{% endblock %}
+{% block description %}<meta name="description" content="Confirmez votre inscription à la newsletter « L’Espagne au quotidien » pour recevoir chaque matin l’essentiel de l’actualité espagnole.">
+<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+ <div class="centered-page">
+  <div class="card confirm-card">
+  <p class="confirm-kicker">Vous y êtes presque</p>
+  <h1>Confirmez votre adresse e-mail</h1>
+  <p class="confirm-lead">Je viens de vous envoyer un e-mail. Cliquez sur le lien qui est dedans, et c’est bon, vous recevrez la newsletter.</p>
+  <ol class="confirm-steps">
+   <li><div><strong>Ouvrez l’e-mail</strong> de Spanified (il arrive en moins d’une minute)</div></li>
+   <li><div><strong>Cliquez sur le lien de confirmation</strong> dans l’e-mail</div></li>
+   <li><div><strong>Et voilà</strong> : la prochaine édition arrive demain matin</div></li>
+  </ol>
+  <p class="confirm-note">Tant que vous n’avez pas cliqué sur ce lien, l’inscription <strong>n’est pas</strong> terminée.</p>
+  <div class="confirm-trouble" role="note">
+   <p class="confirm-trouble-title"><span aria-hidden="true">⚠️</span> Vous ne trouvez pas l’e-mail ?</p>
+   <ul>
+    <li>Regardez dans les <strong>spams</strong> et dans l’onglet <strong>Promotions</strong>. Il atterrit souvent là.</li>
+    <li>S’il y est, marquez-le comme <strong>non-spam</strong> ou déplacez-le dans votre boîte de réception.</li>
+   </ul>
+   <p class="confirm-trouble-retry">Une faute dans l’adresse ? <a href="{{ lang_url('/subscribe') }}">Recommencez ici</a>.</p>
+  </div>
+ </div>
+ </div>
+{% endblock %}

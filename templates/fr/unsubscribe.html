@@ -1,0 +1,35 @@
+{% extends "fr/base.html" %}
+{% set switch_path = "/unsubscribe" %}
+{% block body_class %} class="page-unsubscribe"{% endblock %}
+{% block title %}Se désinscrire de la newsletter | L’Espagne au quotidien{% endblock %}
+{% block description %}<meta name="description" content="Pour vous désinscrire de la newsletter « L’Espagne au quotidien », utilisez le lien en bas de chaque e-mail.">
+<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+ <div class="subscribe-intro">
+  <p class="subscribe-kicker">Dommage que vous partiez</p>
+  <h1>Comment se <span class="accent">désinscrire</span></h1>
+  <p>En bas de chaque e-mail de « L’Espagne au quotidien », il y a un lien de désinscription. Pas besoin de vous connecter, et personne ne vous en voudra. Vous pouvez revenir quand vous voulez.</p>
+ </div>
+ {# No form, same as the English page: Listmonk's public API is subscribe-only. #}
+ <div class="unsub-keep">
+  <p class="confirm-kicker">Comment ça marche</p>
+  <h2>Trois étapes</h2>
+  <ol class="confirm-steps">
+   <li><div><strong>Ouvrez un e-mail de « L’Espagne au quotidien »</strong>. Le plus récent est le plus facile à trouver.</div></li>
+   <li><div><strong>Cliquez sur le lien de désinscription</strong> tout en bas de l’e-mail.</div></li>
+   <li><div><strong>Confirmez sur la page qui s’ouvre</strong>. C’est tout.</div></li>
+  </ol>
+  <p class="confirm-trouble">Vous ne retrouvez pas l’e-mail ou vous n’en avez jamais reçu ? <a href="{{ lang_url('/contact') }}">Écrivez-nous</a>, nous retirerons votre adresse à la main.</p>
+ </div>
+ {% if socials() %}
+ <div class="subscribe-trust unsub-keep">
+  <p class="confirm-kicker">Gardons le contact</p>
+  <h2>Plutôt les titres, sans l’e-mail ?</h2>
+  <p>Suivez « L’Espagne au quotidien » sur les réseaux sociaux : les mêmes infos principales, rien dans votre boîte mail.</p>
+  <div class="unsub-social">
+   {% include "partials/social.html" %}
+  </div>
+ </div>
+ {% endif %}
+{% endblock %}

@@ -1,0 +1,168 @@
+{
+  "items": [
+    {
+      "title": "Les immigrés sont désormais majoritaires parmi les ouvriers du bâtiment en Espagne",
+      "body": "Plus de la moitié des ouvriers du bâtiment en Espagne, soit 52,6 %, sont désormais d’origine immigrée. Les maçons ne sont pas loin, à près de 48 %, en hausse de 16 points en sept ans. Depuis 2019, le secteur a perdu 22 711 salariés espagnols et gagné 238 451 travailleurs étrangers. Les travailleurs étrangers représentent désormais un salarié sur trois dans le bâtiment, ce qui traduit une demande de main-d’œuvre soutenue dans le secteur.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/08/23/6a79fc99e85ece614f8b4585.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La cotisation MEI sur les salaires passera à 1 % en 2027",
+      "body": "La cotisation MEI (mécanisme d’équité intergénérationnelle) passera de 0,90 % à 1 % de la base de cotisation le 1er janvier 2027. Les salariés paieront 0,17 % et les employeurs 0,83 %. Pour une base de 1 500 euros, cela représente 2,55 euros à la charge du salarié et 12,45 euros à celle de l’employeur. Ce mécanisme a débuté en 2023 et atteindra 1,2 % d’ici 2029, pour rester en place jusqu’en 2050.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/partir-2027-los-trabajadores-espanoles-sufriran-un-recorte-su-nomina-es-contribucion-mei_7028218_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement fait sa rentrée politique sur fond de crise migratoire à Ceuta",
+      "body": "Plus de 72 000 migrants sont entrés à Ceuta depuis le Maroc au cours du mois écoulé. Huit ministres, conduits par la ministre de la Défense Margarita Robles, seront entendus par le Congrès à partir du 25 août. Le ministère de la Santé a également convoqué une réunion urgente lundi pour coordonner l’envoi de vaccins contre la rougeole, la varicelle, la poliomyélite, le tétanos et la diphtérie.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-reabre-curso-politico-desbordado-por-ceuta-ocho-ministros-comparecen-sanchez-regresa-vacaciones_7028153_0.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-08-24/donacion-vacunas-ceuta-crisis-migrantes-1tps_4410209/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement valencien transforme les logements protégés en actifs spéculatifs",
+      "body": "Le gouvernement valencien a relevé de 16,7 % le prix des logements protégés (VPO) en deux ans. Un appartement de 90 mètres carrés coûte désormais 231 120 euros, contre 198 000 euros auparavant. Les plafonds de revenus des acheteurs ont également été relevés, et la durée de protection a été réduite à 30 ans. Des échanges de terrains transféreront la propriété de terrains publics à des promoteurs privés, ce qui réduit l’accès à un logement abordable dans la région.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/aumento-precios-rentas-altas-proteccion-temporal-gobierno-valenciano-convierte-vpo-bienes-especulativos_1_13459445.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Expert hypothécaire : les acheteurs doivent épargner 24 000 euros pour un appartement à 400 000 euros",
+      "body": "Les acheteurs de moins de 36 ans doivent disposer d’au moins 24 000 euros d’épargne pour acquérir un logement à 400 000 euros, selon l’expert hypothécaire Ricardo Gulias. Ceux de plus de 36 ans en ont besoin de 45 000. Pour un appartement à 100 000 euros, les moins de 36 ans ont besoin de 11 000 euros. Ces montants couvrent les frais initiaux, au-delà du prêt, et donnent un objectif d’épargne pour un achat immobilier.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-23/ricardo-gulias-experto-hipotecas-piso-ahorros-1qrt_4405420/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La moitié des contrats signés en juillet duraient trois mois ou moins",
+      "body": "La moitié des contrats de travail signés en Espagne en juillet, soit 50,4 %, duraient trois mois ou moins. La durée moyenne des contrats était de 45,83 jours, l’une des plus courtes depuis 20 ans. Près d’un contrat sur cinq, soit 19,4 % ou 308 861 contrats, ne dépassait pas sept jours. L’indemnité pour les contrats de moins de 30 jours s’élevait à 33,62 euros, en hausse de 3,1 % par rapport à 2025.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/uno-cada-cinco-contratos-firmados-julio-duran-menos-semana-mitad-meses_7028478_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Castille-La Manche va exiger l’immatriculation des appartements touristiques pour toute annonce en ligne",
+      "body": "La Castille-La Manche prévoit d’interdire la publicité des appartements touristiques sur des plateformes comme Airbnb ou Booking, sauf s’ils figurent au registre touristique régional. Le projet de loi interdit aussi la location de chambres individuelles à des fins touristiques : seuls les logements entiers peuvent être loués. Il compte 92 articles et remplace la loi régionale sur le tourisme de 1999. La consultation publique s’est terminée le 13 août.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/castilla-la-mancha/social/castilla-mancha-prohibira-anunciar-pisos-turisticos-plataformas-digitales-si-no-constan-registro-regional_1_13459162.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les règles de retraite flexible s’élargissent pour les retraités qui travaillent",
+      "body": "Les nouvelles règles de retraite flexible entrent en vigueur vendredi, permettant aux retraités de cumuler travail et pension avec des incitations plus généreuses. La réforme a été approuvée en juin et publiée au BOE. Elle élargit des possibilités jusqu’ici réservées aux salariés. Les travailleurs proches de la retraite peuvent désormais choisir une sortie plus progressive du marché du travail.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/08/24/jubilacion-flexible-amplia-desde-este-viernes-las-opciones-para-trabajar-cobrar-pension-2046711.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Les investisseurs étrangers ont financé toute la hausse de la dette espagnole depuis 2022",
+      "body": "Les investisseurs internationaux ont financé presque toute la hausse de la dette espagnole depuis fin 2022, soit 244 128 millions d’euros à mai 2026. Ce soutien a aidé l’Espagne à traverser les tensions sur le marché obligataire, alors même que le coût de l’emprunt a atteint son niveau le plus haut depuis 2017. Le rendement des obligations espagnoles suit celui de l’Allemagne et reste meilleur que ceux de l’Italie et de la France.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-24/estado-tesoro-deuda-inversion-extranjera_4409701/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La réunion de Jackson Hole donnera le cap des taux de prêts immobiliers",
+      "body": "Les banquiers centraux se réuniront à Jackson Hole, dans le Wyoming, du 27 au 29 août, avec pour sujets à l’ordre du jour les chocs inflationnistes et énergétiques. La présidente de la BCE, Christine Lagarde, participera au symposium annuel, consacré à l’innovation financière. L’inflation de la zone euro était de 2,9 % en juillet et les prix de l’énergie ont progressé de 10 %. La BCE a été la première grande banque centrale à relever ses taux en juin, et ses signaux détermineront le coût des prêts immobiliers.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/jackson-hole-reunion-banqueros-centrales-donde-se-decide-futuro-las-hipotecas_7028174_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les fonds de pension risquent une perte de 74 milliards d’euros sans incitations",
+      "body": "Les fonds de pension espagnols pourraient perdre 74 milliards d’euros d’ici 2040 si de nouvelles incitations ne sont pas introduites, selon l’INVERCO. Ce groupement professionnel souhaite que les plans de retraite individuels et les fonds d’investissement soient inclus dans le compte d’épargne européen (CAI). Depuis la réforme de 2021, 12,5 milliards d’euros ne sont plus versés dans les plans individuels, et les cotisations annuelles ont été ramenées à 1 500 euros.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-fondos-pensiones-perderan-74-000-millones-euros-hasta-2040-si-no-se-incluyen-incentivos_7028440_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La loi sur la copropriété permet aux voisins d’imposer un point à l’ordre du jour",
+      "body": "Tout copropriétaire d’une communauté espagnole peut demander au président d’ajouter un sujet à l’ordre du jour de la prochaine assemblée. La demande doit être faite par écrit au président, qui est alors tenu de l’inscrire. Cette règle découle de la loi sur la propriété horizontale et permet aux copropriétaires de soulever directement des questions sur les travaux, les budgets ou les litiges.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/vivienda/2026-08-23/ley-propiedad-horizontal-articulo-recurrir-vecinos-obligar-presidente_4409897/"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La rentrée scolaire coûte jusqu’à 1 849 euros par enfant",
+      "body": "Les dépenses de rentrée scolaire vont de 505 à 1 849 euros par enfant, selon le type d’école et la région. Cetelem estime la moyenne à 478 euros, en hausse de 12 % par rapport aux 425 euros de 2025. Environ 65 % des familles disent subir un impact économique, contre 46 % l’an dernier, et 48 % se tournent vers l’occasion, ce qui permet d’économiser 193 euros en moyenne. Un panier de base coûte 505,16 euros, soit 1 % de plus qu’en 2025.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-cifras-vuelta-cole-hasta-1-849-euros-gasto-por-hijo-sobre-todo-mochilas-libros-texto_7028501_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Ce que vous avez manqué en Espagne aujourd’hui",
+  "engagement": "Vous lanceriez-vous dans le bâtiment en Espagne ? Les travailleurs étrangers représentent désormais plus de la moitié des ouvriers. 🤔",
+  "date": "2026-08-24"
+}

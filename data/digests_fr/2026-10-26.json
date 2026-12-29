@@ -1,0 +1,188 @@
+{
+  "items": [
+    {
+      "title": "Les émeutes de Barcelone attisent les tensions avant les élections de novembre",
+      "body": "Les émeutes de Barcelone du 24 octobre ont entraîné 128 arrestations et le pillage de 23 commerces. Ces troubles alimentent des accusations infondées entre partis à l’approche des élections générales du 29 novembre. Des groupes sur les réseaux sociaux appellent à de nouveaux rassemblements le 31 octobre.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-10-26/disturbios-barcelona-envena-campana-electoral_4452600/"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La BCE devrait maintenir ses taux malgré la turbulence française",
+      "body": "Les économistes s’attendent à ce que la Banque centrale européenne maintienne son taux directeur à 2,5 % lors de sa réunion de la semaine du 26 octobre. La turbulence de la dette française a durci les conditions financières et freine la demande. L’obligation française à 10 ans a grimpé à 5 %, un niveau inédit depuis la création de l’euro en 2002.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/fed-bce-pausa-tipos-diciembre_7052629_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La hausse des prix alimentaires dépasse celle des salaires en Espagne",
+      "body": "Les prix alimentaires ont progressé de 31,8 % depuis décembre 2021, contre 20,7 % pour la hausse du salaire brut par salarié. Cet écart explique pourquoi les courses pèsent encore sur les budgets des ménages, même si l’inflation alimentaire ralentit. En septembre, la hausse annuelle des prix alimentaires était de 2,7 %, soit en dessous de l’inflation globale de 4,9 %.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-precios-super-suben-un-54-mas-que-los-salarios-desde-2021-por-que-se-siente-que-hacer-compra-es-tan-caro_7052575_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les clauses d’indexation salariale concernent 3,64 millions de salariés",
+      "body": "Les clauses de garantie salariale concernent 3,64 millions de salariés, soit 19 % des travailleurs affiliés à la Sécurité sociale. Ces clauses prévoient un complément de salaire lorsque les prix augmentent ; 1,3 million de salariés bénéficient d’une protection rétroactive. La hausse des coûts de l’énergie et des carburants alourdit également les charges des employeurs.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/politica/2026/10/25/3-6-millones-trabajadores-blindado-sueldo-escalada-ipc.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Brookfield cherche des acquéreurs pour 1 550 logements locatifs à Madrid",
+      "body": "Brookfield cherche à vendre environ 1 550 logements locatifs madrilènes rachetés à Blackstone en avril. Des experts doutent qu’une transaction aboutisse dans l’incertitude sur les règles après les élections. Le gouvernement soumettra le « décret Maricarmen » à la commission permanente du Congrès.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-26/el-fondo-brookfield-busca-vender-1550-casas-de-alquiler-con-la-duda-del-impacto-del-29-n.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les grèves des médecins s’étendent à partir du 28 octobre",
+      "body": "Les syndicats ont annulé la grève nationale des médecins prévue le 30 octobre, après que l’annonce des élections a rendu caduc le statut contesté des personnels de santé. Les grèves régionales se poursuivent : les Canaries ont commencé en premier, Madrid, la Catalogne et la Communauté valencienne s’y joignent le 28 octobre, et l’Andalousie en novembre. Ces cinq régions représentent 64 % de la population espagnole.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-10-26/los-sindicatos-medicos-mantienen-paros-en-cinco-comunidades-autonomas-tras-desconvocar-la-huelga-general-en-toda-espana.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Deux records espagnols de semi-marathon établis à Valence",
+      "body": "Rodrigue Kwizera, né au Burundi et coureur espagnol, a établi un record national de semi-marathon en 58 min 3 s à Valence. Ce record ne peut pas être homologué comme record européen, car le document de World Athletics nécessaire pour concourir sous les couleurs espagnoles n’a pas encore été délivré. Laura Luengo a aussi établi un record espagnol.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/2026-10-25/valencia-pone-en-orbita-a-rodrigue-kwizera-que-pulveriza-el-record-de-espana-de-medio-maraton.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Accident de bus à Montseny : sept blessés graves",
+      "body": "Sept personnes ont été grièvement blessées lorsqu’un bus est tombé d’un talus de 20 mètres à Fogars de Montclús, le 25 octobre. Les pompiers ont cherché toute la nuit d’éventuelles personnes disparues. La BV-5114 est fermée entre les points kilométriques 3 et 25, de Fogars de Montclús à Arbúcies.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/catalunya/noticia-pane-eleva-heridos-graves-accidente-autobus-fogars-montclus-barcelona-20261025211734.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Les tribunaux de Madrid rejettent la demande de voisins visant à interdire le coliving",
+      "body": "Deux arrêts définitifs de tribunaux madrilènes ont jugé que l’interdiction des appartements touristiques dans un immeuble ne couvrait pas la location de chambres en coliving. Les voisins n’ont pas prouvé de nuisances sonores. Selon les juges, interdire ce type de location nécessiterait une modification à l’unanimité du règlement de copropriété.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/comunidad-vecinos-fracasa-cerrar-coliving-tribunales_1_13587223.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le secteur des retraites réclame une adhésion automatique aux plans d’entreprise",
+      "body": "Les gestionnaires de fonds de pension et les assureurs demandent l’adhésion automatique aux plans de retraite d’entreprise avant l’élection du 29 novembre. Il s’agit toujours d’une proposition du secteur, et non d’une nouvelle obligation pour les salariés. L’accord politique et social reste éloigné.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/2026/10/25/6ade81c0468aeb067f8b4583.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Bijoux de Zapatero : le parquet veut des poursuites pour détournement",
+      "body": "Les procureurs veulent poursuivre l’ancien président du gouvernement José Luis Rodríguez Zapatero pour détournement de fonds, à propos de bijoux non déclarés initialement évalués à 1,3 million d’euros. Sa liste officielle de près de 500 cadeaux ne mentionnait aucun bijou. Le juge d’instruction a demandé un procès-verbal certifié le 23 octobre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/zapatero-no-incluyo-ninguna-joya-entre-los-cerca-500-regalos-que-declaro-dejar-moncloa_7053092_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les salariés âgés représentent plus de 1,1 million de fins de contrat",
+      "body": "Les salariés âgés ont représenté plus de 1,1 million de fins de contrat en cinq ans, dont 56 % concernent des personnes âgées de 45 à 54 ans. L’article affirme que les entreprises réduisent leurs coûts en se séparant de salariés plus âgés et mieux rémunérés, et utilisent les licenciements pour rajeunir leurs effectifs.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/26/los-despidos-golpean-los-trabajadores-senior-superan-millon-un-lustro-2062743.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le cinéaste José Luis García Sánchez est mort à 85 ans",
+      "body": "Le réalisateur José Luis García Sánchez est mort à Madrid le 25 octobre, à l’âge de 85 ans, a confirmé l’Académie du cinéma espagnol. Sa carrière de près de 60 ans comprend deux prix Goya du scénario et l’Ours d’or du Festival de Berlin pour « Las truchas ».",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/cultura/muere-director-cine-jose-luis-garcia-sanchez-ganador-premios-goya-oso-oro-berlin_1_13613161.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Les pourboires dans l’hôtellerie sont imposables comme revenus du travail",
+      "body": "En vertu de la loi sur l’IRPF (impôt sur le revenu des personnes physiques), les salariés de l’hôtellerie doivent déclarer les pourboires comme revenus. Les employeurs qui répartissent les pourboires communs doivent retenir l’impôt ; s’ils contrôlent la répartition, les pourboires entrent aussi dans l’assiette des cotisations de Sécurité sociale. Les pourboires n’ont pas d’incidence sur la TVA.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/26/hacienda-obliga-tributar-propinas-hosteleria-como-afectan-irpf-cuando-cotizan-seguridad-social-2062122.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Une application gratuite alerte sur les créneaux de rendez-vous pour les démarches d’immigration",
+      "body": "L’application Extranjería envoie gratuitement des alertes sur Android et iPhone lorsque des créneaux de rendez-vous pour les démarches d’immigration s’ouvrent dans les provinces espagnoles. Elle peut aider au renouvellement du NIE (numéro d’identification d’étranger) ou de la TIE (carte d’identité d’étranger) et à d’autres démarches. Les utilisateurs doivent tout de même réserver via le service officiel après avoir reçu une alerte.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/smartlife/smartphones/2026-10-25/si-necesitas-renovar-el-nie-o-la-tie-esta-app-te-puede-ahorrar-horas-buscando-cita-en-extranjeria.html"
+        }
+      ],
+      "category": "visa",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne a connu une journée ordinaire. Ou presque.",
+  "engagement": "Comment faites-vous des économies sur vos courses ? A) Promotions B) Marques de distributeur C) Marchés",
+  "date": "2026-10-26"
+}

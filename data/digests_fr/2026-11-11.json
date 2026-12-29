@@ -1,0 +1,157 @@
+{
+  "items": [
+    {
+      "title": "L’Espagne en grève générale le 11 novembre",
+      "body": "Les CCOO et l’UGT organisent leur première grève générale depuis 14 ans, le 11 novembre, contre le coût du logement, les salaires et la hausse des prix. Les syndicats appellent aussi à des manifestations l’après-midi, à 18 jours des élections générales du 29 novembre. Un sondage 40dB indique que 23 % des salariés interrogés feront grève et que 36,3 % ne la feront pas.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-10/los-sindicatos-llaman-a-espana-a-una-huelga-general-por-primera-vez-en-14-anos.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le décret sur les loyers imposerait une indemnisation en cas de non-renouvellement",
+      "body": "Le décret-loi royal 28/2026, publié, attend un vote de validation avant d’entrer en vigueur. Il obligerait les bailleurs qui mettent fin à un bail à verser au moins 12 mois de loyer pour un logement similaire, et à donner un préavis de six mois, contre quatre aujourd’hui. Le gouvernement ne dispose pas de majorité pour la validation, et le vote a peu de chances d’aboutir.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/10/oficial-nuevo-decreto-incluye-indemnizaciones-inquilinos-casero-no-renueva-alquiler-2057837.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le PP propose des quotas d’immigration et des allègements fiscaux pour les jeunes actifs",
+      "body": "Le programme du PP pour les élections du 29 novembre prévoit des quotas annuels d’entrée de travailleurs, fixés en fonction des emplois, du logement et des services. Les actifs âgés de 18 à 35 ans ne paieraient pas l’IRPF (impôt sur le revenu) la première année, puis bénéficieraient de baisses de 75 %, 50 % et 25 % les trois années suivantes. Les produits alimentaires de base passeraient à 0 % de TVA tant que la crise de l’inflation perdurera.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/10/6af36a00fc6c833b5f8b4575.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pp-promete-que-los-jovenes-no-pagaran-irpf-su-primer-ano-cuota-cero-para-autonomos-primerizos-atajar-absentismo_7059395_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Une exonération fiscale sur le salaire minimum nécessiterait une déduction plus élevée",
+      "body": "Le gouvernement étudie une exonération de l’IRPF (impôt sur le revenu) pour le futur SMI (salaire minimum) de 2027, fixé à 1 286 euros bruts par mois sur 14 mensualités. Le syndicat des techniciens du ministère des Finances, Gestha, estime que la déduction devrait passer de 591 euros à 1 033,66 euros, pour un coût d’environ 1,1 milliard d’euros.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/gestha-cifra-1-034-euros-deduccion-necesaria-salario-minimo-no-pague-irpf_1_13652577.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le tribunal fiscal juge imposables les indemnités de départ volontaire",
+      "body": "Le tribunal économique-administratif central a jugé que les indemnités de départ volontaire et de retraite anticipée sont soumises à l’IRPF, sauf si une procédure formelle de licenciement collectif est en cours au moment de la signature. L’exonération est plafonnée à 180 000 euros. Cette décision s’impose au fisc, mais les salariés peuvent toujours saisir la justice.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-11/hacienda-obliga-a-tributar-las-prejubilaciones-voluntarias-si-no-se-enmarcan-en-un-despido-colectivo.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’inflation reste à 4,9 % sous l’effet de la hausse des coûts de l’énergie",
+      "body": "Selon l’estimation rapide de l’INE (Institut national de la statistique), l’inflation annuelle en Espagne est restée à 4,9 % en octobre. La guerre en Iran a fait grimper les coûts du carburant, de l’électricité et du gaz, et des taux annuels élevés devraient durer au moins jusqu’en mars 2027. Les marchés anticipent une nouvelle hausse des taux directeurs de la BCE en décembre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sabias-que-inflacion-va-seguir-alta-durante-varios-meses_7059483_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le défenseur espagnol Pau Cubarsí remporte le Golden Boy",
+      "body": "Le défenseur central du FC Barcelone et de l’équipe d’Espagne, Pau Cubarsí, 19 ans, a remporté le Golden Boy 2026, récompensant le meilleur joueur européen de moins de 21 ans. Il a obtenu 475 points sur 500 auprès de 50 journalistes, devenant le sixième lauréat espagnol. Il recevra son prix à Turin le 14 décembre.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/futbol/2026-11-11/pau-cubarsi-de-la-frustracion-de-la-gala-del-balon-de-oro-a-la-alegria-por-el-reconocimiento-como-golden-boy.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement approuve des aides élargies pour les familles monoparentales",
+      "body": "Le Conseil des ministres a approuvé le 10 novembre un décret-loi royal qui accorderait aux familles monoparentales avec deux enfants les mêmes avantages que les familles nombreuses. La commission permanente du Congrès doit encore le valider. Le nouveau titre de famille serait disponible à partir du 1er janvier 2027 ; le ministère estime que plus de 760 000 familles en bénéficieraient.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/sociedad/2026-11-10/el-gobierno-creara-un-titulo-de-familia-monoparental-las-que-tengan-dos-hijos-tendran-los-mismos-beneficios-de-las-numerosas.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement autorise les conducteurs de train à arrêter leur convoi en urgence",
+      "body": "Le Conseil des ministres a approuvé le 10 novembre un décret-loi royal permettant aux conducteurs de train d’arrêter leur convoi, ou de refuser de le redémarrer, lorsqu’ils identifient un risque grave et imminent. Cette mesure vise à renforcer la sécurité ferroviaire et la protection sociale des salariés du rail.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/transportes-00343/noticia-gobierno-aprueba-decreto-faculta-maquinistas-parar-no-reiniciar-tren-riesgo-grave-20261110114044.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le rendement des bons du Trésor à trois mois au plus haut depuis deux ans",
+      "body": "Les bons du Trésor espagnol à trois mois ont rapporté 2,665 % lors de l’adjudication du 10 novembre, un sommet de deux ans, les marchés anticipant une hausse des taux de la BCE en décembre. Les bons à neuf mois ont rapporté 2,946 %, en légère baisse par rapport à la précédente adjudication. Ces rendements restent inférieurs au taux d’inflation d’octobre, de 4,9 %.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-10/las-letras-del-tesoro-a-tres-meses-pagan-el-tipo-mas-alto-en-dos-anos.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La protection des entreprises face aux pertes liées à la pandémie expire le 31 décembre",
+      "body": "Une règle permettant aux entreprises d’exclure les pertes de 2020 et 2021 pour déterminer si elles doivent être dissoutes expire le 31 décembre 2026. Des économistes estiment qu’elle protège environ 80 000 entreprises et 600 000 à 800 000 emplois. Sans prolongation, les entreprises devraient à nouveau prendre en compte ces pertes, même si les experts n’anticipent pas de fermetures massives.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-11-11/el-fin-del-escudo-antiquiebras-coloca-a-80000-empresas-al-borde-de-la-causa-de-disolucion.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Binance fermera ses comptes espagnols le 31 décembre",
+      "body": "Binance a demandé aux utilisateurs en Espagne de retirer leurs actifs avant la fermeture de leurs comptes, le 31 décembre 2026, car la plateforme ne dispose pas de la licence MiCA exigée en Europe. Les comptes contenant des actifs seront facturés chaque mois en novembre et décembre, soit 0,025 % du solde ou 10 USDC, selon le montant le plus élevé. Les actifs restants pourront ensuite être convertis ou transférés.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/criptoactivos/2026-11-10/binance-fija-para-el-31-de-diciembre-el-cierre-de-las-cuentas-de-sus-usuarios-en-espana.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Journée ordinaire en Espagne. Ou presque.",
+  "engagement": "Quelle dépense énergétique vous inquiète le plus ? A) Carburant B) Électricité C) Gaz",
+  "date": "2026-11-11",
+  "subject": "Grève générale, décret sur les loyers et inflation à 4,9 %"
+}

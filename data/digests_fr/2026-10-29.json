@@ -1,0 +1,125 @@
+{
+  "items": [
+    {
+      "title": "L’audio de l’accident d’Urda révèle des consignes données avant la collision mortelle",
+      "body": "Un enregistrement montre qu’un responsable du centre de contrôle d’Adif a ordonné à un AVE de poursuivre à vitesse normale avant qu’il ne percute un Iryo immobilisé près d’Urda (Tolède), le 28 octobre. Au moins 68 personnes sont mortes et 58 ont été blessées. Le gouvernement impute l’accident à une erreur humaine après une défaillance du système de sécurité. La plupart des partis ont suspendu leurs événements électoraux.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/10/28/6ae2476ee85ece54498b456d.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-10-29/un-error-humano-a-las-836-la-cadena-de-fallos-y-decisiones-con-las-que-el-gobierno-explica-la-nueva-tragedia-en-la-linea-madrid-sevilla.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/accidente-toledo-da-un-vuelco-campana-un-mes-las-elecciones-generales-29-n_7054665_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "L’Euribor se dirige vers 3,2 % à l’approche de la BCE",
+      "body": "L’Euribor à 12 mois, principale référence des prêts immobiliers à taux variable, se dirige vers 3,2 % pour octobre, contre 3,3 % en septembre. La BCE se réunit le 29 octobre, et les marchés anticipent un maintien de son taux de dépôt à 2,5 %. Le gestionnaire d’investissement Pimco prévoit une hausse à 2,75 % en décembre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-estabiliza-prevision-bce-aplazara-subida-tipos_7054637_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les investisseurs immobiliers signalent des retards liés à l’incertitude sur les décrets",
+      "body": "L’un des deux décrets sur le logement approuvés le 6 octobre est en vigueur ; il prolonge de deux ans certains baux et restreint les achats par des sociétés et de grands détenteurs. Sa validation parlementaire est toujours en attente. Les sociétés d’investissement affirment que l’incertitude autour des décrets a bloqué le financement, les projets de développement et les nouveaux baux locatifs.",
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/2026/10/29/fondos-congelan-inversiones-espana-decretos-vivienda.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement approuve un élargissement de l’accès aux pensions de réversion",
+      "body": "Le gouvernement a approuvé une réforme visant à étendre les pensions de réversion aux couples non mariés ayant des enfants. Le nombre de pensions de réversion a reculé de 0,2 % en un an, avec davantage de femmes percevant une pension de retraite et moins de mariages. La pension de réversion moyenne s’élève à 977 euros par mois, contre 1 578 euros pour la retraite.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-10-29/cada-vez-mas-pensiones-pero-no-de-viudedad-por-que-estas-prestaciones-no-avanzan-al-ritmo-de-las-jubilaciones.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les départs volontaires peuvent compter dans un licenciement collectif",
+      "body": "Le Tribunal suprême a jugé que les départs volontaires liés à une restructuration comptent dans les seuils de licenciement collectif. Il a annulé 31 licenciements chez Avanade Espagne, dont 16 départs volontaires, et ordonné la réintégration ainsi que le paiement des salaires dus. Les entreprises de plus de 300 salariés doivent suivre la procédure de licenciement collectif pour au moins 30 licenciements en 90 jours.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/mis-derechos/2026-10-28/el-supremo-impide-a-las-empresas-esquivar-un-despido-colectivo-mediante-bajas-voluntarias.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le Tribunal suprême porte à 5 % l’indemnisation dans l’affaire du cartel automobile",
+      "body": "Le Tribunal suprême a relevé de 2 % à 5 % du prix d’achat l’indemnisation d’un groupe d’acheteurs de Citroën touchés par le cartel des prix automobiles. Sa décision du 22 octobre contre Stellantis España renforce les demandes d’indemnisation des autres acheteurs.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/supremo-eleva-indemnizacion-afectados-cartel-marcas-coches_1_13622907.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Six banques espagnoles face à des exigences de capital plus élevées",
+      "body": "La BCE exigera des six plus grandes banques espagnoles qu’elles détiennent environ 4 milliards d’euros de fonds propres de première qualité supplémentaires à partir du 1er janvier 2027. Une grande partie de cette hausse découle de l’augmentation par la Banque d’Espagne d’un coussin contre les risques économiques, passé de 0,5 % à 1 % au maximum. Les banques disposent déjà de larges excédents au-dessus des exigences minimales.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-29/el-bce-eleva-en-4000-millones-los-requerimientos-de-capital-a-la-gran-banca-espanola-para-2027.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La limite espagnole plus stricte sur les espèces reste inchangée malgré la règle européenne",
+      "body": "La règle européenne adoptée plafonnerait les paiements en espèces des entreprises à 10 000 euros à partir du 10 juillet 2027. L’Espagne applique déjà un plafond de 1 000 euros lorsqu’une entreprise est impliquée, ou de 10 000 euros pour les personnes non résidentes agissant à titre privé. Les paiements entre particuliers échappent au plafond européen.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/28/union-europea-modifica-normativa-nuevo-limite-pagos-efectivo-entra-vigor-2027-2061605.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Telefónica et ses rivaux contestent le prix proposé pour les fourreaux de fibre",
+      "body": "Telefónica propose de remplacer l’accès réglementé à ses fourreaux de fibre par des engagements volontaires. Les concurrents affirment que le coût de la fibre augmenterait de 1,50 euro par client et par mois ; Telefónica assure que la hausse irait jusqu’à 8 centimes par ligne. Les concurrents demandent au régulateur CNMC de rejeter le plan. Sa décision finale est en attente.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2026-10-29/los-rivales-de-telefonica-alertan-de-que-desregular-los-conductos-encarecera-internet-hasta-3-euros-al-mes.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "Rien ne s’est passé en Espagne aujourd’hui. Sauf ceci.",
+  "engagement": "Lorsque vous cherchez un logement, qu’est-ce qui compte le plus ? A) Le prix B) L’emplacement C) La surface",
+  "date": "2026-10-29",
+  "subject": "Le taux de référence hypothécaire se dirige vers 3,2 % en octobre"
+}

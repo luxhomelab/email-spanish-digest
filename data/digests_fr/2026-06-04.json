@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "title": "La Garde civile découvre un réseau de « basses œuvres » du PSOE destiné à protéger le gouvernement",
+      "body": "La cellule UCO de la Garde civile a conclu qu’un réseau clandestin au sein du PSOE, qui aurait été dirigé par l’ancien numéro trois du parti Santos Cerdán, a été activé en 2024 pour protéger le gouvernement et le président Sánchez des enquêtes judiciaires. Ce réseau aurait cherché à influencer ou à faire abandonner des procédures judiciaires visant le parti et ses dirigeants.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/uco-concluye-que-trama-cloacas-psoe-se-activo-para-proteger-los-intereses-gobierno-presidente_6978673_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement engage 32,2 milliards d’euros de modifications budgétaires sans budget voté",
+      "body": "Le gouvernement espagnol a eu recours à un niveau record de 32,2 milliards d’euros de modifications de crédits (modificaciones de crédito) au cours des quatre premiers mois de 2026, soit une hausse de 64 % par rapport à l’an dernier, alors qu’il continue de fonctionner avec le budget 2023. C’est plus du triple des modifications habituelles en période normale, ce qui témoigne du recours à des failles juridiques pour engager des dépenses sans l’approbation du Congrès.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/06/04/6a2008c0fc6c83bf208b45c5.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’UE demande à l’Espagne de résoudre la crise du logement en réduisant la bureaucratie",
+      "body": "La Commission européenne demande à l’Espagne de prendre des mesures décisives face à la crise du logement, en recommandant de réduire la bureaucratie, de transformer des bâtiments commerciaux en logements et d’étendre le parc de logements sociaux. La Commission avertit que la hausse des prix touche de manière disproportionnée les ménages modestes et les groupes vulnérables.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-pide-espana-actuar-contra-crisis-vivienda-menos-burocracia-reconvertir-edificios-aumentar-alquiler-social_6978690_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "L’UE met en garde l’Espagne sur le coût des retraites et appelle à un rééquilibrage entre les générations",
+      "body": "La Commission européenne recommande à l’Espagne de « rééquilibrer les dépenses sociales entre les générations », face à la hausse du coût des retraites et à une dépendance croissante aux prélèvements sur le travail. Elle souligne aussi que l’Espagne présente le plus important écart de TVA (IVA) de l’UE, et suggère de relever la TVA sur l’hôtellerie-restauration, qui profite aujourd’hui aux revenus les plus élevés.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bruselas-advierte-espana-debe-reequilibrar-gasto-publico-social-generaciones-frente-pensiones_1_13270980.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Les États-Unis proposent des droits de douane de 10 à 12,5 % sur 60 partenaires commerciaux, dont l’UE",
+      "body": "Le représentant américain au Commerce propose d’imposer des droits de douane de 10 % ou de 12,5 % à 60 économies, dont l’Union européenne, pour ne pas avoir interdit efficacement les importations produites par le travail forcé. Cette mesure pourrait affecter les exportations espagnoles et le commerce mondial.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-03/eeuu-plantea-aranceles-del-10-para-60-socios_4366485/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’OCDE : l’Espagne sera la plus dynamique en 2026, mais doit réduire son déficit plus vite",
+      "body": "L’OCDE prévoit une croissance du PIB espagnol de 2,2 % en 2026, un rythme supérieur à celui des États-Unis, du Royaume-Uni et des grandes économies européennes. Elle conseille toutefois au gouvernement de réduire plus rapidement le déficit et de limiter les dépenses liées aux mesures d’aide face à la crise iranienne.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ocde-situa-espana-como-economia-avanzada-que-mas-crecera-2026-pero-le-pide-reducir-deficit-mas-rapido_6978399_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’UGT reporte au 22 juin la grève des transports en raison de la visite du pape",
+      "body": "Le syndicat UGT a reporté au 22 juin la grève illimitée des chauffeurs de camions et de bus, initialement prévue le 8 juin, en invoquant la nécessité de garantir la mobilité pendant la visite du pape en Espagne. La grève réclame une retraite anticipée pour les chauffeurs, sans pénalités sur la pension.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ugt-retrasa-22-junio-huelga-indefinida-transporte-visita-leon-xiv_1_13272479.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point du jour ⚡ 04.06.2026",
+  "engagement": "La crise du logement attire l’attention de l’UE : pensez-vous que la réduction des démarches administratives résoudra vraiment le problème ?",
+  "date": "2026-06-04"
+}

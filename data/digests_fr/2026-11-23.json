@@ -1,0 +1,141 @@
+{
+  "items": [
+    {
+      "title": "Les ventes immobilières baissent alors que les prix continuent d’augmenter",
+      "body": "En septembre, les ventes de logements en Espagne ont reculé de 13,4 % sur un an, tandis que les prix ont progressé de 14,7 % sur un an au troisième trimestre. La directrice de la recherche chez Fotocasa, María Matos, explique que la hausse des prix et des taux d’intérêt réduit le nombre d’acheteurs potentiels. Les ventes ont le plus fortement chuté au Pays basque, aux Baléares et à Madrid.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/caida-compra-viviendas-se-agudiza-las-zonas-mas-caras-baja-mas-un-20-las-comunidades-que-pasan-2-800-m2_7062680_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les hausses de salaires approuvées se heurtent à l’inflation",
+      "body": "Le gouvernement a approuvé des décrets royaux prévoyant une hausse du SMI (salaire minimum) de 5,3 %, à 1 286 euros par mois en 2027, ainsi que de 4,5 % pour les fonctionnaires. Il a aussi approuvé des règles de transparence salariale. Les hausses de salaires moyennes prévues, de 3,5 % à 4,2 %, resteraient inférieures à l’inflation d’octobre, de 4,9 %.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/negocios/2026-11-23/la-inflacion-se-come-las-subidas-salariales-y-harta-a-los-trabajadores.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Sánchez exclut un référendum sur l’indépendance de la Catalogne après les élections",
+      "body": "Le président du gouvernement, Pedro Sánchez, a déclaré le 22 novembre qu’il n’autoriserait pas de référendum d’autodétermination en Catalogne, même s’il a besoin des voix de Junts ou d’ERC pour gouverner. Les élections générales ont lieu le 29 novembre.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-dice-no-aceptara-referendum-cataluna-necesite-votos-junts-erc-gobernar-20261122231957.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Feijóo pose ses conditions à une éventuelle coalition avec Vox",
+      "body": "Le chef du PP, Alberto Núñez Feijóo, a posé des conditions à une éventuelle coalition avec Vox après les élections du 29 novembre. Il exige notamment des ministres expérimentés et le respect des communautés autonomes espagnoles. Il admet qu’il aura probablement besoin de Vox pour gouverner.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/feijoo-anticipa-condiciones-vox-si-negociar-29n-ministros-experiencia-respeto-autonomias_1_13679615.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Fitch voit peu de marge pour baisser les impôts",
+      "body": "L’agence de notation Fitch estime que l’Espagne dispose de peu de marge pour réduire ses impôts, son déficit public étant prévu à 2,3 % en 2026. Elle s’attend à ce que la croissance reste pendant deux ans plus du double du taux européen. La faible productivité et le vieillissement de la population placeront le prochain gouvernement face à des pressions à plus long terme.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-23/federico-barriga-fitch-la-flexibilidad-para-bajar-impuestos-en-espana-no-es-muy-significativa.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les donneurs vivants ont droit à un arrêt maladie à taux plein",
+      "body": "En vertu d’un décret-loi royal d’octobre 2026, les donneurs vivants d’organes et de tissus perçoivent des indemnités journalières à 100 % de la base de calcul des prestations, contre 75 % au maximum pour une maladie ordinaire. Aucune cotisation minimale préalable n’est exigée. La couverture s’étend de la préparation à la récupération ; le don de sang est exclu.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/23/es-oficial-baja-laboral-cobrando-100-sueldo-se-concedera-este-tipo-concreto-trabajadores-2067867.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Marc Márquez remporte son huitième titre mondial de MotoGP",
+      "body": "Le pilote de Ducati Marc Márquez a décroché son huitième titre en MotoGP en terminant neuvième du Grand Prix du Portugal, le 22 novembre. C’est son 10e titre mondial toutes catégories confondues, et il égale le total de huit titres en catégorie reine de l’ancien champion Giacomo Agostini. Márquez a comblé un retard de 102 points après une opération et deux courses manquées.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/deportes/motociclismo-00311/noticia-marc-marquez-campeon-mundo-motogp-octava-vez-20261122144853.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Les compagnies aériennes annoncent des tarifs plus élevés pour l’été 2027",
+      "body": "Les compagnies aériennes prévoient des tarifs plus élevés et moins de sièges pour l’été 2027, car le coût du kérosène reste élevé et les difficultés de raffinage en Europe pèsent sur les prix. Ryanair affirme que les tarifs pourraient augmenter jusqu’à 20 %. La plupart des compagnies n’ont fixé les prix que pour environ 25 % du carburant de l’été prochain.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-23/las-aerolineas-anticipan-una-subida-de-precios-y-un-recorte-de-plazas-para-el-proximo-verano.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "À Madrid, des manifestants réclament une exonération de TVA pour les petites entreprises",
+      "body": "Environ 600 autónomos (indépendants) ont défilé à Madrid le 22 novembre, pour réclamer une exonération de TVA pour un chiffre d’affaires annuel inférieur à 85 000 euros, et des cotisations basées sur le revenu réel. La directive européenne sur l’exonération n’est pas encore appliquée en Espagne. La Commission européenne a saisi la Cour de justice de l’UE contre l’Espagne en mars pour ce retard.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cientos-autonomos-reclaman-gobierno-exencion-iva-si-ingresan-menos-85-000-euros-ano-como-dicta-bruselas_7064292_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos gagne du soutien pour la BCE",
+      "body": "Le président de la Banque des règlements internationaux, Pablo Hernández de Cos, bénéficie du soutien de l’Allemagne, de la France, de l’Italie et de l’Espagne pour diriger la BCE. Une confirmation pourrait intervenir la semaine du 23 novembre. D’autres partenaires de la zone euro sont agacés par la pression franco-allemande, et le Néerlandais Klaas Knot n’a pas retiré sa candidature.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/11/23/6b032cffe9cf4ac8208b4576.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Plan Vive : des frais font dépasser le plafond à un candidat",
+      "body": "Un salarié gagnant 2 300 euros par mois s’est vu refuser un logement locatif abordable du plan Vive à Arganda del Rey. Des frais supplémentaires ont porté le loyer annoncé de 736 euros à 850 euros, soit 37 % de ses revenus. Le dispositif plafonne les dépenses de logement à 35 % des revenus, ce qui montre comment des frais ajoutés peuvent rendre les loyers affichés inaccessibles.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/plan-vive-ayuso-rechaza-trabajador-gana-2-300-euros-mes-insuficientes-alquiler-asequible_1_13667373.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne en trente secondes",
+  "engagement": "Quel est le principal obstacle à l’achat d’un logement ? A) L’apport B) Les prix C) Le prêt",
+  "date": "2026-11-23",
+  "subject": "Baisse des ventes immobilières, hausses de salaires et lignes rouges électorales"
+}

@@ -1,0 +1,141 @@
+{
+  "items": [
+    {
+      "title": "Le prix des appartements atteint un record alors que les ventes baissent",
+      "body": "Le prix des appartements a progressé de 15,6 % sur un an en octobre, pour atteindre un record de 2 582 euros/m², selon les notaires. Les ventes de logements ont reculé de 15,4 % pour atteindre 54 823 transactions. Une offre limitée et des propriétaires qui tiennent à des prix élevés font monter les prix tout en décourageant les achats, selon un conseiller statistique des notaires.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261126/11694154/precio-pisos-dispara-15-6-octubre-mayor-crecimiento-burbuja.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La justice confirme la suspension du droit de vote des citoyens de la Ley de Nietos",
+      "body": "Le Tribunal suprême a rejeté le dernier recours contre la suspension du droit de vote de plus de 163 000 citoyens relevant de la Ley de Nietos pour les élections du 29 novembre. Seuls les 901 qui ont fourni une preuve consulaire qu’ils descendent d’une personne persécutée pendant la guerre ou la dictature pourront voter. La suspension conservatoire reste en vigueur.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/supremo-confirma-tres-dias-elecciones-163-000-nacionalizados-ley-nietos-no-podran-votar_1_13696267.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Le Congrès valide la hausse des salaires publics et l’exonération fiscale sur le salaire minimum",
+      "body": "La commission permanente du Congrès a validé à l’unanimité, le 26 novembre, trois décrets-lois royaux. Ils prévoient une hausse de 4,5 % des salaires du secteur public en 2027, l’exonération de l’IRPF (impôt sur le revenu) sur le nouveau SMI (salaire minimum), et la fin du secret salarial. Le PP a critiqué la procédure accélérée en pleine campagne électorale.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-26/congreso-convalida-decretos-salarios-publicos-1tps_4473240/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le compte rendu de la BCE révèle un soutien à des taux plus élevés",
+      "body": "De nombreux membres du conseil de la BCE auraient pu soutenir une hausse des taux le 29 octobre, car les perspectives d’inflation s’étaient dégradées, selon le compte rendu publié le 26 novembre. La banque a finalement maintenu ses taux à 2,5 %. Elle les avait relevés de 25 points de base en juin, puis à nouveau en septembre.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-11-26/bce-preve-subida-tipos-inflacion-1hms_4473410/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Hernández de Cos désigné prochain président de la BCE",
+      "body": "Les 27 États membres de l’UE ont désigné le président de la Banque des règlements internationaux, Pablo Hernández de Cos, pour diriger la BCE à partir du 7 février, en remplacement de Christine Lagarde. Il serait le premier Espagnol à occuper ce poste. Des recommandations et consultations européennes, ainsi qu’un vote final du Conseil européen, restent nécessaires.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pablo-hernandez-cos-hace-historia-como-primer-presidente-espanol-que-presidira-banco-central-europeo_7062061_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "La taxe sur les envois d’argent proposée par Vox se heurte à des obstacles juridiques",
+      "body": "Le programme électoral de Vox propose de taxer l’argent envoyé dans leur pays par les travailleurs étrangers ; cette mesure n’est ni une loi ni déposée au Parlement. Des analystes avertissent qu’elle pourrait entrer en conflit avec les règles européennes sur la circulation des capitaux et avec les protections espagnoles des transferts vers l’étranger. Elle alourdirait le coût de l’envoi de revenus déjà imposés.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-11-27/trabas-legales-y-dudas-sobre-su-efectividad-se-pueden-gravar-las-remesas-de-los-trabajadores-extranjeros-como-propone-vox.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Vox propose une baisse de 112 milliards d’euros des dépenses publiques",
+      "body": "La proposition électorale de Vox prévoit une baisse de 112 milliards d’euros, soit 50 % des dépenses qu’il souhaite réexaminer. Le parti affirme qu’il protégerait la santé, l’éducation et les autres services essentiels. Des économistes doutent qu’une baisse dépassant 10 % des dépenses publiques totales puisse épargner ces services.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261126/11694309/vox-plantea-recorte-moderado-112-000-millones-gasto-publico.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Un pétrolier chavire près d’Ibiza, un membre d’équipage meurt",
+      "body": "Le MED EMRE a chaviré à environ 25 miles au nord d’Ibiza le 25 novembre, tuant un membre d’équipage. Il transporte 7 000 tonnes de gazole et de kérosène. Les autorités affirment que ses réservoirs sont intacts et écartent une marée noire, tandis que des associations environnementales alertent sur les risques pour la vie marine.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261126/11693983/gobierno-descarta-vertidos-buque-naufragado-entidades-ecologistas-alertan-riesgo-medioambiental.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Feijóo promet de démissionner s’il ne parvient pas à devenir président du gouvernement",
+      "body": "Le candidat du PP à la présidence du gouvernement, Alberto Núñez Feijóo, affirme qu’il démissionnerait et quitterait le Parlement s’il ne parvient pas à former un gouvernement après les élections du 29 novembre. Il a demandé au président du gouvernement, Pedro Sánchez, de prendre le même engagement s’il échoue à conserver son poste.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/feijoo-se-compromete-a-dimitir-si-no-puede-asumir-la-presidencia-del-gobierno.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Les candidatures aux emplois publics ouvrent le 27 novembre",
+      "body": "Le BOE (Journal officiel de l’État) a publié le 26 novembre un appel à candidatures pour 14 373 postes de l’administration d’État : 6 508 postes ouverts à tous et 7 865 postes réservés aux promotions internes. Les candidats ont 20 jours ouvrables à compter du 27 novembre pour postuler en ligne avec le formulaire 790. Les diplômes requis vont du secondaire à l’université.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/boe-publica-convocatoria-14-373-plazas-empleo-publico-administracion-general-estado_7066028_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Espagne atteint la demi-finale de la Coupe Davis et affronte la Grande-Bretagne samedi",
+      "body": "L’Espagne a battu l’Autriche à Bologne le 26 novembre et s’est qualifiée pour les demi-finales de la Coupe Davis. Les joueurs espagnols Dani Mérida et Rafa Jódar ont remporté leurs simples, Jódar décrochant le set décisif 6-1. L’Espagne affrontera la Grande-Bretagne samedi 28 novembre.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/tenis/20261126/11694412/son-tiempos-vacas-gordas-espana-semifinal-copa-davis.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui, en moins d’une minute",
+  "engagement": "Déménageriez-vous dans une région moins chère pour pouvoir acheter un logement ? A) Oui B) Non C) Peut-être",
+  "date": "2026-11-27",
+  "subject": "Prix des appartements au plus haut, salaires publics et succession à la BCE"
+}

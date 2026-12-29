@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "title": "Le PP exige la suspension de la régularisation des migrants alors qu’un marché noir se développe",
+      "body": "Le Parti populaire (PP) a déposé une motion au Congrès demandant la suspension de la régularisation des migrants décidée par le gouvernement, en affirmant qu’elle a fait naître un marché noir où des rendez-vous se vendent jusqu’à 600 euros et les inscriptions au padrón (registre municipal) jusqu’à 350 euros. Le PP affirme que cette procédure, qui concerne des centaines de milliers de personnes, a été mal gérée et que des « mafias » en profitent.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-06-01/cita-previa-por-regularizacion-mercado-negro-pp_4362341/"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "L’Espagne attire le plus d’immigrés de l’UE, mais peine à les retenir",
+      "body": "L’Espagne compte la plus forte proportion de résidents nés à l’étranger dans l’UE (près de 2 sur 10), mais affiche aussi le taux de rétention le plus faible, en raison de la difficulté d’accès au logement et d’un marché du travail instable. Ce contraste souligne les défis auxquels sont confrontés les expatriés et les immigrés qui envisagent de s’installer durablement.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/01/empleo-espana-pais-ue-mas-inmigrantes-atrae-menos-retiene-2025025.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "La TVA sur l’électricité et le gaz repasse à 21 % alors que le plan anticrise prend fin",
+      "body": "Depuis le 1er juin, le gouvernement a supprimé la TVA (IVA) réduite de 10 % sur l’électricité et le gaz, rétablissant le taux général de 21 % dans le cadre de la fin progressive du plan anticrise. Les aides sur les carburants sont maintenues en raison de l’inflation élevée, mais l’incertitude demeure sur les mesures qui resteront en vigueur après le 30 juin, ce qui pèse sur les budgets des ménages.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/31/gobierno-empieza-desactivar-plan-anticrisis-lunes-continuidad-2024985.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le 1 % le plus riche détient 30 % du patrimoine, et les partis s’unissent pour taxer davantage les très riches",
+      "body": "Un nouveau rapport de l’Institut d’études fiscales (IEF) révèle que le 1 % le plus riche d’Espagne a vu sa part du patrimoine national passer de 24 % à 30 % entre 2017 et 2023. Fait notable, le PP, le PSOE et Sumar se sont mis d’accord, au-delà des clivages, pour augmenter les impôts sur les très riches, ce qui laisse présager un possible changement de politique fiscale.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vuelven-agenda-impuestos-grandes-fortunas-1-rico-acumula-30-patrimonio-espana_1_13251554.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’Europe riposte avec des voitures électriques bon marché à moins de 25 000 euros, fabriquées en Espagne",
+      "body": "En réponse à la concurrence chinoise, les constructeurs européens lanceront dans les prochains mois une douzaine de modèles urbains électriques à 25 000 euros ou moins, dont plusieurs seront produits dans des usines proches de Barcelone et de Pampelune. L’offensive « Made in Europe » comprend des modèles Cupra, Volkswagen et Škoda, et vise à démocratiser la mobilité électrique.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ue-contraataca-china-llegan-coches-electricos-baratos-europeos_1_13260092.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les anesthésistes mènent une fronde nationale des médecins, qui met les hôpitaux sous tension",
+      "body": "Une vague de protestations d’anesthésistes, qui refusent les heures supplémentaires, s’est propagée dans toute l’Espagne et perturbe fortement le fonctionnement des hôpitaux à Madrid et en Catalogne, où plus de 90 services de 26 hôpitaux y participent. Cette fronde trouve son origine dans le mécontentement face à l’indifférence du ministère de la Santé et à ses projets de réforme, et pourrait entraîner des retards de prise en charge des patients.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/06/01/6a198498e4d4d891198b45ae.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : l’actu du jour 🤔 01.06.2026",
+  "engagement": "Le marché noir des rendez-vous pour la régularisation est choquant : 600 euros pour une cita previa. Que doit faire le gouvernement pour arrêter les mafias ? 💬",
+  "date": "2026-06-01"
+}

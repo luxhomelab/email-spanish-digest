@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "title": "Sánchez convoque des élections générales anticipées pour le 29 novembre",
+      "body": "Le président du gouvernement Pedro Sánchez a annoncé des élections générales anticipées pour le 29 novembre, présentant le scrutin comme un choix entre une « vague d’ultra-droite » et un gouvernement progressiste. L’annonce met en suspens les textes sur le logement, la fiscalité et l’immigration pendant la campagne.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-anuncia-elecciones-anticipadas-29-noviembre-20261005090901.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’annonce des élections laisse en suspens les hausses de retraites et de salaires",
+      "body": "La revalorisation des retraites, la hausse convenue pour les fonctionnaires et la hausse de l’IMV dépendent désormais d’un décret du gouvernement, ce qui laisse plus de 18 millions de personnes dans l’attente. La revalorisation concerne 10,8 millions de retraités et 2,7 millions de bénéficiaires de l’IMV. Selon des sources du ministère du Travail, le processus de hausse du SMI se poursuivra.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/adelanto-electoral-deja-aire-subida-las-pensiones-mejora-salarial-los-funcionarios-pero-smi-seguira-adelante_7045008_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Propriétaires et locataires s’échangent des lettres recommandées sur les décrets logement",
+      "body": "Le Congrès a rejeté les deux décrets du gouvernement sur le logement, et les élections anticipées ont relancé l’incertitude sur les transactions locatives. L’exécutif tentera de faire revivre les deux décrets devant la Diputación Permanente ; au moins le premier devrait être adopté, tandis que le second serait de nouveau rejeté.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/vivienda/2026/10/05/6ac384dce4d4d8f6438b45a6.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Le prix de l’électricité dépasse 200 euros/MWh pour la première fois depuis 2022",
+      "body": "Le prix de gros de l’électricité atteindra en moyenne 201,99 euros/MWh mardi, en hausse de 2,6 % par rapport à lundi. C’est la moyenne journalière la plus élevée depuis le 5 décembre 2022, sous l’effet d’une demande plus forte et d’un gaz plus cher. Les ménages aux tarifs variables pourraient voir leurs factures augmenter.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-05/precio-electricidad-mercado-mayorista-1hms_4438824/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Dates de facturation électronique fixées ; Verifactu reporté à octobre 2028",
+      "body": "Le fisc (Hacienda) a publié au BOE l’arrêté rendant obligatoire la facturation électronique entre entreprises (B2B) : les sociétés facturant plus de 8 millions d’euros devront s’y conformer à partir du 6 octobre 2027, et les indépendants (autónomos) ainsi que les petites entreprises à partir du 6 octobre 2028. Le logiciel de facturation Verifactu a été reporté à octobre 2028 pour s’aligner sur le calendrier de la facturation électronique.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/factura-electronica-obligatoria-autonomos-empresas-hacienda-activa-calendario-fechas_7044954_0.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-retrasa-por-tercera-vez-lanzamiento-verifactu-pospone-un-ano-su-puesta-marcha_7045017_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Nouvelles règles de transparence au travail en vigueur depuis le 5 octobre",
+      "body": "Les entreprises doivent désormais fournir aux salariés davantage de détails sur les salaires, les horaires, les périodes d’essai et tout algorithme ou toute IA qui les concerne. Les salariés peuvent demander ces informations, et les employeurs doivent répondre dans un délai de 30 jours ouvrables. Les nouveaux contrats doivent inclure ces informations complémentaires.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/nueva-informacion-deben-revelar-empresas-trabajadores-lunes_1_13547753.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Prix Nobel de médecine 2026 attribué pour l’optogénétique",
+      "body": "L’Institut Karolinska a attribué le prix Nobel de physiologie ou médecine à Karl Deisseroth, Peter Hegemann et Georg Nagel pour leurs découvertes sur les canaux ioniques activés par la lumière et l’optogénétique. Cette méthode permet aux chercheurs de contrôler les signaux nerveux grâce à la lumière et est étudiée pour restaurer la vision.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/premio-nobel-medicina-2026-creadores-optogenetica_1_13561670.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Les électeurs de la Ley de Nietos face à l’incertitude avant le 29 novembre",
+      "body": "Le Tribunal suprême a suspendu à titre provisoire le vote des Espagnols naturalisés au titre de la Ley de Nietos qui n’ont pas prouvé leur filiation avec des exilés auprès des consulats. La mesure touche le recensement électoral CERA pour les élections générales du 29 novembre.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/quien-puede-votar-las-elecciones-generales-que-pasa-con-los-nacionalizados-por-ley-nietos-los-saharauis_7044997_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "CCOO et UGT rejoignent le Sindicato de Inquilinas pour une grève générale à l’automne",
+      "body": "CCOO et UGT ont annoncé qu’elles rejoindraient le Sindicato de Inquilinas pour appeler à une grève générale de 24 heures cet automne, sur le logement et les salaires. La date définitive sera fixée avec les organisations sociales, et l’arrêt de travail paralyserait le pays pendant la campagne électorale.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-10-05/ccoo-y-ugt-se-unen-al-sindicato-de-inquilinas-para-convocar-una-huelga-general-en-otono_4438914/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’Espagne se rend aux urnes avec des records macroéconomiques et une inflation de 5 %",
+      "body": "Des recettes fiscales record, une hausse du PIB et des chiffres de l’emploi historiques coexistent avec une inflation proche de 5 % et le logement, principale préoccupation des Espagnols. L’économie croît, mais la hausse des prix et des loyers continue de peser sur les ménages.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/10/06/espana-llega-las-urnas-con-records-macro-bolsillo-bajo-presion-2057290.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Un juge annule comme abusives des clauses de location sociale de la Sareb",
+      "body": "Un juge de Madrid a donné raison à la PAH et à la locataire Giselle, en annulant sept clauses d’un contrat de location sociale de la Sareb qui permettaient des hausses de loyer unilatérales. Son loyer a bondi de 630 %, passant de 110 à 693 euros. La décision pourrait faire jurisprudence pour environ 10 000 contrats similaires.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/juez-da-razon-giselle-clausulas-alquiler-social-sareb-son-abusivas_1_13563697.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "13 interpellations après la marche de grève pour le logement à Barcelone",
+      "body": "Les Mossos d’Esquadra ont interpellé 13 personnes, dont un mineur, et 30 agents ont été légèrement blessés à la suite de troubles en marge d’une manifestation pour le logement à Barcelone. La Guardia Urbana a estimé la participation à environ 20 000 personnes, tandis que les organisateurs revendiquaient 120 000 participants.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/cataluna/2026/10/05/6ac3c6b7e4d4d8f67a8b45af.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "⚠️ Deux disparus dans la tempête en Catalogne ; une zone sinistrée à l’étude",
+      "body": "Deux personnes sont portées disparues et deux autres sont mortes après des pluies torrentielles en Catalogne. Les maires du Vallès Oriental et de la Selva ont demandé au gouvernement de déclarer une zone sinistrée ; Endesa signale 10 259 clients privés d’électricité, et l’aéroport de Barcelone-El Prat a enregistré 29 vols annulés.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/10/05/dos-desaparecidos-por-temporal-cataluna-que-puede-ser-declarada-zona-catastrofica-2057351.html"
+        }
+      ],
+      "category": "events",
+      "important": true
+    },
+    {
+      "title": "Semaine décisive pour la décision de grève des médecins espagnols",
+      "body": "Les élections anticipées ont ouvert un nouveau scénario pour la grève illimitée des médecins prévue à partir du 28 octobre contre l’Estatuto Marco. Les techniciens de santé ont suspendu leurs arrêts de travail du 13 octobre, tandis que les organisations médicales décident cette semaine de maintenir ou non la grève.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/aragon/2026/10/05/semana-clave-para-decidir-si-se-mantiene-huelga-medicos-espana-tras-adelanto-electoral-con-las-demoras-alza-aragon-2057130.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’actualité espagnole utile à connaître",
+  "engagement": "Les nouvelles règles de transparence au travail sont entrées en vigueur : demanderez-vous à votre employeur des détails sur les algorithmes ? A) Oui B) Non C) Peut-être",
+  "date": "2026-10-06"
+}

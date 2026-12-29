@@ -1,0 +1,7 @@
+{# Long copy of calculator-net-salary-amount.html for /fr/ (short UI strings live in lang_fr.py).
+   Same variables and macros in every templates/calc-copy/<lang>/; context: calc_year, p (formatted figures), t(), lang_url(). #}
+{% macro assumptions() %}  <p class="field-note ns-seo-assume">Calcul selon les règles de {{ p.calc_year }} : résidence à Madrid, sans personne à charge, contrat à durée indéterminée, moins de 65 ans. Le net indiqué ici est ce qu’il vous reste après la déclaration de revenus (Renta). {% if p.refund_value|abs < 1 %}Votre fiche de paie affiche presque le même montant.{% else %}D’ici là, votre fiche de paie affiche un peu {% if p.refund_value > 0 %}moins{% else %}plus{% endif %}.{% endif %}</p>
+{% endmacro %}
+{% macro explainer() %}   <h2>{{ p.amount_eur }} brut par mois sur 14 versements</h2>
+   <p>14 versements de {{ p.amount_eur }} font {{ p.alt.gross }} brut par an. Vous touchez alors {{ p.alt.payslip }} net sur chacune des 12 fiches de paie normales, plus deux mois supplémentaires (pagas extra) de {{ p.alt.extra }}. Après la Renta, il vous reste {{ p.alt.net_year }} net par an, soit {{ p.alt.net_month }} par mois en moyenne.</p>
+{% endmacro %}

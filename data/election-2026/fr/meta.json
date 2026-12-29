@@ -1,0 +1,182 @@
+{
+ "ratings": {
+  "A": {
+   "label": "Réaliste",
+   "short": "Réaliste",
+   "desc": "Compatible avec la Constitution et le droit de l’UE. Une loi ordinaire, une décision du gouvernement ou une somme abordable suffit."
+  },
+  "B": {
+   "label": "Réaliste, mais plus difficile",
+   "short": "Plus difficile",
+   "desc": "Faisable, mais il faut davantage : une loi organique (176 voix), l’accord des régions, beaucoup d’argent ou plusieurs années."
+  },
+  "C": {
+   "label": "Peu probable",
+   "short": "Peu probable",
+   "desc": "De gros obstacles : les tribunaux, le droit de l’UE, les compétences des régions, un coût que le budget ne peut pas couvrir ou l’absence de majorité au Parlement."
+  },
+  "D": {
+   "label": "Impossible en l’état",
+   "short": "Impossible",
+   "desc": "Contraire à la Constitution ou au droit de l’UE, ou demande une réforme de la Constitution qui ne peut pas réunir la majorité nécessaire des trois cinquièmes ou des deux tiers."
+  },
+  "V": {
+   "label": "Vague",
+   "short": "Vague",
+   "desc": "Ni chiffres, ni dates, ni plan : personne ne peut vérifier si la promesse a été tenue."
+  }
+ },
+ "chances": {
+  "y": "Oui",
+  "p": "En partie",
+  "n": "Non"
+ },
+ "needs": {
+  "law": "loi ordinaire",
+  "lo": "loi organique (176 voix)",
+  "const": "réforme de la Constitution",
+  "decree": "décision du gouvernement",
+  "budget": "argent",
+  "ccaa": "les régions",
+  "eu": "droit de l’UE",
+  "courts": "risque devant les tribunaux",
+  "social": "syndicats et employeurs",
+  "intl": "autres pays",
+  "time": "de longues années"
+ },
+ "topics": {
+  "housing": "Logement et loyers",
+  "taxes": "Impôts",
+  "pensions": "Retraites",
+  "labour": "Travail et salaires",
+  "immigration": "Immigration",
+  "health": "Santé",
+  "territorial": "Régions et Catalogne",
+  "energy": "Énergie",
+  "defence": "Défense"
+ },
+ "approaches": {
+  "housing": [
+   "Plus de logements et du logement public",
+   "Aider à acheter",
+   "Règles de location : plafonds, renouvellements, abrogation de la loi",
+   "Avantages fiscaux pour les propriétaires plutôt que plafonner les loyers",
+   "Locations touristiques et temporaires",
+   "Taxes ou limites pour les grands propriétaires et les investisseurs",
+   "Limiter qui peut acheter ou obtenir un logement",
+   "Squat"
+  ],
+  "taxes": [
+   "Impôt sur le revenu : baisses, tranches liées à l’inflation et taux maximaux plus élevés",
+   "La loi Beckham",
+   "Impôts sur le capital, la fortune et les grandes entreprises",
+   "IVA et taxe sur l’électricité",
+   "Régimes fiscaux régionaux",
+   "Cotisations des indépendants et envois d’argent à l’étranger"
+  ],
+  "pensions": [
+   "Pensions qui suivent les prix et pensions minimales",
+   "Âge de la retraite et retraite anticipée",
+   "Financement"
+  ],
+  "labour": [
+   "Semaine de travail plus courte",
+   "Salaire minimum",
+   "Cotisations des indépendants",
+   "Droit du travail et démarches"
+  ],
+  "immigration": [
+   "Régularisation et *arraigo*",
+   "Frontières et retours",
+   "Aide aux nouveaux arrivants, et qui s’en charge",
+   "Intégration et nationalité"
+  ],
+  "health": [
+   "Personnel et argent",
+   "Qui est couvert et comment"
+  ],
+  "territorial": [
+   "Argent et dette des régions",
+   "Votes sur l’indépendance et reconnaissance comme nation",
+   "Amnistie"
+  ],
+  "energy": [
+   "Énergie nucléaire",
+   "Factures d’électricité"
+  ]
+ },
+ "parties": {
+  "pp": {
+   "bloc": "Centre droit",
+   "summary": "Prise seule, presque chaque promesse est réaliste, mais le programme dans son ensemble n’est pas cohérent financièrement. Il baisse les impôts et les cotisations : impôt sur le revenu indexé sur l’inflation, IVA à 4 %, pas de cotisations sociales pour les nouveaux indépendants et fin de la taxe de 7 % sur la production d’électricité. En même temps, il promet 4 500 médecins de plus, une prise en charge à 50 % par l’État pour la dépendance, 40 milliards d’euros pour l’eau et une dette publique plus basse.",
+   "doable": "La plupart des mesures ne demandent qu’une loi ordinaire ou une décision du gouvernement. Beaucoup prolongent des dispositifs existants, comme la garantie de l’ICO pour l’apport.",
+   "limits": "Les points les plus faibles sont le million de logements (l’Espagne en termine aujourd’hui environ 100 000 par an), un plan de 300 milliards d’euros pour les routes, le rail et d’autres infrastructures, et l’abrogation de l’amnistie. L’amnistie ne peut pas être retirée là où elle a déjà été appliquée (art. 9.3 de la Constitution)."
+  },
+  "psoe": {
+   "bloc": "Centre gauche",
+   "summary": "Beaucoup de promesses prolongent des mesures existantes, et les notes sont donc élevées. Le programme ne dit pas ce que le PSOE répondrait à ERC et à Junts sur la Catalogne.",
+   "doable": "Par exemple, le salaire minimum à 60 % du salaire moyen, les cotisations des indépendants selon le revenu réel et la société publique de logement CASA 47.",
+   "limits": "Les réformes de la Constitution (logement, retraites, Sénat et *aforamientos*, les règles judiciaires particulières des responsables politiques) sont impossibles sans le PP. La semaine de 37,5 heures a déjà échoué au Congrès. Annuler 83 milliards d’euros de dette des régions demande une loi organique, et les 176 voix ne sont pas acquises. Le programme n’indique pas de source de financement pour « 1 % du PIB pour le logement » ni pour les 21 milliards d’euros de plus destinés aux régions."
+  },
+  "vox": {
+   "bloc": "Droite",
+   "summary": "Le cœur du programme est la « priorité nationale » (*prioridad nacional*) : les citoyens espagnols d’abord pour le logement, le revenu minimum, l’école et les aides. Il comprend aussi une taxe sur l’argent envoyé à l’étranger, la « remigration », l’abandon des règles climatiques de l’UE et Gibraltar. Presque un quart de ses promesses ne contient aucun chiffre.",
+   "doable": "Les promesses qui ne demandent qu’une loi ordinaire ou organique et une majorité sont réalistes : élection du Conseil général du pouvoir judiciaire (CGPJ) par les juges, abrogation de la loi sur le logement et de la loi sur la mémoire démocratique, modifications du Code pénal.",
+   "limits": "La plupart de ses principales promesses sont contraires à l’art. 14 de la Constitution et au droit de l’UE. Rien ne peut changer pour Gibraltar sans l’accord du Royaume-Uni."
+  },
+  "sumar": {
+   "bloc": "Gauche (coalition Frente Amplio)",
+   "summary": "L’un des programmes les plus chers. Il promet 1 % du PIB pour le logement, 2,3 % du PIB pour les régions, 3,5 % pour le climat, 7 % pour l’éducation, 8 % pour la santé et 200 € par enfant. Selon notre estimation, cela dépasse 100 milliards d’euros par an, plus que ce que rapporteraient ses nouveaux impôts.",
+   "doable": "Des changements fiscaux par loi ordinaire, comme un impôt minimum de 20 % sur les sociétés et un impôt sur la fortune élargi. Et aussi des mesures pratiques pour les migrants, comme une inscription à la mairie plus simple et un compte bancaire de base.",
+   "limits": "Exproprier les logements des grands propriétaires et interdire l’achat à ceux qui n’y vivront pas est contraire à l’art. 33 de la Constitution et au droit de l’UE. Racheter les réseaux électriques n’est pas interdit par la loi, mais coûterait des dizaines de milliards d’euros (selon notre estimation) : nous jugeons donc la mesure peu probable."
+  },
+  "podemos": {
+   "bloc": "Gauche",
+   "summary": "Le programme compte 14 notes D, autant que Vox et plus que tous les autres partis : baisse des loyers de 40 %, interdiction d’acheter un logement qu’on n’habite pas, république, fin de l’immunité juridique du roi et neutralité. La sortie de l’OTAN, un revenu de base pour tous, la retraite à 63 ans et la semaine de 30 heures sont bloqués par l’argent et le manque de voix (C), pas par le droit.",
+   "doable": "Des mesures précises : soumettre la location temporaire au droit commun de la location, supprimer la loi Beckham, baisser l’IVA sur les services et rémunérer les stages.",
+   "limits": "Ses principales promesses sur le logement sont contraires au droit de propriété (art. 33) et à la libre circulation des capitaux dans l’UE."
+  },
+  "erc": {
+   "bloc": "Gauche, indépendantisme catalan",
+   "summary": "Ses promesses les plus réalistes sont celles qu’ERC pourrait obtenir par un accord au Congrès : l’annulation de la dette régionale du *FLA*, les trains de banlieue Rodalies et la « loi bâillon » (*ley mordaza*).",
+   "doable": "Ce qui peut passer par un accord au Congrès : l’allégement de la dette, le transfert des trains de banlieue à la Catalogne et des changements fiscaux sur les revenus de placements et les locations touristiques.",
+   "limits": "Un référendum d’indépendance est contraire à la Constitution. Un accord de financement comme celui du Pays basque, un salaire minimum catalan et le transfert à la Catalogne des compétences sur l’immigration et les loyers se heurtent à l’art. 149 de la Constitution et aux décisions du Tribunal constitutionnel."
+  },
+  "junts": {
+   "bloc": "Centre droit, indépendantisme catalan",
+   "summary": "En économie, le parti est au centre droit : pas de plafonnement des loyers, plus de déductions et d’avantages fiscaux. Mais ses principales promesses portent sur les compétences de la Catalogne : son propre accord fiscal, sa propre sécurité sociale, le contrôle de la frontière Schengen et le tribunal supérieur catalan comme dernière instance.",
+   "doable": "Des baisses d’impôts et des incitations pour que les propriétaires louent leurs logements, par loi ordinaire.",
+   "limits": "Pour l’essentiel, la Constitution n’autorise pas ses projets sur les compétences de la Catalogne (décision du Tribunal constitutionnel de 2010 sur le Statut)."
+  },
+  "bildu": {
+   "bloc": "Gauche, indépendantisme basque",
+   "summary": "Le programme mêle des mesures sociales réalistes, comme des loyers stables et des actions contre les logements touristiques, à d’autres promesses : reconnaître des nations, un droit à décider de l’indépendance, quitter l’OTAN et mettre fin aux règles budgétaires de l’UE.",
+   "doable": "Des règles de location par loi ordinaire, comme le renouvellement automatique des contrats et la limitation des hausses annuelles de loyer.",
+   "limits": "Reconnaître des nations et un droit à décider de l’indépendance demande une réforme de la Constitution. Mettre fin aux règles budgétaires de l’UE demande l’accord des autres pays de l’UE, et supprimer l’art. 135 demande aussi une réforme de la Constitution. Pour un salaire minimum régional, l’État devrait modifier le droit du travail (le Statut des travailleurs)."
+  },
+  "pnv": {
+   "bloc": "Centre, nationalisme basque",
+   "summary": "Beaucoup de ses promesses appliquent le Statut basque de Gernika et le *concierto*, l’accord fiscal basque. Une partie de ce travail est déjà en cours dans des commissions mixtes.",
+   "doable": "De petits changements fiscaux dans le respect des règles de l’UE, des mesures sur les retraites et des compétences transférées au Pays basque par des commissions mixtes.",
+   "limits": "La reconnaissance comme « nation » et un salaire minimum basque à part ne sont pas réalistes."
+  },
+  "bng": {
+   "bloc": "Gauche, nationalisme galicien",
+   "summary": "Un programme court : 10 engagements et peu de chiffres. Il mêle des mesures sociales réalistes à la reconnaissance de la Galice comme nation, à la sortie de l’OTAN et à un salaire minimum régional.",
+   "doable": "La protection des locataires et des limites pour les locations touristiques et temporaires.",
+   "limits": "La reconnaissance comme nation et un droit à décider de l’indépendance demandent une réforme de la Constitution. Pour les promesses sur les retraites et la semaine de travail, il manque de l’argent ou des voix."
+  },
+  "cc": {
+   "bloc": "Centre, nationalisme canarien",
+   "summary": "Presque toutes ses promesses portent sur l’argent et sur l’application du Statut des Canaries et du régime fiscal spécial des îles (*REF*). La plupart demanderaient un accord au Congrès, où le PP et Vox ont maintenant une majorité sans CC.",
+   "doable": "Les avantages fiscaux pour les îles, la réduction de 75 % sur les voyages des résidents et des règles pour les locations de vacances. La plupart prolongent ce qui existe déjà.",
+   "limits": "Un point est contesté : limiter les achats de logements par des étrangers. Le droit de l’UE ne l’autorise pas pour les citoyens de l’UE."
+  },
+  "adelante": {
+   "bloc": "Gauche, Andalousie",
+   "summary": "Un programme de 29 mesures principales et 719 propositions, proche de ceux de Podemos et de Sumar, avec en plus des demandes andalouses : un financement des régions sans *ordinalidad*, la « dette historique », des investissements de l’État selon la population et le transfert des trains de banlieue Cercanías à l’Andalousie. La moitié de ses promesses est freinée par le manque d’argent et de voix (C) : semaine de 32 heures, retraite à 64 ans, 1,5 % du PIB par an pour le logement, 8 % du PIB pour la santé, revenu de base et rachat des réseaux électriques. Neuf ont la note D.",
+   "doable": "Des mesures précises : tous les logements de la SAREB en location publique, IVA à 21 % sur les locations touristiques, cotisations des indépendants selon le revenu réel, audit de sécurité indépendant des trains à grande vitesse et titre de transport unique.",
+   "limits": "Les notes D concernent notamment le logement comme droit fondamental, l’avortement dans la Constitution, l’expropriation des logements des banques et des fonds, l’interdiction d’acheter des logements pour les sociétés, le refus de payer la dette « illégitime », la fin de la libéralisation du rail, la compétence exclusive sur le Guadalquivir (le Tribunal constitutionnel a annulé la même règle en 2011), l’élection directe du Conseil général du pouvoir judiciaire (CGPJ) et une confédération. Beaucoup de ses demandes à l’État, comme une police andalouse, les Cercanías et une taxe de séjour, devraient être présentées par le gouvernement andalou, dirigé par le PP."
+  }
+ }
+}

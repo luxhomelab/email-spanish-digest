@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "Un fonds de 77 millions d’euros vise la sélection espagnole à quelques jours de la Coupe du monde",
+      "body": "Le fonds Blasket, auquel l’Espagne doit 77 millions d’euros à la suite de la suppression d’une aide aux énergies renouvelables, a fait enregistrer une décision d’un tribunal américain pour saisir les paiements destinés à la fédération espagnole de football et à des sponsors, dont Adidas. La pression monte à quelques jours de la Coupe du monde 2026.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/fondo-que-espana-debe-77-millones-por-hachazo-renovable-sube-presion-judicial-eeuu-contra-roja-3-dias-mundial_6980621_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les prix immobiliers grimpent de 12,9 % alors que la loi sur les loyers réduit l’offre",
+      "body": "Au premier trimestre 2026, les prix immobiliers en Espagne ont progressé de 12,9 %, ce qui fait onze années consécutives de hausse, malgré un recul de 2,2 % des ventes. Par ailleurs, une étude de la FEDEA constate que la loi sur les loyers a freiné les hausses de prix dans les zones tendues, mais a fortement réduit l’offre, ce qui accroît la concurrence entre locataires.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/precio-vivienda-compra-sigue-disparado-aumenta-12-44-trimestres-alza_1_13283217.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ley-vivienda-modera-alza-alquiler-pero-reduce-oferta-eleva-competencia-no-mejora-las-condiciones-acceso_6980590_0.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "La BCE va relever ses taux à 2,25 % face à l’inflation liée à la guerre en Iran",
+      "body": "La Banque centrale européenne devrait relever ses taux de 25 points de base, à 2,25 %, le 11 juin. Ce sera sa première hausse depuis le début de la guerre en Iran, alors que l’inflation dans la zone euro atteint 3,2 %. Cette décision renchérira les prêts immobiliers et les crédits, malgré une croissance économique faible.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/bce-prepara-primera-subida-tipos-interes-guerra-iran-impacto-precios_1_13282935.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les voyageurs hors UE devront faire face à de longues files d’attente dans les aéroports avec le nouveau système EES",
+      "body": "Ryanair prévient qu’à partir du 10 avril, les détenteurs de passeports hors UE subiront des attentes prolongées aux frontières de l’espace Schengen, à cause du système d’entrée/sortie (EES), qui impose des contrôles biométriques comprenant empreintes digitales et photos. Les liaisons au départ du Royaume-Uni, d’Irlande et d’autres pays hors UE seront les plus touchées.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/viajes/2026/06/08/nueva-normativa-europea-ryanair-advierte-colas-prolongadas-nuevo-sistema-control-viajes-verano-2027147.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Sánchez doit s’expliquer sur les affaires de corruption au milieu du scandale du PSOE",
+      "body": "Le président du gouvernement Pedro Sánchez comparaîtra devant le Congrès le 24 juin pour répondre aux affaires judiciaires qui touchent son parti, après une perquisition au siège du PSOE. L’ancien président du gouvernement Zapatero a lui aussi été convoqué en qualité de suspect dans l’affaire de trafic d’influence Plus Ultra.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-comparecera-24-junio-congreso-para-explicar-los-casos-presunta-corrupcion-que-salpican-psoe_6980655_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Iran et Israël conviennent de mettre fin à leurs attaques croisées",
+      "body": "L’Iran et Israël sont convenus de cesser leurs attaques mutuelles, sous la pression de l’administration Trump, cent jours après le début du conflit qui a commencé avec la guerre d’Israël contre le Hamas et le Hezbollah.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/06/09/iran-israel-acuerdan-parar-sus-ataques-cruzados-por-presion-trump-2027417.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Un haut dirigeant du Polisario tué lors d’une attaque marocaine",
+      "body": "Lahbib Mohamed Abdelaziz, fils du fondateur du Front Polisario et membre de son secrétariat, a été tué avec deux autres combattants lors d’une attaque des forces marocaines au Sahara occidental.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/06/08/tres-miembros-frente-polisario-ellos-alto-dirigente-mueren-ataque-marroqui-2027324.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’UGT annule la grève des transports après un accord sur la retraite",
+      "body": "Le syndicat UGT a renoncé à la grève illimitée prévue pour les conducteurs de camion, après que le secrétaire d’État à la Sécurité sociale a accepté d’examiner les demandes de retraite anticipée dans le secteur. La grève était initialement prévue pour le 22 juin.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ugt-desconvoca-huelga-indefinida-transporte-carretera-22-junio-jubilacion-anticipada_1_13284892.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Impôts en Espagne : date limite le 30 juin, 3,2 % de contribuables en plus devront payer",
+      "body": "Les contribuables espagnols ont jusqu’au 30 juin pour déposer leur déclaration d’impôt sur le revenu (IRPF). En Aragon, 820 000 déclarations sont attendues, dont 272 660 entraîneront un paiement (en hausse de 10,4 %) et 504 162 un remboursement (en baisse de 2,3 %).",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/06/09/guia-rapida-declaracion-renta-para-quienes-todavia-no-han-presentado-2027144.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne : le point du jour ⚡ 09.06.2026",
+  "engagement": "La loi sur les loyers devait faire baisser les prix, mais elle réduit aussi l’offre. Vous a-t-elle compliqué la recherche d’un logement ? Racontez-nous votre expérience.",
+  "date": "2026-06-09"
+}

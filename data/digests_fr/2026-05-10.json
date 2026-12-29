@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "title": "Location de chambres : une jungle juridique avec des loyers allant jusqu’à 1 900 euros",
+      "body": "Des propriétaires profitent d’une faille en louant des chambres individuellement, ce qui leur permet de contourner la loi sur le logement. De nombreux locataires de plus de 40 ans sont contraints de partager leur logement, et certaines chambres coûtent 1 900 euros. Un travailleur de 60 ans, qui occupe deux emplois, déclare : « Avec mon salaire, où puis-je aller ? »",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/alquiler-habitaciones-jungla-legal-precariedad-40-adonde-sueldo_1_13203249.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Le pétrole reste proche de 100 dollars, même en cas de paix au Moyen-Orient",
+      "body": "Malgré les avancées diplomatiques, le baril de Brent reste à 100 dollars, soit une hausse de 80 % depuis le début de l’année. L’AIE prévoit une demande de 102,1 millions de barils par jour, et les pénuries d’approvisionnement persistent. Certains analystes avertissent que des scénarios de crise pourraient faire grimper le pétrole au-delà de 200 dollars.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/paz-oriente-proximo-ya-no-garantizaria-un-petroleo-lejos-los-100-dolares_6968078_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Sánchez surprend avec un impôt sur l’électricité après l’avoir nié",
+      "body": "Le PSOE confirme que sa nouvelle taxe spéciale s’appliquera à toutes les entreprises énergétiques, et non seulement au pétrole et au gaz comme annoncé il y a 20 jours lors du salon WindEurope. Cette mesure contredit l’assurance donnée plus tôt par le président du gouvernement, Pedro Sánchez, et vise à financer les coûts liés à la guerre en Iran.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/09/69ff1979e4d4d8334d8b45bf.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Le nouveau pointeur numérique « va détruire les micro-entreprises », prévient la Cepyme",
+      "body": "La présidente de la Cepyme, Ángela de Miguel, affirme que la stricte obligation d’enregistrement numérique du temps de travail est une politique visant à détruire les micro-entreprises, en particulier dans les zones rurales sans accès à internet. Le gouvernement prévoit de la mettre en œuvre par décret royal, en contournant le Parlement.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-09/registro-jornada-microempresas-zonas-rurales-1svm_4352632/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Feijóo promet de déclassifier les données sur l’immigration et exige la démission d’un ministre",
+      "body": "Le chef du PP, Alberto Núñez Feijóo, qualifie de « moquerie » la thèse du gouvernement selon laquelle la régularisation massive d’un million d’immigrés en situation irrégulière relève du secret d’État. Il promet de publier tous les documents dans la semaine suivant son arrivée au pouvoir, et réclame la démission du ministre de l’Intérieur, Marlaska.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-promete-desclasificar-regularizacion-migrantes-si-gobierna-pide-dimision-marlaska-tras-muerte-agentes-huelva_6968382_0.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "L’OMS confirme 6 cas d’hantavirus sur le paquebot, « ce n’est pas une nouvelle covid »",
+      "body": "L’OMS fait état de trois décès et quatre hospitalisations liés à une épidémie d’hantavirus à bord du MV Hondius. La souche Andes, capable de se transmettre d’homme à homme, est confirmée. Des experts sont à bord, et le directeur de l’OMS appelle au calme.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/salud/2026/05/09/oms-eleva-seis-los-casos-confirmados-hantavirus-positivo-un-contagio-sospechoso-2018887.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "L’Espagne annonce la libération imminente de l’activiste Saif Abukeshek",
+      "body": "Le ministre des Affaires étrangères, José Manuel Albares, affirme que les autorités israéliennes libéreront l’activiste espagnol dans les heures qui viennent. Saif Abukeshek avait été arrêté lors d’une flottille d’aide humanitaire à destination de Gaza. Israël doit l’expulser via l’Égypte, et l’Espagne œuvre pour qu’il rentre rapidement.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-albares-anuncia-israel-liberara-activista-espanol-saif-abukeshek-proximas-horas-20260509125833.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Procès Ábalos, Koldo, Aldama : l’ancien ministre risque la prison",
+      "body": "Le procès devant le Tribunal suprême de l’ancien ministre Ábalos et de deux autres prévenus s’est achevé après 14 audiences. De nombreux témoins ont gardé le silence en raison des accusations de corruption connexes. Le verdict est désormais attendu.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-juicio-abalos-koldo-aldama-visto-sentencia-exministro-preso-testigos-callados-mas-mascarillas-20260509091450.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne – 10.05.2026",
+  "engagement": "Avec des chambres louées jusqu’à 1 900 euros dans certaines villes, est-il encore possible de vivre en Espagne avec un salaire moyen ? Partagez votre expérience.",
+  "date": "2026-05-10"
+}

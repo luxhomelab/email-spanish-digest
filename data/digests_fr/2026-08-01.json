@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "title": "⚠️ L’Italie suspend Schengen avec l’Espagne alors que le bilan des morts à Ceuta atteint 67",
+      "body": "L’Italie a suspendu le régime de libre circulation de Schengen avec l’Espagne aux frontières maritimes et aériennes, à compter de samedi, après que l’afflux massif de migrants à Ceuta a fait au moins 67 morts. Environ 50 000 migrants ont atteint l’enclave espagnole ces derniers jours. L’Espagne va installer des bouées sur la digue de Ceuta pour créer une frontière visible en vue de renvois express, conformément à une décision du Tribunal suprême. La présidente du Conseil italien, Giorgia Meloni, a annoncé cette suspension d’un mois, au nom de la sécurité nationale, tandis que le président du gouvernement espagnol Pedro Sánchez a qualifié ces événements de « violation de l’intégrité territoriale ». Les voyageurs entre l’Italie et l’Espagne doivent désormais s’attendre à des contrôles supplémentaires.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-italia-cierra-frontera-maritima-aerea-espana-pleno-choque-crisis-ceuta-20260731184133.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-numero-muertos-entrada-masiva-ceuta-asciende-67-personas-20260801095044.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/sanchez-anuncia-colocacion-boyas-espigon-ceuta-para-crear-una-barrera-visual-que-permita-repatriaciones-expres_7021358_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": true
+    },
+    {
+      "title": "L’Euribor atteint 2,86 % avec la hausse de l’inflation, ce qui alourdit les mensualités",
+      "body": "L’Euribor a clôturé juillet à 2,855 %, son niveau le plus élevé depuis septembre 2024, tandis que l’inflation de la zone euro a atteint 2,9 % en juillet, sous l’effet d’une hausse de 10 % des prix de l’énergie. Cette combinaison rend plus probable une hausse de taux de la BCE en septembre. Sur un prêt à taux variable type de 150 000 euros sur 30 ans, avec un écart de 0,99 %, la mensualité augmentera d’environ 65 euros, soit 777 euros par an. L’inflation sous-jacente a légèrement progressé, à 2,5 %. Un Euribor plus élevé pèse directement sur les propriétaires ayant un prêt à taux variable.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/euribor-cierra-julio-2-86-nivel-alto-septiembre-2024-avanza-hipotecas-caras_1_13420632.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/inflacion-eurozona-sube-2-9-julio-abre-puerta-subida-tipos-interes-septiembre_1_13419893.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La communauté valencienne relève à 2 millions d’euros le seuil d’exonération de l’impôt sur la fortune, pour 23 000 contribuables aisés",
+      "body": "Le gouvernement valencien, dirigé par le PP avec le soutien de Vox, a relevé le seuil d’exonération de l’impôt sur la fortune à 2 millions d’euros. Environ 8 contribuables aisés sur 10 de la région ne paieront donc rien. Quelque 23 000 personnes aisées sont désormais exonérées. La région a aussi réduit l’impôt sur le revenu (IRPF) pour les revenus supérieurs à 100 000 euros, et les économies cumulées sur les droits de succession et de donation ont dépassé 630 millions d’euros pendant cette législature. Les personnes très fortunées de la communauté valencienne verront leur facture fiscale fortement baisser.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/pp-vox-vuelven-bajar-impuestos-ricos-valencianos-perdonan-62-millones-patrimonio-8-10_1_13417473.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Invalidité : plus de révision une fois l’âge de la retraite atteint, confirme l’Espagne",
+      "body": "La Sécurité sociale espagnole a confirmé que les pensions d’invalidité permanente se transforment automatiquement en pensions de retraite dès que le bénéficiaire atteint l’âge légal de la retraite, sans nouvel examen médical possible. Le montant reste le même, comme dans le cas d’une pension d’invalidité permanente totale de 1 200 euros par mois. L’article 200.2 de la loi générale sur la Sécurité sociale interdit toute révision après ce point. Cette règle offre une sécurité financière aux bénéficiaires plus âgés.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-08-01/seguridad-social-incapacidad-permanente_4397502/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’ICO proposera 12,25 milliards d’euros de prêts pour le logement abordable à partir du 1er septembre",
+      "body": "L’agence publique de crédit ICO lancera le 1er septembre 12,25 milliards d’euros de prêts destinés à la construction de logements abordables, dont au moins la moitié réservée aux logements locatifs. Ce programme, qui fait partie du fonds « España Crece », comprend une aide non remboursable pour les loyers plafonnés à 9 euros par mètre carré. Seule une dizaine d’entreprises ont déjà utilisé des financements ICO comparables, qui avaient permis de construire 3 720 logements. Ce nouveau financement pourrait accroître l’offre de logements abordables.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/ico-activara-septiembre-prestamos-12-250-millones-construir-vivienda-asequible_1_13421261.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Les incendies brûlent cinq fois plus de surface qu’un an plus tôt en Espagne",
+      "body": "Les incendies de forêt ont détruit 457 459 hectares dans l’UE jusqu’au 29 juillet, soit une hausse de 31,8 % par rapport à 2025. L’Espagne est la plus touchée, avec 217 609 hectares brûlés, soit cinq fois les 41 903 hectares de l’année précédente. De grands incendies ont touché le sud-ouest de Madrid, Ávila, Tolède, Guadalajara, Castellón et la région française de la Gironde. La ministre de la Transition écologique Sara Aagesen a cité un chiffre national d’environ 180 000 hectares. Ces incendies de plus en plus intenses présentent des risques pour la santé et les biens.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2026/07/31/incendios-forestales-arrasan-32-superficie-ano-2041500.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Navia, dans les Asturies, vivra la plus longue éclipse totale d’Espagne le 12 août",
+      "body": "La commune asturienne de Navia connaîtra près de 1 min 50 s d’obscurité totale lors de l’éclipse solaire du 12 août, la durée la plus longue d’Espagne. L’éclipse partielle commence à 19 h 30, la totalité court de 20 h 26 à 20 h 28, et l’événement se termine à 21 h 21. Ce sera la première éclipse totale visible depuis la péninsule Ibérique depuis plus d’un siècle. La totalité maximale sur Terre atteint 2 min 18 s, selon l’Institut géographique national.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-08-01/navia-pueblo-asturias-mas-dura-eclipse-solar-12-agosto-1qrt_4398440/"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne en 30 secondes",
+  "engagement": "L’Italie vient de suspendre Schengen avec l’Espagne. Avez-vous déjà subi des contrôles frontaliers soudains au sein de l’UE ? Partagez votre expérience 👇",
+  "date": "2026-08-01"
+}

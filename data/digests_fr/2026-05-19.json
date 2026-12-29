@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "title": "Les réserves de pétrole pourraient s’épuiser en quelques semaines avec l’aggravation du blocage d’Ormuz, l’UE demande l’aide de la Chine",
+      "body": "L’AIE prévient que les stocks commerciaux mondiaux de pétrole seront épuisés d’ici quelques semaines, en raison de la fermeture prolongée du détroit d’Ormuz, qui a bloqué 14 millions de barils par jour. Par ailleurs, l’UE a reconnu que son influence était insuffisante et a demandé à la Chine de servir de médiatrice entre les États-Unis et l’Iran, tandis que le FMI juge la situation très critique.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aie-preve-que-colchon-reservas-petroleo-se-agote-semanas-fmi-cree-que-situacion-es-muy-critica_6971916_0.html"
+        },
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/internacional/2026/05/19/union-europea-se-desespera-pide-ayuda-china-para-reabrir-ormuz-mientras-trump-repasa-los-planes-guerra-2021464.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "L’Espagne triple le délai légal de l’UE pour l’accès aux médicaments critiques, avec une attente moyenne de 537 jours",
+      "body": "Selon le rapport WAIT 2025, les patients espagnols attendent en moyenne 537 jours avant d’accéder à de nouveaux médicaments, soit près de trois fois le délai légal fixé par l’UE. L’Espagne ne finance que 69 % des médicaments approuvés en Europe entre 2021 et 2024, ce qui la classe 5e, mais la disponibilité globale a légèrement reculé, passant de 71 % à ce niveau.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/ciencia-y-salud/salud/2026/05/19/6a0c034dfc6c831a0d8b458c.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La justice ordonne au fisc de rembourser 55 millions d’euros à Shakira après sa victoire sur la résidence fiscale",
+      "body": "L’Audience nationale espagnole a jugé que Shakira n’était pas résidente fiscale en 2011, annulant la réclamation de l’administration fiscale et ordonnant la restitution de 55 millions d’euros. Ce jugement, susceptible d’appel, repose sur les « absences sporadiques » de la chanteuse et sur un nombre de jours passés en Espagne inférieur à 183, et crée un précédent important dans les litiges de résidence.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/shakira-vencio-hacienda-residencia-fiscal-ausencias-esporadicas-relacion-gerard-pique_1_13230331.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Transparence salariale : à partir du 7 juin, les employeurs devront indiquer le salaire avant le premier entretien",
+      "body": "À partir du 7 juin 2026, toutes les entreprises espagnoles devront indiquer les fourchettes de salaire dans les offres d’emploi et avant les entretiens, en application d’une nouvelle directive européenne. Cette mesure vise à mettre fin à la pratique courante consistant à cacher les informations sur les rémunérations, afin de réduire les inégalités et le temps perdu dans les recrutements.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/buscar-trabajo-sin-saber-sueldo-nunca-debio-ser-normal_6971881_3.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "L’ancien président Zapatero visé pour criminalité organisée et trafic d’influence dans le sauvetage d’une compagnie aérienne pendant la pandémie",
+      "body": "Le juge José Luis Calama a convoqué l’ancien président du gouvernement José Luis Rodríguez Zapatero en tant que suspect dans l’affaire « Plus Ultra », avec des chefs d’inculpation pour criminalité organisée, faux et usage de faux, et trafic d’influence. Mardi, la police a perquisitionné son bureau et des sociétés liées, dans le cadre de l’enquête sur le détournement présumé des fonds du plan de sauvetage public accordé à la compagnie Plus Ultra pendant la pandémie.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/zapatero-imputado-blanqueo-capitales-caso-plus-ultra_1_13231540.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La grève des médecins entre dans sa quatrième semaine, sans perspective de négociation, les syndicats accusent la ministre de mentir",
+      "body": "Les relations entre les syndicats de médecins et le ministère de la Santé sont totalement rompues, sans aucun contact lors de la dernière grève de cinq jours. Les syndicats réclament la démission de la ministre pour des « mensonges répétés », tandis que celle-ci les accuse de déloyauté, et le conflit autour du nouveau statut médical reste sans solution.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/sociedad/conflicto-sanidad-medicos-negociaciones-rotas-plena-huelga-solucion-vista_1_13230261.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "La baisse des ventes immobilières se poursuit : troisième recul mensuel consécutif, les logements neufs en baisse de 10,2 %",
+      "body": "Les ventes immobilières ont reculé de 2,2 % en mars par rapport à l’an dernier, ce qui constitue le troisième recul mensuel consécutif, les ventes de logements neufs chutant de 10,2 %. Ce ralentissement fait suite à une année 2025 record et s’explique par des prix élevés et par l’incertitude économique liée au conflit en Iran.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/compraventa-viviendas-cae-tercer-mes-consecutivo-arrastrado-freno-vivienda-nueva_1_13228814.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Réforme du calcul des retraites en 2026 : l’âge légal de départ passe à 66 ans et 10 mois",
+      "body": "Une nouvelle méthode de double calcul des pensions de retraite entre en vigueur en 2026, et l’âge légal de départ atteint 66 ans et 10 mois. Selon le responsable de la Sécurité sociale Alfonso Muñoz, qui a présenté la réforme, les pensions seront progressivement calculées sur l’ensemble de la carrière, avec des exceptions pour les personnes ayant de longues durées de cotisation.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-05-19/alfonso-munoz-funcionario-seguridad-social-2026-cambia-calcular-pension-jubilacion-seguridad-social-doble-calculo-1qrt_4356008/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Droits de douane américains : les exportations alimentaires espagnoles vers les États-Unis chutent de 9,6 % en 2025",
+      "body": "Les exportations espagnoles de produits alimentaires et de boissons vers les États-Unis ont reculé de 9,6 %, à 3,04 milliards d’euros en 2025, sous l’effet des droits de douane de la politique de Trump. Malgré tout, l’ensemble du secteur a enregistré des exportations record de 52,565 milliards d’euros, en hausse de 2,9 %, la croissance dans d’autres pays compensant en partie le recul américain.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aranceles-trump-golpean-campo-espanol-hunden-9-6-exportaciones-alimentarias-ano_6972158_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 19.05.2026 – Espagne : votre point d’information en 5 minutes ☕",
+  "engagement": "🤔 Pensez-vous que la victoire fiscale de Shakira, qui obtient 55 millions d’euros, change la donne pour les expatriés confrontés aux règles de résidence ? Partagez votre avis ci-dessous.",
+  "date": "2026-05-19"
+}

@@ -1,0 +1,337 @@
+{
+  "title": "Vraie loi espagnole ou pure invention ? Le quiz",
+  "meta_description": "Lois insolites d’Espagne : lesquelles existent vraiment, lesquelles avons-nous inventées ? Dix questions, deux minutes.",
+  "card_kicker": "Quiz des lois",
+  "hook_sub": "La moitié de ces règles existe vraiment en Espagne, l’autre moitié sort de notre imagination. Saurez-vous dire lesquelles ?",
+  "real_label": "Vrai : c’est la loi",
+  "fake_label": "Faux : on l’a inventé",
+  "questions": {
+    "r1": {
+      "headline": "En Espagne, boire dans la rue peut coûter 600 €",
+      "summary": "Une loi nationale sur la sécurité publique permet à la police de verbaliser les gens qui boivent de l’alcool dans la rue quand le bruit, l’attroupement ou les déchets troublent la tranquillité. L’amende de base va de 100 à 600 €, davantage en cas de récidive ou de circonstances aggravantes. La règle vise le botellón, ces grands apéros en plein air dans les parcs et sur les places, pas le verre de vin du dîner. La plupart des villes y ajoutent leur propre règlement.",
+      "explanation": "On dirait une légende pour faire peur aux touristes, mais l’interdiction du botellón figure dans la loi espagnole sur la sécurité publique."
+    },
+    "r2": {
+      "headline": "Jusqu’à 60 000 € pour du sable ou des coquillages pris à la plage",
+      "summary": "Pour la loi espagnole sur le littoral, le sable, les galets et les coquillages sont des biens publics protégés que les visiteurs n’ont pas le droit d’emporter. Dans les cas les plus graves, l’amende peut atteindre 60 000 €. Dans les aéroports, la douane trouve régulièrement des valises pleines de sable et de coquillages. Le but est simple : éviter que les plages partent en souvenir, grain par grain.",
+      "explanation": "Ça paraît absurde, mais la loi sur le littoral fixe vraiment le plafond à 60 000 € pour un peu de sable en souvenir."
+    },
+    "r3": {
+      "headline": "Faire du stop sur l’autoroute est interdit et coûte 80 €",
+      "summary": "Le code de la route espagnol interdit aux piétons de marcher, d’attendre ou de faire du stop sur les autoroutes et les voies rapides (autopistas et autovías). L’amende est de 80 €, sans parler du danger évident de six voies de circulation. Les mêmes règles en écartent les vélos, les chevaux et les tracteurs. L’autoroute est réservée aux véhicules à moteur, le règlement le dit clairement.",
+      "explanation": "Se promener sur l’autoroute n’est déjà pas une idée brillante. En Espagne, c’est en plus une infraction à 80 €."
+    },
+    "r4": {
+      "headline": "La nouvelle loi antitabac interdit de fumer à la plage et en terrasse",
+      "summary": "La loi espagnole sur le tabac, mise à jour, étend l’interdiction de fumer aux plages, aux terrasses des bars et des restaurants, aux campus universitaires et aux voitures où se trouvent des mineurs. L’amende commence à 200 €. Les législateurs veulent protéger du tabagisme passif et éviter que la cigarette devienne banale pour les adolescents. Des interdictions régionales couvrent déjà des centaines de plages.",
+      "explanation": "On dirait un titre fait pour affoler les fumeurs, mais la nouvelle loi inscrit vraiment ces interdictions dans les règles nationales."
+    },
+    "r5": {
+      "headline": "Trottinettes électriques : interdites de trottoir et limitées à 25 km/h",
+      "summary": "Les règles de circulation espagnoles chassent les trottinettes électriques des trottoirs vers les pistes cyclables et la chaussée, où elles ne doivent pas dépasser 25 km/h. Il faut avoir au moins 15 ans et une assurance responsabilité civile. À partir de 2026, cette assurance devient obligatoire pour toutes les trottinettes électriques. La police contrôle au bord de la route les conducteurs qui n’en ont pas.",
+      "explanation": "On dirait la liste au père Noël d’un piéton excédé, mais l’interdiction du trottoir et l’assurance obligatoire sont des règles officielles de la DGT, la direction du trafic."
+    },
+    "r6": {
+      "headline": "À Madrid, les musiciens de rue passent une audition et respectent la sieste",
+      "summary": "Pour jouer ou chanter contre de l’argent dans les rues de Madrid, il faut réussir une audition municipale. Avec l’autorisation en poche, on doit encore baisser le volume de 15 h à 17 h, l’heure de la sieste. Jouer sans papiers ou pendant ces heures calmes coûte l’autorisation et une amende. Les auditions ont été créées pour désengorger les places et relever le niveau.",
+      "explanation": "« Madrid a un incroyable talent » pourrait passer à la télé, mais la ville note vraiment ses musiciens de rue."
+    },
+    "r7": {
+      "headline": "Nourrir les pigeons de Madrid peut coûter 1 500 €",
+      "summary": "À Madrid, nourrir les pigeons dans l’espace public est une incivilité, avec des amendes qui montent jusqu’à 1 500 €. Selon la mairie, ces distributions entretiennent d’énormes colonies et couvrent les places de fientes. Les agents préviennent d’abord les touristes armés de pain, puis sortent le carnet. La règle voisine avec les amendes pour les déchets jetés par terre et les crottes de chien.",
+      "explanation": "Un peu de pain pour les pigeons, ça paraît innocent. Avec une amende jusqu’à 1 500 €, c’est surtout vous qui vous faites plumer."
+    },
+    "r8": {
+      "headline": "Crotte non ramassée à Madrid : une faute « grave », jusqu’à 1 500 €",
+      "summary": "Pour Madrid, ne pas ramasser après son chien est une infraction grave au règlement de propreté, pas un petit oubli. L’amende va de 751 à 1 500 €, bien plus que pour les incivilités légères. La ville distribue des milliers de contraventions par an et surveille les parcs de près. Les maîtres doivent aussi avoir de l’eau sur eux pour rincer.",
+      "explanation": "On dirait une légende urbaine, mais la catégorie « grave » sort tout droit du règlement municipal de Madrid."
+    },
+    "r9": {
+      "headline": "Barcelone : de 120 à 300 € pour une balade torse nu",
+      "summary": "Les règles de civisme de Barcelone sanctionnent les promenades en maillot de bain ou torse nu loin de la mer. L’amende va de 120 à 300 €. Uriner dans la rue et d’autres incivilités se paient aussi. Dans le viseur : les touristes de la Barceloneta, qui se déshabillent à peine sortis du sable. La police prévient d’abord, puis verbalise.",
+      "explanation": "On dirait une invention de la police de la mode, mais à Barcelone, se balader torse nu coûte vraiment jusqu’à 300 €."
+    },
+    "r10": {
+      "headline": "750 € d’amende pour une cigarette sur les plages de 14 communes près de Barcelone",
+      "summary": "Quatorze communes autour de Barcelone ont interdit de fumer sur leurs plages, avec des amendes jusqu’à 750 €. Des surveillants parcourent le sable et avertissent avant de verbaliser. Les mégots qui finissent en mer comptent autant que le tabagisme passif. Badalona et Sant Adrià ont été parmi les premières.",
+      "explanation": "On croirait une mesure symbolique, mais l’interdiction et l’amende de 750 € sont en vigueur dans 14 communes du littoral."
+    },
+    "r11": {
+      "headline": "Barcelone : uriner dans la rue coûte de 750 à 1 500 €",
+      "summary": "Le règlement de civisme de Barcelone classe le pipi en pleine rue parmi les incivilités graves : de 750 à 1 500 €. Les signalements ont augmenté après son entrée en vigueur, surtout dans les rues animées la nuit. Les agents avertissent d’abord et verbalisent les gens pris sur le fait. La mairie présente la mesure comme une question de propreté et de santé publique.",
+      "explanation": "Ça paraît moralisateur, mais le tarif de la petite commission nocturne figure bien dans le règlement municipal."
+    },
+    "r12": {
+      "headline": "Séville interdit les dominos en terrasse : à partir de 300 € d’amende",
+      "summary": "Le règlement de voirie de Séville interdit de jouer aux dominos ou aux dés à la terrasse des bars, avec des amendes à partir de 300 €. Selon la ville, le claquement des pièces et les coups de coude dérangent les voisins et les tables d’à côté. Les serveurs doivent ranger les plateaux et retirer les jeux aux groupes. L’interdiction côtoie des règles sur les boissons prises debout et les fûts de bière qu’on fait rouler.",
+      "explanation": "On dirait une règle inventée pour embêter les touristes, mais Séville a vraiment banni les dominos des terrasses."
+    },
+    "r13": {
+      "headline": "Séville interdit aussi de boire debout et de faire rouler les fûts",
+      "summary": "À Séville, il est interdit de boire ou de manger debout à côté du mobilier urbain, comme les lampadaires et les bornes. La même clause interdit de faire rouler des fûts de bière sur le trottoir ou la terrasse. Selon la ville, les gens qui boivent debout bloquent le passage et bousculent les piétons. Le bar peut recevoir une amende, tout comme ses clients.",
+      "explanation": "On dirait une satire de l’apéro, mais les deux règles figurent noir sur blanc dans le règlement municipal."
+    },
+    "r14": {
+      "headline": "Fouiller les poubelles de Séville : de 90 à 750 €",
+      "summary": "Le règlement de propreté de Séville interdit de fouiller les conteneurs publics, sous peine de 90 à 750 € d’amende. Selon la mairie, la fouille éparpille les déchets, attire les nuisibles et gêne le ramassage. La même clause vise les gens qui sortent les sacs ou renversent les conteneurs. Pour se débarrasser de quelque chose, il y a les points de recyclage officiels.",
+      "explanation": "Ça paraît sévère, mais la règle des conteneurs est bien inscrite dans le règlement de propreté de Séville."
+    },
+    "r15": {
+      "headline": "Séville veut une licence pour le flamenco de rue",
+      "summary": "Avec les règles prévues à Séville, chanteurs, danseurs et guitaristes de flamenco devraient avoir une licence municipale pour se produire contre de l’argent. Des auditions et un planning de créneaux décideraient qui joue où. Selon la mairie, des troupes sans autorisation occupent les coins les plus fréquentés de Santa Cruz. Le projet fixe aussi des heures calmes et une taille maximale pour les groupes.",
+      "explanation": "Ça paraît impossible à contrôler, mais Séville a vraiment mis cette licence dans son projet de règlement."
+    },
+    "r16": {
+      "headline": "Zamora interdit de crier dans la rue à toute heure",
+      "summary": "Le règlement de civisme de Zamora interdit de crier, de chanter ou de faire du vacarme dans la rue, de jour comme de nuit. On ne peut arroser les balcons et les façades qu’entre 23 h et 9 h, quand l’eau risque moins de doucher les passants. Les amendes commencent bas et grimpent avec la récidive. Le même règlement vise la musique trop forte des logements et des voitures.",
+      "explanation": "Ça paraît inapplicable, mais l’interdiction de crier et les heures d’arrosage figurent mot pour mot dans le règlement de Zamora."
+    },
+    "r17": {
+      "headline": "Un village bannit les seaux à serpillière des balcons",
+      "summary": "Villanueva de la Torre, dans la province de Guadalajara, interdit de laisser une fregona, c’est-à-dire la serpillière et son seau, sur la rambarde du balcon. Selon la mairie, elle tache les façades et goutte sur les gens d’en dessous. La mesure fait partie d’une longue liste de règles pour les balcons, rédigée après des plaintes de voisins. Les habitants ont eu un délai pour tout ranger.",
+      "explanation": "On dirait une satire de la vie de village, mais l’interdiction du seau à serpillière est écrite dans un vrai règlement."
+    },
+    "r18": {
+      "headline": "Dans ce village, les chiens n’aboient ni la nuit ni à l’heure de la sieste",
+      "summary": "À Villanueva de la Torre, les chiens n’ont pas le droit d’aboyer entre 22 h et 8 h, ni pendant la sieste, de 15 h à 17 h. Leurs maîtres doivent les faire taire, sinon c’est l’amende. La règle est née de plaintes contre les aboiements insupportables du confinement. Elle vaut aussi pour les coqs, les perroquets et les autres animaux bruyants.",
+      "explanation": "Reste à l’expliquer aux chiens, mais ce couvre-feu des aboiements est bien inscrit dans le règlement du village."
+    },
+    "r19": {
+      "headline": "Ce village interdit de faire sécher son linge sur les balcons visibles",
+      "summary": "Villanueva de la Torre interdit aussi d’étendre le linge sur les balcons qui donnent sur la rue. La mairie veut un centre soigné. Les habitants peuvent faire sécher leurs vêtements sur le toit ou dans les cours intérieures. En cas de récidive, l’amende tombe après un premier avertissement.",
+      "explanation": "On dirait un excès de zèle esthétique, mais l’interdiction existe. Dans ce village, même le linge propre se lave en famille."
+    },
+    "r20": {
+      "headline": "Réserver sa place avec une serviette : jusqu’à 3 000 € à Cullera",
+      "summary": "À Cullera, occuper un bout de sable avec une serviette, une chaise ou un parasol puis s’en aller peut coûter jusqu’à 3 000 €. Des surveillants parcourent la plage et enlèvent le matériel abandonné. La ville a déclaré la guerre à la guérilla de la serviette, qui s’empare des meilleures places dès l’aube. Des plages voisines ont copié la règle.",
+      "explanation": "On dirait une blague de vacanciers, mais à Cullera, la place réservée peut vraiment revenir à 3 000 €."
+    },
+    "r21": {
+      "headline": "À Calp, pas de parasol sur la plage avant 9 h 30",
+      "summary": "Calp interdit d’installer parasols, chaises et transats sur ses plages avant 9 h 30. Selon la mairie, les lève-tôt plantaient à l’aube de véritables forêts de parasols et bloquaient les accès. Les surveillants enlèvent le matériel ou verbalisent les premiers arrivés. La règle vaut pendant toute la saison balnéaire.",
+      "explanation": "L’heure a l’air tirée au sort, mais le règlement des plages de Calp fixe bien la limite à 9 h 30."
+    },
+    "r22": {
+      "headline": "Nu dans les rues de Valence : de 1 500 à 3 000 €",
+      "summary": "À Valence, se promener entièrement nu dans la rue est une infraction très grave, punie de 1 500 à 3 000 €. Les règles de civisme ont été durcies avant la saison touristique d’été. D’autres amendes visent le bruit, les locations touristiques illégales et la vente ambulante sans licence. En cas de récidive, on paie le tarif maximal.",
+      "explanation": "Ça paraît puritain, mais la nudité classée « très grave » figure bien dans les règles municipales de Valence."
+    },
+    "r23": {
+      "headline": "Benidorm interdit les raquettes dans l’eau : jusqu’à 3 000 €",
+      "summary": "Benidorm interdit de jouer aux raquettes dans la mer, avec des amendes de 700 à 3 000 €. Selon la ville, les balles perdues et les grands gestes blessent les baigneurs quand il y a du monde. On peut jouer sur les zones de sable prévues, à l’écart des baigneurs. Les sauveteurs et la police locale veillent ensemble au respect de la règle.",
+      "explanation": "On dirait une blague de plage, mais l’interdiction des raquettes et l’amende jusqu’à 3 000 € sont des règles officielles de Benidorm."
+    },
+    "r24": {
+      "headline": "Ni feu ni barbecue sur les plages de Ceuta : de 150 à 450 €",
+      "summary": "Le règlement des plages de Ceuta interdit les feux, les barbecues et toute flamme nue au bord de l’eau. L’amende va de 150 à 450 €. La mairie parle de sable brûlé, de dunes abîmées et de poubelles qui fument. En été, le matériel à charbon est confisqué sur-le-champ.",
+      "explanation": "Le bon sens aurait pu suffire, mais l’interdiction et le montant de l’amende sont écrits noir sur blanc dans le règlement de Ceuta."
+    },
+    "r25": {
+      "headline": "À Ceuta, les jeux de ballon sont interdits au bord de l’eau",
+      "summary": "Le règlement des plages de Ceuta interdit les jeux de ballon et de raquette juste au bord de l’eau. Les gens qui insistent risquent jusqu’à 150 €. La raison : les balles atterrissent sur les baigneurs et les serviettes finissent dans les vagues. Il faut jouer sur le sable dégagé, à l’écart des baigneurs.",
+      "explanation": "Ça paraît tatillon, mais l’interdiction figure bien dans ce même règlement de Ceuta."
+    },
+    "r26": {
+      "headline": "En saison, aucun animal n’est admis sur les plages de Ceuta",
+      "summary": "Pendant la saison balnéaire, le règlement de Ceuta interdit la plage à tous les animaux, pas seulement aux chiens. Les chats, les oiseaux et tout ce qui se transporte dans un panier sont concernés. Les animaux d’assistance font exception, mais uniquement dans les zones prévues. Les autres rentrent aussitôt à la maison, avec une amende.",
+      "explanation": "On s’attendrait à une règle pour les chiens, mais le texte vise vraiment tous les animaux. Le poisson rouge aussi reste à la maison."
+    },
+    "r27": {
+      "headline": "Saint-Sébastien interdit la cigarette et les enceintes sur ses plages",
+      "summary": "À Saint-Sébastien, allumer une cigarette à La Concha, à Ondarreta ou à la Zurriola coûte de 100 à 750 €. Le même règlement interdit les enceintes bruyantes sur le sable. Les surveillants avertissent d’abord, puis verbalisent. La mesure vise les mégots autant que la guerre des playlists entre groupes.",
+      "explanation": "On dirait les souhaits d’un voisin de serviette, mais l’interdiction de la cigarette et celle des enceintes sont bien dans les règles municipales."
+    },
+    "r28": {
+      "headline": "Agüimes, en Grande Canarie, ferme plusieurs plages aux chiens",
+      "summary": "Le règlement des plages d’Agüimes interdit les chiens à Arinaga, à Vargas et sur d’autres plages de la commune. Des panneaux signalent chaque zone fermée, et la police locale peut verbaliser les maîtres. La commune invoque la propreté du sable et la nidification des oiseaux. Pour la promenade, il y a des zones ouvertes aux chiens en dehors des espaces protégés.",
+      "explanation": "On dirait une règle passe-partout pour touristes, mais elle figure dans le règlement des plages d’Agüimes de 2022."
+    },
+    "r29": {
+      "headline": "Nudisme hors des plages naturistes : de 750 à 3 000 € à Murcie",
+      "summary": "Murcie limite le nudisme et l’échangisme à une poignée de plages naturistes officielles. Partout ailleurs, se mettre nu coûte de 750 à 3 000 €, selon la gravité. La règle vise aussi la nudité partielle sur les parkings et les chemins d’accès. À l’entrée des plages familiales, la police demande le maillot de bain.",
+      "explanation": "Ça paraît pudibond, mais ces montants figurent vraiment dans la loi régionale."
+    },
+    "r30": {
+      "headline": "Enterrement de vie de garçon ou de jeune fille à Grenade : jusqu’à 3 000 €",
+      "summary": "Le règlement de civisme de Grenade classe les enterrements de vie de célibataire organisés dans la tranche d’amendes la plus haute, jusqu’à 3 000 €. Il vise les groupes déguisés venus en car qui vont de bar en bar avec de la musique amplifiée. Les organisateurs ont besoin d’une autorisation pour les événements de groupe dans l’espace public. Les établissements qui reçoivent ces groupes bruyants risquent des sanctions du même ordre.",
+      "explanation": "On dirait une guerre contre la fête, mais Grenade a vraiment inscrit ces fêtes, les despedidas, dans son règlement."
+    },
+    "f1": {
+      "headline": "À Valence, plus de paella après 15 h",
+      "summary": "Selon un projet de règlement gastronomique, les restaurants de Valence ne pourraient plus servir de paella après 15 h, pour protéger la réputation du plat. Passé cette heure, la cuisine devrait proposer d’autres riz, sous peine de 600 € d’amende. Des inspecteurs compareraient l’heure des tickets avec celle de l’horloge. Le but : défendre la tradition contre les services tardifs pour touristes.",
+      "explanation": "L’indice : Valence se dispute sans fin sur la paella, mais aucune ville ne lui a jamais imposé de couvre-feu."
+    },
+    "f2": {
+      "headline": "Cinéma en plein air à Madrid : amende pour les rires de plus de 60 décibels",
+      "summary": "Une règle sur le bruit fixe à 60 décibels le plafond des rires aux séances d’été de Madrid. Les ouvreurs portent un sonomètre, et les groupes qui s’esclaffent au-delà reçoivent un avertissement à 150 €. La mesure protège les voisins qui habitent derrière l’écran. Les rieurs récidivistes sont priés de passer aux derniers rangs.",
+      "explanation": "L’indice : Madrid surveille bien le bruit des nuits de fête, mais personne ne mesure vos éclats de rire."
+    },
+    "f3": {
+      "headline": "Séville impose une pause eau toutes les 20 minutes aux danseurs de flamenco",
+      "summary": "Le projet de règlement des spectacles de rue de Séville oblige les danseurs de flamenco à s’arrêter cinq minutes toutes les vingt minutes pour boire. Les organisateurs doivent prévoir un coin à l’ombre et noter chaque pause. Les troupes qui dansent sans s’arrêter reçoivent une amende. Le but est d’éviter les coups de chaleur en costume complet.",
+      "explanation": "L’indice : la ville se soucie de ses artistes, mais aucun règlement ne chronomètre leurs gorgées d’eau."
+    },
+    "f4": {
+      "headline": "Majorque interdit les trous dans le sable plus profonds que la main",
+      "summary": "Le règlement des plages de Majorque interdit de creuser plus profond qu’une main tendue, soit une quinzaine de centimètres. Les surveillants vérifient avec un gabarit plastifié en forme de main. L’amende commence à 90 € pour toute personne qui creuse exprès. La règle est née de sauvetages après des effondrements de sable mouillé.",
+      "explanation": "L’indice : les sauveteurs mettent en garde contre les trous profonds, mais aucune île ne les mesure à la main."
+    },
+    "f5": {
+      "headline": "Grenade fait réciter trois couplets de flamenco aux futurs taxis",
+      "summary": "Pour obtenir sa licence de taxi à Grenade, il faut réciter trois couplets d’une copla flamenca et nommer son palo. Un musicien local du jury note l’oral. Après deux échecs, on attend six mois avant de recommencer. Selon la mairie, la règle ancre les chauffeurs dans le patrimoine de Grenade.",
+      "explanation": "L’indice : Grenade interroge ses chauffeurs sur les trajets et les tarifs, jamais sur la poésie."
+    },
+    "f6": {
+      "headline": "Barcelone sanctionne les tapas oubliées 10 minutes sur le rebord de la fenêtre",
+      "summary": "Une clause d’hygiène du projet de règlement de Barcelone interdit de laisser une assiette plus de dix minutes sur le rebord d’une fenêtre. Les voisins sont invités à signaler les tapas en équilibre, photos à l’appui. L’amende est de 120 €, avec un sermon sur l’huile d’olive qui rancit au soleil. La règle doit tenir à distance les pigeons et les fourmis.",
+      "explanation": "L’indice : Barcelone réglemente les bars, pas le déjeuner sur votre rebord de fenêtre."
+    },
+    "f7": {
+      "headline": "Alicante interdit le maillot de bain en centre-ville dès juin",
+      "summary": "De juin à septembre, les règles d’été d’Alicante interdisent de traverser le centre en maillot de bain ou en sandales avec une serviette. Il faut se couvrir avant d’entrer dans les rues du marché. L’amende va de 100 à 300 €, avec un avertissement pour les baigneurs distraits. Des panneaux en cinq langues délimitent la zone habillée.",
+      "explanation": "L’indice : la tenue des touristes fait débat chaque été, mais aucune ville n’a tracé de ligne du maillot."
+    },
+    "f8": {
+      "headline": "Interdit d’appeler son chien « Señor » dans les parcs publics",
+      "summary": "Un village interdit d’appeler un chien mâle Señor, car les annonces faites au parc sèment la confusion parmi les promeneurs. Le maître a trente jours après l’enregistrement pour trouver un autre nom. L’amende atteint 90 € si le nom figure sur la médaille du chien. Selon la mairie, ce titre embrouille le personnel quand il s’adresse aux visiteurs.",
+      "explanation": "L’indice : les registres acceptent presque tous les noms, et personne ne contrôle ce que vous criez dans un parc."
+    },
+    "f9": {
+      "headline": "Tolède interdit les cloches avant 8 h 30",
+      "summary": "Le règlement sur le bruit de Tolède fixe à 8 h 30 la première sonnerie légale, ce qui retarde d’une heure le carillon du matin. Les monastères doivent attendre si le son atteint des fenêtres d’habitation. Des groupes de pèlerins se plaignent d’un office matinal clairsemé. Les sonneurs trop matinaux risquent jusqu’à 300 € en cas de récidive.",
+      "explanation": "L’indice : à Tolède, les cloches sonnent toujours à l’heure, et aucun règlement n’a osé sonner les cloches à la cathédrale."
+    },
+    "f10": {
+      "headline": "Bilbao sanctionne les parapluies ouverts trop près des passants",
+      "summary": "Les règles des trottoirs de Bilbao interdisent d’ouvrir un parapluie à moins de cinquante centimètres d’un autre piéton. L’amende est de 60 €, à payer sur place, et davantage si un passant prend un coup de baleine. Les commerçants distribuent des capuches jetables à la place. Le texte invoque des blessures à l’œil dans la vieille ville pluvieuse.",
+      "explanation": "L’indice : on se plaint beaucoup de la pluie à Bilbao, mais aucun règlement ne mesure l’envergure des parapluies."
+    },
+    "f11": {
+      "headline": "Carnaval de Cadix : une seule chanson de quatre minutes par groupe",
+      "summary": "Le règlement du carnaval de Cadix limite chaque chirigota à quatre minutes par chanson, avec des pénalités en cas de dépassement. Le jury arrête le chrono au milieu d’un couplet et retire des points. Les groupes protestent : la limite tue leurs meilleures chutes. Jouer deux fois la version longue coûte à partir de 150 €.",
+      "explanation": "L’indice : Cadix chronomètre les passages au concours, mais jamais la durée d’une chanson."
+    },
+    "f12": {
+      "headline": "Almería interdit de bronzer sur le dos plus de 30 minutes",
+      "summary": "Pour éviter les insolations chez les touristes, le code des plages d’Almería limite la bronzette sur le dos à une demi-heure. Les surveillants demandent aux gens de se retourner ou de passer à l’ombre. Les adorateurs du soleil les plus têtus risquent jusqu’à 120 €. Au total, on ne peut pas bronzer plus de quatre-vingt-dix minutes d’affilée.",
+      "explanation": "L’indice : les sauveteurs mettent en garde contre le soleil de midi, mais personne ne vous retourne comme une crêpe."
+    },
+    "f13": {
+      "headline": "Valladolid impose un coup de sonnette tous les 200 mètres à vélo",
+      "summary": "À Valladolid, les cyclistes doivent sonner au moins tous les deux cents mètres, ou dès qu’un piéton est à portée d’oreille. La police verbalise les cyclistes silencieux au nom d’une clause contre le bruit. Les groupes de plus de quatre ont droit à une exception : ils sonnent en file indienne. La règle est censée rassurer les piétons.",
+      "explanation": "L’indice : Valladolid encourage la sonnette, mais aucun agent ne compte vos dring dring."
+    },
+    "f14": {
+      "headline": "Ibiza exige des transats parfaitement parallèles à la mer",
+      "summary": "Selon les règles des concessions de plage d’Ibiza, les transats de location doivent faire face à la mer, en rangs parfaitement parallèles. Une chaise de travers vaut à l’exploitant 500 € d’amende et une lettre d’avertissement. Chaque matin, des équipes vérifient les rangs avec une corde et des piquets. Les baigneurs qui apportent leur chaise doivent s’aligner aussi.",
+      "explanation": "L’indice : les exploitants respectent les limites de leur concession, mais personne ne verbalise une serviette de travers."
+    },
+    "f15": {
+      "headline": "Murcie limite les empanadas à trois par client",
+      "summary": "Pendant les fêtes, une règle de protection des petites boulangeries limite la vente à trois empanadas par achat. Pour les grosses commandes, le boulanger doit vérifier les papiers d’identité et noter ses refus. Vendre une quatrième empanada à la même personne coûte jusqu’à 200 €. Selon la mairie, la queue avance mieux et les revendeurs restent à l’écart.",
+      "explanation": "L’indice : les boulangeries adorent les grosses commandes, et aucune région ne rationne l’empanada."
+    },
+    "f16": {
+      "headline": "Jerez sanctionne les siffleurs de rue pendant la sieste",
+      "summary": "Les règles de civisme de Jerez interdisent de siffler, avec ou sans les doigts, et de fredonner dans la vieille ville entre 15 h et 19 h. La première infraction coûte 90 €, le double en cas de récidive. Les patrons de bar doivent signaler les siffleurs acharnés. Le texte invoque les voisins des ruelles étroites, très attachés à leur sieste.",
+      "explanation": "L’indice : la sieste est sacrée, mais aucune ville andalouse ne vous verbalise pour un sifflement. D’habitude, c’est la police qui siffle."
+    },
+    "f17": {
+      "headline": "Jabugo exige un permis pour couper le jambon en public",
+      "summary": "À Jabugo, il faut un permis jambon municipal pour trancher du jamón dans les foires de rue. Les candidats font une démonstration de coupe à l’os devant trois juges. Trancher sans permis coûte 150 €, et le couteau est confisqué. Le permis se renouvelle tous les deux ans, avec un examen de dégustation.",
+      "explanation": "L’indice : les maîtres coupeurs ont des diplômes, mais aucune mairie ne délivre de permis de trancher."
+    },
+    "f18": {
+      "headline": "À Salamanque, les bars doivent servir la sangria avec une paille",
+      "summary": "Dans le quartier étudiant de Salamanque, la sangria doit arriver avec une paille en papier, sous peine de 90 € d’amende. Au bout de trente minutes, le serveur doit la changer. Les bars protestent : la boisson prend un goût de carton et les clients n’en veulent plus. La règle est présentée comme une mesure d’hygiène pour les pichets partagés.",
+      "explanation": "L’indice : aucun règlement ne vous dit comment boire votre sangria. Cette loi n’était qu’un feu de paille."
+    },
+    "f19": {
+      "headline": "Oviedo oblige à promener son chien du côté gauche",
+      "summary": "Les règles urbaines d’Oviedo obligent les maîtres à garder leur chien sur le côté gauche du trottoir. Changer de côté à moins de cinq mètres d’un autre chien vaut un avertissement. Après deux infractions, l’amende atteint 100 €. Selon la mairie, un côté unique évite les nœuds de laisses dans la foule.",
+      "explanation": "L’indice : la laisse obligatoire existe, le côté obligatoire, non. Le pied gauche, c’est seulement pour marcher dedans."
+    },
+    "f20": {
+      "headline": "Le métro de Madrid interdit les glaces, sous peine de 300 €",
+      "summary": "Le métro de Madrid interdit totalement les glaces, à cause des gouttes sur les sièges et dans les tunnels. Déballer un cornet dans la rame coûte 300 € en cas de contrôle. Les boutiques situées après les portiques n’ont pas le droit d’en vendre aux voyageurs. En cas de récidive, l’abonnement mensuel est suspendu.",
+      "explanation": "L’indice : le métro interdit en général de manger et de boire, mais il n’existe pas d’amende de 300 € réservée aux cornets."
+    },
+    "f21": {
+      "headline": "Tolède interdit les sacs de courses de plus de cinq kilos dans la vieille ville",
+      "summary": "À cause des rues en pente, Tolède limite les sacs de courses à cinq kilos à l’intérieur des remparts. Aux portes principales, des agents équipés de pesons font des contrôles au hasard. Un sac plus lourd coûte jusqu’à 80 €, et davantage si quelque chose tombe. Les livreurs doivent répartir leur chargement dans des sacs plus petits.",
+      "explanation": "L’indice : les sacs lourds font râler les habitants, mais à Tolède, on ne pèse les courses qu’au marché."
+    },
+    "f22": {
+      "headline": "Cuenca ferme ses bars deux heures par jour pour une sieste en silence",
+      "summary": "Un projet de règlement ordonne à tous les bars de Cuenca de fermer de 14 h à 16 h et de garder leur terrasse silencieuse. Les clients qui s’attardent sont priés de partir, sans être servis. Un bar qui laisse ronronner sa machine à café risque jusqu’à 300 €. La règle protège les voisins du bord de la falaise.",
+      "explanation": "L’indice : la pause déjeuner est sacrée en Espagne, et c’est bien pour ça qu’aucune ville n’y ferme ses bars."
+    },
+    "f23": {
+      "headline": "Cordoue limite les guitaristes de rue à quinze minutes par heure",
+      "summary": "À Cordoue, les musiciens de rue ne peuvent jouer de la guitare que quinze minutes par heure, carte de pointage à l’appui. Il faut garder la carte bien visible, puis la passer au musicien suivant. Dépasser la limite coûte 100 €. Le but est de partager équitablement l’espace sonore des patios.",
+      "explanation": "L’indice : les créneaux se répartissent, mais aucun guitariste ne pointe comme à l’usine."
+    },
+    "f24": {
+      "headline": "Gijón exige un permis pour les châteaux de sable de plus de 30 cm",
+      "summary": "Le règlement des plages de Gijón exige un permis gratuit pour tout château de sable de plus de trente centimètres. La demande comprend un croquis et un plan des trous. Les surveillants rasent les tourelles sans permis, et les bâtisseurs risquent 60 € d’amende. Les tours qui bloquent un accès sont démolies sur-le-champ.",
+      "explanation": "L’indice : les surveillants enlèvent ce qui est dangereux, mais le permis de construire s’arrête où commence le sable."
+    },
+    "f25": {
+      "headline": "San Fermín : les coureurs doivent porter exactement deux couleurs",
+      "summary": "Le règlement des fêtes de Pampelune impose aux coureurs le rouge et le blanc, avec le foulard noué de la manière officielle. Une chemise multicolore coûte 200 € à l’entrée du parcours. Des surveillants contrôlent les tenues avant le début de l’encierro. En cas de récidive, on est interdit de course pendant trois ans.",
+      "explanation": "L’indice : le blanc et le rouge sont une tradition, jamais une tenue obligatoire. À Pampelune, seuls les taureaux voient rouge."
+    },
+    "f26": {
+      "headline": "Malaga : trois glaçons par verre au maximum en été",
+      "summary": "Pour économiser l’eau, Malaga limite chaque cocktail à trois glaçons de juin à septembre. Au bar, il faut les compter devant le client. Un verre trop généreux coûte 120 € par tournée à l’établissement. La règle doit préserver le niveau des réservoirs pendant les alertes à la sécheresse.",
+      "explanation": "L’indice : les bars reçoivent des conseils pour économiser l’eau, mais le quota de glaçons laisse toutes les mairies de glace."
+    },
+    "f27": {
+      "headline": "À Bilbao, les taxis doivent saluer leurs passagers en basque",
+      "summary": "À Bilbao, la course commence par un salut en basque, et le chauffeur doit nommer trois lieux connus de la ville avant l’arrivée. Des inspecteurs montent à l’improviste pour vérifier la prononciation. Un salut faux ou oublié vaut un mauvais point, et trois mauvais points coûtent 300 €. Les nouveaux passent un test de phrases à la station de taxis.",
+      "explanation": "L’indice : les chauffeurs apprennent quelques formules de politesse, mais aucun inspecteur ne note leur « kaixo »."
+    },
+    "f28": {
+      "headline": "Carthagène sanctionne la bronzette sur les voitures garées",
+      "summary": "Le règlement de voirie de Carthagène interdit de s’allonger sur une voiture garée pour bronzer, avec des amendes à partir de 150 €. La police évoque des toits cabossés et des capots brûlants. Une serviette de plage étalée sur le pare-brise compte comme une tentative. La règle vaut aussi pour les bus et les motos.",
+      "explanation": "L’indice : personne ne délivre de permis de bronzer, et personne ne vous verbalise pour une sieste sur le capot."
+    },
+    "f29": {
+      "headline": "Alhambra : quatre photos par salle, pas une de plus",
+      "summary": "Le règlement des visites limite les photos à quatre par salle dans les palais nasrides. Les gardiens lèvent quatre doigts et font ranger les téléphones. Chaque photo en trop coûte 100 €, à payer à la sortie. Les perches à selfie sont totalement interdites, les trépieds admis seulement dans les cours.",
+      "explanation": "L’indice : l’Alhambra limite la foule et les trépieds, mais seule la mémoire de votre téléphone compte vos photos."
+    },
+    "f30": {
+      "headline": "Ibiza : les clubs ont 60 secondes pour couper le son à 6 h",
+      "summary": "Selon les licences d’Ibiza, la musique doit tomber à zéro dans les soixante secondes qui suivent six heures du matin. Si le DJ mixe encore à 6 h 01, le club paie 2 000 €. Chaque matin, les ingénieurs du son consignent le fondu final sur un formulaire de la mairie. Les clubs répondent qu’un fondu lent ménage les tympans et les voisins.",
+      "explanation": "L’indice : les heures de fermeture existent bien, mais aucune mairie ne chronomètre le dernier morceau."
+    }
+  },
+  "results": {
+    "lawless-guiri": {
+      "title": "Guiri hors-la-loi",
+      "text": "Vous avez cru au couvre-feu de la paella et au quota de glaçons sans l’ombre d’un doute. L’Espagne a bel et bien des règles délirantes, mais pas celles que vous avez choisies : vous avez gobé notre plus belle prose administrative.\n\nUn mois avec « L’Espagne au quotidien », et vous flairerez un faux règlement avant que votre café con leche ait refroidi.",
+      "shareText": "Vraie loi espagnole ou pure invention ? J’ai fait 0-2/10 : guiri hors-la-loi ! Qui dit mieux, ou pire ?"
+    },
+    "petty-offender": {
+      "title": "Petite frappe",
+      "text": "Sur les crimes de plage, vous êtes imbattable, mais vous avez gobé la police du sifflet et le quota d’empanadas. La moitié de vos réflexes fonctionne, l’autre croit encore qu’une mairie peut mesurer votre rire.\n\nLisez la newsletter pendant une semaine, et vous vérifierez les petites lignes avant de vous moquer.",
+      "shareText": "Vraie loi espagnole ou pure invention ? J’ai fait 3-4/10 : petite frappe ! Vous pensez faire mieux ?"
+    },
+    "suspicious-vecino": {
+      "title": "Voisin vigilant",
+      "text": "Moitié-moitié : vous surveillez tout comme un bon voisin derrière ses volets, et pourtant le permis jambon vous a échappé. Vous partez déjà du principe que tous les règlements sont inventés. Il reste à trouver lesquels le sont vraiment.\n\nEncore quelques matins avec « L’Espagne au quotidien », et plus personne ne vous refilera un faux règlement.",
+      "shareText": "Vraie loi espagnole ou pure invention ? J’ai fait 5-6/10 : voisin vigilant ! Vous me battez ?"
+    },
+    "model-citizen": {
+      "title": "Citoyen modèle",
+      "text": "Vous avez reconnu l’interdiction du seau à serpillière et la guerre des serviettes, comme après mille visites au panneau d’affichage de l’ayuntamiento. Seules nos inventions les plus bêtes vous ont échappé, et c’est bien le plus dur : en Espagne, les vraies règles ont déjà l’air fausses.\n\nAbonnez-vous et gardez un casier vierge : la semaine prochaine apporte de nouveaux potins réglementaires.",
+      "shareText": "Vraie loi espagnole ou pure invention ? J’ai fait 7-8/10 : citoyen modèle ! Je parie que vous ne ferez pas mieux."
+    },
+    "honorary-funcionario": {
+      "title": "Fonctionnaire d’honneur",
+      "text": "Rien ne vous a échappé : ni le quota de glaçons, ni l’interdiction de crier, ni le permis pour châteaux de sable. Vous lisez les règlements comme d’autres lisent la presse people, et vous aviez raison presque à chaque fois.\n\nNous vous nommons donc fonctionnaire d’honneur. Abonnez-vous, et nous vous fournirons toute la paperasse pour laquelle personne d’autre n’a la patience.",
+      "shareText": "Vraie loi espagnole ou pure invention ? J’ai fait 9-10/10 : fonctionnaire d’honneur ! Qui peut me battre ?"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{% extends "fr/base.html" %}
+{% set alt_path = "/privacy" %}
+{# French translation of templates/privacy.html. Keep the two in sync. #}
+{% block body_class %} class="page-legal"{% endblock %}
+{% block title %}Politique de confidentialité | Spanified{% endblock %}
+{% block description %}<meta name="description" content="Politique de confidentialité de Spanified : les données collectées (e-mail, statistiques avec votre accord), pourquoi, et vos droits selon le RGPD.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Politique de confidentialité | Spanified">
+<meta property="og:description" content="Les données que Spanified collecte, pourquoi, et vos droits selon le RGPD.">
+<meta property="og:url" content="{{ site_url }}/fr/privacy">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Politique de confidentialité | Spanified">
+<meta name="twitter:description" content="Les données que Spanified collecte, pourquoi, et vos droits selon le RGPD.">
+<meta name="robots" content="max-image-preview:large">{% endblock %}
+
+{% block canonical %}<link rel="canonical" href="{{ site_url }}/fr/privacy">
+{% include "partials/hreflang.html" %}{% endblock %}
+{% block content %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage",
+ "name": "Politique de confidentialité | Spanified",
+ "url": "{{ site_url }}/fr/privacy",
+ "description": "Politique de confidentialité de Spanified : les données collectées, pourquoi, et vos droits selon le RGPD.",
+ "inLanguage": "fr",
+ "about": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}/fr/"}}
+</script>
+ <div class="legal">
+  <h1>Politique de confidentialité</h1>
+  <p class="subtitle">En vigueur depuis le 6 novembre 2026. En bref : nous ne collectons presque rien et nous ne vendons jamais rien.</p>
+
+  <div class="card">
+   <h2>Qui nous sommes</h2>
+   <p>Spanified publie la newsletter « L’Espagne au quotidien » et ce site. Pour toute question sur vos données, écrivez à <a href="mailto:support@spanified.com">support@spanified.com</a>. Nous répondons en général sous quelques jours.</p>
+  </div>
+
+  <div class="card">
+   <h2>Ce que nous collectons</h2>
+   <p><strong>Votre adresse e-mail, pour la newsletter.</strong> Quand vous vous inscrivez, nous enregistrons votre adresse e-mail pour vous envoyer « L’Espagne au quotidien ». Les inscriptions sont gérées dans Listmonk, un logiciel de newsletter que nous exploitons nous-mêmes. Les e-mails partent par un service d’envoi qui traite votre adresse pour notre compte. Le formulaire d’inscription est protégé par Cloudflare (contrôle anti-robots Turnstile), par qui transitent les données que vous envoyez.</p>
+   <p><strong>Statistiques et mesure publicitaire, uniquement avec votre consentement.</strong> Si vous l’autorisez dans le bandeau cookies, nous utilisons Google Analytics 4 pour savoir quelles pages sont lues, et le pixel Meta pour mesurer les inscriptions qui viennent de nos publicités sur Facebook et Instagram. Ces outils déposent des cookies et envoient à Google et à Meta votre adresse IP, des données sur votre appareil et sur les pages visitées. Si vous refusez, aucun des deux n’est chargé. Les détails figurent dans notre <a href="{{ lang_url('/cookies') }}">politique de cookies</a>.</p>
+   <p>Nous n’avons ni comptes utilisateurs, ni commentaires, ni autres traceurs. Le site se lit gratuitement et sans inscription.</p>
+  </div>
+
+  <div class="card">
+   <h2>Pourquoi nous utilisons ces données (base légale, RGPD)</h2>
+   <p>Votre adresse e-mail sert uniquement à vous envoyer la newsletter que vous avez demandée. La base légale est votre consentement, donné lors de l’inscription. Les cookies de statistiques et de mesure publicitaire reposent eux aussi sur votre consentement (article 6, paragraphe 1, point a) du RGPD et article 22.2 de la loi espagnole LSSI). Vous pouvez le retirer à tout moment : pour la newsletter, avec le <a href="{{ lang_url('/unsubscribe') }}">lien de désinscription</a> présent dans chaque e-mail ; pour les cookies, dans les <a href="{{ lang_url('/cookies#settings') }}" data-cookie-settings>réglages des cookies</a>.</p>
+  </div>
+
+  <div class="card">
+   <h2>Combien de temps nous les gardons</h2>
+   <p>Votre adresse e-mail reste dans la liste d’envoi jusqu’à votre désinscription. Les adresses désinscrites sont supprimées. Les données statistiques sont conservées pendant la durée réglée dans Google Analytics (2 ou 14 mois). Votre choix concernant les cookies est mémorisé pendant 12 mois.</p>
+  </div>
+
+  <div class="card">
+   <h2>Vos droits</h2>
+   <p>Selon le RGPD, vous pouvez nous demander de vous montrer vos données, de les corriger ou de les supprimer. Vous pouvez aussi en limiter l’utilisation, vous y opposer, et récupérer vos données pour les transmettre ailleurs (portabilité). Il suffit d’écrire à <a href="mailto:support@spanified.com">support@spanified.com</a>. Vous avez aussi le droit de déposer une réclamation auprès de l’autorité de protection des données de votre pays. En Espagne, c’est l’AEPD.</p>
+  </div>
+
+  <div class="card">
+   <h2>À qui nous transmettons vos données</h2>
+   <p>Nous ne transmettons votre adresse e-mail qu’aux services qui font fonctionner la newsletter pour nous : notre service d’envoi d’e-mails et Cloudflare (qui traite le formulaire d’inscription). Si vous acceptez les cookies de statistiques ou de marketing, Google et Meta reçoivent les données d’utilisation décrites plus haut. Tous deux peuvent les traiter aux États-Unis selon le cadre de protection des données UE–États-Unis (Data Privacy Framework). Nous ne vendons jamais de données personnelles et ne communiquons jamais votre adresse e-mail à des annonceurs. Si la loi nous oblige à divulguer des données, nous le ferons et nous vous en informerons, sauf si cela nous est interdit.</p>
+  </div>
+
+  <div class="card">
+   <h2>Modifications</h2>
+   <p>Si cette politique change de façon importante, nous l’indiquerons ici et, pour les abonnés, dans la newsletter. Si vous continuez à utiliser le site après une modification, vous acceptez la nouvelle version.</p>
+  </div>
+ </div>
+{% endblock %}

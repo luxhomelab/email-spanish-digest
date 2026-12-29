@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Il faut deux ans de salaire net complets pour financer l’apport d’un logement moyen en Espagne",
+      "body": "Une nouvelle étude révèle que l’apport moyen et les frais d’achat pour un logement en Espagne s’élèvent à 48 000 euros, soit près de deux ans de salaire net. À Madrid et aux Baléares, le coût d’entrée dépasse 80 000 euros, ce qui double le temps nécessaire.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/espanoles-necesitan-anos-sueldo-integro-doble-madrid-baleares-entrada-compra-vivienda_1_13218260.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "Le fisc envoie 130 000 « lettres de la peur » pour des erreurs dans la déclaration de revenus",
+      "body": "L’Agence tributaire (Agencia Tributaria) envoie 130 000 courriers aux contribuables ayant modifié les données pré-remplies de leur Renta (impôt sur le revenu), en les avertissant de possibles sanctions allant de 50 % à 150 % des montants impayés. Les destinataires peuvent corriger volontairement leur déclaration avant tout contrôle officiel.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/13/miles-contribuyentes-reciben-cartas-preventivas-hacienda-hayan-hecho-esto-declaracion-renta-2018548.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "130 000 demandes de régularisation de migrants pendant la première semaine, dans un contexte de bataille juridique",
+      "body": "La procédure extraordinaire de régularisation des migrants sans papiers a reçu plus de 130 000 demandes pendant sa première semaine. Les candidats se heurtent à des doutes sur les pièces justificatives, et le Tribunal suprême examine désormais la légalité du décret.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/epsocial/migracion/noticia-mes-regularizacion-migrantes-130000-solicitudes-semana-dudas-documentales-batalla-ts-20260513181802.html"
+        }
+      ],
+      "category": "migration",
+      "important": false
+    },
+    {
+      "title": "Un cargo russe coulé près de l’Espagne aurait pu transporter des réacteurs nucléaires vers la Corée du Nord",
+      "body": "L’Ursa Major, un cargo russe lié à l’État, a coulé au large des côtes de Murcie en décembre 2024, après trois explosions mystérieuses. De nouveaux éléments suggèrent qu’il transportait peut-être des réacteurs nucléaires de sous-marins destinés à la Corée du Nord.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/internacional/theguardian/misterio-carguero-ruso-hundido-cerca-espana-llevaba-reactores-nucleares-corea-norte_1_13216965.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Aldi baisse les prix de 150 produits et promet 2 000 euros d’économies par an",
+      "body": "La chaîne de supermarchés a réduit les prix de produits de base comme le pain, les produits laitiers et la viande, affirmant que les clients pourraient économiser jusqu’à 2 000 euros par an sur leurs courses hebdomadaires. Aldi affirme que ses produits frais sont déjà moins chers de 15 % que la moyenne du marché.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/aldi-se-suma-rebajas-precios-sector-plena-guerra-abarata-150-productos-pan-lacteos_6969900_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Aide à l’accession pour les moins de 35 ans : location avec option d’achat, jusqu’à 60 480 euros par logement",
+      "body": "Le Plan d’État pour le logement 2026-2030 élargit les aides à la location avec option d’achat pour les jeunes, avec une aide maximale de 60 480 euros par logement protégé. Les loyers payés pendant la durée du bail peuvent être entièrement déduits du prix d’achat final.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/05/14/nuevas-ayudas-vivienda-para-jovenes-menores-35-anos-opcion-compra-hasta-2030-2019955.html"
+        }
+      ],
+      "category": "housing",
+      "important": false
+    },
+    {
+      "title": "L’usage abusif par l’Espagne des fonds européens pour les retraites provoque un scandale à Berlin et des doutes juridiques",
+      "body": "Le gouvernement espagnol a détourné 10 milliards d’euros de fonds européens destinés à la trésorerie des retraites vers d’autres dépenses, comme l’a confirmé la Commission européenne. Cette décision a provoqué un scandale politique en Allemagne et soulevé des questions juridiques en Espagne.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/05/13/6a04b64ee9cf4a06768b456e.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’UE recommande une quarantaine stricte de six semaines pour les passagers du paquebot touché par l’hantavirus",
+      "body": "Le Centre européen de prévention et de contrôle des maladies (ECDC) recommande de considérer tous les passagers du paquebot MV Hondius comme à haut risque et de les placer en quarantaine pendant au moins six semaines. Les responsables affirment que l’hantavirus n’a pas muté au point de se transmettre plus facilement entre humains.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/bruselas-recomienda-una-cuarentena-estricta-seis-semanas-para-todos-los-afectados-por-brote-hantavirus_6970003_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Glovo et les syndicats s’accordent sur le licenciement de 436 livreurs, moins que prévu initialement",
+      "body": "La plateforme de livraison supprimera 436 postes, contre 750 initialement proposés, après des négociations avec les syndicats. Neuf villes ont été épargnées d’une fermeture complète du service, et les livreurs pourront être réaffectés dans des villes voisines avec une indemnisation.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/glovo-acuerda-con-los-sindicatos-un-ere-que-afectara-436-repartidores-300-menos-los-previstos_6970222_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "Le syndicat des chauffeurs de camions et de bus appelle à une grève nationale contre le report de la retraite anticipée",
+      "body": "L’UGT a appelé à une grève nationale en juin pour exiger que le gouvernement respecte un engagement vieux d’un an permettant aux conducteurs professionnels de partir plus tôt à la retraite. La grève pourrait perturber l’approvisionnement des marchandises et les déplacements des voyageurs si le différend n’est pas réglé.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ugt-llama-huelga-camioneros-junio-por-bloqueo-jubilacion-anticipada-los-transportistas_6969949_0.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "🇪🇸 Espagne – 14.05.2026",
+  "engagement": "Qui d’autre a reçu une « lettre de la peur » du fisc ? Quelle a été votre première réaction ? 👇",
+  "date": "2026-05-14"
+}

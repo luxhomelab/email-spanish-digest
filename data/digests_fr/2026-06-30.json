@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "title": "⚠️ Fin de la régularisation de masse, le Tribunal suprême menace de la suspendre",
+      "body": "Plus d’un million de demandes ont été déposées avant la date limite du 30 juin pour la régularisation exceptionnelle des migrants en Espagne, bien au-delà des 750 000 prévues par le gouvernement. Toutefois, le Tribunal suprême s’inquiète de la conformité du dispositif avec le droit européen de l’immigration et envisage de saisir la Cour de justice de l’Union européenne, ce qui pourrait suspendre l’ensemble du programme. Le tribunal a donné cinq jours aux parties pour présenter leurs arguments. La régularisation, qui accorde un statut légal aux résidents sans papiers, est en vigueur depuis le 14 avril, mais les demandes pourraient être incertaines si la suspension est confirmée.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/desalambre/ultimas-horas-pedir-regularizacion-plazo-acaba-millon-solicitudes-presentadas_1_13343287.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/29/6a42ab3821efa0986f8b45bd.html"
+        }
+      ],
+      "category": "visa",
+      "important": true
+    },
+    {
+      "title": "L’Espagne affrontera l’Autriche en seizièmes de finale de la Coupe du monde le 2 juillet",
+      "body": "L’Espagne, qui a terminé première de son groupe sans défaite, affrontera l’Autriche en seizièmes de finale de la Coupe du monde 2026 de la FIFA. Le match est prévu le 2 juillet à 21 h, heure de la péninsule espagnole, à Guadalajara, au Mexique. La sélection vise un deuxième titre mondial.",
+      "sources": [
+        {
+          "name": "Marca",
+          "url": "https://www.marca.com/futbol/mundial/2026/06/29/espana-camino-segunda-estrella-vive-dieciseisavos-final-mundial-austria.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Le gouvernement veut porter la TVA sur les appartements touristiques à 21 % dans son plan logement",
+      "body": "Le gouvernement espagnol prévoit d’approuver en juillet, par décret royal, un plan logement qui comprend le relèvement de la TVA sur les appartements touristiques à 21 %. Ce plan, négocié entre le PSOE et Sumar, prévoit aussi des mesures pour stabiliser les loyers et lutter contre la fraude locative. La hausse de la TVA vise directement le marché de la location de courte durée, un secteur prisé des investisseurs immobiliers et des touristes.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-gobierno-impulsa-paquete-medidas-vivienda-eleva-21-iva-pisos-turisticos-20260629132135.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Un juge du Tribunal suprême doute de la validité des prolongations des baux locatifs",
+      "body": "Un juge du Tribunal suprême a exprimé des doutes sur la légalité des prolongations exceptionnelles de baux qui concernent jusqu’à un million de locataires. Ces prolongations, qui couvrent les contrats arrivant à échéance entre le 30 avril et le 31 décembre, pourraient être annulées, privant les locataires du droit au renouvellement. Le gouvernement a annoncé un nouveau plan logement comprenant de nouvelles mesures de prolongation, mais l’incertitude juridique demeure pour de nombreux ménages.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/magistrada-supremo-reconoce-dudas-validez-prorroga-extraordinaria-alquileres_1_13343177.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "L’Euribor se stabilise à 2,80 %, mais les prêts à taux variable coûtent jusqu’à 1 500 euros de plus par an",
+      "body": "L’Euribor a clôturé juin à 2,80 %. Bien qu’il se soit stabilisé, les titulaires de prêts à taux variable subissent toujours des hausses de remboursement annuelles pouvant atteindre 1 500 euros par rapport à l’an dernier. La prochaine réunion de la BCE aura lieu le 23 juillet, et les taux devraient rester entre 2,6 % et 2,9 % d’ici là. Les propriétaires à taux variable continueront de ressentir la pression tout au long de l’été.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/mercados/finanzas-personales/2026-06-29/euribor-hipoteca-bce-tipos-de-interes-cuota_4380310/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Lagarde annonce des hausses de taux limitées malgré le conflit en Iran",
+      "body": "La présidente de la Banque centrale européenne, Christine Lagarde, a indiqué que les hausses de taux à venir seront modérées, alors même que le conflit en Iran fait grimper l’inflation. La BCE a relevé ses taux de 0,25 point en juin, et l’inflation de mai s’établissait à 3,2 %. Christine Lagarde a estimé que l’économie européenne est plus résiliente que lors de la crise ukrainienne de 2022-2023, ce qui laisse penser que le coût de l’emprunt ne va pas fortement augmenter.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/lagarde-sugiere-que-subida-los-tipos-interes-sera-limitada-pese-guerra-iran_7008465_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le nombre d’indépendants étrangers en Espagne atteint un niveau record",
+      "body": "L’Espagne a enregistré un record de 519 137 autónomos étrangers en mai 2026, soit une hausse de 7,25 % sur un an et une progression de 119 % depuis 2008. Le nombre total d’indépendants dans le pays s’élève à 3,46 millions. Cette hausse traduit le rôle croissant des entrepreneurs étrangers, et devrait s’accélérer avec le processus de régularisation en cours.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/06/29/6a42c707e4d4d867018b45b3.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La loi sur les petits-enfants déclenche une polémique, le PP accuse le gouvernement de chercher des voix",
+      "body": "La loi des petits-enfants, qui permet aux descendants d’exilés de la guerre civile d’obtenir la nationalité espagnole, suscite de vives critiques du Parti populaire, qui parle d’« ingénierie électorale ». Selon les chiffres officiels, 2,4 millions de demandes de rendez-vous ont été déposées et plus de 544 000 nationalités ont été accordées depuis l’entrée en vigueur de la loi. Le gouvernement défend cette mesure comme une justice réparatrice, mais la polémique pourrait donner lieu à des contestations politiques.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/06/29/6a42ac2ce4d4d8d05b8b45b2.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "L’Espagne va supprimer l’impôt sur la production d’électricité, ce qui réduira les factures de 6 %",
+      "body": "Le gouvernement va supprimer progressivement l’impôt sur la production d’électricité (IVPEE) d’ici 2028, en le ramenant à 5 % en 2026 et à 3,5 % en 2027, avant sa suppression totale. Cette mesure devrait réduire les factures d’électricité typiques des ménages de jusqu’à 6 %, mais coûtera à l’État environ 2,7 milliards d’euros de recettes sur deux ans.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/gobierno-accede-ahora-reclamacion-historica-industria-elimina-un-impuesto-electrico-que-bajara-luz-un-6_7008198_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "L’administration fiscale perquisitionne 41 entreprises immobilières dans six régions pour fraude",
+      "body": "L’administration fiscale espagnole a lancé l’opération Insulae, en mobilisant 170 agents pour contrôler 41 entreprises immobilières dans six communautés autonomes, soupçonnées de fraude fiscale. Les enquêteurs examinent des paiements en espèces non déclarés et des commissions illégales à Valence, en Andalousie, en Catalogne, à Madrid, aux Canaries et aux Baléares. Au total, 49 sociétés et 18 personnes physiques font l’objet de l’enquête.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/agencia-tributaria-despliega-una-operacion-contra-fraude-fiscal-inmobiliario-seis-comunidades_7008282_0.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Les locations estivales en bord de mer atteignent un record, plus de 1 100 euros par semaine",
+      "body": "Le loyer hebdomadaire moyen d’un bien en bord de mer en Espagne a bondi de 17,5 % sur un an pour atteindre un record de 1 142 euros. Les Baléares sont les plus chères, à 2 923 euros par semaine, tandis que la Costa del Sol enregistre une hausse de 23,3 %. Aucune zone côtière n’a connu de baisse de prix, ce qui rend les locations de vacances inaccessibles pour beaucoup.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/alquiler-verano-costa-mas-caro-que-nunca-las-playas-atlanticas-cantabricas-marcan-ritmo-las-subidas_6983795_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "La Cour suprême américaine rejette le recours de l’Espagne, ouvrant la voie à l’exécution des sentences sur les énergies renouvelables",
+      "body": "La Cour suprême des États-Unis a rejeté la demande de protection juridique de l’Espagne, confirmant une décision de la cour d’appel fédérale de Washington qui permet l’exécution de sentences arbitrales internationales contre l’Espagne. Ces sentences font suite aux baisses rétroactives des aides aux énergies renouvelables décidées par Madrid, qui ont touché les investisseurs étrangers. Cette décision ouvre la voie aux plaignants pour recouvrer des millions d’euros.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/legal-00345/noticia-supremo-eeuu-rechaza-recurso-espana-despeja-camino-ejecutar-laudos-renovables-20260629161520.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Les jeunes Espagnols sont dans une situation moins bonne qu’il y a trente ans, selon un rapport",
+      "body": "Les jeunes Espagnols sont dans une situation sociale et économique moins favorable qu’en 1995, selon un nouvel indicateur synthétique de la Fondation PwC. Cet indice, qui suit 39 variables couvrant la démographie, l’emploi, l’éducation et le logement, montre une détérioration constante depuis la crise financière de 2008, sans retour aux niveaux d’avant la crise.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-06-29/juventud-espana-vivienda-empleo-demografia-1hms-1svm_4380429/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Le Congrès vote pour garder secrets les prix des médicaments du système de santé public",
+      "body": "Le Congrès espagnol a approuvé un amendement rendant secrets les prix des médicaments du système de santé public. Cette mesure, ajoutée à un projet de loi sur le dépistage néonatal, est critiquée par Podemos, qui y voit une perte de transparence. Son effet direct sur l’accès des patients aux médicaments reste incertain.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/sociedad/2026/06/30/sanidad-precios-medicamentos-sanidad-publica-secretos-ley-2033183.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    }
+  ],
+  "lang": "fr",
+  "headline": "L’Espagne aujourd’hui, sans le bruit",
+  "engagement": "Avez-vous réussi à déposer votre demande de régularisation avant la date limite d’aujourd’hui ? Partagez votre expérience. 👇",
+  "date": "2026-06-30"
+}
