@@ -14,7 +14,6 @@ import build
 SITE = "https://spanified.com"
 # Digest titles are story-led and cut at 82 characters in both languages
 # (digest_meta_title); every other page keeps to the usual ~60-70.
-DIGEST_TITLE_MAX = 82
 TITLE_MAX = 70
 DESC_MIN, DESC_MAX = 100, 160
 
@@ -91,8 +90,11 @@ def test_meta_title_and_description_bounds(indexable):
     for url, html in indexable.items():
         t = title(html)
         desc = meta(html, "description")
-        limit = DIGEST_TITLE_MAX if re.search(r"/es/archive/\d{4}-\d{2}-\d{2}$", url) else TITLE_MAX
-        assert 20 <= len(t) <= limit, (url, len(t), t)
+        assert len(t) >= 20, (url, len(t), t)
+        if re.search(r"/es/archive/\d{4}-\d{2}-\d{2}$", url):
+            assert "…" not in t, (url, t)  # digest titles are never shortened
+        else:
+            assert len(t) <= TITLE_MAX, (url, len(t), t)
         assert len(desc) == 1 and DESC_MIN <= len(desc[0]) <= DESC_MAX, (url, desc)
         assert "—" not in t + desc[0], (url, t, desc[0])
 

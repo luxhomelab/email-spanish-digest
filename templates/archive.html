@@ -21,7 +21,7 @@
 {"@context": "https://schema.org", "@type": "ItemList",
  "name": {{ (t("Spain Daily archive") ~ (t(" — page {n}", n=pagination.current) if pagination.current > 1 else ""))|tojson }},{% if page_lang|default('en') != 'en' %} "inLanguage": "{{ page_lang }}",{% endif %}
  "itemListElement": [{% for digest in digests %}
-  {"@type": "ListItem", "position": {{ loop.index }}, "item": {"@type": "Article", "headline": {{ digest.headline|tojson }}, "url": "{{ site_url }}{{ digest.url }}", "datePublished": "{{ pub_date(digest.date) }}"}}{% if not loop.last %},{% endif %}{% endfor %}
+  {"@type": "ListItem", "position": {{ loop.index }}, "item": {"@type": "Article", "headline": {{ digest.title|tojson }}, "url": "{{ site_url }}{{ digest.url }}", "datePublished": "{{ pub_date(digest.date) }}"}}{% if not loop.last %},{% endif %}{% endfor %}
  ]}
 </script>
 {% endif %}
@@ -34,7 +34,7 @@
   <a class="digest-card" href="{{ digest.url }}">
    {% if loop.first and pagination.current == 1 %}<span class="latest-badge">{{ t("Latest") }}</span>{% endif %}
    <div class="digest-date">{{ digest.date_display }}</div>
-   <div class="digest-headline">{{ digest.headline }}</div>
+   <div class="digest-headline">{{ digest.title }}</div>
    <div class="digest-meta">
     <span class="digest-count">{{ t("{n} news", n=digest.story_count) }}</span>
     {% if digest.top_categories %}
