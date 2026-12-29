@@ -4,7 +4,7 @@ title: Acheter, posséder et vendre un logement en Espagne : le guide complet
 meta_title: Acheter en Espagne : étapes, frais, impôts et crédit
 meta_description: Acheter un appartement ou une maison en Espagne : étapes, 8 à 12 % de frais, NIE, nota simple, arras, prêt immobilier, ITP ou IVA, coûts annuels.
 date: 2026-11-02
-updated: 2026-12-20
+updated: 2026-12-28
 author: Dmytro Shvechikov
 excerpt: Tout sur l’immobilier en Espagne au même endroit : comment trouver un appartement et vérifier son prix, quels documents regarder, comment fonctionnent les contrats et le prêt, et ce que coûtent l’achat, la vie de propriétaire et la vente.
 image_alt: Couverture du guide de l’achat d’un appartement en Espagne
