@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-30",
+  "title": "Home prices up 14.5%, Euribor climbs, new cars stuck",
+  "duration": 606,
+  "length": 9703810,
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 20.16,
+      "title": "Intro"
+    },
+    {
+      "startTime": 44.84,
+      "title": "Home prices and mortgages"
+    },
+    {
+      "startTime": 155.893,
+      "title": "Feijóo's January debate"
+    },
+    {
+      "startTime": 241.662,
+      "title": "Tax Agency and DGT hacks"
+    },
+    {
+      "startTime": 334.012,
+      "title": "Retirement at sixty-seven"
+    },
+    {
+      "startTime": 383.319,
+      "title": "Electricity charges fall"
+    },
+    {
+      "startTime": 422.009,
+      "title": "Dads doing more"
+    },
+    {
+      "startTime": 470.871,
+      "title": "In brief"
+    },
+    {
+      "startTime": 553.211,
+      "title": "Outro"
+    }
+  ],
+  "summary": "Spanish home prices end the year 14.5% higher and variable mortgages are getting more expensive too. We also look at the date for Feijóo's investiture debate, the hacks at the Tax Agency and the DGT, and the retirement age reaching 67. Plus, one part of your electricity bill is going down, and dads in Spain are doing more.\n\nEnjoying Spain Daily? Support us: https://buymeacoffee.com/spanified",
+  "transcript": {
+    "version": "1.0.0",
+    "segments": [
+      {
+        "speaker": "Dima",
+        "startTime": 1.2,
+        "endTime": 5.94,
+        "body": "Inna, maybe sixty thousand new cars in Spain are stuck right now."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 5.94,
+        "endTime": 8.128,
+        "body": "Stuck? Stuck where, on a ship?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 8.128,
+        "endTime": 14.982,
+        "body": "In the paperwork! One cyberattack, and the registrations jammed. really? Just before New Year."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 14.982,
+        "endTime": 20.16,
+        "body": "Hang on. The car aid ends tomorrow! Does a stuck buyer lose that money?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 24.16,
+        "endTime": 32.033,
+        "body": "We'll get to that. Good morning! It's Wednesday, the thirtieth of December, and this is Spain Daily, from Spanified dot com!"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 32.033,
+        "endTime": 44.54,
+        "body": "I'm Inna, here with Dima. Later: one part of your electricity bill is heading down, and an old debt has something to do with it. And are dads in Spain catching up with mums? But first, home prices."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 48.24,
+        "endTime": 61.278,
+        "body": "Homes in Spain will end the year fourteen and a half percent more expensive on average. That's from the appraisal firm Tinsa, and it's a faster rise than last year. The main reason is simple: there aren't enough homes."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 61.278,
+        "endTime": 74.974,
+        "body": "And buying takes a bigger bite of your income, Veinte Minutos reports. It's worst in the Balearics. There, on Tinsa's theoretical measure, a mortgage takes almost sixty-two percent of an average household's disposable income. wow"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 74.974,
+        "endTime": 79.459,
+        "body": "Hold on. So on the islands, the flat eats first, and the family eats after?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 79.459,
+        "endTime": 85.26,
+        "body": "Pretty much. But if you already own a home, Dima, it's a good year. Yours is probably worth more."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 85.26,
+        "endTime": 91.779,
+        "body": "On paper! You still have to live somewhere. Sell high, and then you buy high. true So who's actually winning?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 91.779,
+        "endTime": 97.162,
+        "body": "Not the first-time buyer. They've got nothing to sell. They're just running after the bus."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 97.162,
+        "endTime": 99.734,
+        "body": "Does the bus slow down next year, at least?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 99.734,
+        "endTime": 108.346,
+        "body": "It slows, but it doesn't stop. Tinsa expects smaller rises, still above inflation. Some buyers are cooling off, but the homes are still missing."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 108.346,
+        "endTime": 131.371,
+        "body": "And the loan is getting more expensive too. The Euribor is the rate most variable mortgages follow. It's set to close December near three point three percent, its highest since the summer of twenty twenty-four. Take a loan of a hundred and fifty thousand euros over twenty-five years, at Euribor plus one point. After its annual review, you'd pay about eighty-seven euros more a month."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 131.371,
+        "endTime": 134.481,
+        "body": "Oof. Every single month? Is this the peak, at least?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 134.481,
+        "endTime": 144.11,
+        "body": "I wouldn't bet on it. The European Central Bank has raised rates three times because of inflation. Markets think another rise could come around the end of March."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 144.11,
+        "endTime": 150.808,
+        "body": "Or the eurozone data gets weaker, and the rises stop. hm There could even be a cut. Let me have some hope, Dima."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 150.808,
+        "endTime": 155.593,
+        "body": "You keep the hope. But if your review is coming up, plan for the higher payment."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 157.593,
+        "endTime": 183.05,
+        "body": "The next government has its big test in two weeks. Congress will debate Alberto Núñez Feijóo's bid to become prime minister on January twelfth and thirteenth, La Vanguardia reports. He leads the conservative PP. Vox leader Santiago Abascal guarantees his support, but there's no deal yet. He gives three options thirty-three percent each: a coalition, a pact without cabinet seats, or support case by case."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 183.05,
+        "endTime": 188.567,
+        "body": "Thirty-three, thirty-three, thirty-three. Very tidy! Can Feijóo even win without a deal?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 188.567,
+        "endTime": 199.415,
+        "body": "He can. Abascal promises the votes 'under any circumstances'. And if the first vote fails, there's a second one forty-eight hours later. Then he just needs more yes than no."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 199.415,
+        "endTime": 202.738,
+        "body": "Then two weeks sounds like enough to settle the rest."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 202.738,
+        "endTime": 208.256,
+        "body": "For the votes, sure. For a shared programme, I'm less convinced. Look at Cuba this week."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 208.256,
+        "endTime": 223.806,
+        "body": "On Monday, the United States attacked military sites in Havana. Abascal backed the attack. Feijóo took several hours to respond, Europa Press reports. He then asked for 'restraint and respect for international law', without expressly condemning it."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 223.806,
+        "endTime": 228.446,
+        "body": "So if they do govern together, does Vox get to steer Spain's line on this?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 228.446,
+        "endTime": 241.362,
+        "body": "Probably not much in the end, says Carlos Malamud, a researcher at the Elcano Institute. But he warns of something else. A humanitarian crisis could push many Cubans to leave, and some might head for Spain."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 243.362,
+        "endTime": 263.793,
+        "body": "Closer to home, be careful with your post. The Tax Agency has reported a second unauthorised access to taxpayer data, El Diario says, less than ten days after the first. This time it showed names, tax addresses and dates of birth. The agency warns of fake letters that demand invented debts or ask for bank details."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 263.793,
+        "endTime": 270.344,
+        "body": "A letter with my full name and the right address? I'd believe that one. How do you tell if it's real?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 270.344,
+        "endTime": 281.824,
+        "body": "Not by the address, not any more. right Check it in the agency's online office before you pay or share anything. If the letter has a secure verification code, the CSV, use that."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 281.824,
+        "endTime": 285.975,
+        "body": "And while we're on hackers, Inna: who's behind those stuck cars?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 285.975,
+        "endTime": 304.525,
+        "body": "The Guardia Civil arrested a twenty-one-year-old in Barcelona yesterday, El Mundo reports. He's admitted the attack on the DGT, the traffic authority. It has blocked registrations of new cars. The DGT is issuing temporary permits, but a full fix looks likely only after January seventh."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 304.525,
+        "endTime": 313.281,
+        "body": "Twenty-one! Okay, now the money. The Plan Auto Plus aid is up to five thousand five hundred euros. If your car's stuck, do you lose it?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 313.281,
+        "endTime": 327.875,
+        "body": "That's not settled yet. Registrations stuck since December twenty-first can carry tomorrow's date, and that protects the dealers' yearly targets. But on the aid, the dealers' association only hopes that buyers won't lose out."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 327.875,
+        "endTime": 333.712,
+        "body": "Hope isn't a bank transfer. And the full fix will probably come a week after the aid ends."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 335.712,
+        "endTime": 343.887,
+        "body": "Friday brings another date to know, for anyone counting the years to retirement. Dima, does everyone have to work until sixty-seven now?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 343.887,
+        "endTime": 366.248,
+        "body": "Not everyone. From January first, the ordinary age is sixty-seven if you have less than thirty-eight years and six months of contributions. People are already retiring later, El País reports, and pension spending has hit a record this year. The average retirement pension for the self-employed is still far below the one in the general scheme, which covers most employees."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 366.248,
+        "endTime": 369.795,
+        "body": "Ouch, for the self-employed. Does anything go up next year?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 369.795,
+        "endTime": 375.565,
+        "body": "Most pensions, by three and a half percent. And the minimum ones go up by more than double that."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 375.565,
+        "endTime": 383.019,
+        "body": "Lovely if you're already retired. But the baby boomers keep retiring, so the people working now are carrying a heavier bill."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 385.419,
+        "endTime": 391.599,
+        "body": "Then let's find a bill that's getting lighter. Inna, which part of the electricity bill is going down?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 391.599,
+        "endTime": 410.501,
+        "body": "The regulated part, the costs set by the state and not by your company. System charges fall five point six percent next year, Cinco Días reports. Household grid tolls, what you pay to use the network, drop two point seven percent. And here's the old debt: the system has about half as much to repay as this year."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 410.501,
+        "endTime": 414.499,
+        "body": "Oh, that's good news. So does the whole bill drop by five percent?"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 414.499,
+        "endTime": 418.801,
+        "body": "Sadly, no. aw What your company charges for the power is another story."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 418.801,
+        "endTime": 421.709,
+        "body": "Fine. I'll celebrate, but with only one lamp on."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 424.109,
+        "endTime": 442.141,
+        "body": "Here's something that needs no electricity at all: time with your children. El País has collected a long list of good news for the new year. One item is about fathers of young children in Spain. They now spend ninety-eight minutes a day caring for them, double the figure from two thousand and three."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 442.141,
+        "endTime": 456.446,
+        "body": "The list also has good news for everyone: people around the world live longer than they did in the year two thousand, according to the UN. But back to parents. Mothers in Spain still spend about forty-five minutes a day more than fathers."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 456.446,
+        "endTime": 460.473,
+        "body": "Still, double is double! Okay, dads, you get applause. A short one."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 460.473,
+        "endTime": 462.998,
+        "body": "Short? Come on, Inna, they're catching up!"
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 462.998,
+        "endTime": 467.746,
+        "body": "With forty-five minutes to go! fair That's a bath, pyjamas and a bedtime story."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 467.746,
+        "endTime": 470.571,
+        "body": "Sold. Dads, your January starts with wet socks."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 472.071,
+        "endTime": 496.631,
+        "body": "On a more serious note, to Ceuta, Spain's city on the North African coast. Temporary migrant camps there will stay open until at least February twenty-eighth. Three facilities remain, Europa Press reports. More than twenty thousand people have left Ceuta since a single command took charge of the state's response. That command ends tomorrow, and the Government Delegation, the state's office there, takes over on Friday."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 497.381,
+        "endTime": 517.318,
+        "body": "In Melilla, Spain's other city on that coast, November's election result stands. The Supreme Court rejected Vox's appeal, El País reports. The Socialists beat the PP by almost four thousand eight hundred votes, so five disputed ballots wouldn't change the seats. The court said an unexpected result isn't enough evidence of irregularities."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 517.318,
+        "endTime": 519.318,
+        "body": "Can Vox still take it any further?"
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 519.318,
+        "endTime": 522.141,
+        "body": "There's one door left: the Constitutional Court."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 522.891,
+        "endTime": 546.554,
+        "body": "And that court has just strengthened patients' rights. Anyone urgently admitted to psychiatric care against their will can see the evidence, La Vanguardia reports. They can also challenge it before a judge. A man in Logroño, in northern Spain, won the case after his lawyer was denied his clinical history. Hospitals must notify a court within twenty-four hours, and a judge decides within seventy-two."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 546.554,
+        "endTime": 552.911,
+        "body": "So the patient isn't left guessing. The judge has to say which documents were used, and make them available."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 555.311,
+        "endTime": 567.557,
+        "body": "So, for your diary. Tomorrow, the car aid formally ends. On Friday, the new retirement age arrives. After January seventh, car registrations will probably get their full fix. And on the twelfth, the Feijóo debate begins."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 567.557,
+        "endTime": 579.636,
+        "body": "Want all of this in writing? Sign up for our free email digest at spanified dot com. Every morning you get the day's stories, each with a direct link to the original source, so you can read more and check it yourself."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 579.636,
+        "endTime": 586.372,
+        "body": "And if our morning chat brightens your day, you can support us on Buy Me a Coffee. The link's in the episode description."
+      },
+      {
+        "speaker": "Dima",
+        "startTime": 586.372,
+        "endTime": 590.324,
+        "body": "Thank you for spending your morning with us, wherever you're listening."
+      },
+      {
+        "speaker": "Inna",
+        "startTime": 590.324,
+        "endTime": 592.161,
+        "body": "That's Spain Daily. Hasta mañana!"
+      }
+    ]
+  }
+}
