@@ -1,0 +1,301 @@
+{
+  "items": [
+    {
+      "title": "Spanish home prices rise 14.5% in 2026, Tinsa says",
+      "body": "Home prices will end 2026 up 14.5% on average, after an 11% rise in 2025, appraisal firm Tinsa says. The main cause is a shortage of homes. Cantabria rose most (17.3%), while Madrid city gained 10.7% and Barcelona city 6.9%. Tinsa expects slower rises in 2027, but still above inflation.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-vivienda-espana-apenas-levantado-pie-acelerador-2026_7078617_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Euribor near 3.33% set to push mortgage payments up",
+      "body": "The Euribor, the benchmark for variable mortgages, is set to close December near 3.33%, its highest since summer 2024. A €150,000, 25-year loan at Euribor plus one point would cost about €87 more a month after its annual review. The European Central Bank has raised rates three times amid inflation, and markets do not rule out more.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-despedira-ano-3-33-encarecera-las-hipotecas-hasta-2-000-euros_7078769_0.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Feijóo investiture debate set for January 12-13, Vox role open",
+      "body": "Congress will debate PP leader Alberto Núñez Feijóo's bid to become prime minister on January 12-13, 2027. Vox leader Santiago Abascal has guaranteed his party's support, but the two sides have not agreed on a programme or a coalition. Feijóo prefers to govern together. Abascal says a programme pact without cabinet seats is just as likely.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html"
+        },
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Tax Agency reports second unauthorised access to taxpayer data",
+      "body": "The Tax Agency reported a second unauthorised access on December 26, exposing names, tax addresses, and dates of birth. The first, disclosed on December 17, exposed names and tax ID numbers. Watch for fake letters demanding money or bank details. Check any letter through the agency's online office before you pay or share data.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Record pension bill; retirement age hits 67 on January 1",
+      "body": "The ordinary retirement age reaches 67 on January 1, 2027 for workers with less than 38 years and six months of contributions. Most pensions will rise 3.5% in 2027. Contributory pension spending topped €201 billion in 2026, a record, as baby boomers retire and pensions rise with inflation. New retirees get €1,623 a month on average.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
+        },
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Electricity system charges to fall 5.6% in 2027",
+      "body": "Electricity system charges will fall 5.6% in 2027 and grid tolls an average 4.2%, under an order published in the BOE (official state gazette). Tolls for households will drop 2.7%. Both are regulated costs within power bills. Charges are falling mainly because the system has less old debt to repay and expects more tax revenue.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/companias/2026-12-29/los-cargos-electricos-bajaran-un-56-en-2027-y-los-peajes-se-reduciran-un-42.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "PP and Vox split over US attack on Cuba",
+      "body": "The US attack on military sites in Havana on December 28 has divided PP and Vox as they discuss Spain's next government. Vox leader Santiago Abascal backed it. PP leader Alberto Núñez Feijóo urged \"restraint and respect for international law\" without expressly condemning it. One analyst warns a humanitarian crisis could send Cubans to Spain.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-vox-chocan-respecto-relacion-eeuu-ataque-cuba-pone-prueba-politica-exterior-feijoo-20261229162947.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Supreme Court rejects Vox challenge to Melilla election result",
+      "body": "The Supreme Court dismissed Vox's appeal against the November 29 result in Melilla, where PSOE won the only Congress seat and two senators after three decades of PP dominance. Vox alleged irregularities, including vote inducement. The court said an unexpected result is not enough evidence. Only a Constitutional Court appeal remains.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-29/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Court backs right to challenge forced psychiatric admission",
+      "body": "Anyone urgently admitted to psychiatric care against their will can see the evidence and challenge it before a judge, the Constitutional Court ruled. Hospitals must notify a court within 24 hours, and the judge decides within 72 hours. The case involved a man in Logroño whose lawyer was denied access to his clinical history.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20261229/11718931/internado-trastorno-mental-podra-impugnar-medida-debera-contar-autorizacion-juez.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "DGT hack delays 60,000 new cars, man arrested in Barcelona",
+      "body": "The DGT traffic authority is issuing temporary permits after a mid-December cyberattack held up an estimated 60,000 new cars. A full fix is likely after January 7. Police arrested a 21-year-old in Barcelona, who has admitted the attack. Plan Auto+ aid of up to €5,500 ends on December 31, and dealers hope affected buyers will not lose out.",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b33bbe5e4d4d801178b4571.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Ceuta migrant camps to stay open until at least February 28",
+      "body": "Temporary migrant camps in Ceuta will stay open until at least February 28, 2027, acting government delegate David de la Encina said. Three facilities remain after three adult camps closed. The single command running the state's response ends on December 31, and the Government Delegation takes over coordination on January 1.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-campamentos-inmigrantes-ceuta-seguiran-operativos-menos-28-febrero-20261229132853.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Longer lives, more hands-on dads: 42 good news stories",
+      "body": "An El País newsletter lists 42 pieces of good news to start 2027. Global life expectancy has risen from 66 to 73 years since 2000, according to the UN. In Spain, teenage motherhood has fallen 52% since 2000. Fathers of young children in Spain spend 98 minutes a day caring for them, double the 2003 figure, while mothers spend 143.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "engagement": "The Euribor is ending the year near 3.33%. Which mortgage would you pick right now? A) Fixed B) Variable C) No mortgage 👇",
+  "subject": "Home prices up 14.5%, dearer mortgages and retirement at 67",
+  "threads_hook": "Thought buying a home in Spain got expensive in 2025? Prices rose 11% that year. In 2026 it's 14.5%, says appraisal firm Tinsa. Demand is cooling a bit. The shortage of homes isn't.",
+  "variant": "Spain today. Briefly.",
+  "headline": "Spain today. Briefly.",
+  "date": "2026-12-30",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-30T07:03:18.488781+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 550,
+    "items_selected_pass1": 24,
+    "fact_sheets_extracted": 24,
+    "items_after_importance_filter": 15,
+    "items_in_digest": 12
+  },
+  "selection_reasons": {
+    "33": "Explainer on the investiture debate scenarios for PP-Vox (12-13 January), the main national political story with a clear Spanish side",
+    "329": "Latest update: Feijóo to be invested on the 13th, but Vox's place in the Government is still unresolved",
+    "24": "Spain's own position on the US attack on Cuba: PP and Vox split over foreign policy, testing Feijóo's government plans",
+    "10": "DGT cyberattack blocks registrations of 60,000 new cars, with a nationwide impact on dealers and the planned aid",
+    "11": "Arrest in Barcelona over the DGT hack, a national investigation with the CNI and Guardia Civil",
+    "79": "Second unauthorised access to taxpayer data at the Agencia Tributaria in under ten days, affecting residents' personal data",
+    "469": "Tinsa data: home prices up 14.5% in 2026, a key indicator for buyers, renters and mortgage holders",
+    "468": "Euribor ends the year at 3.33%, seventh monthly rise, directly raising variable-rate mortgage payments",
+    "311": "Record pension bill above €200bn per year, with 6.2% growth, relevant for the pensions debate",
+    "539": "Electricity regulated charges fall 5.6% and tolls 4.2% in 2027, a concrete cut for household bills",
+    "234": "Ingreso Mínimo Vital amounts rise in 2027 under Real Decreto-ley 46/2026, a benefit affecting many residents",
+    "125": "Official 2027 public holiday calendar, useful for planning for all residents and workers",
+    "492": "Ceuta migrant camps stay open at least until 28 February, a migration policy development",
+    "405": "Constitutional Court ruling: anyone admitted for mental health reasons can challenge the internment, a legal precedent",
+    "307": "Supreme Court rejects Vox's appeal on Melilla results, a court ruling on electoral validity",
+    "50": "Barcelona proposes €580,000 fine on coliving fund Vandor for breaching the 30% protected housing rule, a precedent for the sector",
+    "193": "AESAN alert on toxic seeds in pink pepper and pepper mixes, 17 products affected, a national health risk",
+    "470": "Bizum Pay and the digital euro: payment changes coming in 2027 that affect everyday banking",
+    "122": "PSOE confirms it will vote against Feijóo's investiture, shaping the opposition line in Congress",
+    "239": "Positive news: 42 good-news data points for the start of 2027",
+    "109": "Positive news: reservoirs close 2026 at their best level in 12 years",
+    "483": "Positive economic news: Spain on track for about 101 million tourists in 2026, according to Funcas",
+    "477": "Average new retirement pension up 13% in a decade to €1,620, relevant for pension-related planning",
+    "107": "Cubans living in Spain react to the US attack, showing the Spanish diaspora angle of the Cuba crisis"
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
+      "reason": "Explainer on the investiture debate scenarios for PP-Vox (12-13 January), the main national political story with a clear Spanish side"
+    },
+    {
+      "url": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html",
+      "reason": "Latest update: Feijóo to be invested on the 13th, but Vox's place in the Government is still unresolved"
+    },
+    {
+      "url": "https://www.europapress.es/nacional/noticia-pp-vox-chocan-respecto-relacion-eeuu-ataque-cuba-pone-prueba-politica-exterior-feijoo-20261229162947.html",
+      "reason": "Spain's own position on the US attack on Cuba: PP and Vox split over foreign policy, testing Feijóo's government plans"
+    },
+    {
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b33bbe5e4d4d801178b4571.html",
+      "reason": "DGT cyberattack blocks registrations of 60,000 new cars, with a nationwide impact on dealers and the planned aid"
+    },
+    {
+      "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
+      "reason": "Arrest in Barcelona over the DGT hack, a national investigation with the CNI and Guardia Civil"
+    },
+    {
+      "url": "https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html",
+      "reason": "Second unauthorised access to taxpayer data at the Agencia Tributaria in under ten days, affecting residents' personal data"
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-vivienda-espana-apenas-levantado-pie-acelerador-2026_7078617_0.html",
+      "reason": "Tinsa data: home prices up 14.5% in 2026, a key indicator for buyers, renters and mortgage holders"
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-despedira-ano-3-33-encarecera-las-hipotecas-hasta-2-000-euros_7078769_0.html",
+      "reason": "Euribor ends the year at 3.33%, seventh monthly rise, directly raising variable-rate mortgage payments"
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html",
+      "reason": "Record pension bill above €200bn per year, with 6.2% growth, relevant for the pensions debate"
+    },
+    {
+      "url": "https://cincodias.elpais.com/companias/2026-12-29/los-cargos-electricos-bajaran-un-56-en-2027-y-los-peajes-se-reduciran-un-42.html",
+      "reason": "Electricity regulated charges fall 5.6% and tolls 4.2% in 2027, a concrete cut for household bills"
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/30/ingreso-minimo-vital-sube-ano-nuevas-cuantias-mes-imv-2027-2080400.html",
+      "reason": "Ingreso Mínimo Vital amounts rise in 2027 under Real Decreto-ley 46/2026, a benefit affecting many residents"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/calendario-laboral-2027-todos-festivos-puentes-espana_7042615_0.html",
+      "reason": "Official 2027 public holiday calendar, useful for planning for all residents and workers"
+    },
+    {
+      "url": "https://www.europapress.es/nacional/noticia-campamentos-inmigrantes-ceuta-seguiran-operativos-menos-28-febrero-20261229132853.html",
+      "reason": "Ceuta migrant camps stay open at least until 28 February, a migration policy development"
+    },
+    {
+      "url": "https://www.lavanguardia.com/vida/20261229/11718931/internado-trastorno-mental-podra-impugnar-medida-debera-contar-autorizacion-juez.html",
+      "reason": "Constitutional Court ruling: anyone admitted for mental health reasons can challenge the internment, a legal precedent"
+    },
+    {
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-29/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n.html",
+      "reason": "Supreme Court rejects Vox's appeal on Melilla results, a court ruling on electoral validity"
+    },
+    {
+      "url": "https://www.eldiario.es/economia/detras-vandor-fondo-coliving-barcelona-quiere-multar-incumplir-vivienda-protegida_1_13762646.html",
+      "reason": "Barcelona proposes €580,000 fine on coliving fund Vandor for breaching the 30% protected housing rule, a precedent for the sector"
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/salud/2026/12/29/consumo-vuelve-ampliar-alerta-semillas-toxicas-pimienta-rosa-mezcla-pimientas-con-17-productos-afectados-2080700.html",
+      "reason": "AESAN alert on toxic seeds in pink pepper and pepper mixes, 17 products affected, a national health risk"
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cambios-proximo-ano-finanzas-bizum-pay-euro-digital_7078706_0.html",
+      "reason": "Bizum Pay and the digital euro: payment changes coming in 2027 that affect everyday banking"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/armengol-confirma-voto-psoe-contra-investidura-feijoo-tras-consulta-con-rey-no-respaldaremos-politicas-retrogradas_7078719_0.html",
+      "reason": "PSOE confirms it will vote against Feijóo's investiture, shaping the opposition line in Congress"
+    },
+    {
+      "url": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html",
+      "reason": "Positive news: 42 good-news data points for the start of 2027"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/los-embalses-cierran-2026-con-su-mejor-nivel-12-anos-tras-rozar-maximos-historicos-primavera-ha-habido-un-cambio-ciclo_7076196_0.html",
+      "reason": "Positive news: reservoirs close 2026 at their best level in 12 years"
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/llegada-mas-100-millones-turistas-dato-economico-ano-segun-funcas_7078558_0.html",
+      "reason": "Positive economic news: Spain on track for about 101 million tourists in 2026, according to Funcas"
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/pension-media-los-nuevos-jubilados-se-dispara-un-13-ultima-decada-hasta-los-1-620-euros_7078649_0.html",
+      "reason": "Average new retirement pension up 13% in a decade to €1,620, relevant for pension-related planning"
+    },
+    {
+      "url": "https://www.20minutos.es/madrid/los-cubanos-espana-entre-esperanza-incertidumbre-tras-ataque-eeuu-llevamos-anos-sonando-con-esto_7078383_0.html",
+      "reason": "Cubans living in Spain react to the US attack, showing the Spanish diaspora angle of the Cuba crisis"
+    }
+  ]
+}
