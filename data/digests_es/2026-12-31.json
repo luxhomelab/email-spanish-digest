@@ -1,0 +1,192 @@
+{
+  "items": [
+    {
+      "title": "Las novedades fiscales de 2027, bajo amenaza de derogación parcial",
+      "body": "El Gobierno ha aprobado deducciones para caseros e inquilinos y una rebaja para autónomos: la deducción por gastos de difícil justificación sube al 10%, hasta 3.000 euros. Todo indica que el PP y Vox derogarán las deducciones del decreto de vivienda, sin aclarar hasta dónde. La rebaja a los carburantes sigue hasta el 31 de enero de 2027.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "El salario mínimo sube a 1.286 euros al mes",
+      "body": "El SMI subirá un 5,3% el 1 de enero de 2027, de 1.221 a 1.286 euros en 14 pagas: 910 euros más al año. La medida, aprobada por el Gobierno, beneficiará a cerca de 2,7 millones de personas. Quienes lo cobren no tributarán en el IRPF ni tendrán retenciones. No afecta a sueldos que ya superen los 18.004 euros anuales.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La inflación baja al 3,5% gracias a los carburantes",
+      "body": "El IPC se moderó en diciembre cinco décimas, hasta el 3,5%, su valor más bajo desde julio, según el dato adelantado del INE. La causa principal es el abaratamiento de los carburantes. La compra da menos tregua: los alimentos frescos subieron un 4,8%. La media de 2026 queda en el 3,6%, nueve décimas más que en 2025.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-30/inflacion-baja-cinco-decimas-diciembre-3-5-media-anual-3-6_4496015/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Feijóo busca un pacto con Vox antes del 12 de enero",
+      "body": "El líder del PP, Alberto Núñez Feijóo, quiere cerrar con Vox el programa y la composición del Gobierno antes de la investidura del 12 de enero de 2027. El apoyo de Vox está resuelto, pero no hay acuerdo en política exterior. El líder de Vox, Santiago Abascal, solo garantizará los presupuestos de cada año si es vicepresidente.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La tarifa regulada del gas se encarece un 8,5%",
+      "body": "La TUR del gas, que tienen más de tres millones de hogares, subirá de media un 8,5% el 1 de enero de 2027, según el BOE. Las comunidades de vecinos tendrán alzas del 10,8% al 14,5%. Pesa la alta cotización internacional de los hidrocarburos. Un tope del 15% limita el alza, pero el exceso se pagará en próximas revisiones.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/tarifa-regulada-gas-que-tienen-mas-tres-millones-hogares-subira-enero-una-media-8-5_7079067_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Las cuotas de autónomos se congelan, salvo el MEI",
+      "body": "La cuota por base mínima irá en 2027 de 206 a 609 euros al mes, según el Real Decreto-ley aprobado por el Gobierno en funciones. El único aumento general es el del MEI, que pasa del 0,9% al 1%. Los 1,3 millones de societarios y familiares colaboradores pagarán al menos 474,1 euros al mes, casi 305 más al año, por la subida del SMI.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-30/cuotas-autonomos-2027-mei-1hms_4496142/"
+        }
+      ],
+      "category": "work",
+      "important": false
+    },
+    {
+      "title": "La vivienda se encarece un 14,5% y caen las compraventas",
+      "body": "El metro cuadrado costó de media 2.587 euros en noviembre, un 14,5% más que un año antes, según el Consejo General del Notariado. Las compraventas cayeron un 16,9% y los préstamos, un 18,1%, ante la tendencia al alza del euríbor. El precio subió en todas las autonomías, desde el 2,9% del País Vasco hasta el 39,9% de La Rioja.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vivienda-encarece-14-5-noviembre-operaciones-caen-16-9_1_13766268.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Los hogares ahorran menos: la tasa baja al 9,9%",
+      "body": "Las familias ahorraron en el tercer trimestre de 2026 el 9,9% de su renta disponible, el nivel más bajo desde finales de 2022, según el INE. El motivo: el consumo creció un 7,2%, con los precios al alza, y la renta, un 4,4%. Los hogares necesitaron 13.493 millones de euros de financiación, casi el doble que un año antes.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Los ingresos por gripe superan los de hace un año",
+      "body": "La hospitalización por gripe subió a 9,9 casos por 100.000 habitantes del 21 al 27 de diciembre, frente a 9,4 un año antes. En mayores de 80 años llega a 74,8. Crecen los contagios en niños pequeños y personas mayores, con intensidad aún «baja». La ministra de Sanidad en funciones, Mónica García, prevé el pico «en un par de semanas».",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-ingresos-hospitalarios-por-gripe-superan-ya-los-ano-pasado-los-contagios-siguen-disparados-entre-menores-plena-navidad_7079131_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "El presupuesto de la UE, primera prueba europea para Feijóo",
+      "body": "Si se cumple el calendario, Feijóo, líder del PP, será presidente del Gobierno el 13 de enero de 2027, una semana antes de la cumbre sobre el presupuesto de la UE para 2028-2034. Los países frugales quieren menos fondos para agricultura y cohesión, y España pasará a ser contribuyente neto. Feijóo rechaza recortes en la PAC y la pesca.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/internacional/feijoo-ante-su-primera-mision-bruselas-tendra-solo-una-semana-para-preparar-cumbre-que-ue-se-juega-todo_7078979_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "La ruta canaria sufre la mayor catástrofe de su historia",
+      "body": "La muerte de 224 personas de un cayuco salido de Senegal, frente a Mauritania, es la mayor catástrofe de la ruta canaria. La OIM cifra en 838 los fallecidos en 2026 y avisa de que son más; Caminando Fronteras los eleva a 3.893. En noviembre llegaron 15.754 personas, récord mensual. Canarias tutela a 3.713 menores no acompañados.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/canariasahora/sociedad/ruta-migratoria-canarias-cobra-2026-mayor-catastrofe-historia_1_13766419.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Ayuso marca distancias con Feijóo sobre Cuba",
+      "body": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, deseó que el «régimen comunista caiga definitivamente» tras el ataque de Estados Unidos a Cuba del 28 de diciembre. No apeló a la contención ni al derecho internacional, como sí hizo Feijóo, líder del PP. Según La Vanguardia, su postura se acerca más a Vox que al PP.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261230/11719352/ayuso-evidencia-distancia-feijoo-sobre-cuba-obviar-contencion-derecho-internacional.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Air Europa suspende sus vuelos a La Habana",
+      "body": "La aerolínea cancela la ruta Madrid-La Habana hasta el 4 de enero de 2027, tras recomendar la EASA que se evite volar sobre Cuba por el ataque de Estados Unidos. Los afectados pueden cambiar de fecha gratis hasta el 28 de febrero, cambiar de ruta, pedir un vale o el reembolso. Iberia mantiene la suspensión hasta, al menos, julio de 2027.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Internet y fijo más baratos para quienes cobran el IMV",
+      "body": "Los perceptores del Ingreso Mínimo Vital podrán acceder desde el 1 de enero de 2027 a tarifas de fijo e internet un 25% por debajo del precio medio del mercado. El descuento, aprobado por el Gobierno en noviembre, no será automático. La CNMC supervisará las ofertas y la velocidad mínima de descarga subirá de 10 a 100 Mbps.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/31/asi-funcionara-desde-enero-cambio-ingreso-minimo-vital-internet-telefono-fijo-descuento-2077383.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Así se gestó la mayor crisis fronteriza de Ceuta",
+      "body": "Unas 80.000 personas entraron en Ceuta el 30 de julio de 2026. El País sitúa el origen en una sentencia del Supremo contra las devoluciones en caliente de quienes llegan a nado, difundida en Marruecos como si la frontera estuviera «abierta». La Audiencia Nacional investiga quién estuvo detrás y si se pudo hacer más para evitarlo.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "engagement": "¿Consigues comerte las 12 uvas a tiempo? A) Siempre B) Casi C) Nunca",
+  "subject": "SMI de 1.286 euros, inflación al 3,5% y alza del gas",
+  "threads_hook": "Año nuevo, nómina nueva para cerca de 2,7 millones de personas. El salario mínimo sube a 1.286 euros en 14 pagas desde el 1 de enero: 65 más al mes. ¿Y si ya cobras algo más? Por encima de 18.004 euros al año, no te toca.",
+  "lang": "es",
+  "date": "2026-12-31",
+  "engagement_source": "generated",
+  "editor_skipped": false,
+  "generated_at": "2026-12-31T07:07:55.583611+00:00"
+}

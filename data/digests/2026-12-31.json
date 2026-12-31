@@ -1,0 +1,324 @@
+{
+  "items": [
+    {
+      "title": "Spain's 2027 tax changes affect rent and fuel",
+      "body": "Landlords who cut rent by 5% can deduct up to 100% of that income from IRPF (personal income tax). Tenants with a taxable base up to €33,000 can deduct 10% of rent. Both are in the approved housing decree, which PP and Vox appear set to repeal. From January 1, the petrol tax cut drops from 20 to 15 cents a litre.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Minimum wage rises to €1,286 a month on January 1",
+      "body": "Spain's SMI (minimum wage) rises 5.3% to €1,286 a month in 14 payments, or €18,004 a year. About 2.7 million people benefit, and minimum wage earners will have no income tax withheld from their payslips. Hourly domestic workers get €10.06 an hour. Salaries already above €18,004 a year do not change.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html"
+        }
+      ],
+      "category": "work",
+      "important": false,
+      "explainer": "Many salaries in Spain are paid in 14 parts: 12 monthly payments plus two extra ones, usually in summer and at Christmas."
+    },
+    {
+      "title": "Inflation eases to 3.5% in December on cheaper fuel",
+      "body": "Annual CPI (consumer price index) inflation fell half a point to 3.5% in December, the lowest since July, flash INE (national statistics institute) data show. Cheaper fuel was the main reason. The 2026 average was 3.6%, above 2025, after the Middle East conflict triggered an energy crisis. Fresh food still rose 4.8%.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-30/inflacion-baja-cinco-decimas-diciembre-3-5-media-anual-3-6_4496015/"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Feijóo wants a government deal with Vox by January 12",
+      "body": "PP leader Alberto Núñez Feijóo wants to agree on a government programme with Vox by January 12. Vox's support for his investiture is clear, but the make-up of the cabinet is still open. Vox's Santiago Abascal says he will only guarantee yearly budgets if he becomes deputy prime minister. The parties also disagree over the US attack on Cuba.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html"
+        }
+      ],
+      "category": "politics",
+      "important": false,
+      "explainer": "In an investiture vote, Congress decides whether a candidate becomes prime minister. Voters do not elect the prime minister directly."
+    },
+    {
+      "title": "Regulated gas tariff rises 8.5% on average from January 1",
+      "body": "The regulated gas tariff (TUR), used by more than three million households, rises by an average of 8.5% on January 1. Higher international prices and a winter price component are behind it. A new cap stops the base gas price from rising more than 15% over October's level, but consumers will repay the excess in later reviews.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/tarifa-regulada-gas-que-tienen-mas-tres-millones-hogares-subira-enero-una-media-8-5_7079067_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false,
+      "explainer": "The TUR is a gas price set by the government and reviewed every three months. Homes can choose it or a free-market contract."
+    },
+    {
+      "title": "Self-employed contributions largely frozen from January 1",
+      "body": "Autónomos (self-employed) on the minimum base will pay €206 to €609 a month in Social Security in 2027. The acting government froze contributions by Royal Decree-law, but a pension levy rises from 0.9% to 1% on January 1. About 1.3 million company owners and family collaborators will pay at least €474.1, up from €448.69.",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/economia/2026-12-30/cuotas-autonomos-2027-mei-1hms_4496142/"
+        }
+      ],
+      "category": "work",
+      "important": false,
+      "explainer": "A Royal Decree-law is an urgent law the government passes on its own. It falls if Congress rejects it."
+    },
+    {
+      "title": "Home prices up 14.5% in November as sales fall",
+      "body": "The average home price rose 14.5% year on year to €2,587 per square metre in November, the General Council of Notaries says. Sales fell 16.9% to 51,356, and home loans fell 18.1% as the Euribor rose. Prices went up and sales went down in every region. La Rioja had the biggest price rise, 39.9%, driven by more new-flat sales.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/vivienda-encarece-14-5-noviembre-operaciones-caen-16-9_1_13766268.html"
+        }
+      ],
+      "category": "property",
+      "important": false
+    },
+    {
+      "title": "Household savings rate falls to 9.9%, lowest since 2022",
+      "body": "Households in Spain saved 9.9% of their disposable income in the third quarter of 2026, down from 10.8% in the previous quarter. It was the seventh quarterly fall in a row, INE (national statistics institute) data show. Spending rose 7.2% while income grew 4.4%, amid rising prices.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Flu hospital admissions rise above last year's level",
+      "body": "Flu put 9.9 people per 100,000 in hospital in the week of December 21-27, more than at the same point last year. Among people aged 80 and over, the rate jumped from 43.3 to 74.8. Cases also rose sharply in babies and children under five. Acting Health Minister Mónica García expects the peak \"in a couple of weeks.\"",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/los-ingresos-hospitalarios-por-gripe-superan-ya-los-ano-pasado-los-contagios-siguen-disparados-entre-menores-plena-navidad_7079131_0.html"
+        }
+      ],
+      "category": "health",
+      "important": false
+    },
+    {
+      "title": "Feijóo would face EU budget summit within days",
+      "body": "PP leader Alberto Núñez Feijóo would have about a week to prepare for the January 21 EU summit if he takes office on January 13 as expected. EU states are negotiating the 2028-2034 budget, and Spain will become a net contributor. States led by Germany want less for farming. Feijóo has signalled he will not accept farm or fishing cuts.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/internacional/feijoo-ante-su-primera-mision-bruselas-tendra-solo-una-semana-para-preparar-cumbre-que-ue-se-juega-todo_7078979_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Canary Islands migration route saw its worst disaster in 2026",
+      "body": "The deaths of 224 people off Mauritania were the worst disaster in the history of the migration route to the Canary Islands. Their wooden boat had left Senegal. Estimates of all deaths on the route in 2026 run from 838 (International Organization for Migration) to 3,893 (NGO Caminando Fronteras). Arrivals hit a record 15,754 in November.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/canariasahora/sociedad/ruta-migratoria-canarias-cobra-2026-mayor-catastrofe-historia_1_13766419.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Ayuso and Feijóo differ over US attack on Cuba",
+      "body": "Madrid regional president Isabel Díaz Ayuso said she wants Cuba's \"communist regime\" to \"fall definitively\" after the December 28 US attack. She did not call for restraint. Her party leader, PP's Alberto Núñez Feijóo, had asked for \"restraint and respect for international law.\" The split comes as the PP negotiates a government deal with Vox.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261230/11719352/ayuso-evidencia-distancia-feijoo-sobre-cuba-obviar-contencion-derecho-internacional.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "Air Europa cancels Madrid-Havana flights until January 4",
+      "body": "Air Europa has cancelled all Madrid-Havana flights until January 4 after the EU Aviation Safety Agency advised airlines to avoid Cuban airspace following the US attack. Customers can change dates for free until February 28, reroute, take a voucher, or get a refund. Iberia's Cuba flights stay suspended until at least July 2027.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    },
+    {
+      "title": "Telecom discount for Minimum Vital Income recipients from January 1",
+      "body": "From January 1, people on the Minimum Vital Income (IMV), a benefit for low-income households, can get fixed phone and internet rates 25% below the average market price. The discount is not automatic for everyone, and competition regulator CNMC must set reference prices. The guaranteed minimum download speed also rises from 10 to 100 Mbps.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/31/asi-funcionara-desde-enero-cambio-ingreso-minimo-vital-internet-telefono-fijo-descuento-2077383.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "How an estimated 80,000 people entered Ceuta in one day",
+      "body": "El País has reconstructed how an estimated 80,000 people entered Ceuta, a Spanish city of 84,000 in North Africa, on July 30, 2026. A Supreme Court ruling had banned summary returns of people who swim there, and social media posts claimed the border was open. The Audiencia Nacional, a national court, is investigating who was behind the entry.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html"
+        }
+      ],
+      "category": "events",
+      "important": false
+    }
+  ],
+  "engagement": "It's Nochevieja (New Year's Eve)! 12 grapes, 12 chimes at midnight. Do you finish them in time? A) Always B) Never C) No grapes 👇",
+  "subject": "Minimum wage rise, 2027 tax changes and gas prices",
+  "threads_hook": "What would make a landlord cut your rent? The government's answer: a tax break. Cut it by 5% and deduct up to 100% of that income from income tax. The catch? PP and Vox appear set to repeal the decree behind it.",
+  "variant": "Quiet day in Spain. Then this.",
+  "headline": "Quiet day in Spain. Then this.",
+  "date": "2026-12-31",
+  "engagement_source": "generated",
+  "generated_at": "2026-12-31T07:03:43.485537+00:00",
+  "source_stats": {
+    "feeds_ok": 18,
+    "feeds_total": 18,
+    "items_fetched": 535,
+    "items_selected_pass1": 23,
+    "fact_sheets_extracted": 23,
+    "items_after_importance_filter": 15,
+    "items_in_digest": 15
+  },
+  "selection_reasons": {
+    "367": "Spain's stance on the US attack on Cuba: Ayuso openly distances herself from Feijóo, a split inside the PP-led bloc on foreign policy",
+    "484": "Spanish side effect of the Cuba crisis: Air Europa suspends all Madrid–Havana flights, and Spanish firms retreat under US pressure",
+    "479": "Tax changes for 2027 (IRPF, autónomo VAT, Verifactu, pension surcharge) directly affect residents' wallets",
+    "29": "Latest on the PP–Vox government negotiation, which determines Spain's next government and policy direction",
+    "107": "Background on the PP's return to national power and the Vox pacts as a template, giving context to the coalition talks",
+    "211": "Chronology of the Ceuta border collapse, the most serious migration crisis in the city's history, with declassified government documents",
+    "491": "SMI rises 5.3% to €1,286 a month from 1 January, affecting millions of workers",
+    "463": "December CPI falls to 3.5%, with the 2026 average at 3.6%, a key cost-of-living figure for residents",
+    "159": "Euribor reaches 3.33%, the highest since 2024, raising variable mortgage costs by about €2,000 a year",
+    "125": "Regulated gas tariff (TUR) rises 8.5% in January, hitting more than three million households",
+    "458": "Autónomo social security contributions in 2027 range from €206 to €609 a month, a direct change for the self-employed",
+    "214": "Legal retirement age stays at 65 for workers with 38.5+ years contributed, clarifying the 2027 pension rules",
+    "483": "Home prices rise 14.5% year on year in November while sales fall 16.9%, with Baleares up 27.9%",
+    "504": "Household savings rate falls to 9.9%, its lowest since 2022, as spending outpaces income",
+    "109": "Flu hospital admissions exceed last year's levels, with child infection rates nearly triple the general rate",
+    "208": "Ingreso Mínimo Vital recipients can get 25% off internet and landline from January",
+    "105": "Feijóo's first EU task: the next EU budget, where Spain becomes a net contributor for the first time",
+    "121": "Government reports 2,151 unaccompanied migrant minors relocated to regions under the new decree",
+    "53": "The Canary migration route records 3,893 deaths in 2026, its deadliest year on record",
+    "480": "Renfe extends AVE discount passes to 863 more routes, cuts prices by 5% and extends validity to six months",
+    "91": "Plan Auto+ EV subsidies run out with €126M on the waiting list, affecting private buyers and autónomos",
+    "45": "Positive: Spanish health milestones in 2026, including a historic lung transplant and new research leads",
+    "212": "Positive: 2026 is an exceptional year for Spanish cinema, with three films in Cannes and La bola negra as the second-highest grossing Spanish film"
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.lavanguardia.com/politica/20261230/11719352/ayuso-evidencia-distancia-feijoo-sobre-cuba-obviar-contencion-derecho-internacional.html",
+      "reason": "Spain's stance on the US attack on Cuba: Ayuso openly distances herself from Feijóo, a split inside the PP-led bloc on foreign policy"
+    },
+    {
+      "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html",
+      "reason": "Spanish side effect of the Cuba crisis: Air Europa suspends all Madrid–Havana flights, and Spanish firms retreat under US pressure"
+    },
+    {
+      "url": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html",
+      "reason": "Tax changes for 2027 (IRPF, autónomo VAT, Verifactu, pension surcharge) directly affect residents' wallets"
+    },
+    {
+      "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
+      "reason": "Latest on the PP–Vox government negotiation, which determines Spain's next government and policy direction"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/ano-que-feijoo-llevo-nuevo-poder-nacional-pp-tras-haber-tenido-espana-azul-cuatro-elecciones-autonomicas_7074494_0.html",
+      "reason": "Background on the PP's return to national power and the Vox pacts as a template, giving context to the coalition talks"
+    },
+    {
+      "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html",
+      "reason": "Chronology of the Ceuta border collapse, the most serious migration crisis in the city's history, with declassified government documents"
+    },
+    {
+      "url": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
+      "reason": "SMI rises 5.3% to €1,286 a month from 1 January, affecting millions of workers"
+    },
+    {
+      "url": "https://www.elconfidencial.com/economia/2026-12-30/inflacion-baja-cinco-decimas-diciembre-3-5-media-anual-3-6_4496015/",
+      "reason": "December CPI falls to 3.5%, with the 2026 average at 3.6%, a key cost-of-living figure for residents"
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/31/euribor-cerrara-2026-nueva-alza-maximos-2024-2081022.html",
+      "reason": "Euribor reaches 3.33%, the highest since 2024, raising variable mortgage costs by about €2,000 a year"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/tarifa-regulada-gas-que-tienen-mas-tres-millones-hogares-subira-enero-una-media-8-5_7079067_0.html",
+      "reason": "Regulated gas tariff (TUR) rises 8.5% in January, hitting more than three million households"
+    },
+    {
+      "url": "https://www.elconfidencial.com/economia/2026-12-30/cuotas-autonomos-2027-mei-1hms_4496142/",
+      "reason": "Autónomo social security contributions in 2027 range from €206 to €609 a month, a direct change for the self-employed"
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
+      "reason": "Legal retirement age stays at 65 for workers with 38.5+ years contributed, clarifying the 2027 pension rules"
+    },
+    {
+      "url": "https://www.eldiario.es/economia/vivienda-encarece-14-5-noviembre-operaciones-caen-16-9_1_13766268.html",
+      "reason": "Home prices rise 14.5% year on year in November while sales fall 16.9%, with Baleares up 27.9%"
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
+      "reason": "Household savings rate falls to 9.9%, its lowest since 2022, as spending outpaces income"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/los-ingresos-hospitalarios-por-gripe-superan-ya-los-ano-pasado-los-contagios-siguen-disparados-entre-menores-plena-navidad_7079131_0.html",
+      "reason": "Flu hospital admissions exceed last year's levels, with child infection rates nearly triple the general rate"
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2026/12/31/asi-funcionara-desde-enero-cambio-ingreso-minimo-vital-internet-telefono-fijo-descuento-2077383.html",
+      "reason": "Ingreso Mínimo Vital recipients can get 25% off internet and landline from January"
+    },
+    {
+      "url": "https://www.20minutos.es/internacional/feijoo-ante-su-primera-mision-bruselas-tendra-solo-una-semana-para-preparar-cumbre-que-ue-se-juega-todo_7078979_0.html",
+      "reason": "Feijóo's first EU task: the next EU budget, where Spain becomes a net contributor for the first time"
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/gobierno-cifra-2-151-los-menores-migrantes-reubicados-comunidades-autonomas-entre-2025-2026_7079169_0.html",
+      "reason": "Government reports 2,151 unaccompanied migrant minors relocated to regions under the new decree"
+    },
+    {
+      "url": "https://www.eldiario.es/canariasahora/sociedad/ruta-migratoria-canarias-cobra-2026-mayor-catastrofe-historia_1_13766419.html",
+      "reason": "The Canary migration route records 3,893 deaths in 2026, its deadliest year on record"
+    },
+    {
+      "url": "https://www.eldiario.es/economia/renfe-extiende-bonos-ave-863-nuevas-conexiones-baja-precio-5_1_13767120.html",
+      "reason": "Renfe extends AVE discount passes to 863 more routes, cuts prices by 5% and extends validity to six months"
+    },
+    {
+      "url": "https://www.eldiario.es/motor/ecomovilidad/plan-auto-ayudas-coches-electricos-acaba-2026-126-millones-lista-espera_1_13764974.html",
+      "reason": "Plan Auto+ EV subsidies run out with €126M on the waiting list, affecting private buyers and autónomos"
+    },
+    {
+      "url": "https://www.eldiario.es/sociedad/trasplante-historico-investigaciones-prometedoras-gafas-miles-ninos-marca-espana-sanitaria-deja-2026_1_13766169.html",
+      "reason": "Positive: Spanish health milestones in 2026, including a historic lung transplant and new research leads"
+    },
+    {
+      "url": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html",
+      "reason": "Positive: 2026 is an exceptional year for Spanish cinema, with three films in Cannes and La bola negra as the second-highest grossing Spanish film"
+    }
+  ]
+}
