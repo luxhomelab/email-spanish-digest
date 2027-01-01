@@ -97,6 +97,10 @@ STRINGS = {
     "Migration": "Migration",
     "Taxes": "Steuern",
     "Events": "Events",
+    "Culture": "Kultur",
+    "Science & nature": "Wissenschaft & Natur",
+    "Around Spain": "Quer durch Spanien",
+    "regional": "Regionen",
     "News": "Aktuelles",
     # Digest meta (digest_meta_title / digest_meta_description)
     "Spain News in English": "Spanien-News auf Deutsch",
@@ -942,6 +946,9 @@ CATEGORY_META = {
     "visa": ("Visa für Spanien: Nomadenvisum, NIE und TIE | Spanified", "Visa und Aufenthalt in Spanien: Visum für digitale Nomaden, Beckham-Gesetz, NIE und TIE-Karte, neue Regeln. Der Papierkram, verständlich erklärt."),
     "housing": ("Wohnen in Spanien: Mieten und Mieterrechte | Spanified", "Mieten und Wohnen in Spanien: Mietpreise, Mieterrechte (LAU), Zwangsräumungen und regionale Wohnungsprogramme. Was dich als Mieter schützt."),
     "migration": ("Migration in Spanien: Ankünfte und Politik | Spanified", "Migration und das Leben zwischen zwei Ländern: Zahlen zu Ankünften, Integration, Konsulate und Geschichten von Menschen, die kommen oder gehen."),
+    "culture": ("Kultur in Spanien: Film, Bücher und Museen | Spanified", "Kultur in Spanien auf Deutsch: Film, Musik, Bücher, Museen, Archäologie, Essen und Feste. Worüber das Land spricht, kurz zusammengefasst."),
+    "science": ("Wissenschaft und Natur in Spanien | Spanified", "Wissenschaft und Natur in Spanien: Entdeckungen spanischer Forscher, Raumfahrt, Tiere, Schutzgebiete, Meer und Klima. Verständlich erklärt."),
+    "regions": ("Quer durch Spanien: Geschichten aus den Regionen | Spanified", "Geschichten aus ganz Spanien, von Galicien bis zu den Kanaren: lokale Projekte, Traditionen und Entdeckungen, die oft untergehen."),
 }
 
 # H1 of the category pages where it says more than the short name used in menus,
@@ -957,6 +964,9 @@ CATEGORY_H1 = {
     "visa": "Visa für Spanien",
     "housing": "Wohnen in Spanien",
     "migration": "Migration in Spanien",
+    "culture": "Kultur in Spanien",
+    "science": "Wissenschaft und Natur in Spanien",
+    "regions": "Quer durch Spanien",
 }
 
 # Intro paragraph on the category page.
@@ -971,6 +981,9 @@ CATEGORY_DESCRIPTIONS = {
     "visa": "Visa und Aufenthalt in Spanien: Visum für digitale Nomaden, Beckham-Gesetz, NIE und TIE-Karte und neue Einwanderungsregeln. Der ganze Papierkram, verständlich erklärt.",
     "housing": "Mieten und Wohnen in Spanien: Mietpreise, Mieterrechte (LAU), Zahlen zu Zwangsräumungen und regionale Wohnungsprogramme. Wohin sich der Markt bewegt und was dich als Mieter schützt.",
     "migration": "Migration und das Leben zwischen zwei Ländern: Zahlen zu Ankünften, Integration, Konsulate und Geschichten von Menschen, die nach Spanien kommen oder das Land verlassen. Hier geht es um die Menschen hinter der Statistik.",
+    "culture": "Kultur in Spanien: Film, Musik, Bücher, Museen, Archäologie, Essen, Feste und Traditionen. Worüber das Land spricht, kurz zusammengefasst.",
+    "science": "Wissenschaft und Natur in Spanien: was Forscher hier entdecken, dazu Raumfahrt, Tiere, Schutzgebiete, Meer und Klima. Verständlich erklärt.",
+    "regions": "Geschichten aus ganz Spanien, von Galicien bis zu den Kanaren: lokale Projekte, Traditionen, Entdeckungen und Orte im Wandel. Was in den großen Schlagzeilen oft untergeht.",
 }
 
 # Lists of (question, answer): the FAQ of /de/subscribe and of the home page.
