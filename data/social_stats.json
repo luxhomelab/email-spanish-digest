@@ -1,14 +1,14 @@
 {
   "en": {
-    "threads": 4856,
+    "threads": 4853,
     "reddit": 4200
   },
   "es": {
-    "threads": 383,
+    "threads": 384,
     "reddit": 100
   },
   "ru": {
     "threads": 4100,
-    "telegram": 332
+    "telegram": 333
   }
 }
