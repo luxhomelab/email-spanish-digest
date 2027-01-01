@@ -7,7 +7,7 @@
 <meta property="og:description" content="{{ article.meta_description }}">
 <meta property="og:url" content="{{ site_url }}{{ article.url }}">
 <meta property="og:site_name" content="Spanified">
-{% if article.story_categories %}<meta property="article:section" content="{{ t(article.story_categories[0]|capitalize) }}">
+{% if article.story_categories %}<meta property="article:section" content="{{ t(article.story_categories[0]|category_key) }}">
 {% endif %}<meta property="article:published_time" content="{{ pub_date(article.date) }}">
 {% if article.updated != article.date %}<meta property="article:modified_time" content="{{ pub_date(article.updated) }}">
 {% endif %}<meta name="twitter:card" content="summary_large_image">
@@ -36,7 +36,7 @@
  "publisher": {"@type": "Organization", "name": "Spanified", "logo": {"@type": "ImageObject", "url": "{{ site_url }}/logo.jpg", "width": 640, "height": 640}},
  "inLanguage": "{{ page_lang|default('en') }}",
  "wordCount": {{ article.word_count }},
-{% if article.story_categories %} "articleSection": [{% for c in article.story_categories %}{{ t(c|capitalize)|tojson }}{% if not loop.last %}, {% endif %}{% endfor %}],
+{% if article.story_categories %} "articleSection": [{% for c in article.story_categories %}{{ t(c|category_key)|tojson }}{% if not loop.last %}, {% endif %}{% endfor %}],
 {% endif %}{% if article.story_keywords %} "keywords": {{ article.story_keywords|tojson }},
 {% endif %}
  "isAccessibleForFree": true,

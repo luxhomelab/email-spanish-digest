@@ -32,6 +32,10 @@ STRINGS = {
     "Migration": "Migración",
     "Taxes": "Impuestos",
     "Events": "Agenda",
+    "Culture": "Cultura",
+    "Science & nature": "Ciencia y naturaleza",
+    "Around Spain": "Por España",
+    "regional": "toda España",
     "News": "Noticias",
     # Digest meta (digest_meta_title / digest_meta_description)
     "Spain News in English": "Noticias de España",
@@ -1062,6 +1066,9 @@ CATEGORY_META = {
     "visa": ("Visados y residencia en España: nómada, NIE y TIE | Spanified", "Visados y residencia en España: permiso de nómada digital, Ley Beckham, trámites de NIE y TIE y normas de extranjería. El papeleo, explicado."),
     "housing": ("Alquiler en España: derechos del inquilino y precios | Spanified", "Alquiler y acceso a la vivienda en España: precios, derechos del inquilino (LAU), desahucios y planes autonómicos. Lo que te protege como inquilino."),
     "migration": ("Migración en España: llegadas e integración | Spanified", "Migración y vida entre países: datos de llegadas, políticas de integración, servicios consulares e historias de quienes llegan a España o se van."),
+    "culture": ("Cultura en España: cine, libros y patrimonio | Spanified", "La cultura en España: cine, música, libros, museos, arqueología, gastronomía y fiestas. Las historias de las que habla el país, en breve."),
+    "science": ("Ciencia y naturaleza en España: noticias | Spanified", "Ciencia y naturaleza en España: hallazgos de investigadores españoles, espacio, fauna, espacios protegidos, mar y clima. Explicado con claridad."),
+    "regions": ("Por España: historias de cada región | Spanified", "Historias de toda España, de Galicia a Canarias: proyectos locales, tradiciones y hallazgos que no siempre llegan a los titulares nacionales."),
 }
 
 CATEGORY_DESCRIPTIONS = {
@@ -1075,6 +1082,9 @@ CATEGORY_DESCRIPTIONS = {
     "visa": "Visados y residencia en España: permisos de nómada digital, Ley Beckham, trámites de NIE y TIE y cambios en las normas de extranjería. El lado burocrático de vivir en España, explicado.",
     "housing": "Alquiler y acceso a la vivienda en España: precios del alquiler, derechos del inquilino (LAU), datos de desahucios y planes autonómicos de vivienda. Hacia dónde va el mercado y qué te protege como inquilino.",
     "migration": "Migración y vida entre países: datos de llegadas, políticas de integración, servicios consulares e historias de quienes llegan a España o se marchan. El lado humano de las estadísticas.",
+    "culture": "La cultura en España: cine, música, libros, museos, arqueología, gastronomía, fiestas y tradiciones. Las historias de las que habla el país, en breve.",
+    "science": "Ciencia y naturaleza en España: lo que descubren los investigadores del país, el espacio, la fauna, los espacios protegidos, el mar y el clima. Explicado con claridad.",
+    "regions": "Historias de toda España, de Galicia a Canarias: proyectos locales, tradiciones, hallazgos y lugares que cambian. Lo que no siempre llega a los titulares nacionales.",
 }
 
 # Spanish twin of SUBSCRIBE_FAQ_ITEMS for /es/subscribe.

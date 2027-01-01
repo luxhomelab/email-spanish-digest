@@ -40,7 +40,7 @@
  "mainEntityOfPage": "{{ site_url }}{{ digest.url }}",{% if podcast %}
  "audio": {"@type": "AudioObject", "name": {{ podcast.title|tojson }}, "contentUrl": "{{ podcast.audio_url }}", "encodingFormat": "audio/mpeg", "duration": "{{ podcast.iso_duration }}"},{% endif %}
  "hasPart": [{% for item in digest.stories %}
-  {"@type": "NewsArticle", "headline": {{ item.title|tojson }}, "articleSection": {{ (t(item.category.capitalize()) if page_lang|default("en") != "en" and item.category else (item.category or "news"))|tojson }}, "url": "{{ site_url + digest.url }}#news-{{ loop.index }}", "datePublished": "{{ pub_date(digest.date) }}", "image": "{{ site_url }}/og/{{ site_lang().dir }}{{ digest.date }}.png", "inLanguage": "{{ page_lang|default('en') }}", "publisher": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}, "author": {"@type": "Person", "name": {{ t("Dmytro Shvechikov")|tojson }}, "url": "{{ site_url }}{{ lang_url('/editor') }}"}{% if item.sources %}, "isBasedOn": {"@type": "CreativeWork", "name": {{ item.sources[0].name|tojson }}, "url": {{ item.sources[0].url|tojson }}}{% endif %}}{% if not loop.last %},{% endif %}{% endfor %}
+  {"@type": "NewsArticle", "headline": {{ item.title|tojson }}, "articleSection": {{ (t(item.category|category_key) if page_lang|default("en") != "en" and item.category else (item.category or "news"))|tojson }}, "url": "{{ site_url + digest.url }}#news-{{ loop.index }}", "datePublished": "{{ pub_date(digest.date) }}", "image": "{{ site_url }}/og/{{ site_lang().dir }}{{ digest.date }}.png", "inLanguage": "{{ page_lang|default('en') }}", "publisher": {"@type": "Organization", "name": "Spanified", "url": "{{ site_url }}{{ lang_url('/') }}"}, "author": {"@type": "Person", "name": {{ t("Dmytro Shvechikov")|tojson }}, "url": "{{ site_url }}{{ lang_url('/editor') }}"}{% if item.sources %}, "isBasedOn": {"@type": "CreativeWork", "name": {{ item.sources[0].name|tojson }}, "url": {{ item.sources[0].url|tojson }}}{% endif %}}{% if not loop.last %},{% endif %}{% endfor %}
  ]}
 </script>
  <div class="digest" data-pagefind-sort="date:{{ digest.date }}">
@@ -56,7 +56,7 @@
     <article class="story" id="news-{{ loop.index }}">
      <div class="story-meta">
       <span class="story-number">{{ loop.index }}</span>
-      <span class="story-category"><a href="{{ lang_url('/category/' ~ (item.category or 'news')|lower) }}">{{ emoji.get(item.category, '📰') }} {{ t(item.category.capitalize() if item.category else 'News') }}</a></span>
+      <span class="story-category"><a href="{{ lang_url('/category/' ~ (item.category or 'news')|lower) }}">{{ emoji.get(item.category, '📰') }} {{ t(item.category|category_key) }}</a></span>
       {% if item.important %}<span class="story-important">{{ t("◆ IMPORTANT") }}</span>{% endif %}
      </div>
      <h2 class="story-title">{{ item.title }}</h2>

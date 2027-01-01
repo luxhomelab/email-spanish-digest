@@ -70,6 +70,10 @@ STRINGS = {
     "Migration": "Immigration",
     "Taxes": "Impôts",
     "Events": "Événements",
+    "Culture": "Culture",
+    "Science & nature": "Sciences et nature",
+    "Around Spain": "À travers l’Espagne",
+    "regional": "régions",
     "News": "Actualités",
     # Digest meta (digest_meta_title / digest_meta_description)
     "Spain News in English": "Actualités Espagne",
@@ -915,6 +919,9 @@ CATEGORY_META = {
     "visa": ("Visas et séjour en Espagne\u00a0: NIE, TIE, règles | Spanified", "Visas et titres de séjour en Espagne\u00a0: visa nomade digital, loi Beckham, NIE et carte TIE, nouvelles règles. La paperasse, expliquée clairement."),
     "housing": ("Louer en Espagne\u00a0: loyers, droits du locataire | Spanified", "Louer et se loger en Espagne\u00a0: prix des loyers, droits des locataires (LAU), expulsions, plans logement des régions. Ce qui protège les locataires."),
     "migration": ("Immigration en Espagne\u00a0: arrivées et politique | Spanified", "Immigration en Espagne\u00a0: chiffres des arrivées, régularisation, intégration, services consulaires et parcours de ceux qui arrivent ou qui partent."),
+    "culture": ("Culture en Espagne\u00a0: cinéma, livres, musées | Spanified", "La culture en Espagne\u00a0: cinéma, musique, livres, musées, archéologie, gastronomie et fêtes. Ce dont parle le pays, en bref."),
+    "science": ("Sciences et nature en Espagne | Spanified", "Sciences et nature en Espagne\u00a0: découvertes des chercheurs espagnols, espace, faune, espaces protégés, mer et climat. Expliqué simplement."),
+    "regions": ("À travers l’Espagne\u00a0: la vie des régions | Spanified", "Des histoires de toute l’Espagne, de la Galice aux Canaries\u00a0: projets locaux, traditions et découvertes dont on parle trop peu."),
 }
 
 # H1 of the category pages where it says more than the short name used in menus,
@@ -930,6 +937,9 @@ CATEGORY_H1 = {
     "visa": "Visas et titres de séjour en Espagne",
     "housing": "Louer et se loger en Espagne",
     "migration": "Immigration en Espagne",
+    "culture": "Culture en Espagne",
+    "science": "Sciences et nature en Espagne",
+    "regions": "À travers l’Espagne",
 }
 
 # Intro paragraph on the category page.
@@ -944,6 +954,9 @@ CATEGORY_DESCRIPTIONS = {
     "visa": "Visa nomade digital, loi Beckham, démarches pour le NIE et la carte TIE, changements des règles d’immigration\u00a0: le côté paperasse de la vie en Espagne, en clair.",
     "housing": "Prix des loyers, droits des locataires (LAU), chiffres des expulsions et plans logement des régions. Où va le marché de la location en Espagne, et ce qui vous protège quand vous êtes locataire.",
     "migration": "La vie entre deux pays\u00a0: chiffres des arrivées, politiques d’intégration, services consulaires et histoires de personnes qui viennent en Espagne ou qui en partent. Le côté humain des statistiques.",
+    "culture": "La culture en Espagne\u00a0: cinéma, musique, livres, musées, archéologie, gastronomie, fêtes et traditions. Ce dont parle le pays, en bref.",
+    "science": "Sciences et nature en Espagne\u00a0: ce que découvrent les chercheurs du pays, mais aussi l’espace, la faune, les espaces protégés, la mer et le climat. Expliqué simplement.",
+    "regions": "Des histoires de toute l’Espagne, de la Galice aux Canaries\u00a0: projets locaux, traditions, découvertes et lieux qui changent. Ce dont les grands titres parlent trop peu.",
 }
 
 # Lists of (question, answer): the FAQ of /fr/subscribe and of the home page.

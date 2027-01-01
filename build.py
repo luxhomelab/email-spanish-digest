@@ -168,7 +168,14 @@ CATEGORY_EMOJI = {
     "taxes": "📊",
     "events": "📅",
     "housing": "🏘️",
+    "culture": "🎭",
+    "science": "🔬",
+    "regions": "📍",
 }
+# Display names that are not simply the slug ("economy" -> "Economy"); keys of STRINGS.
+CATEGORY_NAMES = {"science": "Science & nature", "regions": "Around Spain"}
+# What "Get {name} news in your inbox" says when the display name does not fit there.
+CATEGORY_INLINE = {"regions": "regional"}
 DEFAULT_EMOJI = "📰"
 
 # SEO meta titles + descriptions per category (from SEO review, 2026-09-14).
@@ -183,6 +190,9 @@ CATEGORY_META = {
     "visa": ("Spain Visas & Residency: Nomad, NIE & TIE — Spanified", "Visas and residency in Spain: digital nomad permit, Beckham Law, NIE/TIE procedures and immigration rules. The paperwork side, decoded."),
     "housing": ("Renting in Spain: Tenant Rights & Rental Prices — Spanified", "Renting and housing access in Spain: rental prices, tenant rights (LAU), evictions and regional housing plans. What protects you as a tenant."),
     "migration": ("Spain Migration: Arrivals, Policy & Integration — Spanified", "Migration and life between countries: arrivals data, integration policies, consular services and stories of people moving to and from Spain."),
+    "culture": ("Spanish Culture News: Film, Books & Heritage — Spanified", "Spanish culture news in English: film, music, books, museums, archaeology, food and festivals. The stories people in Spain talk about."),
+    "science": ("Science & Nature News from Spain — Spanified", "Science and nature in Spain: discoveries by Spanish researchers, space, wildlife, protected areas, the sea and climate. Explained in plain English."),
+    "regions": ("Around Spain: Stories from Every Region — Spanified", "News from across Spain, from Galicia to the Canary Islands: local projects, traditions and discoveries the national headlines often miss."),
 }
 
 # Unique SEO descriptions per category (2-3 sentences each).
@@ -197,6 +207,9 @@ CATEGORY_DESCRIPTIONS = {
     "visa": "Visas and residency in Spain: digital nomad permits, Beckham Law, NIE/TIE procedures, and immigration rule changes. The paperwork side of Spanish life, decoded.",
     "housing": "Renting and housing access in Spain: rental prices, tenant rights (LAU), evictions data, and regional housing plans. Where the market is going — and what protects you as a tenant.",
     "migration": "Migration and life between countries: arrivals data, integration policies, consular services, and stories of people moving to and from Spain. The human side of the statistics.",
+    "culture": "Spanish culture in plain English: film, music, books, museums, archaeology, food, festivals and traditions. The side of the country that has nothing to do with taxes.",
+    "science": "Science and nature in Spain: what researchers here discover, plus space, wildlife, protected areas, the sea and the climate. Explained without jargon.",
+    "regions": "Stories from every corner of Spain, from Galicia to the Canary Islands: local projects, traditions, discoveries and places that change. Often missed by the national headlines.",
 }
 
 
@@ -271,7 +284,7 @@ class Language:
 
     def mid_sentence(self, name):
         """A category name inside a sentence: "economy", but "Wirtschaft"."""
-        return name if self.capital_nouns else name.lower()
+        return name if self.capital_nouns else name[:1].lower() + name[1:]
 
     @property
     def months(self):
@@ -488,6 +501,7 @@ def register_i18n(env):
         noindex=pass_context(lambda ctx, path: bool(path) and path.startswith(LANGS[page(ctx)].noindex)),
     )
     env.filters["alphabetical"] = alphabetical
+    env.filters["category_key"] = category_key
 
 
 def display_date(date_str, lang="en"):
@@ -533,9 +547,15 @@ def mercadona_line(date_str, lang="en"):
     return None
 
 
+def category_key(slug):
+    """English display name of a category slug, the key of its translations."""
+    slug = (slug or "news").lower()
+    return CATEGORY_NAMES.get(slug, slug.capitalize())
+
+
 def category_name(slug, lang="en"):
     """Display name of a category slug: 'economy' -> 'Economy' / 'Economía'."""
-    return tr(lang, (slug or "news").capitalize())
+    return tr(lang, category_key(slug))
 
 
 def top_categories(items, n=3, lang="en"):
@@ -1706,15 +1726,19 @@ def render_lang_home(env, lang, digests, articles, proof):
     print(f"  wrote {lang}/index.html")
 
 
+def home_topics(digests):
+    """Topic links of the English home: only categories with a story, the others have no page."""
+    used = collect_categories(digests)
+    return [{"emoji": emoji, "name": category_name(slug), "slug": slug}
+            for slug, emoji in CATEGORY_EMOJI.items() if slug in used]
+
+
 def render_static(env, digests, twins=None):
     """Static pages, homes, calculators and quizzes in every language. `twins`
     is {lang: {"digests": [...], "articles": [...]}} for the translations."""
     twins = twins or {}
     latest = digests[0] if digests else None
-    topics = [
-        {"emoji": emoji, "name": category.capitalize(), "slug": category.lower()}
-        for category, emoji in CATEGORY_EMOJI.items()
-    ]
+    topics = home_topics(digests)
 
     # --- social proof -------------------------------------------------------
     social = load_social_stats()["en"]
@@ -3254,7 +3278,8 @@ def render_categories(env, digests, articles=(), lang="en"):
         meta_title, meta_desc = meta.get(slug, (tr(lang, "{name} News in Spain, in English — Spanified", name=name), ""))
         output = template.render(
             category_name=name,
-            category_inline=LANGS[lang].mid_sentence(name),
+            category_inline=(tr(lang, CATEGORY_INLINE[slug]) if slug in CATEGORY_INLINE
+                             else LANGS[lang].mid_sentence(name)),
             category_h1=h1s.get(slug, name),
             slug=slug,
             emoji=CATEGORY_EMOJI.get(slug, "\U0001F4F0"),
