@@ -1,0 +1,306 @@
+{
+  "items": [
+    {
+      "title": "No income tax on minimum wage, optional annual VAT return",
+      "body": "Under approved decree-laws and rules, the SMI (minimum wage) rises to 1,286 euros a month in 14 payments, with no IRPF (personal income tax) withheld from January payslips. Small businesses and autónomos (self-employed) billing under 85,000 euros can sign up in March for one annual VAT return instead of quarterly ones.",
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/fiscal-00347/noticia-smi-irpf-iva-anual-autonomos-prorroga-impuesto-banca-novedades-fiscales-2027-20270101111951.html"
+        }
+      ],
+      "category": "taxes",
+      "important": false
+    },
+    {
+      "title": "Congress heads for Feijóo investiture vote on January 13",
+      "body": "Congress is due to vote on January 13 on making PP leader Alberto Núñez Feijóo prime minister. Vox president Santiago Abascal has guaranteed his party's votes, while PSOE will vote against. Parties must form groups by January 4, and Feijóo holds talks on January 7. Whether Vox will join the government is not yet known.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html"
+        }
+      ],
+      "category": "politics",
+      "important": false,
+      "explainer": "He needs 176 of 350 votes in the first round. If he falls short, a second vote 48 hours later needs only more yes than no votes."
+    },
+    {
+      "title": "Court: Ceuta sought extra help before mass border entry",
+      "body": "The Audiencia Nacional, a national court, considers it proven that Ceuta unsuccessfully asked the government of Pedro Sánchez, now acting prime minister, for \"extraordinary measures\" before the mass border entry. An estimated 100,000 to 125,000 people entered. Almost 8,000 remain there, but the government considers the emergency over.",
+      "sources": [
+        {
+          "name": "Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2027/01/02/audiencia-nacional-da-por-acreditado-que-ceuta-pidio-sin-exito-medidas-extraordinarias-antes-asalto-2081210.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "EU bans Russian LNG, Spain's third-largest gas source",
+      "body": "An EU ban on Russian liquefied natural gas (LNG) under long-term contracts took effect on January 1, 2027. Russia supplied 14.1% of Spain's gas from January to November 2026, behind Algeria (33.9%) and the United States (32.2%). Energy firm Naturgy, with a Russian contract until 2041, had warned it could not be sure of keeping it.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/nacional/ue-prohibe-desde-este-viernes-importacion-gas-ruso-por-barco-tercer-principal-importador-espana-2026_7079624_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false
+    },
+    {
+      "title": "Spain rolls over its 2023 budget for a fourth time",
+      "body": "Spain's 2023 budget rolled over automatically for a fourth time on January 1, 2027, unprecedented in its democracy. PP leader Alberto Núñez Feijóo, expected to become prime minister, has promised a new one in spring. Approval is unlikely before early summer. Brussels warned in November that Spain would exceed agreed spending limits.",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html"
+        }
+      ],
+      "category": "economy",
+      "important": false,
+      "explainer": "Under the Constitution, the old budget stays in force until parliament passes a new one. There is no time limit."
+    },
+    {
+      "title": "Total solar eclipse to cross southern Spain on August 2",
+      "body": "A total solar eclipse will cross southern mainland Spain, Ceuta, and Melilla on August 2, 2027. The total phase covers almost all of Cádiz province, southern Málaga, and parts of the Granada and Almería coasts. The rest of Spain will see at least 70% of the Sun covered. Large crowds are expected, and Spain's next total eclipse is in 2053.",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/vida/20270102/11720519/2027-trae-eclipse-total-espana-sera-visible-sur-peninsula.html"
+        }
+      ],
+      "category": "science",
+      "important": false
+    },
+    {
+      "title": "Guaranteed internet speed rises tenfold to 100 Mbps",
+      "body": "Since January 1, 2027, the guaranteed minimum broadband speed is 100 Mbps for downloads, up from 10, and 5 Mbps for uploads. Telefónica, which had held the duty since 1998, no longer holds it alone. Operators with networks in hard-to-cover areas now share requests there. Operators must also offer tariffs for vulnerable groups.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://cincodias.elpais.com/companias/2027-01-01/el-servicio-universal-multiplica-por-diez-la-velocidad-garantizada-de-internet-y-pone-fin-al-monopolio-de-telefonica.html"
+        }
+      ],
+      "category": "events",
+      "important": false,
+      "explainer": "This is Spain's universal service: consumers can request this basic connection at a fixed address, at an affordable price."
+    },
+    {
+      "title": "Iberian lynx is less solitary than thought, study finds",
+      "body": "Iberian lynx in the Montes de Toledo keep ties based on kinship, neighboring territories, and reproduction, a study found. A team led by the IREC game research institute used over 7,000 camera-trap records from 2017 to 2025. Adult males appeared with 1-year-old lynx 74 times, almost triple what chance would predict.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/castilla-la-mancha/social/no-solitario-lince-pintan-mantiene-vinculos-familiares-vecindad-territorial-lazos-reproductivos_1_13756271.html"
+        }
+      ],
+      "category": "science",
+      "important": false
+    },
+    {
+      "title": "Walled settlement from 5th-10th centuries found in Granada",
+      "body": "An archaeologist has documented a four-hectare settlement with two walled enclosures near Huéscar, occupied between the 5th and 10th centuries. At 1,507 meters, it is possibly the highest archaeological site in Granada province and probably had more than 200 inhabitants. The search began after a hiker found ceramics there in 2021.",
+      "sources": [
+        {
+          "name": "Ideal",
+          "url": "https://www.ideal.es/culturas/marmolance-guggenheim-historia-granada-20270101233434-nt.html"
+        }
+      ],
+      "category": "culture",
+      "important": false
+    },
+    {
+      "title": "Neuroscientist António Damásio dies at 82",
+      "body": "Portuguese neuroscientist António Damásio died in Los Angeles on December 31, 2026, of complications from influenza A. He was known for showing the role of emotions in decision-making and wrote the 1994 book \"Descartes' Error.\" In 2005 he won Spain's Príncipe de Asturias Award for Scientific and Technical Research.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html"
+        }
+      ],
+      "category": "science",
+      "important": false
+    },
+    {
+      "title": "Spain's oldest bookshop, open since 1850, is in Burgos",
+      "body": "Hijos de Santiago Rodríguez in Burgos, open since 1850, is considered Spain's oldest bookshop. The sixth generation of the founding family now runs it. It has survived floods, epidemics, the Civil War, and the pandemic. In 2026, readers rallied within 13 days to secure its future.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/viajes/burgos-abrio-puertas-1850-considerada-libreria-antigua-espana-pm_1_13767725.html"
+        }
+      ],
+      "category": "culture",
+      "important": false
+    },
+    {
+      "title": "Palencia welcomes New Year with a shower of sweets",
+      "body": "Palencia marked January 1, 2027, with its Baptism of the Child procession, when sweets are thrown to the crowd. The custom, known as the Pedrea de Confites, belongs to a tradition that dates to the 16th century. It is a Festival of National Tourist Interest. Children had their own version on December 26, 2026.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/viajes/ciudad-espanola-recibe-ano-nuevo-lluvia-caramelos-tradicion-siglo-xvi-pm_1_13768246.html"
+        }
+      ],
+      "category": "culture",
+      "important": false
+    },
+    {
+      "title": "Spain's two top courts clash over Catalan amnesty",
+      "body": "The conflict between Spain's Constitutional and Supreme Courts peaked in 2026 over the amnesty for Catalan independence leaders. In October 2026, the Constitutional Court's progressive majority ordered it applied to the embezzlement charge, with conservatives opposed. Supreme Court judge Manuel Marchena accused it of \"interference\" in a ruling.",
+      "sources": [
+        {
+          "name": "El Diario",
+          "url": "https://www.eldiario.es/politica/constitucional-vs-supremo-choque-tribunales-juzgan-futuro-espana_1_13766473.html"
+        }
+      ],
+      "category": "politics",
+      "important": false
+    },
+    {
+      "title": "How the Generation of '27 reconnected Spain with modernity",
+      "body": "The Generation of '27 transformed Spanish literature, art, and thought until 1936. Poet Federico García Lorca arrived in Madrid in 1919, aiming to become a writer. Poet Juan Ramón Jiménez helped launch the young authors through the magazine Índice, created in 1921. The Civil War brought death and exile, but the legacy is immense.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/babelia/2027-01-02/la-revolucion-del-27-la-galaxia-cultural-que-reconecto-a-espana-con-la-modernidad.html"
+        }
+      ],
+      "category": "culture",
+      "important": false
+    }
+  ],
+  "engagement": "Spain now guarantees internet speeds of at least 100 Mbps. How's your connection at home? A) Fast B) Slow C) Don't ask 👇",
+  "subject": "Tax-free minimum wage, Feijóo's vote and an August eclipse",
+  "threads_hook": "January payslip on the way? On Spain's minimum wage, no income tax will be withheld. The wage also rises to 1,286 euros a month, in 14 payments. New tax rules, then, but the national budget is still the one from 2023.",
+  "variant": "What everyone in Spain is talking about today",
+  "headline": "What everyone in Spain is talking about today",
+  "date": "2027-01-02",
+  "engagement_source": "generated",
+  "generated_at": "2027-01-02T07:03:38.344224+00:00",
+  "source_stats": {
+    "feeds_ok": 30,
+    "feeds_total": 30,
+    "items_fetched": 563,
+    "items_selected_pass1": 22,
+    "fact_sheets_extracted": 22,
+    "items_after_importance_filter": 14,
+    "items_in_digest": 14
+  },
+  "selection_reasons": {
+    "106": "Investiture of Feijóo: dates for group constitution, candidate consultations and the vote (13 Jan), with PSOE, ERC, Junts and Bildu's exclusion, is the main national political story in Spain.",
+    "139": "Audiencia Nacional finds Ceuta asked for extraordinary measures before the mass entry; Sánchez ends single command for the crisis. Spanish government accountability on a national story.",
+    "169": "Pension reform in force in 2027: ordinary retirement age 67 and 37 contribution years for the full pension. Direct impact on workers and retirees.",
+    "436": "Tax changes for 2027 from the Spanish government: SMI exempt from IRPF, annual VAT for autónomos, 10% VAT on tourist rentals up to 30 nights. Directly affects residents' wallets.",
+    "108": "EU ban on Russian LNG by ship takes effect 1 Jan; Naturgy left with a contract to 2041. EU decision with direct Spanish energy impact.",
+    "414": "Overview of everything that rises in 2027 in Spain, from the TUR gas rate to stamps, pensions and the SMI. Practical cost-of-living guide for residents.",
+    "231": "Spanish house prices at year-end above the 2008 bubble peak, a defining issue for the new legislature. Property market with hard numbers.",
+    "425": "Ingreso Mínimo Vital rises 14.1% in 2027, to €837 a month for a single person. Relevant benefit for low-income residents.",
+    "35": "Clash between the Constitutional Court and the Supreme Court over the amnesty law. Key rulings shaping Spain's legal framework.",
+    "421": "The 2023 budget is extended de facto for a fourth time while the new government prepares its own budget. Relevant national fiscal politics.",
+    "443": "Universal service raises the guaranteed broadband speed from 10 to 100 Mbps and ends Telefónica's monopoly, in force 1 Jan. Regulation affecting all households.",
+    "426": "2027 calendar: nine national holidays and four long weekends. Useful for workers and anyone planning travel.",
+    "143": "Riders' strike on New Year's Day with CCOO reporting broad participation over pay and night bonuses. Labour dispute affecting delivery workers nationwide.",
+    "38": "Madrid's indefinite teachers' strike, now in its third month. Running story affecting thousands of teachers and families in the capital region.",
+    "303": "Total solar eclipse in 2027 visible from southern Spain, with Ceuta as a prime viewing spot. Positive science and nature story for readers.",
+    "208": "Centenary of the Generation of 27: a cultural revival marking the poets and artists who reshaped Spanish literature. Strong national culture story.",
+    "281": "Death of António Damásio, neuroscientist and Prince of Asturias Award winner, whose work on emotions and decision-making is widely read in Spain.",
+    "71": "Nine years of camera-trap research in the Montes de Toledo show lynx keep family and territorial bonds. Spanish wildlife science with a surprising finding.",
+    "524": "Archaeologists find a walled settlement in the Huéscar mountains occupied between the 5th and 10th centuries. Good Around Spain archaeology story from Granada.",
+    "82": "Hijos de Santiago Rodríguez in Burgos, founded in 1850 and considered Spain's oldest bookshop, run across six generations. Culture and local heritage.",
+    "20": "Ten most anticipated 2027 exhibitions, including the first Spanish show of Nadya Tolokonnikova and the Guggenheim's 30th anniversary. Culture readers can plan around.",
+    "80": "Palencia's Bautizo del Niño New Year tradition, declared a Fiesta de Interés Turístico Nacional. Regional tradition worth knowing."
+  },
+  "selection_sources": [
+    {
+      "url": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+      "reason": "Investiture of Feijóo: dates for group constitution, candidate consultations and the vote (13 Jan), with PSOE, ERC, Junts and Bildu's exclusion, is the main national political story in Spain."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/nacional/2027/01/02/audiencia-nacional-da-por-acreditado-que-ceuta-pidio-sin-exito-medidas-extraordinarias-antes-asalto-2081210.html",
+      "reason": "Audiencia Nacional finds Ceuta asked for extraordinary measures before the mass entry; Sánchez ends single command for the crisis. Spanish government accountability on a national story."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2027/01/02/jubilacion-llegara-67anos-requerira-37anos-cotizados-cobrar-100-pension-2027-2076028.html",
+      "reason": "Pension reform in force in 2027: ordinary retirement age 67 and 37 contribution years for the full pension. Direct impact on workers and retirees."
+    },
+    {
+      "url": "https://www.europapress.es/economia/fiscal-00347/noticia-smi-irpf-iva-anual-autonomos-prorroga-impuesto-banca-novedades-fiscales-2027-20270101111951.html",
+      "reason": "Tax changes for 2027 from the Spanish government: SMI exempt from IRPF, annual VAT for autónomos, 10% VAT on tourist rentals up to 30 nights. Directly affects residents' wallets."
+    },
+    {
+      "url": "https://www.20minutos.es/nacional/ue-prohibe-desde-este-viernes-importacion-gas-ruso-por-barco-tercer-principal-importador-espana-2026_7079624_0.html",
+      "reason": "EU ban on Russian LNG by ship takes effect 1 Jan; Naturgy left with a contract to 2041. EU decision with direct Spanish energy impact."
+    },
+    {
+      "url": "https://www.elconfidencial.com/economia/2027-01-01/subidas-2027-tur-pensiones-smi_4496931/",
+      "reason": "Overview of everything that rises in 2027 in Spain, from the TUR gas rate to stamps, pensions and the SMI. Practical cost-of-living guide for residents."
+    },
+    {
+      "url": "https://elpais.com/opinion/2027-01-02/pico-inmobiliario-historico.html",
+      "reason": "Spanish house prices at year-end above the 2008 bubble peak, a defining issue for the new legislature. Property market with hard numbers."
+    },
+    {
+      "url": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html",
+      "reason": "Ingreso Mínimo Vital rises 14.1% in 2027, to €837 a month for a single person. Relevant benefit for low-income residents."
+    },
+    {
+      "url": "https://www.eldiario.es/politica/constitucional-vs-supremo-choque-tribunales-juzgan-futuro-espana_1_13766473.html",
+      "reason": "Clash between the Constitutional Court and the Supreme Court over the amnesty law. Key rulings shaping Spain's legal framework."
+    },
+    {
+      "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-presupuestos-2023-se-prorrogan-este-viernes-facto-por-cuarta-vez-espera-las-cuentas-nuevo-gobierno_7079608_0.html",
+      "reason": "The 2023 budget is extended de facto for a fourth time while the new government prepares its own budget. Relevant national fiscal politics."
+    },
+    {
+      "url": "https://cincodias.elpais.com/companias/2027-01-01/el-servicio-universal-multiplica-por-diez-la-velocidad-garantizada-de-internet-y-pone-fin-al-monopolio-de-telefonica.html",
+      "reason": "Universal service raises the guaranteed broadband speed from 10 to 100 Mbps and ends Telefónica's monopoly, in force 1 Jan. Regulation affecting all households."
+    },
+    {
+      "url": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html",
+      "reason": "2027 calendar: nine national holidays and four long weekends. Useful for workers and anyone planning travel."
+    },
+    {
+      "url": "https://www.heraldo.es/noticias/economia/2027/01/01/huelga-repartidores-domicilio-delivery-ano-nuevo-2027-2081232.html",
+      "reason": "Riders' strike on New Year's Day with CCOO reporting broad participation over pay and night bonuses. Labour dispute affecting delivery workers nationwide."
+    },
+    {
+      "url": "https://www.eldiario.es/sociedad/nomina-300-euros-tema-conversacion-compartes-pareja-huelga-educativa-madrid_1_13764843.html",
+      "reason": "Madrid's indefinite teachers' strike, now in its third month. Running story affecting thousands of teachers and families in the capital region."
+    },
+    {
+      "url": "https://www.lavanguardia.com/vida/20270102/11720519/2027-trae-eclipse-total-espana-sera-visible-sur-peninsula.html",
+      "reason": "Total solar eclipse in 2027 visible from southern Spain, with Ceuta as a prime viewing spot. Positive science and nature story for readers."
+    },
+    {
+      "url": "https://elpais.com/babelia/2027-01-02/la-revolucion-del-27-la-galaxia-cultural-que-reconecto-a-espana-con-la-modernidad.html",
+      "reason": "Centenary of the Generation of 27: a cultural revival marking the poets and artists who reshaped Spanish literature. Strong national culture story."
+    },
+    {
+      "url": "https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html",
+      "reason": "Death of António Damásio, neuroscientist and Prince of Asturias Award winner, whose work on emotions and decision-making is widely read in Spain."
+    },
+    {
+      "url": "https://www.eldiario.es/castilla-la-mancha/social/no-solitario-lince-pintan-mantiene-vinculos-familiares-vecindad-territorial-lazos-reproductivos_1_13756271.html",
+      "reason": "Nine years of camera-trap research in the Montes de Toledo show lynx keep family and territorial bonds. Spanish wildlife science with a surprising finding."
+    },
+    {
+      "url": "https://www.ideal.es/culturas/marmolance-guggenheim-historia-granada-20270101233434-nt.html",
+      "reason": "Archaeologists find a walled settlement in the Huéscar mountains occupied between the 5th and 10th centuries. Good Around Spain archaeology story from Granada."
+    },
+    {
+      "url": "https://www.eldiario.es/viajes/burgos-abrio-puertas-1850-considerada-libreria-antigua-espana-pm_1_13767725.html",
+      "reason": "Hijos de Santiago Rodríguez in Burgos, founded in 1850 and considered Spain's oldest bookshop, run across six generations. Culture and local heritage."
+    },
+    {
+      "url": "https://www.elmundo.es/la-lectura/2027/01/02/6b27c6c0e9cf4a995c8b4591.html",
+      "reason": "Ten most anticipated 2027 exhibitions, including the first Spanish show of Nadya Tolokonnikova and the Guggenheim's 30th anniversary. Culture readers can plan around."
+    },
+    {
+      "url": "https://www.eldiario.es/viajes/ciudad-espanola-recibe-ano-nuevo-lluvia-caramelos-tradicion-siglo-xvi-pm_1_13768246.html",
+      "reason": "Palencia's Bautizo del Niño New Year tradition, declared a Fiesta de Interés Turístico Nacional. Regional tradition worth knowing."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "en": {
-    "threads": 4853,
+    "threads": 4852,
     "reddit": 4200
   },
   "es": {
@@ -9,6 +9,6 @@
   },
   "ru": {
     "threads": 4100,
-    "telegram": 333
+    "telegram": 334
   }
 }
